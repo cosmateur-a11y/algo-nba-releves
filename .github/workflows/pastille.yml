@@ -1,0 +1,20 @@
+name: Pastille (envoi instantané)
+on:
+  push:
+    branches: [main]
+    paths: ["27/latest.json"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  envoi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - run: pip install -q google-auth requests
+      - run: python3 .github/envoyer.py
+        env:
+          FIREBASE_SA: ${{ secrets.FIREBASE_SA }}
+          MANUEL: ${{ github.event_name == 'workflow_dispatch' }}
