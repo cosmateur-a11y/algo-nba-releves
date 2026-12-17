@@ -1,9 +1,9 @@
 {
  "date": "2026-12-17",
- "lu_utc": "2026-12-17T12:00Z",
- "lu_paris": "17/12 13h00",
+ "lu_utc": "2026-12-17T12:06Z",
+ "lu_paris": "17/12 13h06",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 17/12 06:45 AM ET + ESPN",
+ "espn": "rapport NBA 17/12 07:00 AM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -5636,38 +5636,13 @@
      "stat": "passes",
      "sens": "plus de",
      "ligne": 3.5,
-     "cote": 1.5,
+     "cote": 1.54,
      "chance": 62.5,
      "cote_mini": 1.6,
-     "ev": -0.062,
+     "ev": -0.037,
      "moyenne": 4.31,
      "minutes": 31.9,
-     "mouvement": "",
-     "correction": "",
-     "defense": [
-      23,
-      12,
-      15
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ]
-    },
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "sens": "plus de",
-     "ligne": 5.5,
-     "cote": 1.54,
-     "chance": 60.4,
-     "cote_mini": 1.66,
-     "ev": -0.07,
-     "moyenne": 5.84,
-     "minutes": 32.6,
-     "mouvement": "",
+     "mouvement": "⚠️ contre nous depuis 11:48Z : ligne 3.5 → 3.5, cote 1.5 → 1.54",
      "correction": "",
      "defense": [
       23,
@@ -5798,43 +5773,6 @@
      "equipe": "Philadelphia 76ers",
      "stat": "pts",
      "sens": "plus de",
-     "bookmaker": "Betclic",
-     "ligne": 14.5,
-     "cote": 1.07,
-     "chance": 86.7,
-     "cote_mini": 1.15,
-     "ev": -0.072,
-     "moyenne": 22.57,
-     "minutes": 33.6,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 21,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "forme5": 20.8,
-     "moy20": 23.1,
-     "min20": 34.4,
-     "monter": {
-      "ligne": 19.5,
-      "cote": 1.38,
-      "chance": 64.9,
-      "cote_mini": 1.54,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "plus de",
      "bookmaker": "Winamax",
      "ligne": 14.5,
      "cote": null,
@@ -5875,10 +5813,10 @@
      "stat": "pts",
      "sens": "moins de",
      "ligne": 10.5,
-     "cote": 1.68,
+     "cote": 1.66,
      "chance": 80.6,
      "cote_mini": 1.24,
-     "ev": 0.354,
+     "ev": 0.338,
      "minutes": 20.4,
      "defense": [
       13,
@@ -5893,16 +5831,16 @@
      "regle": false
     },
     {
-     "joueur": "Santi Aldama",
+     "joueur": "Naji Marshall",
      "equipe": "Dallas Mavericks",
      "stat": "rebonds",
      "sens": "moins de",
-     "ligne": 3.5,
-     "cote": 1.82,
-     "chance": 71.6,
-     "cote_mini": 1.4,
-     "ev": 0.303,
-     "minutes": 15.4,
+     "ligne": 2.5,
+     "cote": 2.07,
+     "chance": 64.2,
+     "cote_mini": 1.56,
+     "ev": 0.329,
+     "minutes": 20.3,
      "defense": [
       30,
       4,
@@ -5911,6 +5849,29 @@
      "couleurs": [
       "vert",
       "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Naji Marshall",
+     "equipe": "Dallas Mavericks",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 11.5,
+     "cote": 1.82,
+     "chance": 70.1,
+     "cote_mini": 1.43,
+     "ev": 0.276,
+     "minutes": 20.3,
+     "defense": [
+      13,
+      11,
+      21
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
       "vert"
      ],
      "regle": false
@@ -5921,10 +5882,10 @@
      "stat": "rebonds",
      "sens": "moins de",
      "ligne": 6.5,
-     "cote": 1.68,
+     "cote": 1.62,
      "chance": 76.6,
      "cote_mini": 1.31,
-     "ev": 0.287,
+     "ev": 0.241,
      "minutes": 20.4,
      "defense": [
       30,
@@ -5939,39 +5900,16 @@
      "regle": false
     },
     {
-     "joueur": "Walter Clayton Jr.",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "moins de",
-     "ligne": 8.5,
-     "cote": 1.66,
-     "chance": 75.6,
-     "cote_mini": 1.32,
-     "ev": 0.255,
-     "minutes": 14.7,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Walter Clayton Jr.",
+     "joueur": "Naji Marshall",
      "equipe": "Dallas Mavericks",
      "stat": "passes",
      "sens": "moins de",
      "ligne": 3.5,
-     "cote": 1.56,
-     "chance": 79.8,
-     "cote_mini": 1.25,
-     "ev": 0.244,
-     "minutes": 14.7,
+     "cote": 1.59,
+     "chance": 74.7,
+     "cote_mini": 1.34,
+     "ev": 0.187,
+     "minutes": 20.3,
      "defense": [
       20,
       4,
@@ -5985,16 +5923,62 @@
      "regle": false
     },
     {
-     "joueur": "Max Christie",
+     "joueur": "Zaccharie Risacher",
+     "equipe": "Dallas Mavericks",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 9.5,
+     "cote": 1.85,
+     "chance": 63.3,
+     "cote_mini": 1.58,
+     "ev": 0.171,
+     "minutes": 24.8,
+     "defense": [
+      13,
+      11,
+      21
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Zaccharie Risacher",
+     "equipe": "Dallas Mavericks",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 4.5,
+     "cote": 1.74,
+     "chance": 66.5,
+     "cote_mini": 1.5,
+     "ev": 0.157,
+     "minutes": 24.8,
+     "defense": [
+      30,
+      4,
+      21
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Cooper Flagg",
      "equipe": "Dallas Mavericks",
      "stat": "trois-points",
      "sens": "moins de",
      "ligne": 1.5,
-     "cote": 1.54,
-     "chance": 78.3,
-     "cote_mini": 1.28,
-     "ev": 0.206,
-     "minutes": 14.9,
+     "cote": 1.95,
+     "chance": 57.7,
+     "cote_mini": 1.73,
+     "ev": 0.125,
+     "minutes": 36.8,
      "defense": [
       5,
       11,
@@ -6008,16 +5992,16 @@
      "regle": false
     },
     {
-     "joueur": "Naji Marshall",
+     "joueur": "Caleb Martin",
      "equipe": "Dallas Mavericks",
      "stat": "passes",
      "sens": "moins de",
      "ligne": 2.5,
-     "cote": 2.0,
-     "chance": 59.9,
-     "cote_mini": 1.67,
-     "ev": 0.198,
-     "minutes": 20.3,
+     "cote": 1.92,
+     "chance": 57.9,
+     "cote_mini": 1.73,
+     "ev": 0.112,
+     "minutes": 26.0,
      "defense": [
       20,
       4,
@@ -6031,85 +6015,16 @@
      "regle": false
     },
     {
-     "joueur": "Max Christie",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "moins de",
-     "ligne": 6.5,
-     "cote": 1.6,
-     "chance": 74.6,
-     "cote_mini": 1.34,
-     "ev": 0.194,
-     "minutes": 14.9,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Santi Aldama",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "moins de",
-     "ligne": 7.5,
-     "cote": 1.66,
-     "chance": 71.5,
-     "cote_mini": 1.4,
-     "ev": 0.187,
-     "minutes": 15.4,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
      "joueur": "Naji Marshall",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "moins de",
-     "ligne": 11.5,
-     "cote": 1.68,
-     "chance": 70.1,
-     "cote_mini": 1.43,
-     "ev": 0.178,
-     "minutes": 20.3,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Walter Clayton Jr.",
      "equipe": "Dallas Mavericks",
      "stat": "trois-points",
      "sens": "moins de",
      "ligne": 1.5,
-     "cote": 1.48,
-     "chance": 79.2,
-     "cote_mini": 1.26,
-     "ev": 0.172,
-     "minutes": 14.7,
+     "cote": 1.38,
+     "chance": 79.0,
+     "cote_mini": 1.27,
+     "ev": 0.09,
+     "minutes": 20.3,
      "defense": [
       5,
       11,
@@ -6125,60 +6040,60 @@
     {
      "joueur": "Zaccharie Risacher",
      "equipe": "Dallas Mavericks",
-     "stat": "rebonds",
+     "stat": "trois-points",
      "sens": "moins de",
-     "ligne": 4.5,
-     "cote": 1.76,
-     "chance": 66.5,
-     "cote_mini": 1.5,
-     "ev": 0.17,
+     "ligne": 1.5,
+     "cote": 1.43,
+     "chance": 76.1,
+     "cote_mini": 1.31,
+     "ev": 0.088,
      "minutes": 24.8,
      "defense": [
-      30,
-      4,
-      21
+      5,
+      11,
+      27
      ],
      "couleurs": [
-      "vert",
       "rouge",
+      "orange",
       "vert"
      ],
      "regle": false
     },
     {
-     "joueur": "Naji Marshall",
-     "equipe": "Dallas Mavericks",
+     "joueur": "Kentavious Caldwell-Pope",
+     "equipe": "Philadelphia 76ers",
      "stat": "rebonds",
-     "sens": "moins de",
+     "sens": "au moins",
      "ligne": 2.5,
-     "cote": 1.82,
-     "chance": 64.2,
-     "cote_mini": 1.56,
-     "ev": 0.168,
-     "minutes": 20.3,
+     "cote": 2.32,
+     "chance": 46.7,
+     "cote_mini": 2.14,
+     "ev": 0.083,
+     "minutes": 25.0,
      "defense": [
-      30,
-      4,
-      21
+      26,
+      9,
+      16
      ],
      "couleurs": [
       "vert",
       "rouge",
-      "vert"
+      "orange"
      ],
      "regle": false
     },
     {
-     "joueur": "Dominick Barlow",
+     "joueur": "Kentavious Caldwell-Pope",
      "equipe": "Philadelphia 76ers",
      "stat": "pts",
-     "sens": "au moins",
-     "ligne": 9.5,
-     "cote": 3.45,
-     "chance": 33.8,
-     "cote_mini": 2.96,
-     "ev": 0.166,
-     "minutes": 18.6,
+     "sens": "plus de",
+     "ligne": 5.5,
+     "cote": 1.8,
+     "chance": 60.1,
+     "cote_mini": 1.66,
+     "ev": 0.081,
+     "minutes": 25.0,
      "defense": [
       21,
       12,
@@ -6192,38 +6107,15 @@
      "regle": false
     },
     {
-     "joueur": "Zaccharie Risacher",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "moins de",
-     "ligne": 10.5,
-     "cote": 1.6,
-     "chance": 68.2,
-     "cote_mini": 1.47,
-     "ev": 0.091,
-     "minutes": 24.8,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
      "joueur": "Daniel Gafford",
      "equipe": "Dallas Mavericks",
      "stat": "rebonds",
      "sens": "moins de",
      "ligne": 7.5,
-     "cote": 1.82,
+     "cote": 1.83,
      "chance": 59.0,
      "cote_mini": 1.69,
-     "ev": 0.075,
+     "ev": 0.081,
      "minutes": 28.0,
      "defense": [
       30,
@@ -6243,10 +6135,10 @@
      "stat": "pts",
      "sens": "moins de",
      "ligne": 12.5,
-     "cote": 1.74,
+     "cote": 1.78,
      "chance": 60.4,
      "cote_mini": 1.66,
-     "ev": 0.051,
+     "ev": 0.075,
      "minutes": 28.0,
      "defense": [
       13,
@@ -6261,1543 +6153,25 @@
      "regle": false
     },
     {
-     "joueur": "Cooper Flagg",
-     "equipe": "Dallas Mavericks",
-     "stat": "trois-points",
-     "sens": "moins de",
-     "ligne": 1.5,
-     "cote": 1.82,
-     "chance": 57.7,
-     "cote_mini": 1.73,
-     "ev": 0.05,
-     "minutes": 36.8,
-     "defense": [
-      5,
-      11,
-      27
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Zaccharie Risacher",
-     "equipe": "Dallas Mavericks",
-     "stat": "trois-points",
-     "sens": "moins de",
-     "ligne": 1.5,
-     "cote": 1.38,
-     "chance": 76.1,
-     "cote_mini": 1.31,
-     "ev": 0.05,
-     "minutes": 24.8,
-     "defense": [
-      5,
-      11,
-      27
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Caleb Martin",
-     "equipe": "Dallas Mavericks",
-     "stat": "passes",
-     "sens": "moins de",
-     "ligne": 2.5,
-     "cote": 1.8,
-     "chance": 57.9,
-     "cote_mini": 1.73,
-     "ev": 0.042,
-     "minutes": 26.0,
-     "defense": [
-      20,
-      4,
-      27
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kyrie Irving",
-     "equipe": "Dallas Mavericks",
-     "stat": "trois-points",
-     "sens": "moins de",
-     "ligne": 2.5,
-     "cote": 1.74,
-     "chance": 59.6,
-     "cote_mini": 1.68,
-     "ev": 0.037,
-     "minutes": 31.2,
-     "defense": [
-      5,
-      11,
-      27
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Walter Clayton Jr.",
-     "equipe": "Dallas Mavericks",
-     "stat": "rebonds",
-     "sens": "moins de",
-     "ligne": 1.5,
-     "cote": 2.0,
-     "chance": 51.4,
-     "cote_mini": 1.95,
-     "ev": 0.028,
-     "minutes": 14.7,
-     "defense": [
-      30,
-      4,
-      21
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Caleb Martin",
-     "equipe": "Dallas Mavericks",
-     "stat": "rebonds",
-     "sens": "moins de",
-     "ligne": 4.5,
-     "cote": 1.5,
-     "chance": 68.4,
-     "cote_mini": 1.46,
-     "ev": 0.026,
-     "minutes": 26.0,
-     "defense": [
-      30,
-      4,
-      21
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
      "joueur": "Caleb Martin",
      "equipe": "Dallas Mavericks",
      "stat": "pts",
      "sens": "moins de",
      "ligne": 7.5,
-     "cote": 1.76,
-     "chance": 58.1,
-     "cote_mini": 1.72,
-     "ev": 0.023,
-     "minutes": 26.0,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Dominick Barlow",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "plus de",
-     "ligne": 5.5,
-     "cote": 1.7,
-     "chance": 60.0,
-     "cote_mini": 1.67,
-     "ev": 0.021,
-     "minutes": 18.6,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Anfernee Simons",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "ligne": 1.5,
-     "cote": 1.64,
-     "chance": 61.2,
-     "cote_mini": 1.63,
-     "ev": 0.004,
-     "minutes": 21.1,
-     "defense": [
-      27,
-      15,
-      1
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Max Christie",
-     "equipe": "Dallas Mavericks",
-     "stat": "rebonds",
-     "sens": "moins de",
-     "ligne": 1.5,
-     "cote": 1.9,
-     "chance": 52.8,
-     "cote_mini": 1.89,
-     "ev": 0.003,
-     "minutes": 14.9,
-     "defense": [
-      30,
-      4,
-      21
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Dominick Barlow",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "ligne": 3.5,
-     "cote": 1.82,
-     "chance": 54.6,
-     "cote_mini": 1.83,
-     "ev": -0.006,
-     "minutes": 18.6,
-     "defense": [
-      26,
-      9,
-      16
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Caleb Martin",
-     "equipe": "Dallas Mavericks",
-     "stat": "trois-points",
-     "sens": "moins de",
-     "ligne": 1.5,
-     "cote": 1.43,
-     "chance": 69.2,
-     "cote_mini": 1.45,
-     "ev": -0.01,
-     "minutes": 26.0,
-     "defense": [
-      5,
-      11,
-      27
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "VJ Edgecombe",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "moins de",
-     "ligne": 13.5,
-     "cote": 1.76,
-     "chance": 56.2,
-     "cote_mini": 1.78,
-     "ev": -0.012,
-     "minutes": 33.8,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Joel Embiid",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 19.5,
-     "cote": 1.62,
-     "chance": 60.7,
-     "cote_mini": 1.65,
-     "ev": -0.017,
-     "minutes": 31.9,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Joel Embiid",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "plus de",
-     "ligne": 20.5,
-     "cote": 1.78,
-     "chance": 54.9,
-     "cote_mini": 1.82,
-     "ev": -0.023,
-     "minutes": 31.9,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Morez Johnson Jr.",
-     "equipe": "Dallas Mavericks",
-     "stat": "passes",
-     "sens": "moins de",
-     "ligne": 1.5,
-     "cote": 1.8,
-     "chance": 54.1,
-     "cote_mini": 1.85,
-     "ev": -0.026,
-     "minutes": 20.4,
-     "defense": [
-      20,
-      4,
-      27
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kyrie Irving",
-     "equipe": "Dallas Mavericks",
-     "stat": "passes",
-     "sens": "moins de",
-     "ligne": 4.5,
-     "cote": 1.94,
-     "chance": 50.1,
-     "cote_mini": 2.0,
-     "ev": -0.028,
-     "minutes": 31.2,
-     "defense": [
-      20,
-      4,
-      27
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "VJ Edgecombe",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "sens": "moins de",
-     "ligne": 4.5,
-     "cote": 1.7,
-     "chance": 57.2,
-     "cote_mini": 1.75,
-     "ev": -0.028,
-     "minutes": 33.8,
-     "defense": [
-      23,
-      12,
-      15
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Dominick Barlow",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 4.5,
-     "cote": 1.45,
-     "chance": 66.6,
-     "cote_mini": 1.5,
-     "ev": -0.034,
-     "minutes": 18.6,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kyrie Irving",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "moins de",
-     "ligne": 20.5,
-     "cote": 1.66,
-     "chance": 58.1,
-     "cote_mini": 1.72,
-     "ev": -0.035,
-     "minutes": 31.2,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Cooper Flagg",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "moins de",
-     "ligne": 27.5,
-     "cote": 1.78,
-     "chance": 54.2,
-     "cote_mini": 1.85,
-     "ev": -0.036,
-     "minutes": 36.8,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 14.5,
-     "cote": 1.4,
-     "chance": 68.8,
-     "cote_mini": 1.45,
-     "ev": -0.037,
-     "minutes": 32.6,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kentavious Caldwell-Pope",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "plus de",
-     "ligne": 6.5,
-     "cote": 1.86,
-     "chance": 51.8,
-     "cote_mini": 1.93,
-     "ev": -0.037,
-     "minutes": 25.0,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Joel Embiid",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 9.5,
-     "cote": 1.01,
-     "chance": 94.8,
-     "cote_mini": 1.05,
-     "ev": -0.043,
-     "minutes": 31.9,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "plus de",
-     "ligne": 16.5,
-     "cote": 1.68,
-     "chance": 56.9,
-     "cote_mini": 1.76,
-     "ev": -0.044,
-     "minutes": 32.6,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 9.5,
-     "cote": 1.05,
-     "chance": 90.8,
-     "cote_mini": 1.1,
-     "ev": -0.047,
-     "minutes": 32.6,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kentavious Caldwell-Pope",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 4.5,
-     "cote": 1.39,
-     "chance": 68.4,
-     "cote_mini": 1.46,
-     "ev": -0.049,
-     "minutes": 25.0,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "sens": "moins de",
-     "ligne": 6.5,
-     "cote": 1.66,
-     "chance": 56.9,
-     "cote_mini": 1.76,
-     "ev": -0.055,
-     "minutes": 32.6,
-     "defense": [
-      26,
-      9,
-      16
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Santi Aldama",
-     "equipe": "Dallas Mavericks",
-     "stat": "passes",
-     "sens": "moins de",
-     "ligne": 1.5,
-     "cote": 1.52,
-     "chance": 62.2,
-     "cote_mini": 1.61,
-     "ev": -0.055,
-     "minutes": 15.4,
-     "defense": [
-      20,
-      4,
-      27
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Joel Embiid",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "sens": "plus de",
-     "ligne": 3.5,
-     "cote": 1.5,
-     "chance": 62.5,
-     "cote_mini": 1.6,
-     "ev": -0.062,
-     "minutes": 31.9,
-     "defense": [
-      23,
-      12,
-      15
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ],
-     "regle": true
-    },
-    {
-     "joueur": "Kyrie Irving",
-     "equipe": "Dallas Mavericks",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "ligne": 3.5,
-     "cote": 1.72,
-     "chance": 54.3,
-     "cote_mini": 1.84,
-     "ev": -0.066,
-     "minutes": 31.2,
-     "defense": [
-      30,
-      4,
-      21
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "sens": "plus de",
-     "ligne": 5.5,
-     "cote": 1.54,
-     "chance": 60.4,
-     "cote_mini": 1.66,
-     "ev": -0.07,
-     "minutes": 32.6,
-     "defense": [
-      23,
-      12,
-      15
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ],
-     "regle": true
-    },
-    {
-     "joueur": "Cooper Flagg",
-     "equipe": "Dallas Mavericks",
-     "stat": "passes",
-     "sens": "moins de",
-     "ligne": 7.5,
-     "cote": 1.82,
-     "chance": 51.0,
-     "cote_mini": 1.96,
-     "ev": -0.071,
-     "minutes": 36.8,
-     "defense": [
-      20,
-      4,
-      27
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 14.5,
-     "cote": 1.07,
-     "chance": 86.7,
-     "cote_mini": 1.15,
-     "ev": -0.072,
-     "minutes": 33.6,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kentavious Caldwell-Pope",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "ligne": 2.5,
-     "cote": 1.98,
-     "chance": 46.7,
-     "cote_mini": 2.14,
-     "ev": -0.075,
-     "minutes": 25.0,
-     "defense": [
-      26,
-      9,
-      16
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kentavious Caldwell-Pope",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "sens": "plus de",
-     "ligne": 1.5,
-     "cote": 1.9,
-     "chance": 48.5,
-     "cote_mini": 2.06,
-     "ev": -0.078,
-     "minutes": 25.0,
-     "defense": [
-      23,
-      12,
-      15
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "sens": "moins de",
-     "ligne": 2.5,
-     "cote": 1.44,
-     "chance": 64.0,
-     "cote_mini": 1.56,
-     "ev": -0.078,
-     "minutes": 33.6,
-     "defense": [
-      27,
-      15,
-      1
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "VJ Edgecombe",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "ligne": 5.5,
-     "cote": 1.98,
-     "chance": 46.5,
-     "cote_mini": 2.15,
-     "ev": -0.079,
-     "minutes": 33.8,
-     "defense": [
-      26,
-      9,
-      16
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Joel Embiid",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 14.5,
-     "cote": 1.14,
-     "chance": 80.0,
-     "cote_mini": 1.25,
-     "ev": -0.088,
-     "minutes": 31.9,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Anfernee Simons",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "plus de",
-     "ligne": 7.5,
-     "cote": 1.64,
-     "chance": 55.6,
-     "cote_mini": 1.8,
-     "ev": -0.088,
-     "minutes": 21.1,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Anfernee Simons",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "sens": "moins de",
-     "ligne": 1.5,
-     "cote": 1.8,
-     "chance": 50.7,
-     "cote_mini": 1.97,
-     "ev": -0.088,
-     "minutes": 21.1,
-     "defense": [
-      26,
-      9,
-      16
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Cooper Flagg",
-     "equipe": "Dallas Mavericks",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "ligne": 6.5,
-     "cote": 1.64,
-     "chance": 55.4,
-     "cote_mini": 1.81,
-     "ev": -0.091,
-     "minutes": 36.8,
-     "defense": [
-      30,
-      4,
-      21
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Joel Embiid",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "sens": "moins de",
-     "ligne": 9.5,
-     "cote": 1.54,
-     "chance": 58.8,
-     "cote_mini": 1.7,
-     "ev": -0.094,
-     "minutes": 31.9,
-     "defense": [
-      26,
-      9,
-      16
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kyrie Irving",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 9.5,
-     "cote": 1.01,
-     "chance": 89.3,
-     "cote_mini": 1.12,
-     "ev": -0.098,
-     "minutes": 31.2,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Cooper Flagg",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 19.5,
-     "cote": 1.07,
-     "chance": 83.9,
-     "cote_mini": 1.19,
-     "ev": -0.102,
-     "minutes": 36.8,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kentavious Caldwell-Pope",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "ligne": 1.5,
-     "cote": 2.1,
-     "chance": 42.7,
-     "cote_mini": 2.34,
-     "ev": -0.103,
-     "minutes": 25.0,
-     "defense": [
-      27,
-      15,
-      1
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 19.5,
-     "cote": 1.38,
-     "chance": 64.9,
-     "cote_mini": 1.54,
-     "ev": -0.104,
-     "minutes": 33.6,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Daniel Gafford",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 4.5,
-     "cote": 1.01,
-     "chance": 88.5,
-     "cote_mini": 1.13,
-     "ev": -0.106,
-     "minutes": 28.0,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Daniel Gafford",
-     "equipe": "Dallas Mavericks",
-     "stat": "passes",
-     "sens": "plus de",
-     "ligne": 1.5,
-     "cote": 1.6,
-     "chance": 55.7,
-     "cote_mini": 1.8,
-     "ev": -0.109,
-     "minutes": 28.0,
-     "defense": [
-      20,
-      4,
-      27
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Anfernee Simons",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 9.5,
-     "cote": 2.1,
-     "chance": 42.3,
-     "cote_mini": 2.36,
-     "ev": -0.112,
-     "minutes": 21.1,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 19.5,
-     "cote": 2.25,
-     "chance": 39.1,
-     "cote_mini": 2.56,
-     "ev": -0.12,
-     "minutes": 32.6,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Anfernee Simons",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 4.5,
-     "cote": 1.16,
-     "chance": 75.5,
-     "cote_mini": 1.32,
-     "ev": -0.124,
-     "minutes": 21.1,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "VJ Edgecombe",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "sens": "moins de",
-     "ligne": 1.5,
-     "cote": 1.76,
-     "chance": 49.8,
-     "cote_mini": 2.01,
-     "ev": -0.124,
-     "minutes": 33.8,
-     "defense": [
-      27,
-      15,
-      1
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "moins de",
-     "ligne": 22.5,
-     "cote": 1.68,
-     "chance": 52.0,
-     "cote_mini": 1.92,
-     "ev": -0.126,
-     "minutes": 33.6,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "sens": "plus de",
-     "ligne": 4.5,
-     "cote": 1.62,
-     "chance": 53.9,
-     "cote_mini": 1.86,
-     "ev": -0.127,
-     "minutes": 33.6,
-     "defense": [
-      23,
-      12,
-      15
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "ligne": 1.5,
-     "cote": 1.74,
-     "chance": 49.9,
-     "cote_mini": 2.0,
-     "ev": -0.132,
-     "minutes": 32.6,
-     "defense": [
-      27,
-      15,
-      1
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "sens": "moins de",
-     "ligne": 3.5,
-     "cote": 1.5,
-     "chance": 57.3,
-     "cote_mini": 1.75,
-     "ev": -0.141,
-     "minutes": 33.6,
-     "defense": [
-      26,
-      9,
-      16
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "ligne": 3.5,
-     "cote": 2.0,
-     "chance": 42.7,
-     "cote_mini": 2.34,
-     "ev": -0.146,
-     "minutes": 33.6,
-     "defense": [
-      26,
-      9,
-      16
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "VJ Edgecombe",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "ligne": 1.5,
-     "cote": 1.7,
-     "chance": 50.2,
-     "cote_mini": 1.99,
-     "ev": -0.147,
-     "minutes": 33.8,
-     "defense": [
-      27,
-      15,
-      1
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "sens": "moins de",
-     "ligne": 1.5,
-     "cote": 1.7,
-     "chance": 50.1,
-     "cote_mini": 2.0,
-     "ev": -0.148,
-     "minutes": 32.6,
-     "defense": [
-      27,
-      15,
-      1
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Joel Embiid",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 24.5,
-     "cote": 2.7,
-     "chance": 31.5,
-     "cote_mini": 3.17,
-     "ev": -0.149,
-     "minutes": 31.9,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Cooper Flagg",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 24.5,
-     "cote": 1.34,
-     "chance": 63.4,
-     "cote_mini": 1.58,
-     "ev": -0.15,
-     "minutes": 36.8,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "sens": "moins de",
-     "ligne": 4.5,
      "cote": 1.84,
-     "chance": 46.1,
-     "cote_mini": 2.17,
-     "ev": -0.152,
-     "minutes": 33.6,
+     "chance": 58.1,
+     "cote_mini": 1.72,
+     "ev": 0.069,
+     "minutes": 26.0,
      "defense": [
-      23,
-      12,
-      15
+      13,
+      11,
+      21
      ],
      "couleurs": [
-      "vert",
       "orange",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Anfernee Simons",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "sens": "plus de",
-     "ligne": 1.5,
-     "cote": 2.0,
-     "chance": 42.3,
-     "cote_mini": 2.36,
-     "ev": -0.153,
-     "minutes": 21.1,
-     "defense": [
-      23,
-      12,
-      15
-     ],
-     "couleurs": [
-      "vert",
       "orange",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "plus de",
-     "ligne": 22.5,
-     "cote": 1.76,
-     "chance": 48.0,
-     "cote_mini": 2.08,
-     "ev": -0.156,
-     "minutes": 33.6,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Anfernee Simons",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "sens": "moins de",
-     "ligne": 1.5,
-     "cote": 1.46,
-     "chance": 57.7,
-     "cote_mini": 1.73,
-     "ev": -0.158,
-     "minutes": 21.1,
-     "defense": [
-      23,
-      12,
-      15
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "VJ Edgecombe",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 9.5,
-     "cote": 1.18,
-     "chance": 70.8,
-     "cote_mini": 1.41,
-     "ev": -0.165,
-     "minutes": 33.8,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
+      "vert"
      ],
      "regle": false
     },
@@ -7807,10 +6181,10 @@
      "stat": "pts",
      "sens": "au moins",
      "ligne": 9.5,
-     "cote": 3.1,
+     "cote": 3.98,
      "chance": 26.8,
      "cote_mini": 3.73,
-     "ev": -0.169,
+     "ev": 0.067,
      "minutes": 25.0,
      "defense": [
       21,
@@ -7825,16 +6199,39 @@
      "regle": false
     },
     {
-     "joueur": "Daniel Gafford",
+     "joueur": "Caleb Martin",
+     "equipe": "Dallas Mavericks",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 4.5,
+     "cote": 1.55,
+     "chance": 68.4,
+     "cote_mini": 1.46,
+     "ev": 0.06,
+     "minutes": 26.0,
+     "defense": [
+      30,
+      4,
+      21
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Cooper Flagg",
      "equipe": "Dallas Mavericks",
      "stat": "passes",
      "sens": "moins de",
-     "ligne": 1.5,
-     "cote": 1.86,
-     "chance": 44.3,
-     "cote_mini": 2.26,
-     "ev": -0.175,
-     "minutes": 28.0,
+     "ligne": 8.5,
+     "cote": 1.6,
+     "chance": 65.4,
+     "cote_mini": 1.53,
+     "ev": 0.046,
+     "minutes": 36.8,
      "defense": [
       20,
       4,
@@ -7850,14 +6247,290 @@
     {
      "joueur": "Anfernee Simons",
      "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 9.5,
+     "cote": 2.47,
+     "chance": 42.3,
+     "cote_mini": 2.36,
+     "ev": 0.045,
+     "minutes": 21.1,
+     "defense": [
+      21,
+      12,
+      3
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 19.5,
+     "cote": 1.68,
+     "chance": 60.7,
+     "cote_mini": 1.65,
+     "ev": 0.02,
+     "minutes": 31.9,
+     "defense": [
+      21,
+      12,
+      3
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 16.5,
+     "cote": 1.79,
+     "chance": 56.9,
+     "cote_mini": 1.76,
+     "ev": 0.019,
+     "minutes": 32.6,
+     "defense": [
+      21,
+      12,
+      3
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 20.5,
+     "cote": 1.85,
+     "chance": 54.9,
+     "cote_mini": 1.82,
+     "ev": 0.015,
+     "minutes": 31.9,
+     "defense": [
+      21,
+      12,
+      3
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Anfernee Simons",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
      "sens": "plus de",
      "ligne": 1.5,
-     "cote": 1.66,
-     "chance": 49.3,
-     "cote_mini": 2.03,
-     "ev": -0.181,
+     "cote": 1.65,
+     "chance": 61.2,
+     "cote_mini": 1.63,
+     "ev": 0.01,
      "minutes": 21.1,
+     "defense": [
+      27,
+      15,
+      1
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Anfernee Simons",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 7.5,
+     "cote": 1.8,
+     "chance": 55.6,
+     "cote_mini": 1.8,
+     "ev": 0.0,
+     "minutes": 21.1,
+     "defense": [
+      21,
+      12,
+      3
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 14.5,
+     "cote": 1.45,
+     "chance": 68.8,
+     "cote_mini": 1.45,
+     "ev": -0.002,
+     "minutes": 32.6,
+     "defense": [
+      21,
+      12,
+      3
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 8.5,
+     "cote": 1.87,
+     "chance": 53.3,
+     "cote_mini": 1.88,
+     "ev": -0.003,
+     "minutes": 31.9,
+     "defense": [
+      26,
+      9,
+      16
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 23.5,
+     "cote": 1.71,
+     "chance": 57.7,
+     "cote_mini": 1.73,
+     "ev": -0.014,
+     "minutes": 33.6,
+     "defense": [
+      21,
+      12,
+      3
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Cooper Flagg",
+     "equipe": "Dallas Mavericks",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 27.5,
+     "cote": 1.8,
+     "chance": 54.2,
+     "cote_mini": 1.85,
+     "ev": -0.025,
+     "minutes": 36.8,
+     "defense": [
+      13,
+      11,
+      21
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 3.5,
+     "cote": 1.54,
+     "chance": 62.5,
+     "cote_mini": 1.6,
+     "ev": -0.037,
+     "minutes": 31.9,
+     "defense": [
+      23,
+      12,
+      15
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": true
+    },
+    {
+     "joueur": "Kentavious Caldwell-Pope",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 2.25,
+     "chance": 42.7,
+     "cote_mini": 2.34,
+     "ev": -0.039,
+     "minutes": 25.0,
+     "defense": [
+      27,
+      15,
+      1
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "sens": "au moins",
+     "ligne": 4.5,
+     "cote": 1.53,
+     "chance": 62.8,
+     "cote_mini": 1.59,
+     "ev": -0.039,
+     "minutes": 33.8,
      "defense": [
       26,
       9,
@@ -7873,14 +6546,106 @@
     {
      "joueur": "Kentavious Caldwell-Pope",
      "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.48,
+     "chance": 64.5,
+     "cote_mini": 1.55,
+     "ev": -0.046,
+     "minutes": 25.0,
+     "defense": [
+      26,
+      9,
+      16
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Daniel Gafford",
+     "equipe": "Dallas Mavericks",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 2.15,
+     "chance": 44.3,
+     "cote_mini": 2.26,
+     "ev": -0.047,
+     "minutes": 28.0,
+     "defense": [
+      20,
+      4,
+      27
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "sens": "au moins",
+     "ligne": 4.5,
+     "cote": 2.1,
+     "chance": 45.4,
+     "cote_mini": 2.2,
+     "ev": -0.047,
+     "minutes": 31.9,
+     "defense": [
+      23,
+      12,
+      15
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Caleb Martin",
+     "equipe": "Dallas Mavericks",
      "stat": "trois-points",
      "sens": "moins de",
      "ligne": 1.5,
-     "cote": 1.43,
-     "chance": 57.3,
-     "cote_mini": 1.75,
-     "ev": -0.181,
-     "minutes": 25.0,
+     "cote": 1.37,
+     "chance": 69.2,
+     "cote_mini": 1.45,
+     "ev": -0.052,
+     "minutes": 26.0,
+     "defense": [
+      5,
+      11,
+      27
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 2.5,
+     "cote": 1.48,
+     "chance": 64.0,
+     "cote_mini": 1.56,
+     "ev": -0.053,
+     "minutes": 33.6,
      "defense": [
       27,
       15,
@@ -7894,24 +6659,530 @@
      "regle": false
     },
     {
-     "joueur": "Kyrie Irving",
-     "equipe": "Dallas Mavericks",
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 6.5,
+     "cote": 2.02,
+     "chance": 46.8,
+     "cote_mini": 2.14,
+     "ev": -0.055,
+     "minutes": 32.6,
+     "defense": [
+      23,
+      12,
+      15
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
      "stat": "pts",
      "sens": "au moins",
-     "ligne": 14.5,
-     "cote": 1.14,
-     "chance": 71.7,
-     "cote_mini": 1.39,
-     "ev": -0.183,
-     "minutes": 31.2,
+     "ligne": 9.5,
+     "cote": 1.33,
+     "chance": 70.8,
+     "cote_mini": 1.41,
+     "ev": -0.058,
+     "minutes": 33.8,
      "defense": [
-      13,
-      11,
+      21,
+      12,
+      3
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kentavious Caldwell-Pope",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 1.82,
+     "chance": 51.5,
+     "cote_mini": 1.94,
+     "ev": -0.063,
+     "minutes": 25.0,
+     "defense": [
+      23,
+      12,
+      15
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 12.5,
+     "cote": 1.83,
+     "chance": 50.6,
+     "cote_mini": 1.98,
+     "ev": -0.074,
+     "minutes": 33.8,
+     "defense": [
+      21,
+      12,
+      3
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 4.5,
+     "cote": 2.0,
+     "chance": 46.1,
+     "cote_mini": 2.17,
+     "ev": -0.078,
+     "minutes": 33.6,
+     "defense": [
+      23,
+      12,
+      15
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 6.5,
+     "cote": 1.62,
+     "chance": 56.9,
+     "cote_mini": 1.76,
+     "ev": -0.078,
+     "minutes": 32.6,
+     "defense": [
+      26,
+      9,
+      16
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "sens": "au moins",
+     "ligne": 9.5,
+     "cote": 2.22,
+     "chance": 41.2,
+     "cote_mini": 2.43,
+     "ev": -0.085,
+     "minutes": 31.9,
+     "defense": [
+      26,
+      9,
+      16
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 5.5,
+     "cote": 1.95,
+     "chance": 46.5,
+     "cote_mini": 2.15,
+     "ev": -0.093,
+     "minutes": 33.8,
+     "defense": [
+      26,
+      9,
+      16
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Cooper Flagg",
+     "equipe": "Dallas Mavericks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 6.5,
+     "cote": 1.63,
+     "chance": 55.4,
+     "cote_mini": 1.81,
+     "ev": -0.097,
+     "minutes": 36.8,
+     "defense": [
+      30,
+      4,
       21
      ],
      "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Zaccharie Risacher",
+     "equipe": "Dallas Mavericks",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 2.27,
+     "chance": 39.3,
+     "cote_mini": 2.54,
+     "ev": -0.107,
+     "minutes": 24.8,
+     "defense": [
+      20,
+      4,
+      27
+     ],
+     "couleurs": [
       "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 4.5,
+     "cote": 2.08,
+     "chance": 42.8,
+     "cote_mini": 2.34,
+     "ev": -0.11,
+     "minutes": 33.8,
+     "defense": [
+      23,
+      12,
+      15
+     ],
+     "couleurs": [
+      "vert",
       "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Morez Johnson Jr.",
+     "equipe": "Dallas Mavericks",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 1.64,
+     "chance": 54.1,
+     "cote_mini": 1.85,
+     "ev": -0.112,
+     "minutes": 20.4,
+     "defense": [
+      20,
+      4,
+      27
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.76,
+     "chance": 50.2,
+     "cote_mini": 1.99,
+     "ev": -0.116,
+     "minutes": 33.8,
+     "defense": [
+      27,
+      15,
+      1
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 3.5,
+     "cote": 2.07,
+     "chance": 42.7,
+     "cote_mini": 2.34,
+     "ev": -0.116,
+     "minutes": 33.6,
+     "defense": [
+      26,
+      9,
+      16
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.77,
+     "chance": 49.9,
+     "cote_mini": 2.0,
+     "ev": -0.117,
+     "minutes": 32.6,
+     "defense": [
+      27,
+      15,
+      1
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 3.5,
+     "cote": 1.53,
+     "chance": 57.3,
+     "cote_mini": 1.75,
+     "ev": -0.123,
+     "minutes": 33.6,
+     "defense": [
+      26,
+      9,
+      16
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 1.75,
+     "chance": 49.8,
+     "cote_mini": 2.01,
+     "ev": -0.129,
+     "minutes": 33.8,
+     "defense": [
+      27,
+      15,
+      1
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 4.5,
+     "cote": 1.52,
+     "chance": 57.2,
+     "cote_mini": 1.75,
+     "ev": -0.131,
+     "minutes": 33.8,
+     "defense": [
+      23,
+      12,
+      15
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Zaccharie Risacher",
+     "equipe": "Dallas Mavericks",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 1.43,
+     "chance": 60.7,
+     "cote_mini": 1.65,
+     "ev": -0.132,
+     "minutes": 24.8,
+     "defense": [
+      20,
+      4,
+      27
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 1.73,
+     "chance": 50.1,
+     "cote_mini": 2.0,
+     "ev": -0.133,
+     "minutes": 32.6,
+     "defense": [
+      27,
+      15,
+      1
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Morez Johnson Jr.",
+     "equipe": "Dallas Mavericks",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.89,
+     "chance": 45.9,
+     "cote_mini": 2.18,
+     "ev": -0.133,
+     "minutes": 20.4,
+     "defense": [
+      20,
+      4,
+      27
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "sens": "au moins",
+     "ligne": 2.5,
+     "cote": 1.43,
+     "chance": 60.2,
+     "cote_mini": 1.66,
+     "ev": -0.139,
+     "minutes": 33.6,
+     "defense": [
+      26,
+      9,
+      16
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Cooper Flagg",
+     "equipe": "Dallas Mavericks",
+     "stat": "passes",
+     "sens": "au moins",
+     "ligne": 6.5,
+     "cote": 1.35,
+     "chance": 63.3,
+     "cote_mini": 1.58,
+     "ev": -0.145,
+     "minutes": 36.8,
+     "defense": [
+      20,
+      4,
+      27
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
       "vert"
      ],
      "regle": false
@@ -7922,10 +7193,10 @@
      "stat": "rebonds",
      "sens": "moins de",
      "ligne": 5.5,
-     "cote": 1.52,
+     "cote": 1.59,
      "chance": 53.5,
      "cote_mini": 1.87,
-     "ev": -0.187,
+     "ev": -0.149,
      "minutes": 33.8,
      "defense": [
       26,
@@ -7945,10 +7216,10 @@
      "stat": "rebonds",
      "sens": "moins de",
      "ligne": 6.5,
-     "cote": 1.82,
+     "cote": 1.9,
      "chance": 44.6,
      "cote_mini": 2.24,
-     "ev": -0.188,
+     "ev": -0.153,
      "minutes": 36.8,
      "defense": [
       30,
@@ -7959,250 +7230,43 @@
       "vert",
       "rouge",
       "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kentavious Caldwell-Pope",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "sens": "moins de",
-     "ligne": 2.5,
-     "cote": 1.52,
-     "chance": 53.3,
-     "cote_mini": 1.88,
-     "ev": -0.19,
-     "minutes": 25.0,
-     "defense": [
-      26,
-      9,
-      16
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Anfernee Simons",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "moins de",
-     "ligne": 7.5,
-     "cote": 1.82,
-     "chance": 44.4,
-     "cote_mini": 2.25,
-     "ev": -0.192,
-     "minutes": 21.1,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Cooper Flagg",
-     "equipe": "Dallas Mavericks",
-     "stat": "passes",
-     "sens": "plus de",
-     "ligne": 7.5,
-     "cote": 1.64,
-     "chance": 49.0,
-     "cote_mini": 2.04,
-     "ev": -0.197,
-     "minutes": 36.8,
-     "defense": [
-      20,
-      4,
-      27
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kentavious Caldwell-Pope",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "sens": "moins de",
-     "ligne": 1.5,
-     "cote": 1.56,
-     "chance": 51.5,
-     "cote_mini": 1.94,
-     "ev": -0.197,
-     "minutes": 25.0,
-     "defense": [
-      23,
-      12,
-      15
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Joel Embiid",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "ligne": 9.5,
-     "cote": 1.94,
-     "chance": 41.2,
-     "cote_mini": 2.43,
-     "ev": -0.201,
-     "minutes": 31.9,
-     "defense": [
-      26,
-      9,
-      16
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kyrie Irving",
-     "equipe": "Dallas Mavericks",
-     "stat": "rebonds",
-     "sens": "moins de",
-     "ligne": 3.5,
-     "cote": 1.72,
-     "chance": 45.7,
-     "cote_mini": 2.19,
-     "ev": -0.214,
-     "minutes": 31.2,
-     "defense": [
-      30,
-      4,
-      21
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "sens": "moins de",
-     "ligne": 5.5,
-     "cote": 1.96,
-     "chance": 39.6,
-     "cote_mini": 2.53,
-     "ev": -0.224,
-     "minutes": 32.6,
-     "defense": [
-      23,
-      12,
-      15
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kyrie Irving",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 19.5,
-     "cote": 1.64,
-     "chance": 47.2,
-     "cote_mini": 2.12,
-     "ev": -0.226,
-     "minutes": 31.2,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Zaccharie Risacher",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 4.5,
-     "cote": 1.05,
-     "chance": 73.7,
-     "cote_mini": 1.36,
-     "ev": -0.226,
-     "minutes": 24.8,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kentavious Caldwell-Pope",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "moins de",
-     "ligne": 6.5,
-     "cote": 1.6,
-     "chance": 48.2,
-     "cote_mini": 2.07,
-     "ev": -0.228,
-     "minutes": 25.0,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
      ],
      "regle": false
     },
     {
      "joueur": "Tyrese Maxey",
      "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 24.5,
-     "cote": 2.1,
-     "chance": 36.7,
-     "cote_mini": 2.72,
-     "ev": -0.229,
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 4.5,
+     "cote": 1.57,
+     "chance": 53.9,
+     "cote_mini": 1.86,
+     "ev": -0.154,
      "minutes": 33.6,
+     "defense": [
+      23,
+      12,
+      15
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 12.5,
+     "cote": 1.71,
+     "chance": 49.4,
+     "cote_mini": 2.02,
+     "ev": -0.155,
+     "minutes": 33.8,
      "defense": [
       21,
       12,
@@ -8216,62 +7280,85 @@
      "regle": false
     },
     {
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 6.5,
+     "cote": 1.56,
+     "chance": 53.2,
+     "cote_mini": 1.88,
+     "ev": -0.17,
+     "minutes": 32.6,
+     "defense": [
+      23,
+      12,
+      15
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kentavious Caldwell-Pope",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 1.44,
+     "chance": 57.3,
+     "cote_mini": 1.75,
+     "ev": -0.175,
+     "minutes": 25.0,
+     "defense": [
+      27,
+      15,
+      1
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kentavious Caldwell-Pope",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.7,
+     "chance": 48.5,
+     "cote_mini": 2.06,
+     "ev": -0.175,
+     "minutes": 25.0,
+     "defense": [
+      23,
+      12,
+      15
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
      "joueur": "Daniel Gafford",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 9.5,
-     "cote": 1.27,
-     "chance": 60.7,
-     "cote_mini": 1.65,
-     "ev": -0.229,
-     "minutes": 28.0,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Caleb Martin",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 4.5,
-     "cote": 1.18,
-     "chance": 65.3,
-     "cote_mini": 1.53,
-     "ev": -0.229,
-     "minutes": 26.0,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kyrie Irving",
      "equipe": "Dallas Mavericks",
      "stat": "passes",
      "sens": "plus de",
-     "ligne": 4.5,
-     "cote": 1.54,
-     "chance": 49.9,
-     "cote_mini": 2.0,
-     "ev": -0.232,
-     "minutes": 31.2,
+     "ligne": 1.5,
+     "cote": 1.48,
+     "chance": 55.7,
+     "cote_mini": 1.8,
+     "ev": -0.176,
+     "minutes": 28.0,
      "defense": [
       20,
       4,
@@ -8287,36 +7374,13 @@
     {
      "joueur": "LeBron James",
      "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "moins de",
-     "ligne": 16.5,
-     "cote": 1.78,
-     "chance": 43.1,
-     "cote_mini": 2.32,
-     "ev": -0.233,
-     "minutes": 32.6,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
      "stat": "rebonds",
      "sens": "plus de",
      "ligne": 6.5,
-     "cote": 1.78,
+     "cote": 1.91,
      "chance": 43.1,
      "cote_mini": 2.32,
-     "ev": -0.233,
+     "ev": -0.177,
      "minutes": 32.6,
      "defense": [
       26,
@@ -8336,10 +7400,10 @@
      "stat": "pts",
      "sens": "plus de",
      "ligne": 27.5,
-     "cote": 1.66,
+     "cote": 1.74,
      "chance": 45.8,
      "cote_mini": 2.18,
-     "ev": -0.239,
+     "ev": -0.203,
      "minutes": 36.8,
      "defense": [
       13,
@@ -8354,39 +7418,16 @@
      "regle": false
     },
     {
-     "joueur": "Morez Johnson Jr.",
-     "equipe": "Dallas Mavericks",
-     "stat": "passes",
-     "sens": "plus de",
-     "ligne": 1.5,
-     "cote": 1.66,
-     "chance": 45.9,
-     "cote_mini": 2.18,
-     "ev": -0.239,
-     "minutes": 20.4,
-     "defense": [
-      20,
-      4,
-      27
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Naji Marshall",
+     "joueur": "Daniel Gafford",
      "equipe": "Dallas Mavericks",
      "stat": "pts",
      "sens": "au moins",
-     "ligne": 4.5,
-     "cote": 1.02,
-     "chance": 74.4,
-     "cote_mini": 1.34,
-     "ev": -0.241,
-     "minutes": 20.3,
+     "ligne": 9.5,
+     "cote": 1.29,
+     "chance": 60.7,
+     "cote_mini": 1.65,
+     "ev": -0.217,
+     "minutes": 28.0,
      "defense": [
       13,
       11,
@@ -8400,16 +7441,16 @@
      "regle": false
     },
     {
-     "joueur": "Joel Embiid",
+     "joueur": "Tyrese Maxey",
      "equipe": "Philadelphia 76ers",
      "stat": "pts",
-     "sens": "moins de",
-     "ligne": 20.5,
-     "cote": 1.68,
-     "chance": 45.1,
-     "cote_mini": 2.22,
-     "ev": -0.242,
-     "minutes": 31.9,
+     "sens": "plus de",
+     "ligne": 23.5,
+     "cote": 1.83,
+     "chance": 42.3,
+     "cote_mini": 2.36,
+     "ev": -0.225,
+     "minutes": 33.6,
      "defense": [
       21,
       12,
@@ -8428,10 +7469,10 @@
      "stat": "trois-points",
      "sens": "plus de",
      "ligne": 2.5,
-     "cote": 2.1,
+     "cote": 2.15,
      "chance": 36.0,
      "cote_mini": 2.78,
-     "ev": -0.244,
+     "ev": -0.226,
      "minutes": 33.6,
      "defense": [
       27,
@@ -8449,12 +7490,12 @@
      "joueur": "Anfernee Simons",
      "equipe": "Philadelphia 76ers",
      "stat": "pts",
-     "sens": "au moins",
-     "ligne": 14.5,
-     "cote": 5.2,
-     "chance": 14.5,
-     "cote_mini": 6.9,
-     "ev": -0.246,
+     "sens": "moins de",
+     "ligne": 7.5,
+     "cote": 1.74,
+     "chance": 44.4,
+     "cote_mini": 2.25,
+     "ev": -0.227,
      "minutes": 21.1,
      "defense": [
       21,
@@ -8469,25 +7510,71 @@
      "regle": false
     },
     {
-     "joueur": "Kyrie Irving",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "plus de",
-     "ligne": 20.5,
-     "cote": 1.8,
-     "chance": 41.9,
-     "cote_mini": 2.39,
-     "ev": -0.246,
-     "minutes": 31.2,
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 8.5,
+     "cote": 1.65,
+     "chance": 46.7,
+     "cote_mini": 2.14,
+     "ev": -0.229,
+     "minutes": 31.9,
      "defense": [
-      13,
-      11,
-      21
+      26,
+      9,
+      16
      ],
      "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kentavious Caldwell-Pope",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 2.15,
+     "chance": 35.5,
+     "cote_mini": 2.81,
+     "ev": -0.236,
+     "minutes": 25.0,
+     "defense": [
+      26,
+      9,
+      16
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 20.5,
+     "cote": 1.69,
+     "chance": 45.1,
+     "cote_mini": 2.22,
+     "ev": -0.237,
+     "minutes": 31.9,
+     "defense": [
+      21,
+      12,
+      3
+     ],
+     "couleurs": [
+      "vert",
       "orange",
-      "orange",
-      "vert"
+      "rouge"
      ],
      "regle": false
     },
@@ -8497,10 +7584,10 @@
      "stat": "passes",
      "sens": "moins de",
      "ligne": 3.5,
-     "cote": 2.0,
+     "cote": 2.03,
      "chance": 37.5,
      "cote_mini": 2.67,
-     "ev": -0.25,
+     "ev": -0.239,
      "minutes": 31.9,
      "defense": [
       23,
@@ -8515,39 +7602,16 @@
      "regle": false
     },
     {
-     "joueur": "Santi Aldama",
-     "equipe": "Dallas Mavericks",
-     "stat": "passes",
-     "sens": "plus de",
-     "ligne": 1.5,
-     "cote": 1.98,
-     "chance": 37.8,
-     "cote_mini": 2.65,
-     "ev": -0.252,
-     "minutes": 15.4,
-     "defense": [
-      20,
-      4,
-      27
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Max Christie",
+     "joueur": "Daniel Gafford",
      "equipe": "Dallas Mavericks",
      "stat": "rebonds",
-     "sens": "plus de",
-     "ligne": 1.5,
-     "cote": 1.58,
-     "chance": 47.2,
-     "cote_mini": 2.12,
-     "ev": -0.254,
-     "minutes": 14.9,
+     "sens": "au moins",
+     "ligne": 6.5,
+     "cote": 1.4,
+     "chance": 54.2,
+     "cote_mini": 1.85,
+     "ev": -0.241,
+     "minutes": 28.0,
      "defense": [
       30,
       4,
@@ -8561,84 +7625,15 @@
      "regle": false
     },
     {
-     "joueur": "VJ Edgecombe",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "plus de",
-     "ligne": 13.5,
-     "cote": 1.7,
-     "chance": 43.8,
-     "cote_mini": 2.28,
-     "ev": -0.255,
-     "minutes": 33.8,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Dominick Barlow",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "sens": "moins de",
-     "ligne": 3.5,
-     "cote": 1.64,
-     "chance": 45.4,
-     "cote_mini": 2.2,
-     "ev": -0.255,
-     "minutes": 18.6,
-     "defense": [
-      26,
-      9,
-      16
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "VJ Edgecombe",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "sens": "plus de",
-     "ligne": 4.5,
-     "cote": 1.74,
-     "chance": 42.8,
-     "cote_mini": 2.34,
-     "ev": -0.255,
-     "minutes": 33.8,
-     "defense": [
-      23,
-      12,
-      15
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ],
-     "regle": false
-    },
-    {
      "joueur": "LeBron James",
      "equipe": "Philadelphia 76ers",
      "stat": "pts",
-     "sens": "au moins",
-     "ligne": 24.5,
-     "cote": 4.5,
-     "chance": 16.2,
-     "cote_mini": 6.17,
-     "ev": -0.271,
+     "sens": "moins de",
+     "ligne": 16.5,
+     "cote": 1.75,
+     "chance": 43.1,
+     "cote_mini": 2.32,
+     "ev": -0.246,
      "minutes": 32.6,
      "defense": [
       21,
@@ -8653,24 +7648,24 @@
      "regle": false
     },
     {
-     "joueur": "Walter Clayton Jr.",
+     "joueur": "Caleb Martin",
      "equipe": "Dallas Mavericks",
-     "stat": "rebonds",
+     "stat": "trois-points",
      "sens": "plus de",
      "ligne": 1.5,
-     "cote": 1.5,
-     "chance": 48.6,
-     "cote_mini": 2.06,
-     "ev": -0.271,
-     "minutes": 14.7,
+     "cote": 2.43,
+     "chance": 30.8,
+     "cote_mini": 3.25,
+     "ev": -0.252,
+     "minutes": 26.0,
      "defense": [
-      30,
-      4,
-      21
+      5,
+      11,
+      27
      ],
      "couleurs": [
-      "vert",
       "rouge",
+      "orange",
       "vert"
      ],
      "regle": false
@@ -8680,16 +7675,85 @@
      "equipe": "Philadelphia 76ers",
      "stat": "pts",
      "sens": "au moins",
-     "ligne": 29.5,
-     "cote": 3.85,
-     "chance": 18.9,
-     "cote_mini": 5.29,
-     "ev": -0.272,
+     "ligne": 24.5,
+     "cote": 2.03,
+     "chance": 36.7,
+     "cote_mini": 2.72,
+     "ev": -0.255,
      "minutes": 33.6,
      "defense": [
       21,
       12,
       3
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Daniel Gafford",
+     "equipe": "Dallas Mavericks",
+     "stat": "passes",
+     "sens": "au moins",
+     "ligne": 2.5,
+     "cote": 2.2,
+     "chance": 33.5,
+     "cote_mini": 2.99,
+     "ev": -0.263,
+     "minutes": 28.0,
+     "defense": [
+      20,
+      4,
+      27
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "au moins",
+     "ligne": 1.5,
+     "cote": 3.37,
+     "chance": 21.6,
+     "cote_mini": 4.63,
+     "ev": -0.272,
+     "minutes": 31.9,
+     "defense": [
+      27,
+      15,
+      1
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Anfernee Simons",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 1.87,
+     "chance": 38.8,
+     "cote_mini": 2.58,
+     "ev": -0.274,
+     "minutes": 21.1,
+     "defense": [
+      27,
+      15,
+      1
      ],
      "couleurs": [
       "vert",
@@ -8722,39 +7786,62 @@
      "regle": false
     },
     {
-     "joueur": "Anfernee Simons",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "sens": "moins de",
-     "ligne": 1.5,
-     "cote": 1.82,
-     "chance": 38.8,
-     "cote_mini": 2.58,
-     "ev": -0.294,
-     "minutes": 21.1,
+     "joueur": "Cooper Flagg",
+     "equipe": "Dallas Mavericks",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 29.5,
+     "cote": 2.08,
+     "chance": 34.1,
+     "cote_mini": 2.93,
+     "ev": -0.291,
+     "minutes": 36.8,
      "defense": [
-      27,
-      15,
-      1
+      13,
+      11,
+      21
      ],
      "couleurs": [
-      "vert",
       "orange",
-      "rouge"
+      "orange",
+      "vert"
      ],
      "regle": false
     },
     {
-     "joueur": "Dominick Barlow",
+     "joueur": "Daniel Gafford",
+     "equipe": "Dallas Mavericks",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 12.5,
+     "cote": 1.76,
+     "chance": 39.6,
+     "cote_mini": 2.53,
+     "ev": -0.303,
+     "minutes": 28.0,
+     "defense": [
+      13,
+      11,
+      21
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kentavious Caldwell-Pope",
      "equipe": "Philadelphia 76ers",
      "stat": "pts",
      "sens": "moins de",
      "ligne": 5.5,
-     "cote": 1.76,
-     "chance": 40.0,
-     "cote_mini": 2.5,
-     "ev": -0.297,
-     "minutes": 18.6,
+     "cote": 1.74,
+     "chance": 39.9,
+     "cote_mini": 2.51,
+     "ev": -0.305,
+     "minutes": 25.0,
      "defense": [
       21,
       12,
@@ -8768,16 +7855,62 @@
      "regle": false
     },
     {
+     "joueur": "Daniel Gafford",
+     "equipe": "Dallas Mavericks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 7.5,
+     "cote": 1.68,
+     "chance": 41.0,
+     "cote_mini": 2.44,
+     "ev": -0.312,
+     "minutes": 28.0,
+     "defense": [
+      30,
+      4,
+      21
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
      "joueur": "Caleb Martin",
      "equipe": "Dallas Mavericks",
      "stat": "passes",
      "sens": "plus de",
      "ligne": 2.5,
-     "cote": 1.66,
+     "cote": 1.62,
      "chance": 42.1,
      "cote_mini": 2.38,
-     "ev": -0.301,
+     "ev": -0.318,
      "minutes": 26.0,
+     "defense": [
+      20,
+      4,
+      27
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Cooper Flagg",
+     "equipe": "Dallas Mavericks",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 8.5,
+     "cote": 1.95,
+     "chance": 34.6,
+     "cote_mini": 2.89,
+     "ev": -0.325,
+     "minutes": 36.8,
      "defense": [
       20,
       4,
@@ -8796,172 +7929,11 @@
      "stat": "trois-points",
      "sens": "plus de",
      "ligne": 1.5,
-     "cote": 1.64,
+     "cote": 1.59,
      "chance": 42.3,
      "cote_mini": 2.36,
-     "ev": -0.306,
-     "minutes": 36.8,
-     "defense": [
-      5,
-      11,
-      27
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "VJ Edgecombe",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 14.5,
-     "cote": 1.86,
-     "chance": 37.1,
-     "cote_mini": 2.7,
-     "ev": -0.31,
-     "minutes": 33.8,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kyrie Irving",
-     "equipe": "Dallas Mavericks",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "ligne": 2.5,
-     "cote": 1.7,
-     "chance": 40.4,
-     "cote_mini": 2.48,
-     "ev": -0.313,
-     "minutes": 31.2,
-     "defense": [
-      5,
-      11,
-      27
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Daniel Gafford",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "plus de",
-     "ligne": 12.5,
-     "cote": 1.7,
-     "chance": 39.6,
-     "cote_mini": 2.53,
      "ev": -0.327,
-     "minutes": 28.0,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Daniel Gafford",
-     "equipe": "Dallas Mavericks",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "ligne": 7.5,
-     "cote": 1.64,
-     "chance": 41.0,
-     "cote_mini": 2.44,
-     "ev": -0.328,
-     "minutes": 28.0,
-     "defense": [
-      30,
-      4,
-      21
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Cooper Flagg",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 29.5,
-     "cote": 1.96,
-     "chance": 34.1,
-     "cote_mini": 2.93,
-     "ev": -0.332,
      "minutes": 36.8,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Morez Johnson Jr.",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 4.5,
-     "cote": 1.04,
-     "chance": 63.6,
-     "cote_mini": 1.57,
-     "ev": -0.339,
-     "minutes": 20.4,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Caleb Martin",
-     "equipe": "Dallas Mavericks",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "ligne": 1.5,
-     "cote": 2.1,
-     "chance": 30.8,
-     "cote_mini": 3.25,
-     "ev": -0.353,
-     "minutes": 26.0,
      "defense": [
       5,
       11,
@@ -8975,15 +7947,38 @@
      "regle": false
     },
     {
+     "joueur": "Kentavious Caldwell-Pope",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "sens": "au moins",
+     "ligne": 2.5,
+     "cote": 2.87,
+     "chance": 22.8,
+     "cote_mini": 4.39,
+     "ev": -0.346,
+     "minutes": 25.0,
+     "defense": [
+      23,
+      12,
+      15
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
      "joueur": "Caleb Martin",
      "equipe": "Dallas Mavericks",
      "stat": "rebonds",
      "sens": "plus de",
      "ligne": 4.5,
-     "cote": 2.0,
+     "cote": 2.03,
      "chance": 31.6,
      "cote_mini": 3.16,
-     "ev": -0.368,
+     "ev": -0.359,
      "minutes": 26.0,
      "defense": [
       30,
@@ -9001,12 +7996,12 @@
      "joueur": "Zaccharie Risacher",
      "equipe": "Dallas Mavericks",
      "stat": "pts",
-     "sens": "au moins",
+     "sens": "plus de",
      "ligne": 9.5,
-     "cote": 1.66,
+     "cote": 1.69,
      "chance": 36.7,
      "cote_mini": 2.72,
-     "ev": -0.391,
+     "ev": -0.38,
      "minutes": 24.8,
      "defense": [
       13,
@@ -9021,16 +8016,16 @@
      "regle": false
     },
     {
-     "joueur": "Walter Clayton Jr.",
+     "joueur": "Zaccharie Risacher",
      "equipe": "Dallas Mavericks",
      "stat": "pts",
      "sens": "au moins",
-     "ligne": 4.5,
-     "cote": 1.13,
-     "chance": 53.3,
-     "cote_mini": 1.88,
-     "ev": -0.398,
-     "minutes": 14.7,
+     "ligne": 9.5,
+     "cote": 1.69,
+     "chance": 36.7,
+     "cote_mini": 2.72,
+     "ev": -0.38,
+     "minutes": 24.8,
      "defense": [
       13,
       11,
@@ -9044,16 +8039,16 @@
      "regle": false
     },
     {
-     "joueur": "Naji Marshall",
+     "joueur": "Morez Johnson Jr.",
      "equipe": "Dallas Mavericks",
      "stat": "passes",
-     "sens": "plus de",
+     "sens": "au moins",
      "ligne": 2.5,
-     "cote": 1.5,
-     "chance": 40.1,
-     "cote_mini": 2.49,
-     "ev": -0.398,
-     "minutes": 20.3,
+     "cote": 3.23,
+     "chance": 18.8,
+     "cote_mini": 5.32,
+     "ev": -0.393,
+     "minutes": 20.4,
      "defense": [
       20,
       4,
@@ -9067,47 +8062,24 @@
      "regle": false
     },
     {
-     "joueur": "VJ Edgecombe",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 19.5,
-     "cote": 3.65,
-     "chance": 16.3,
-     "cote_mini": 6.13,
-     "ev": -0.405,
-     "minutes": 33.8,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Santi Aldama",
+     "joueur": "Zaccharie Risacher",
      "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
+     "stat": "rebonds",
+     "sens": "plus de",
      "ligne": 4.5,
-     "cote": 1.22,
-     "chance": 48.8,
-     "cote_mini": 2.05,
-     "ev": -0.405,
-     "minutes": 15.4,
+     "cote": 1.77,
+     "chance": 33.5,
+     "cote_mini": 2.99,
+     "ev": -0.407,
+     "minutes": 24.8,
      "defense": [
-      13,
-      11,
+      30,
+      4,
       21
      ],
      "couleurs": [
-      "orange",
-      "orange",
+      "vert",
+      "rouge",
       "vert"
      ],
      "regle": false
@@ -9136,69 +8108,23 @@
      "regle": false
     },
     {
-     "joueur": "Zaccharie Risacher",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "plus de",
-     "ligne": 10.5,
-     "cote": 1.86,
-     "chance": 31.8,
-     "cote_mini": 3.14,
-     "ev": -0.409,
-     "minutes": 24.8,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
      "joueur": "Naji Marshall",
      "equipe": "Dallas Mavericks",
-     "stat": "rebonds",
-     "sens": "plus de",
+     "stat": "passes",
+     "sens": "au moins",
      "ligne": 2.5,
-     "cote": 1.64,
-     "chance": 35.8,
-     "cote_mini": 2.79,
-     "ev": -0.413,
+     "cote": 1.47,
+     "chance": 40.1,
+     "cote_mini": 2.49,
+     "ev": -0.411,
      "minutes": 20.3,
      "defense": [
-      30,
+      20,
       4,
-      21
+      27
      ],
      "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Zaccharie Risacher",
-     "equipe": "Dallas Mavericks",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "ligne": 4.5,
-     "cote": 1.7,
-     "chance": 33.5,
-     "cote_mini": 2.99,
-     "ev": -0.43,
-     "minutes": 24.8,
-     "defense": [
-      30,
-      4,
-      21
-     ],
-     "couleurs": [
-      "vert",
+      "orange",
       "rouge",
       "vert"
      ],
@@ -9228,47 +8154,24 @@
      "regle": false
     },
     {
-     "joueur": "Kyrie Irving",
+     "joueur": "Naji Marshall",
      "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 24.5,
-     "cote": 2.7,
-     "chance": 20.6,
-     "cote_mini": 4.85,
-     "ev": -0.444,
-     "minutes": 31.2,
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 1.52,
+     "chance": 35.8,
+     "cote_mini": 2.79,
+     "ev": -0.456,
+     "minutes": 20.3,
      "defense": [
-      13,
-      11,
+      30,
+      4,
       21
      ],
      "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Cooper Flagg",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 34.5,
-     "cote": 3.25,
-     "chance": 17.0,
-     "cote_mini": 5.88,
-     "ev": -0.448,
-     "minutes": 36.8,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
+      "vert",
+      "rouge",
       "vert"
      ],
      "regle": false
@@ -9279,10 +8182,10 @@
      "stat": "trois-points",
      "sens": "plus de",
      "ligne": 1.5,
-     "cote": 2.25,
+     "cote": 2.27,
      "chance": 23.9,
      "cote_mini": 4.18,
-     "ev": -0.462,
+     "ev": -0.457,
      "minutes": 24.8,
      "defense": [
       5,
@@ -9297,16 +8200,16 @@
      "regle": false
     },
     {
-     "joueur": "Daniel Gafford",
+     "joueur": "Naji Marshall",
      "equipe": "Dallas Mavericks",
      "stat": "pts",
-     "sens": "au moins",
-     "ligne": 14.5,
-     "cote": 2.1,
-     "chance": 25.5,
-     "cote_mini": 3.92,
-     "ev": -0.464,
-     "minutes": 28.0,
+     "sens": "plus de",
+     "ligne": 11.5,
+     "cote": 1.72,
+     "chance": 29.9,
+     "cote_mini": 3.34,
+     "ev": -0.486,
+     "minutes": 20.3,
      "defense": [
       13,
       11,
@@ -9322,176 +8225,15 @@
     {
      "joueur": "Naji Marshall",
      "equipe": "Dallas Mavericks",
-     "stat": "pts",
+     "stat": "trois-points",
      "sens": "plus de",
-     "ligne": 11.5,
-     "cote": 1.76,
-     "chance": 29.9,
-     "cote_mini": 3.34,
-     "ev": -0.474,
+     "ligne": 1.5,
+     "cote": 2.42,
+     "chance": 21.0,
+     "cote_mini": 4.76,
+     "ev": -0.492,
      "minutes": 20.3,
      "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Santi Aldama",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "plus de",
-     "ligne": 7.5,
-     "cote": 1.78,
-     "chance": 28.5,
-     "cote_mini": 3.51,
-     "ev": -0.492,
-     "minutes": 15.4,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Max Christie",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 4.5,
-     "cote": 1.39,
-     "chance": 34.6,
-     "cote_mini": 2.89,
-     "ev": -0.519,
-     "minutes": 14.9,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Max Christie",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "plus de",
-     "ligne": 6.5,
-     "cote": 1.86,
-     "chance": 25.4,
-     "cote_mini": 3.94,
-     "ev": -0.528,
-     "minutes": 14.9,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Cooper Flagg",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 39.5,
-     "cote": 6.75,
-     "chance": 6.9,
-     "cote_mini": 14.49,
-     "ev": -0.534,
-     "minutes": 36.8,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Santi Aldama",
-     "equipe": "Dallas Mavericks",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "ligne": 3.5,
-     "cote": 1.64,
-     "chance": 28.4,
-     "cote_mini": 3.52,
-     "ev": -0.534,
-     "minutes": 15.4,
-     "defense": [
-      30,
-      4,
-      21
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Walter Clayton Jr.",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "plus de",
-     "ligne": 8.5,
-     "cote": 1.8,
-     "chance": 24.4,
-     "cote_mini": 4.1,
-     "ev": -0.56,
-     "minutes": 14.7,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Max Christie",
-     "equipe": "Dallas Mavericks",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "ligne": 1.5,
-     "cote": 1.94,
-     "chance": 21.7,
-     "cote_mini": 4.61,
-     "ev": -0.579,
-     "minutes": 14.9,
-     "defense": [
       5,
       11,
       27
@@ -9504,131 +8246,16 @@
      "regle": false
     },
     {
-     "joueur": "Joel Embiid",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 29.5,
-     "cote": 5.5,
-     "chance": 7.6,
-     "cote_mini": 13.16,
-     "ev": -0.582,
-     "minutes": 31.9,
-     "defense": [
-      21,
-      12,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Walter Clayton Jr.",
-     "equipe": "Dallas Mavericks",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "ligne": 1.5,
-     "cote": 2.0,
-     "chance": 20.8,
-     "cote_mini": 4.81,
-     "ev": -0.584,
-     "minutes": 14.7,
-     "defense": [
-      5,
-      11,
-      27
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Morez Johnson Jr.",
-     "equipe": "Dallas Mavericks",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "ligne": 6.5,
-     "cote": 1.76,
-     "chance": 23.4,
-     "cote_mini": 4.27,
-     "ev": -0.588,
-     "minutes": 20.4,
-     "defense": [
-      30,
-      4,
-      21
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Zaccharie Risacher",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 14.5,
-     "cote": 3.35,
-     "chance": 12.2,
-     "cote_mini": 8.2,
-     "ev": -0.591,
-     "minutes": 24.8,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Caleb Martin",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 14.5,
-     "cote": 5.7,
-     "chance": 7.0,
-     "cote_mini": 14.29,
-     "ev": -0.601,
-     "minutes": 26.0,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Walter Clayton Jr.",
+     "joueur": "Naji Marshall",
      "equipe": "Dallas Mavericks",
      "stat": "passes",
      "sens": "plus de",
      "ligne": 3.5,
-     "cote": 1.9,
-     "chance": 20.2,
-     "cote_mini": 4.94,
-     "ev": -0.615,
-     "minutes": 14.7,
+     "cote": 1.96,
+     "chance": 25.4,
+     "cote_mini": 3.94,
+     "ev": -0.503,
+     "minutes": 20.3,
      "defense": [
       20,
       4,
@@ -9642,47 +8269,24 @@
      "regle": false
     },
     {
-     "joueur": "Naji Marshall",
+     "joueur": "Morez Johnson Jr.",
      "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 14.5,
-     "cote": 2.5,
-     "chance": 15.2,
-     "cote_mini": 6.58,
-     "ev": -0.62,
-     "minutes": 20.3,
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 6.5,
+     "cote": 1.92,
+     "chance": 23.4,
+     "cote_mini": 4.27,
+     "ev": -0.551,
+     "minutes": 20.4,
      "defense": [
-      13,
-      11,
+      30,
+      4,
       21
      ],
      "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Daniel Gafford",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 19.5,
-     "cote": 4.5,
-     "chance": 8.0,
-     "cote_mini": 12.5,
-     "ev": -0.64,
-     "minutes": 28.0,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
+      "vert",
+      "rouge",
       "vert"
      ],
      "regle": false
@@ -9693,10 +8297,10 @@
      "stat": "pts",
      "sens": "au moins",
      "ligne": 9.5,
-     "cote": 1.56,
+     "cote": 1.65,
      "chance": 23.1,
      "cote_mini": 4.33,
-     "ev": -0.64,
+     "ev": -0.619,
      "minutes": 20.4,
      "defense": [
       13,
@@ -9711,70 +8315,24 @@
      "regle": false
     },
     {
-     "joueur": "Max Christie",
+     "joueur": "Zaccharie Risacher",
      "equipe": "Dallas Mavericks",
-     "stat": "pts",
+     "stat": "passes",
      "sens": "au moins",
-     "ligne": 9.5,
-     "cote": 3.1,
-     "chance": 11.5,
-     "cote_mini": 8.7,
-     "ev": -0.643,
-     "minutes": 14.9,
+     "ligne": 2.5,
+     "cote": 4.2,
+     "chance": 9.0,
+     "cote_mini": 11.11,
+     "ev": -0.622,
+     "minutes": 24.8,
      "defense": [
-      13,
-      11,
-      21
+      20,
+      4,
+      27
      ],
      "couleurs": [
       "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Santi Aldama",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 9.5,
-     "cote": 2.35,
-     "chance": 15.0,
-     "cote_mini": 6.67,
-     "ev": -0.647,
-     "minutes": 15.4,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Walter Clayton Jr.",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 9.5,
-     "cote": 2.0,
-     "chance": 17.2,
-     "cote_mini": 5.81,
-     "ev": -0.656,
-     "minutes": 14.7,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
+      "rouge",
       "vert"
      ],
      "regle": false
@@ -9785,125 +8343,10 @@
      "stat": "pts",
      "sens": "plus de",
      "ligne": 10.5,
-     "cote": 1.76,
+     "cote": 1.89,
      "chance": 19.4,
      "cote_mini": 5.15,
-     "ev": -0.658,
-     "minutes": 20.4,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Kyrie Irving",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 29.5,
-     "cote": 5.5,
-     "chance": 5.6,
-     "cote_mini": 17.86,
-     "ev": -0.692,
-     "minutes": 31.2,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Naji Marshall",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 19.5,
-     "cote": 6.0,
-     "chance": 5.0,
-     "cote_mini": 20.0,
-     "ev": -0.7,
-     "minutes": 20.3,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Santi Aldama",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 14.5,
-     "cote": 6.25,
-     "chance": 4.3,
-     "cote_mini": 23.26,
-     "ev": -0.731,
-     "minutes": 15.4,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Walter Clayton Jr.",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 14.5,
-     "cote": 4.9,
-     "chance": 4.9,
-     "cote_mini": 20.41,
-     "ev": -0.76,
-     "minutes": 14.7,
-     "defense": [
-      13,
-      11,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "regle": false
-    },
-    {
-     "joueur": "Morez Johnson Jr.",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "sens": "au moins",
-     "ligne": 14.5,
-     "cote": 3.0,
-     "chance": 4.7,
-     "cote_mini": 21.28,
-     "ev": -0.859,
+     "ev": -0.633,
      "minutes": 20.4,
      "defense": [
       13,
@@ -9923,13 +8366,6 @@
     "Jaylen Brown : inconnu du moteur",
     "Jaylen Brown : inconnu du moteur",
     "Jaylen Brown : inconnu du moteur",
-    "Dean Wade : inconnu du moteur",
-    "Jaylen Brown : inconnu du moteur",
-    "Dean Wade : inconnu du moteur",
-    "Jaylen Brown : inconnu du moteur",
-    "Dean Wade : inconnu du moteur",
-    "Jaylen Brown : inconnu du moteur",
-    "Dean Wade : inconnu du moteur",
     "Jaylen Brown : inconnu du moteur",
     "P.J. Washington : Out (ESPN)",
     "P.J. Washington : Out (ESPN)",
@@ -9973,7 +8409,183 @@
   },
   {
    "match": "POR@IND",
-   "lignes": [],
+   "lignes": [
+    {
+     "joueur": "Andrew Nembhard",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 14.5,
+     "cote": 1.78,
+     "chance": 69.6,
+     "cote_mini": 1.44,
+     "ev": 0.239,
+     "moyenne": 11.06,
+     "minutes": 31.8,
+     "mouvement": "",
+     "correction": "",
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "joueur": "Obi Toppin",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 2.08,
+     "chance": 57.3,
+     "cote_mini": 1.74,
+     "ev": 0.193,
+     "moyenne": 1.3,
+     "minutes": 20.3,
+     "mouvement": "",
+     "correction": "",
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "joueur": "Obi Toppin",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 11.5,
+     "cote": 1.67,
+     "chance": 66.5,
+     "cote_mini": 1.5,
+     "ev": 0.111,
+     "moyenne": 9.54,
+     "minutes": 20.3,
+     "mouvement": "",
+     "correction": "",
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "joueur": "Andrew Nembhard",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 7.5,
+     "cote": 1.61,
+     "chance": 64.6,
+     "cote_mini": 1.55,
+     "ev": 0.04,
+     "moyenne": 6.67,
+     "minutes": 31.8,
+     "mouvement": "",
+     "correction": "",
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "joueur": "Scoot Henderson",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 1.7,
+     "chance": 56.7,
+     "cote_mini": 1.76,
+     "ev": -0.036,
+     "moyenne": 3.04,
+     "minutes": 28.4,
+     "mouvement": "",
+     "correction": "",
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ]
+    },
+    {
+     "joueur": "Robert Williams III",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 5.5,
+     "cote": 1.65,
+     "chance": 56.8,
+     "cote_mini": 1.76,
+     "ev": -0.064,
+     "moyenne": 6.24,
+     "minutes": 16.5,
+     "mouvement": "",
+     "correction": "",
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ]
+    },
+    {
+     "joueur": "Scoot Henderson",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.46,
+     "chance": 58.8,
+     "cote_mini": 1.7,
+     "ev": -0.142,
+     "moyenne": 1.94,
+     "minutes": 28.4,
+     "mouvement": "",
+     "correction": "",
+     "defense": [
+      25,
+      18,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ]
+    }
+   ],
    "sures": [
     {
      "joueur": "Deni Avdija",
@@ -10420,7 +9032,2745 @@
      }
     }
    ],
-   "toutes": [],
+   "toutes": [
+    {
+     "joueur": "Andrew Nembhard",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 14.5,
+     "cote": 1.78,
+     "chance": 69.6,
+     "cote_mini": 1.44,
+     "ev": 0.239,
+     "minutes": 31.8,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": true
+    },
+    {
+     "joueur": "Obi Toppin",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 2.08,
+     "chance": 57.3,
+     "cote_mini": 1.74,
+     "ev": 0.193,
+     "minutes": 20.3,
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "regle": true
+    },
+    {
+     "joueur": "Andrew Nembhard",
+     "equipe": "Indiana Pacers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 2.1,
+     "chance": 55.9,
+     "cote_mini": 1.79,
+     "ev": 0.174,
+     "minutes": 31.8,
+     "defense": [
+      4,
+      10,
+      21
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ivica Zubac",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 13.5,
+     "cote": 1.82,
+     "chance": 64.3,
+     "cote_mini": 1.56,
+     "ev": 0.17,
+     "minutes": 28.0,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": true
+    },
+    {
+     "joueur": "Aaron Nesmith",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 14.5,
+     "cote": 1.68,
+     "chance": 69.6,
+     "cote_mini": 1.44,
+     "ev": 0.169,
+     "minutes": 30.6,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": true
+    },
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 4.5,
+     "cote": 1.58,
+     "chance": 72.9,
+     "cote_mini": 1.37,
+     "ev": 0.152,
+     "minutes": 29.0,
+     "defense": [
+      9,
+      24,
+      9
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Nesmith",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 3.5,
+     "cote": 2.05,
+     "chance": 55.3,
+     "cote_mini": 1.81,
+     "ev": 0.133,
+     "minutes": 30.6,
+     "defense": [
+      9,
+      24,
+      9
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Obi Toppin",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 4.5,
+     "cote": 1.58,
+     "chance": 71.0,
+     "cote_mini": 1.41,
+     "ev": 0.122,
+     "minutes": 20.3,
+     "defense": [
+      9,
+      24,
+      9
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Nesmith",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 2.5,
+     "cote": 1.6,
+     "chance": 69.5,
+     "cote_mini": 1.44,
+     "ev": 0.112,
+     "minutes": 30.6,
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "regle": true
+    },
+    {
+     "joueur": "Obi Toppin",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 11.5,
+     "cote": 1.67,
+     "chance": 66.5,
+     "cote_mini": 1.5,
+     "ev": 0.111,
+     "minutes": 20.3,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": true
+    },
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 13.5,
+     "cote": 1.7,
+     "chance": 64.1,
+     "cote_mini": 1.56,
+     "ev": 0.089,
+     "minutes": 29.0,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": true
+    },
+    {
+     "joueur": "Pascal Siakam",
+     "equipe": "Indiana Pacers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 1.92,
+     "chance": 56.7,
+     "cote_mini": 1.76,
+     "ev": 0.089,
+     "minutes": 29.5,
+     "defense": [
+      4,
+      10,
+      21
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Pascal Siakam",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 21.5,
+     "cote": 1.82,
+     "chance": 58.7,
+     "cote_mini": 1.7,
+     "ev": 0.068,
+     "minutes": 29.5,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": true
+    },
+    {
+     "joueur": "Andrew Nembhard",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 2.5,
+     "cote": 1.72,
+     "chance": 61.6,
+     "cote_mini": 1.62,
+     "ev": 0.06,
+     "minutes": 31.8,
+     "defense": [
+      9,
+      24,
+      9
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Nesmith",
+     "equipe": "Indiana Pacers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 2.5,
+     "cote": 1.45,
+     "chance": 72.5,
+     "cote_mini": 1.38,
+     "ev": 0.051,
+     "minutes": 30.6,
+     "defense": [
+      4,
+      10,
+      21
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ivica Zubac",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 2.5,
+     "cote": 1.48,
+     "chance": 70.6,
+     "cote_mini": 1.42,
+     "ev": 0.045,
+     "minutes": 28.0,
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "regle": true
+    },
+    {
+     "joueur": "Andrew Nembhard",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 7.5,
+     "cote": 1.61,
+     "chance": 64.6,
+     "cote_mini": 1.55,
+     "ev": 0.04,
+     "minutes": 31.8,
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "regle": true
+    },
+    {
+     "joueur": "Toumani Camara",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 14.5,
+     "cote": 1.68,
+     "chance": 61.8,
+     "cote_mini": 1.62,
+     "ev": 0.038,
+     "minutes": 33.7,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Obi Toppin",
+     "equipe": "Indiana Pacers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 1.58,
+     "chance": 64.5,
+     "cote_mini": 1.55,
+     "ev": 0.019,
+     "minutes": 20.3,
+     "defense": [
+      4,
+      10,
+      21
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Donovan Clingan",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 11.5,
+     "cote": 1.82,
+     "chance": 55.8,
+     "cote_mini": 1.79,
+     "ev": 0.016,
+     "minutes": 29.6,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Pascal Siakam",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 3.5,
+     "cote": 1.6,
+     "chance": 63.2,
+     "cote_mini": 1.58,
+     "ev": 0.012,
+     "minutes": 29.5,
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "regle": true
+    },
+    {
+     "joueur": "Donovan Clingan",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 11.5,
+     "cote": 1.86,
+     "chance": 54.3,
+     "cote_mini": 1.84,
+     "ev": 0.01,
+     "minutes": 29.6,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Pascal Siakam",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 5.5,
+     "cote": 1.72,
+     "chance": 58.6,
+     "cote_mini": 1.71,
+     "ev": 0.009,
+     "minutes": 29.5,
+     "defense": [
+      9,
+      24,
+      9
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Deni Avdija",
+     "equipe": "Portland Trail Blazers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 6.5,
+     "cote": 1.88,
+     "chance": 53.3,
+     "cote_mini": 1.88,
+     "ev": 0.002,
+     "minutes": 33.0,
+     "defense": [
+      16,
+      22,
+      9
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Deni Avdija",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 25.5,
+     "cote": 1.78,
+     "chance": 56.0,
+     "cote_mini": 1.79,
+     "ev": -0.003,
+     "minutes": 33.0,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Toumani Camara",
+     "equipe": "Portland Trail Blazers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 2.1,
+     "chance": 47.3,
+     "cote_mini": 2.11,
+     "ev": -0.006,
+     "minutes": 33.7,
+     "defense": [
+      16,
+      22,
+      9
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 1.72,
+     "chance": 56.5,
+     "cote_mini": 1.77,
+     "ev": -0.028,
+     "minutes": 29.0,
+     "defense": [
+      4,
+      10,
+      21
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ja Morant",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 1.96,
+     "chance": 49.5,
+     "cote_mini": 2.02,
+     "ev": -0.03,
+     "minutes": 30.2,
+     "defense": [
+      25,
+      18,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Toumani Camara",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 4.5,
+     "cote": 1.83,
+     "chance": 53.0,
+     "cote_mini": 1.89,
+     "ev": -0.03,
+     "minutes": 33.7,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Scoot Henderson",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 1.7,
+     "chance": 56.7,
+     "cote_mini": 1.76,
+     "ev": -0.036,
+     "minutes": 28.4,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": true
+    },
+    {
+     "joueur": "Sidy Cissoko",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 9.5,
+     "cote": 2.75,
+     "chance": 34.6,
+     "cote_mini": 2.89,
+     "ev": -0.048,
+     "minutes": 27.4,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Toumani Camara",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 2.5,
+     "cote": 1.88,
+     "chance": 50.0,
+     "cote_mini": 2.0,
+     "ev": -0.06,
+     "minutes": 33.7,
+     "defense": [
+      25,
+      18,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Deni Avdija",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 2.5,
+     "cote": 1.49,
+     "chance": 63.0,
+     "cote_mini": 1.59,
+     "ev": -0.061,
+     "minutes": 33.0,
+     "defense": [
+      25,
+      18,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Sidy Cissoko",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 6.5,
+     "cote": 1.64,
+     "chance": 57.2,
+     "cote_mini": 1.75,
+     "ev": -0.062,
+     "minutes": 27.4,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Robert Williams III",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 5.5,
+     "cote": 1.65,
+     "chance": 56.8,
+     "cote_mini": 1.76,
+     "ev": -0.064,
+     "minutes": 16.5,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": true
+    },
+    {
+     "joueur": "Ivica Zubac",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 10.5,
+     "cote": 1.82,
+     "chance": 50.9,
+     "cote_mini": 1.96,
+     "ev": -0.073,
+     "minutes": 28.0,
+     "defense": [
+      9,
+      24,
+      9
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ja Morant",
+     "equipe": "Portland Trail Blazers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 6.5,
+     "cote": 1.62,
+     "chance": 57.1,
+     "cote_mini": 1.75,
+     "ev": -0.075,
+     "minutes": 30.2,
+     "defense": [
+      16,
+      22,
+      9
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Donovan Clingan",
+     "equipe": "Portland Trail Blazers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 2.5,
+     "cote": 1.51,
+     "chance": 60.7,
+     "cote_mini": 1.65,
+     "ev": -0.083,
+     "minutes": 29.6,
+     "defense": [
+      16,
+      22,
+      9
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ja Morant",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 20.5,
+     "cote": 1.75,
+     "chance": 52.0,
+     "cote_mini": 1.92,
+     "ev": -0.09,
+     "minutes": 30.2,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Scoot Henderson",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 2.2,
+     "chance": 41.2,
+     "cote_mini": 2.43,
+     "ev": -0.094,
+     "minutes": 28.4,
+     "defense": [
+      25,
+      18,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Sidy Cissoko",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 2.2,
+     "chance": 41.2,
+     "cote_mini": 2.43,
+     "ev": -0.094,
+     "minutes": 27.4,
+     "defense": [
+      25,
+      18,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ja Morant",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "au moins",
+     "ligne": 2.5,
+     "cote": 1.35,
+     "chance": 66.9,
+     "cote_mini": 1.49,
+     "ev": -0.097,
+     "minutes": 30.2,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Robert Williams III",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 4.5,
+     "cote": 1.9,
+     "chance": 47.4,
+     "cote_mini": 2.11,
+     "ev": -0.099,
+     "minutes": 16.5,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ja Morant",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 3.5,
+     "cote": 1.87,
+     "chance": 48.2,
+     "cote_mini": 2.07,
+     "ev": -0.099,
+     "minutes": 30.2,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Sidy Cissoko",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 3.5,
+     "cote": 1.75,
+     "chance": 51.0,
+     "cote_mini": 1.96,
+     "ev": -0.107,
+     "minutes": 27.4,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Sidy Cissoko",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "au moins",
+     "ligne": 2.5,
+     "cote": 1.29,
+     "chance": 69.0,
+     "cote_mini": 1.45,
+     "ev": -0.11,
+     "minutes": 27.4,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Scoot Henderson",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 13.5,
+     "cote": 1.76,
+     "chance": 50.3,
+     "cote_mini": 1.99,
+     "ev": -0.114,
+     "minutes": 28.4,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 1.45,
+     "chance": 61.1,
+     "cote_mini": 1.64,
+     "ev": -0.115,
+     "minutes": 29.0,
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "regle": true
+    },
+    {
+     "joueur": "Scoot Henderson",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 13.5,
+     "cote": 1.78,
+     "chance": 49.7,
+     "cote_mini": 2.01,
+     "ev": -0.116,
+     "minutes": 28.4,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Scoot Henderson",
+     "equipe": "Portland Trail Blazers",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 1.92,
+     "chance": 45.9,
+     "cote_mini": 2.18,
+     "ev": -0.119,
+     "minutes": 28.4,
+     "defense": [
+      16,
+      22,
+      9
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Deni Avdija",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 6.5,
+     "cote": 1.61,
+     "chance": 54.7,
+     "cote_mini": 1.83,
+     "ev": -0.119,
+     "minutes": 33.0,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Robert Williams III",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "au moins",
+     "ligne": 6.5,
+     "cote": 2.03,
+     "chance": 43.4,
+     "cote_mini": 2.3,
+     "ev": -0.119,
+     "minutes": 16.5,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ivica Zubac",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "sens": "au moins",
+     "ligne": 9.5,
+     "cote": 1.47,
+     "chance": 59.7,
+     "cote_mini": 1.67,
+     "ev": -0.122,
+     "minutes": 28.0,
+     "defense": [
+      9,
+      24,
+      9
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ja Morant",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 19.5,
+     "cote": 1.63,
+     "chance": 53.8,
+     "cote_mini": 1.86,
+     "ev": -0.123,
+     "minutes": 30.2,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Scoot Henderson",
+     "equipe": "Portland Trail Blazers",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 2.5,
+     "cote": 1.62,
+     "chance": 54.1,
+     "cote_mini": 1.85,
+     "ev": -0.124,
+     "minutes": 28.4,
+     "defense": [
+      16,
+      22,
+      9
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Robert Williams III",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 4.5,
+     "cote": 1.66,
+     "chance": 52.6,
+     "cote_mini": 1.9,
+     "ev": -0.127,
+     "minutes": 16.5,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Deni Avdija",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 6.5,
+     "cote": 1.92,
+     "chance": 45.3,
+     "cote_mini": 2.21,
+     "ev": -0.13,
+     "minutes": 33.0,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 2.22,
+     "chance": 38.9,
+     "cote_mini": 2.57,
+     "ev": -0.136,
+     "minutes": 29.0,
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Sidy Cissoko",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 3.5,
+     "cote": 1.76,
+     "chance": 49.0,
+     "cote_mini": 2.04,
+     "ev": -0.138,
+     "minutes": 27.4,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ja Morant",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 20.5,
+     "cote": 1.79,
+     "chance": 48.0,
+     "cote_mini": 2.08,
+     "ev": -0.141,
+     "minutes": 30.2,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Scoot Henderson",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.46,
+     "chance": 58.8,
+     "cote_mini": 1.7,
+     "ev": -0.142,
+     "minutes": 28.4,
+     "defense": [
+      25,
+      18,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": true
+    },
+    {
+     "joueur": "Sidy Cissoko",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 1.46,
+     "chance": 58.8,
+     "cote_mini": 1.7,
+     "ev": -0.142,
+     "minutes": 27.4,
+     "defense": [
+      25,
+      18,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Scoot Henderson",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 14.5,
+     "cote": 1.98,
+     "chance": 43.2,
+     "cote_mini": 2.31,
+     "ev": -0.145,
+     "minutes": 28.4,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ja Morant",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 3.5,
+     "cote": 1.65,
+     "chance": 51.8,
+     "cote_mini": 1.93,
+     "ev": -0.145,
+     "minutes": 30.2,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Donovan Clingan",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
+     "sens": "au moins",
+     "ligne": 1.5,
+     "cote": 3.4,
+     "chance": 24.4,
+     "cote_mini": 4.1,
+     "ev": -0.17,
+     "minutes": 29.6,
+     "defense": [
+      25,
+      18,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ivica Zubac",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 10.5,
+     "cote": 1.69,
+     "chance": 49.1,
+     "cote_mini": 2.04,
+     "ev": -0.171,
+     "minutes": 28.0,
+     "defense": [
+      9,
+      24,
+      9
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Donovan Clingan",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 9.5,
+     "cote": 1.38,
+     "chance": 59.9,
+     "cote_mini": 1.67,
+     "ev": -0.173,
+     "minutes": 29.6,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Toumani Camara",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 1.65,
+     "chance": 50.0,
+     "cote_mini": 2.0,
+     "ev": -0.175,
+     "minutes": 33.7,
+     "defense": [
+      25,
+      18,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Sidy Cissoko",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 6.5,
+     "cote": 1.92,
+     "chance": 42.8,
+     "cote_mini": 2.34,
+     "ev": -0.179,
+     "minutes": 27.4,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ja Morant",
+     "equipe": "Portland Trail Blazers",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 6.5,
+     "cote": 1.91,
+     "chance": 42.9,
+     "cote_mini": 2.33,
+     "ev": -0.181,
+     "minutes": 30.2,
+     "defense": [
+      16,
+      22,
+      9
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Donovan Clingan",
+     "equipe": "Portland Trail Blazers",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 2.08,
+     "chance": 39.3,
+     "cote_mini": 2.54,
+     "ev": -0.183,
+     "minutes": 29.6,
+     "defense": [
+      16,
+      22,
+      9
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Robert Williams III",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 5.5,
+     "cote": 1.88,
+     "chance": 43.2,
+     "cote_mini": 2.31,
+     "ev": -0.187,
+     "minutes": 16.5,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Pascal Siakam",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "sens": "au moins",
+     "ligne": 4.5,
+     "cote": 1.42,
+     "chance": 56.9,
+     "cote_mini": 1.76,
+     "ev": -0.192,
+     "minutes": 29.5,
+     "defense": [
+      9,
+      24,
+      9
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Deni Avdija",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 24.5,
+     "cote": 1.63,
+     "chance": 49.3,
+     "cote_mini": 2.03,
+     "ev": -0.196,
+     "minutes": 33.0,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ja Morant",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.59,
+     "chance": 50.5,
+     "cote_mini": 1.98,
+     "ev": -0.197,
+     "minutes": 30.2,
+     "defense": [
+      25,
+      18,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Deni Avdija",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 2.15,
+     "chance": 37.0,
+     "cote_mini": 2.7,
+     "ev": -0.205,
+     "minutes": 33.0,
+     "defense": [
+      25,
+      18,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Toumani Camara",
+     "equipe": "Portland Trail Blazers",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.5,
+     "chance": 52.7,
+     "cote_mini": 1.9,
+     "ev": -0.21,
+     "minutes": 33.7,
+     "defense": [
+      16,
+      22,
+      9
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Toumani Camara",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 4.5,
+     "cote": 1.68,
+     "chance": 47.0,
+     "cote_mini": 2.13,
+     "ev": -0.21,
+     "minutes": 33.7,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Scoot Henderson",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 2.5,
+     "cote": 1.81,
+     "chance": 43.3,
+     "cote_mini": 2.31,
+     "ev": -0.216,
+     "minutes": 28.4,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.79,
+     "chance": 43.5,
+     "cote_mini": 2.3,
+     "ev": -0.221,
+     "minutes": 29.0,
+     "defense": [
+      4,
+      10,
+      21
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Pascal Siakam",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "au moins",
+     "ligne": 2.5,
+     "cote": 1.44,
+     "chance": 54.1,
+     "cote_mini": 1.85,
+     "ev": -0.221,
+     "minutes": 29.5,
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Deni Avdija",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 25.5,
+     "cote": 1.76,
+     "chance": 44.0,
+     "cote_mini": 2.27,
+     "ev": -0.226,
+     "minutes": 33.0,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Donovan Clingan",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 11.5,
+     "cote": 1.68,
+     "chance": 45.7,
+     "cote_mini": 2.19,
+     "ev": -0.232,
+     "minutes": 29.6,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Pascal Siakam",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 19.5,
+     "cote": 1.46,
+     "chance": 52.6,
+     "cote_mini": 1.9,
+     "ev": -0.232,
+     "minutes": 29.5,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Deni Avdija",
+     "equipe": "Portland Trail Blazers",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 6.5,
+     "cote": 1.64,
+     "chance": 46.7,
+     "cote_mini": 2.14,
+     "ev": -0.234,
+     "minutes": 33.0,
+     "defense": [
+      16,
+      22,
+      9
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Donovan Clingan",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 11.5,
+     "cote": 1.7,
+     "chance": 44.2,
+     "cote_mini": 2.26,
+     "ev": -0.249,
+     "minutes": 29.6,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Robert Williams III",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 9.5,
+     "cote": 5.4,
+     "chance": 13.8,
+     "cote_mini": 7.25,
+     "ev": -0.255,
+     "minutes": 16.5,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Pascal Siakam",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 5.5,
+     "cote": 1.79,
+     "chance": 41.4,
+     "cote_mini": 2.42,
+     "ev": -0.26,
+     "minutes": 29.5,
+     "defense": [
+      9,
+      24,
+      9
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Toumani Camara",
+     "equipe": "Portland Trail Blazers",
+     "stat": "passes",
+     "sens": "au moins",
+     "ligne": 2.5,
+     "cote": 2.5,
+     "chance": 29.0,
+     "cote_mini": 3.45,
+     "ev": -0.275,
+     "minutes": 33.7,
+     "defense": [
+      16,
+      22,
+      9
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Toumani Camara",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 14.5,
+     "cote": 1.87,
+     "chance": 38.2,
+     "cote_mini": 2.62,
+     "ev": -0.286,
+     "minutes": 33.7,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Toumani Camara",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 14.5,
+     "cote": 1.87,
+     "chance": 38.2,
+     "cote_mini": 2.62,
+     "ev": -0.286,
+     "minutes": 33.7,
+     "defense": [
+      20,
+      14,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Pascal Siakam",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 3.5,
+     "cote": 1.94,
+     "chance": 36.8,
+     "cote_mini": 2.72,
+     "ev": -0.287,
+     "minutes": 29.5,
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Pascal Siakam",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 21.5,
+     "cote": 1.72,
+     "chance": 41.3,
+     "cote_mini": 2.42,
+     "ev": -0.289,
+     "minutes": 29.5,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Nesmith",
+     "equipe": "Indiana Pacers",
+     "stat": "trois-points",
+     "sens": "au moins",
+     "ligne": 1.5,
+     "cote": 1.4,
+     "chance": 50.7,
+     "cote_mini": 1.97,
+     "ev": -0.29,
+     "minutes": 30.6,
+     "defense": [
+      4,
+      10,
+      21
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Obi Toppin",
+     "equipe": "Indiana Pacers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.97,
+     "chance": 35.5,
+     "cote_mini": 2.82,
+     "ev": -0.301,
+     "minutes": 20.3,
+     "defense": [
+      4,
+      10,
+      21
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Pascal Siakam",
+     "equipe": "Indiana Pacers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.61,
+     "chance": 43.3,
+     "cote_mini": 2.31,
+     "ev": -0.303,
+     "minutes": 29.5,
+     "defense": [
+      4,
+      10,
+      21
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Donovan Clingan",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "au moins",
+     "ligne": 12.5,
+     "cote": 2.0,
+     "chance": 34.6,
+     "cote_mini": 2.89,
+     "ev": -0.308,
+     "minutes": 29.6,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Andrew Nembhard",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "au moins",
+     "ligne": 6.5,
+     "cote": 1.58,
+     "chance": 43.7,
+     "cote_mini": 2.29,
+     "ev": -0.31,
+     "minutes": 31.8,
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Andrew Nembhard",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 1.79,
+     "chance": 38.4,
+     "cote_mini": 2.6,
+     "ev": -0.313,
+     "minutes": 31.8,
+     "defense": [
+      9,
+      24,
+      9
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Nesmith",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 3.5,
+     "cote": 1.53,
+     "chance": 44.7,
+     "cote_mini": 2.24,
+     "ev": -0.315,
+     "minutes": 30.6,
+     "defense": [
+      9,
+      24,
+      9
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Andrew Nembhard",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 7.5,
+     "cote": 1.93,
+     "chance": 35.4,
+     "cote_mini": 2.82,
+     "ev": -0.317,
+     "minutes": 31.8,
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Obi Toppin",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 9.5,
+     "cote": 1.51,
+     "chance": 44.9,
+     "cote_mini": 2.23,
+     "ev": -0.322,
+     "minutes": 20.3,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 13.5,
+     "cote": 1.84,
+     "chance": 35.9,
+     "cote_mini": 2.78,
+     "ev": -0.339,
+     "minutes": 29.0,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Andrew Nembhard",
+     "equipe": "Indiana Pacers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.5,
+     "chance": 44.1,
+     "cote_mini": 2.27,
+     "ev": -0.339,
+     "minutes": 31.8,
+     "defense": [
+      4,
+      10,
+      21
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Obi Toppin",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.52,
+     "chance": 42.7,
+     "cote_mini": 2.34,
+     "ev": -0.351,
+     "minutes": 20.3,
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ivica Zubac",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 2.17,
+     "chance": 29.4,
+     "cote_mini": 3.4,
+     "ev": -0.362,
+     "minutes": 28.0,
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Obi Toppin",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 11.5,
+     "cote": 1.88,
+     "chance": 33.5,
+     "cote_mini": 2.99,
+     "ev": -0.371,
+     "minutes": 20.3,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 14.5,
+     "cote": 2.12,
+     "chance": 29.5,
+     "cote_mini": 3.39,
+     "ev": -0.375,
+     "minutes": 29.0,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ivica Zubac",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 13.5,
+     "cote": 1.73,
+     "chance": 35.7,
+     "cote_mini": 2.8,
+     "ev": -0.382,
+     "minutes": 28.0,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Nesmith",
+     "equipe": "Indiana Pacers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 2.22,
+     "chance": 27.5,
+     "cote_mini": 3.64,
+     "ev": -0.389,
+     "minutes": 30.6,
+     "defense": [
+      4,
+      10,
+      21
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Nesmith",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 1.94,
+     "chance": 30.5,
+     "cote_mini": 3.28,
+     "ev": -0.408,
+     "minutes": 30.6,
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Obi Toppin",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 4.5,
+     "cote": 1.97,
+     "chance": 29.0,
+     "cote_mini": 3.45,
+     "ev": -0.429,
+     "minutes": 20.3,
+     "defense": [
+      9,
+      24,
+      9
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Nesmith",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 14.5,
+     "cote": 1.87,
+     "chance": 30.4,
+     "cote_mini": 3.29,
+     "ev": -0.432,
+     "minutes": 30.6,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Nesmith",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 14.5,
+     "cote": 1.87,
+     "chance": 30.4,
+     "cote_mini": 3.29,
+     "ev": -0.432,
+     "minutes": 30.6,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Ivica Zubac",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 14.5,
+     "cote": 1.95,
+     "chance": 28.5,
+     "cote_mini": 3.51,
+     "ev": -0.444,
+     "minutes": 28.0,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Andrew Nembhard",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 14.5,
+     "cote": 1.76,
+     "chance": 30.4,
+     "cote_mini": 3.29,
+     "ev": -0.465,
+     "minutes": 31.8,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Andrew Nembhard",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 14.5,
+     "cote": 1.76,
+     "chance": 30.4,
+     "cote_mini": 3.29,
+     "ev": -0.465,
+     "minutes": 31.8,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 4.5,
+     "cote": 1.96,
+     "chance": 27.1,
+     "cote_mini": 3.69,
+     "ev": -0.469,
+     "minutes": 29.0,
+     "defense": [
+      9,
+      24,
+      9
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "stat": "passes",
+     "sens": "au moins",
+     "ligne": 2.5,
+     "cote": 4.0,
+     "chance": 8.4,
+     "cote_mini": 11.9,
+     "ev": -0.664,
+     "minutes": 29.0,
+     "defense": [
+      1,
+      5,
+      13
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "regle": false
+    }
+   ],
    "ecartees": [
     "Tyrese Haliburton : Day-To-Day (ESPN)",
     "Tyrese Haliburton : Day-To-Day (ESPN)",
@@ -10791,7 +12141,2400 @@
      }
     }
    ],
-   "toutes": [],
+   "toutes": [
+    {
+     "joueur": "Trevon Brazile",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 6.5,
+     "cote": 1.58,
+     "chance": 84.8,
+     "cote_mini": 1.18,
+     "ev": 0.34,
+     "minutes": 16.3,
+     "defense": [
+      4,
+      15,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Trevon Brazile",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 6.5,
+     "cote": 1.9,
+     "chance": 64.3,
+     "cote_mini": 1.55,
+     "ev": 0.222,
+     "minutes": 16.3,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 12.5,
+     "cote": 1.76,
+     "chance": 69.1,
+     "cote_mini": 1.45,
+     "ev": 0.216,
+     "minutes": 27.4,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nikola Jokic",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 12.5,
+     "cote": 1.62,
+     "chance": 73.0,
+     "cote_mini": 1.37,
+     "ev": 0.182,
+     "minutes": 35.6,
+     "defense": [
+      4,
+      15,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 6.5,
+     "cote": 1.9,
+     "chance": 61.3,
+     "cote_mini": 1.63,
+     "ev": 0.165,
+     "minutes": 34.2,
+     "defense": [
+      21,
+      30,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Luguentz Dort",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 2.15,
+     "chance": 53.4,
+     "cote_mini": 1.87,
+     "ev": 0.148,
+     "minutes": 24.9,
+     "defense": [
+      9,
+      30,
+      10
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 3.5,
+     "cote": 2.03,
+     "chance": 55.2,
+     "cote_mini": 1.81,
+     "ev": 0.122,
+     "minutes": 27.4,
+     "defense": [
+      14,
+      14,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nikola Jokic",
+     "equipe": "Denver Nuggets",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 9.5,
+     "cote": 1.59,
+     "chance": 69.8,
+     "cote_mini": 1.43,
+     "ev": 0.11,
+     "minutes": 35.6,
+     "defense": [
+      14,
+      7,
+      30
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Christian Braun",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 4.5,
+     "cote": 1.96,
+     "chance": 56.6,
+     "cote_mini": 1.77,
+     "ev": 0.108,
+     "minutes": 32.0,
+     "defense": [
+      4,
+      15,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nickeil Alexander-Walker",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 22.5,
+     "cote": 1.71,
+     "chance": 64.8,
+     "cote_mini": 1.54,
+     "ev": 0.107,
+     "minutes": 31.4,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 6.5,
+     "cote": 1.94,
+     "chance": 57.0,
+     "cote_mini": 1.75,
+     "ev": 0.106,
+     "minutes": 27.4,
+     "defense": [
+      21,
+      30,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Luguentz Dort",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 10.5,
+     "cote": 1.77,
+     "chance": 62.3,
+     "cote_mini": 1.61,
+     "ev": 0.102,
+     "minutes": 24.9,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Wiggins",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 3.5,
+     "cote": 2.0,
+     "chance": 54.8,
+     "cote_mini": 1.82,
+     "ev": 0.096,
+     "minutes": 27.1,
+     "defense": [
+      14,
+      14,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Wiggins",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 15.5,
+     "cote": 1.85,
+     "chance": 58.8,
+     "cote_mini": 1.7,
+     "ev": 0.089,
+     "minutes": 27.1,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 8.5,
+     "cote": 1.66,
+     "chance": 64.2,
+     "cote_mini": 1.56,
+     "ev": 0.066,
+     "minutes": 30.6,
+     "defense": [
+      14,
+      14,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Christian Braun",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 13.5,
+     "cote": 1.68,
+     "chance": 62.8,
+     "cote_mini": 1.59,
+     "ev": 0.055,
+     "minutes": 32.0,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "DeMar DeRozan",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 12.5,
+     "cote": 1.69,
+     "chance": 62.2,
+     "cote_mini": 1.61,
+     "ev": 0.051,
+     "minutes": 20.6,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Cameron Johnson",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 3.5,
+     "cote": 1.82,
+     "chance": 57.2,
+     "cote_mini": 1.75,
+     "ev": 0.041,
+     "minutes": 28.0,
+     "defense": [
+      4,
+      15,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Luguentz Dort",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 3.5,
+     "cote": 1.7,
+     "chance": 61.0,
+     "cote_mini": 1.64,
+     "ev": 0.036,
+     "minutes": 24.9,
+     "defense": [
+      14,
+      14,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nikola Jokic",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 25.5,
+     "cote": 1.73,
+     "chance": 59.6,
+     "cote_mini": 1.68,
+     "ev": 0.03,
+     "minutes": 35.6,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Wiggins",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 2.5,
+     "cote": 1.88,
+     "chance": 53.4,
+     "cote_mini": 1.87,
+     "ev": 0.004,
+     "minutes": 27.1,
+     "defense": [
+      9,
+      30,
+      10
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 10.5,
+     "cote": 1.83,
+     "chance": 54.8,
+     "cote_mini": 1.83,
+     "ev": 0.002,
+     "minutes": 34.2,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Cameron Johnson",
+     "equipe": "Denver Nuggets",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.6,
+     "chance": 62.6,
+     "cote_mini": 1.6,
+     "ev": 0.002,
+     "minutes": 28.0,
+     "defense": [
+      3,
+      24,
+      20
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 24.5,
+     "cote": 1.77,
+     "chance": 56.0,
+     "cote_mini": 1.79,
+     "ev": -0.009,
+     "minutes": 35.5,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 2.5,
+     "cote": 1.9,
+     "chance": 52.1,
+     "cote_mini": 1.92,
+     "ev": -0.01,
+     "minutes": 30.6,
+     "defense": [
+      21,
+      30,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 8.5,
+     "cote": 1.78,
+     "chance": 55.2,
+     "cote_mini": 1.81,
+     "ev": -0.017,
+     "minutes": 34.2,
+     "defense": [
+      14,
+      14,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Christian Braun",
+     "equipe": "Denver Nuggets",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 2.5,
+     "cote": 1.65,
+     "chance": 59.5,
+     "cote_mini": 1.68,
+     "ev": -0.018,
+     "minutes": 32.0,
+     "defense": [
+      14,
+      7,
+      30
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 15.5,
+     "cote": 1.74,
+     "chance": 56.4,
+     "cote_mini": 1.77,
+     "ev": -0.019,
+     "minutes": 30.6,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nikola Jokic",
+     "equipe": "Denver Nuggets",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 1.56,
+     "chance": 62.5,
+     "cote_mini": 1.6,
+     "ev": -0.025,
+     "minutes": 35.6,
+     "defense": [
+      3,
+      24,
+      20
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 4.5,
+     "cote": 1.6,
+     "chance": 59.8,
+     "cote_mini": 1.67,
+     "ev": -0.043,
+     "minutes": 35.5,
+     "defense": [
+      4,
+      15,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Cameron Johnson",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 11.5,
+     "cote": 1.88,
+     "chance": 50.4,
+     "cote_mini": 1.98,
+     "ev": -0.052,
+     "minutes": 28.0,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nickeil Alexander-Walker",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 3.5,
+     "cote": 1.55,
+     "chance": 60.5,
+     "cote_mini": 1.65,
+     "ev": -0.062,
+     "minutes": 31.4,
+     "defense": [
+      9,
+      30,
+      10
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nickeil Alexander-Walker",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 3.5,
+     "cote": 1.5,
+     "chance": 62.1,
+     "cote_mini": 1.61,
+     "ev": -0.069,
+     "minutes": 31.4,
+     "defense": [
+      21,
+      30,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nickeil Alexander-Walker",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 3.5,
+     "cote": 1.6,
+     "chance": 57.7,
+     "cote_mini": 1.73,
+     "ev": -0.077,
+     "minutes": 31.4,
+     "defense": [
+      14,
+      14,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 1.71,
+     "chance": 53.0,
+     "cote_mini": 1.89,
+     "ev": -0.094,
+     "minutes": 35.5,
+     "defense": [
+      3,
+      24,
+      20
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 5.5,
+     "cote": 1.61,
+     "chance": 56.1,
+     "cote_mini": 1.78,
+     "ev": -0.097,
+     "minutes": 35.5,
+     "defense": [
+      14,
+      7,
+      30
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 2.17,
+     "chance": 41.3,
+     "cote_mini": 2.42,
+     "ev": -0.104,
+     "minutes": 30.6,
+     "defense": [
+      9,
+      30,
+      10
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
+     "stat": "passes",
+     "sens": "au moins",
+     "ligne": 4.5,
+     "cote": 1.48,
+     "chance": 60.3,
+     "cote_mini": 1.66,
+     "ev": -0.108,
+     "minutes": 35.5,
+     "defense": [
+      14,
+      7,
+      30
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Christian Braun",
+     "equipe": "Denver Nuggets",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 1.57,
+     "chance": 56.6,
+     "cote_mini": 1.77,
+     "ev": -0.111,
+     "minutes": 32.0,
+     "defense": [
+      3,
+      24,
+      20
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Wiggins",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 2.5,
+     "cote": 1.52,
+     "chance": 58.0,
+     "cote_mini": 1.72,
+     "ev": -0.118,
+     "minutes": 27.1,
+     "defense": [
+      21,
+      30,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Cameron Johnson",
+     "equipe": "Denver Nuggets",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 2.05,
+     "chance": 42.8,
+     "cote_mini": 2.34,
+     "ev": -0.123,
+     "minutes": 28.0,
+     "defense": [
+      14,
+      7,
+      30
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Cameron Johnson",
+     "equipe": "Denver Nuggets",
+     "stat": "passes",
+     "sens": "moins de",
+     "ligne": 2.5,
+     "cote": 1.53,
+     "chance": 57.2,
+     "cote_mini": 1.75,
+     "ev": -0.125,
+     "minutes": 28.0,
+     "defense": [
+      14,
+      7,
+      30
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Cameron Johnson",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 9.5,
+     "cote": 1.37,
+     "chance": 63.8,
+     "cote_mini": 1.57,
+     "ev": -0.126,
+     "minutes": 28.0,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Wiggins",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 2.07,
+     "chance": 42.0,
+     "cote_mini": 2.38,
+     "ev": -0.131,
+     "minutes": 27.1,
+     "defense": [
+      21,
+      30,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Christian Braun",
+     "equipe": "Denver Nuggets",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 2.0,
+     "chance": 43.4,
+     "cote_mini": 2.3,
+     "ev": -0.132,
+     "minutes": 32.0,
+     "defense": [
+      3,
+      24,
+      20
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.47,
+     "chance": 58.7,
+     "cote_mini": 1.7,
+     "ev": -0.137,
+     "minutes": 30.6,
+     "defense": [
+      9,
+      30,
+      10
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "sens": "au moins",
+     "ligne": 1.5,
+     "cote": 6.0,
+     "chance": 14.3,
+     "cote_mini": 6.99,
+     "ev": -0.142,
+     "minutes": 34.2,
+     "defense": [
+      9,
+      30,
+      10
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nickeil Alexander-Walker",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "sens": "au moins",
+     "ligne": 2.5,
+     "cote": 1.5,
+     "chance": 57.1,
+     "cote_mini": 1.75,
+     "ev": -0.143,
+     "minutes": 31.4,
+     "defense": [
+      21,
+      30,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 2.5,
+     "cote": 1.8,
+     "chance": 47.0,
+     "cote_mini": 2.13,
+     "ev": -0.154,
+     "minutes": 35.5,
+     "defense": [
+      3,
+      24,
+      20
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 5.5,
+     "cote": 1.92,
+     "chance": 43.9,
+     "cote_mini": 2.28,
+     "ev": -0.157,
+     "minutes": 35.5,
+     "defense": [
+      14,
+      7,
+      30
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nickeil Alexander-Walker",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "au moins",
+     "ligne": 2.5,
+     "cote": 1.39,
+     "chance": 60.5,
+     "cote_mini": 1.65,
+     "ev": -0.159,
+     "minutes": 31.4,
+     "defense": [
+      14,
+      14,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "au moins",
+     "ligne": 9.5,
+     "cote": 2.15,
+     "chance": 38.9,
+     "cote_mini": 2.57,
+     "ev": -0.164,
+     "minutes": 34.2,
+     "defense": [
+      14,
+      14,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Cameron Johnson",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 11.5,
+     "cote": 1.67,
+     "chance": 49.6,
+     "cote_mini": 2.02,
+     "ev": -0.172,
+     "minutes": 28.0,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nickeil Alexander-Walker",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 3.5,
+     "cote": 1.95,
+     "chance": 42.3,
+     "cote_mini": 2.36,
+     "ev": -0.175,
+     "minutes": 31.4,
+     "defense": [
+      14,
+      14,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nickeil Alexander-Walker",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 3.5,
+     "cote": 2.12,
+     "chance": 37.9,
+     "cote_mini": 2.64,
+     "ev": -0.197,
+     "minutes": 31.4,
+     "defense": [
+      21,
+      30,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "DeMar DeRozan",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 9.5,
+     "cote": 1.38,
+     "chance": 57.9,
+     "cote_mini": 1.73,
+     "ev": -0.201,
+     "minutes": 20.6,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nickeil Alexander-Walker",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 3.5,
+     "cote": 2.02,
+     "chance": 39.5,
+     "cote_mini": 2.53,
+     "ev": -0.202,
+     "minutes": 31.4,
+     "defense": [
+      9,
+      30,
+      10
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "au moins",
+     "ligne": 6.5,
+     "cote": 1.29,
+     "chance": 61.8,
+     "cote_mini": 1.62,
+     "ev": -0.203,
+     "minutes": 30.6,
+     "defense": [
+      14,
+      14,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Cameron Johnson",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "sens": "au moins",
+     "ligne": 2.5,
+     "cote": 1.28,
+     "chance": 62.1,
+     "cote_mini": 1.61,
+     "ev": -0.205,
+     "minutes": 28.0,
+     "defense": [
+      4,
+      15,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 14.5,
+     "cote": 1.62,
+     "chance": 49.0,
+     "cote_mini": 2.04,
+     "ev": -0.206,
+     "minutes": 30.6,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 15.5,
+     "cote": 1.8,
+     "chance": 43.6,
+     "cote_mini": 2.29,
+     "ev": -0.215,
+     "minutes": 30.6,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 1.63,
+     "chance": 47.9,
+     "cote_mini": 2.09,
+     "ev": -0.219,
+     "minutes": 30.6,
+     "defense": [
+      21,
+      30,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 24.5,
+     "cote": 1.77,
+     "chance": 44.0,
+     "cote_mini": 2.27,
+     "ev": -0.221,
+     "minutes": 35.5,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 24.5,
+     "cote": 1.77,
+     "chance": 44.0,
+     "cote_mini": 2.27,
+     "ev": -0.221,
+     "minutes": 35.5,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 4.5,
+     "cote": 1.94,
+     "chance": 40.2,
+     "cote_mini": 2.49,
+     "ev": -0.221,
+     "minutes": 35.5,
+     "defense": [
+      4,
+      15,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 8.5,
+     "cote": 1.73,
+     "chance": 44.8,
+     "cote_mini": 2.23,
+     "ev": -0.225,
+     "minutes": 34.2,
+     "defense": [
+      14,
+      14,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 10.5,
+     "cote": 1.71,
+     "chance": 45.2,
+     "cote_mini": 2.21,
+     "ev": -0.226,
+     "minutes": 34.2,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 9.5,
+     "cote": 1.49,
+     "chance": 51.6,
+     "cote_mini": 1.94,
+     "ev": -0.231,
+     "minutes": 34.2,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Wiggins",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 1.65,
+     "chance": 46.6,
+     "cote_mini": 2.15,
+     "ev": -0.231,
+     "minutes": 27.1,
+     "defense": [
+      9,
+      30,
+      10
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Luguentz Dort",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "au moins",
+     "ligne": 2.5,
+     "cote": 1.34,
+     "chance": 56.9,
+     "cote_mini": 1.76,
+     "ev": -0.238,
+     "minutes": 24.9,
+     "defense": [
+      14,
+      14,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Christian Braun",
+     "equipe": "Denver Nuggets",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 2.5,
+     "cote": 1.88,
+     "chance": 40.5,
+     "cote_mini": 2.47,
+     "ev": -0.239,
+     "minutes": 32.0,
+     "defense": [
+      14,
+      7,
+      30
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nikola Jokic",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 24.5,
+     "cote": 1.66,
+     "chance": 45.3,
+     "cote_mini": 2.21,
+     "ev": -0.248,
+     "minutes": 35.6,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nikola Jokic",
+     "equipe": "Denver Nuggets",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 2.0,
+     "chance": 37.5,
+     "cote_mini": 2.67,
+     "ev": -0.25,
+     "minutes": 35.6,
+     "defense": [
+      3,
+      24,
+      20
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nickeil Alexander-Walker",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 19.5,
+     "cote": 1.43,
+     "chance": 51.5,
+     "cote_mini": 1.94,
+     "ev": -0.264,
+     "minutes": 31.4,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nikola Jokic",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 25.5,
+     "cote": 1.81,
+     "chance": 40.4,
+     "cote_mini": 2.47,
+     "ev": -0.268,
+     "minutes": 35.6,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Cameron Johnson",
+     "equipe": "Denver Nuggets",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 1.95,
+     "chance": 37.4,
+     "cote_mini": 2.67,
+     "ev": -0.271,
+     "minutes": 28.0,
+     "defense": [
+      3,
+      24,
+      20
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Wiggins",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 14.5,
+     "cote": 1.58,
+     "chance": 46.1,
+     "cote_mini": 2.17,
+     "ev": -0.272,
+     "minutes": 27.1,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Cameron Johnson",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 3.5,
+     "cote": 1.69,
+     "chance": 42.8,
+     "cote_mini": 2.33,
+     "ev": -0.276,
+     "minutes": 28.0,
+     "defense": [
+      4,
+      15,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Luguentz Dort",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 3.5,
+     "cote": 1.81,
+     "chance": 39.0,
+     "cote_mini": 2.56,
+     "ev": -0.293,
+     "minutes": 24.9,
+     "defense": [
+      14,
+      14,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Wiggins",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 3.5,
+     "cote": 1.56,
+     "chance": 45.2,
+     "cote_mini": 2.21,
+     "ev": -0.295,
+     "minutes": 27.1,
+     "defense": [
+      14,
+      14,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "DeMar DeRozan",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 12.5,
+     "cote": 1.86,
+     "chance": 37.8,
+     "cote_mini": 2.65,
+     "ev": -0.297,
+     "minutes": 20.6,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Aaron Wiggins",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 15.5,
+     "cote": 1.69,
+     "chance": 41.2,
+     "cote_mini": 2.43,
+     "ev": -0.304,
+     "minutes": 27.1,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Christian Braun",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 13.5,
+     "cote": 1.87,
+     "chance": 37.2,
+     "cote_mini": 2.69,
+     "ev": -0.304,
+     "minutes": 32.0,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Christian Braun",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 4.5,
+     "cote": 1.59,
+     "chance": 43.4,
+     "cote_mini": 2.3,
+     "ev": -0.309,
+     "minutes": 32.0,
+     "defense": [
+      4,
+      15,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Luguentz Dort",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "ligne": 1.5,
+     "cote": 1.48,
+     "chance": 46.6,
+     "cote_mini": 2.15,
+     "ev": -0.31,
+     "minutes": 24.9,
+     "defense": [
+      9,
+      30,
+      10
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 3.5,
+     "cote": 1.54,
+     "chance": 44.8,
+     "cote_mini": 2.23,
+     "ev": -0.311,
+     "minutes": 27.4,
+     "defense": [
+      14,
+      14,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 6.5,
+     "cote": 1.6,
+     "chance": 43.0,
+     "cote_mini": 2.33,
+     "ev": -0.312,
+     "minutes": 27.4,
+     "defense": [
+      21,
+      30,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Luguentz Dort",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 9.5,
+     "cote": 1.58,
+     "chance": 42.7,
+     "cote_mini": 2.34,
+     "ev": -0.325,
+     "minutes": 24.9,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Luguentz Dort",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 10.5,
+     "cote": 1.77,
+     "chance": 37.7,
+     "cote_mini": 2.65,
+     "ev": -0.332,
+     "minutes": 24.9,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 8.5,
+     "cote": 1.86,
+     "chance": 35.8,
+     "cote_mini": 2.79,
+     "ev": -0.334,
+     "minutes": 30.6,
+     "defense": [
+      14,
+      14,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 9.5,
+     "cote": 1.3,
+     "chance": 50.1,
+     "cote_mini": 2.0,
+     "ev": -0.349,
+     "minutes": 27.4,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nickeil Alexander-Walker",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 22.5,
+     "cote": 1.83,
+     "chance": 35.2,
+     "cote_mini": 2.84,
+     "ev": -0.355,
+     "minutes": 31.4,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Christian Braun",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 14.5,
+     "cote": 2.1,
+     "chance": 30.6,
+     "cote_mini": 3.27,
+     "ev": -0.357,
+     "minutes": 32.0,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 6.5,
+     "cote": 1.63,
+     "chance": 38.7,
+     "cote_mini": 2.58,
+     "ev": -0.369,
+     "minutes": 34.2,
+     "defense": [
+      21,
+      30,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nikola Jokic",
+     "equipe": "Denver Nuggets",
+     "stat": "passes",
+     "sens": "au moins",
+     "ligne": 9.5,
+     "cote": 1.98,
+     "chance": 30.2,
+     "cote_mini": 3.31,
+     "ev": -0.402,
+     "minutes": 35.6,
+     "defense": [
+      14,
+      7,
+      30
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nikola Jokic",
+     "equipe": "Denver Nuggets",
+     "stat": "passes",
+     "sens": "plus de",
+     "ligne": 9.5,
+     "cote": 1.96,
+     "chance": 30.2,
+     "cote_mini": 3.31,
+     "ev": -0.408,
+     "minutes": 35.6,
+     "defense": [
+      14,
+      7,
+      30
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Trevon Brazile",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 6.5,
+     "cote": 1.65,
+     "chance": 35.7,
+     "cote_mini": 2.8,
+     "ev": -0.411,
+     "minutes": 16.3,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "sens": "au moins",
+     "ligne": 1.5,
+     "cote": 3.6,
+     "chance": 16.0,
+     "cote_mini": 6.25,
+     "ev": -0.424,
+     "minutes": 27.4,
+     "defense": [
+      9,
+      30,
+      10
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "plus de",
+     "ligne": 12.5,
+     "cote": 1.78,
+     "chance": 30.9,
+     "cote_mini": 3.24,
+     "ev": -0.45,
+     "minutes": 27.4,
+     "defense": [
+      5,
+      30,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nikola Jokic",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 12.5,
+     "cote": 1.92,
+     "chance": 27.0,
+     "cote_mini": 3.7,
+     "ev": -0.481,
+     "minutes": 35.6,
+     "defense": [
+      4,
+      15,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Nikola Jokic",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "sens": "au moins",
+     "ligne": 12.5,
+     "cote": 1.91,
+     "chance": 27.0,
+     "cote_mini": 3.7,
+     "ev": -0.484,
+     "minutes": 35.6,
+     "defense": [
+      4,
+      15,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Trevon Brazile",
+     "equipe": "Denver Nuggets",
+     "stat": "trois-points",
+     "sens": "au moins",
+     "ligne": 1.5,
+     "cote": 2.65,
+     "chance": 16.3,
+     "cote_mini": 6.13,
+     "ev": -0.568,
+     "minutes": 16.3,
+     "defense": [
+      3,
+      24,
+      20
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Trevon Brazile",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "au moins",
+     "ligne": 9.5,
+     "cote": 2.7,
+     "chance": 13.6,
+     "cote_mini": 7.35,
+     "ev": -0.633,
+     "minutes": 16.3,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    },
+    {
+     "joueur": "Trevon Brazile",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "ligne": 6.5,
+     "cote": 1.96,
+     "chance": 15.2,
+     "cote_mini": 6.58,
+     "ev": -0.702,
+     "minutes": 16.3,
+     "defense": [
+      4,
+      15,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "regle": false
+    }
+   ],
    "ecartees": [],
    "tipoff_utc": "2026-12-18T02:00:00Z",
    "equipes": [
