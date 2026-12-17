@@ -1,9 +1,9 @@
 {
  "date": "2026-12-17",
- "lu_utc": "2026-12-17T07:07Z",
- "lu_paris": "17/12 08h07",
+ "lu_utc": "2026-12-17T07:18Z",
+ "lu_paris": "17/12 08h18",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 17/12 02:00 AM ET + ESPN",
+ "espn": "rapport NBA 17/12 02:15 AM ET + ESPN",
  "matchs": [
   {
    "match": "POR@IND",
@@ -17,21 +17,21 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 94.1,
-     "cote_mini": 1.06,
+     "chance": 93.7,
+     "cote_mini": 1.07,
      "ev": null,
-     "moyenne": 7.59,
+     "moyenne": 7.49,
      "minutes": 33.0,
      "correction": "",
      "poste": "F",
-     "rang_poste": 25,
+     "rang_poste": 23,
      "defense": [
-      19,
-      25,
-      19
+      21,
+      23,
+      18
      ],
      "couleurs": [
-      "orange",
+      "vert",
       "vert",
       "orange"
      ],
@@ -41,8 +41,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 80.6,
-      "cote_mini": 1.24,
+      "chance": 78.8,
+      "cote_mini": 1.27,
       "tout_vert": true
      }
     },
@@ -54,22 +54,22 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 93.4,
+     "chance": 93.5,
      "cote_mini": 1.07,
      "ev": null,
-     "moyenne": 6.42,
+     "moyenne": 6.43,
      "minutes": 33.0,
      "correction": "",
      "poste": "F",
-     "rang_poste": 19,
+     "rang_poste": 22,
      "defense": [
       16,
-      19,
+      22,
       9
      ],
      "couleurs": [
       "orange",
-      "orange",
+      "vert",
       "rouge"
      ],
      "forme5": 7.2,
@@ -78,9 +78,9 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 75.7,
-      "cote_mini": 1.32,
-      "tout_vert": false
+      "chance": 76.4,
+      "cote_mini": 1.31,
+      "tout_vert": true
      }
     },
     {
@@ -91,18 +91,18 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 93.4,
-     "cote_mini": 1.07,
+     "chance": 94.4,
+     "cote_mini": 1.06,
      "ev": null,
-     "moyenne": 13.85,
+     "moyenne": 13.76,
      "minutes": 28.4,
      "correction": "",
      "poste": "G",
      "rang_poste": 20,
      "defense": [
       20,
-      13,
-      15
+      14,
+      12
      ],
      "couleurs": [
       "orange",
@@ -115,8 +115,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 75.0,
-      "cote_mini": 1.33,
+      "chance": 75.5,
+      "cote_mini": 1.32,
       "tout_vert": false
      }
     },
@@ -131,15 +131,15 @@
      "chance": 93.2,
      "cote_mini": 1.07,
      "ev": null,
-     "moyenne": 17.97,
+     "moyenne": 17.9,
      "minutes": 30.2,
      "correction": "",
      "poste": "G",
      "rang_poste": 20,
      "defense": [
       20,
-      13,
-      15
+      14,
+      12
      ],
      "couleurs": [
       "orange",
@@ -152,8 +152,8 @@
      "monter": {
       "ligne": 14.5,
       "cote": null,
-      "chance": 76.7,
-      "cote_mini": 1.3,
+      "chance": 77.5,
+      "cote_mini": 1.29,
       "tout_vert": false
      }
     },
@@ -165,101 +165,27 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 92.7,
-     "cote_mini": 1.08,
+     "chance": 90.9,
+     "cote_mini": 1.1,
      "ev": null,
-     "moyenne": 12.6,
-     "minutes": 28.3,
+     "moyenne": 11.42,
+     "minutes": 28.0,
      "correction": "",
      "poste": "C",
-     "rang_poste": 17,
+     "rang_poste": 18,
      "defense": [
-      17,
-      7,
-      17
+      16,
+      6,
+      18
      ],
      "couleurs": [
       "orange",
       "rouge",
       "orange"
      ],
-     "forme5": 15.0,
-     "moy20": 11.85,
-     "min20": 25.9,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 71.5,
-      "cote_mini": 1.4,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Andrew Nembhard",
-     "equipe": "Indiana Pacers",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 92.1,
-     "cote_mini": 1.09,
-     "ev": null,
-     "moyenne": 11.82,
-     "minutes": 31.5,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 17,
-     "defense": [
-      17,
-      7,
-      17
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "orange"
-     ],
-     "forme5": 7.0,
-     "moy20": 13.3,
-     "min20": 32.4,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 68.2,
-      "cote_mini": 1.47,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Aaron Nesmith",
-     "equipe": "Indiana Pacers",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 90.3,
-     "cote_mini": 1.11,
-     "ev": null,
-     "moyenne": 12.59,
-     "minutes": 31.2,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 17,
-     "defense": [
-      17,
-      7,
-      17
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "orange"
-     ],
-     "forme5": 16.2,
-     "moy20": 12.2,
-     "min20": 29.6,
+     "forme5": 15.4,
+     "moy20": 11.4,
+     "min20": 25.4,
      "monter": {
       "ligne": 9.5,
       "cote": null,
@@ -276,22 +202,22 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 90.1,
+     "chance": 90.4,
      "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 4.72,
+     "moyenne": 4.69,
      "minutes": 30.2,
      "correction": "",
      "poste": "G",
      "rang_poste": 16,
      "defense": [
       16,
-      19,
+      22,
       9
      ],
      "couleurs": [
       "orange",
-      "orange",
+      "vert",
       "rouge"
      ],
      "forme5": 3.4,
@@ -300,45 +226,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 67.7,
+      "chance": 67.6,
       "cote_mini": 1.48,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Donovan Clingan",
-     "equipe": "Portland Trail Blazers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 6.5,
-     "cote": null,
-     "chance": 89.9,
-     "cote_mini": 1.11,
-     "ev": null,
-     "moyenne": 11.08,
-     "minutes": 29.6,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 19,
-     "defense": [
-      19,
-      25,
-      19
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "orange"
-     ],
-     "forme5": 10.0,
-     "moy20": 11.25,
-     "min20": 28.4,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 64.8,
-      "cote_mini": 1.54,
       "tout_vert": false
      }
     },
@@ -350,17 +239,17 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 89.8,
+     "chance": 90.3,
      "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 2.66,
+     "moyenne": 2.61,
      "minutes": 33.7,
      "correction": "",
      "poste": "F",
-     "rang_poste": 17,
+     "rang_poste": 18,
      "defense": [
-      26,
-      17,
+      25,
+      18,
       13
      ],
      "couleurs": [
@@ -374,8 +263,82 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 72.1,
-      "cote_mini": 1.39,
+      "chance": 71.6,
+      "cote_mini": 1.4,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Donovan Clingan",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 6.5,
+     "cote": null,
+     "chance": 90.0,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 11.17,
+     "minutes": 29.6,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 18,
+     "defense": [
+      21,
+      23,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 10.0,
+     "moy20": 11.25,
+     "min20": 28.4,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 63.6,
+      "cote_mini": 1.57,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Andrew Nembhard",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 89.5,
+     "cote_mini": 1.12,
+     "ev": null,
+     "moyenne": 11.06,
+     "minutes": 31.8,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 16,
+     "defense": [
+      16,
+      6,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "forme5": 7.6,
+     "moy20": 12.9,
+     "min20": 32.2,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 61.9,
+      "cote_mini": 1.62,
       "tout_vert": false
      }
     },
@@ -387,106 +350,106 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 89.2,
-     "cote_mini": 1.12,
+     "chance": 88.2,
+     "cote_mini": 1.13,
      "ev": null,
-     "moyenne": 12.02,
-     "minutes": 28.3,
+     "moyenne": 13.23,
+     "minutes": 29.0,
      "correction": "",
      "poste": "G",
-     "rang_poste": 17,
+     "rang_poste": 16,
      "defense": [
-      17,
-      7,
-      17
+      16,
+      6,
+      18
      ],
      "couleurs": [
       "orange",
       "rouge",
       "orange"
      ],
-     "forme5": 13.8,
-     "moy20": 13.6,
-     "min20": 26.6,
+     "forme5": 17.0,
+     "moy20": 14.8,
+     "min20": 27.0,
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 61.9,
+      "chance": 61.6,
       "cote_mini": 1.62,
       "tout_vert": false
      }
     },
     {
-     "joueur": "Donovan Clingan",
-     "equipe": "Portland Trail Blazers",
+     "joueur": "Aaron Nesmith",
+     "equipe": "Indiana Pacers",
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 88.8,
-     "cote_mini": 1.13,
+     "chance": 87.8,
+     "cote_mini": 1.14,
      "ev": null,
-     "moyenne": 11.03,
-     "minutes": 29.6,
+     "moyenne": 12.38,
+     "minutes": 30.6,
      "correction": "",
-     "poste": "C",
-     "rang_poste": 15,
+     "poste": "G",
+     "rang_poste": 16,
      "defense": [
-      20,
-      13,
-      15
+      16,
+      6,
+      18
      ],
      "couleurs": [
       "orange",
-      "orange",
+      "rouge",
       "orange"
      ],
-     "forme5": 10.8,
-     "moy20": 11.75,
-     "min20": 28.4,
+     "forme5": 17.6,
+     "moy20": 12.2,
+     "min20": 29.8,
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 59.9,
-      "cote_mini": 1.67,
+      "chance": 61.6,
+      "cote_mini": 1.62,
       "tout_vert": false
      }
     },
     {
-     "joueur": "Pascal Siakam",
-     "equipe": "Indiana Pacers",
-     "stat": "rebonds",
+     "joueur": "Deni Avdija",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 2.5,
+     "ligne": 0.5,
      "cote": null,
-     "chance": 88.8,
-     "cote_mini": 1.13,
+     "chance": 86.2,
+     "cote_mini": 1.16,
      "ev": null,
-     "moyenne": 5.08,
-     "minutes": 30.2,
+     "moyenne": 2.14,
+     "minutes": 33.0,
      "correction": "",
      "poste": "F",
-     "rang_poste": 23,
+     "rang_poste": 18,
      "defense": [
-      9,
-      23,
-      11
+      25,
+      18,
+      13
      ],
      "couleurs": [
-      "rouge",
       "vert",
+      "orange",
       "orange"
      ],
-     "forme5": 4.4,
-     "moy20": 5.2,
-     "min20": 31.4,
+     "forme5": 2.8,
+     "moy20": 2.3,
+     "min20": 33.1,
      "monter": {
-      "ligne": 4.5,
+      "ligne": 1.5,
       "cote": null,
-      "chance": 64.3,
-      "cote_mini": 1.56,
+      "chance": 60.9,
+      "cote_mini": 1.64,
       "tout_vert": false
      }
     }
@@ -552,7 +515,7 @@
    "tipoff_utc": "2026-12-18T00:00:00Z",
    "score_m20": [
     115.8,
-    111.7
+    112.2
    ],
    "handicap": "POR -1.5"
   },
@@ -571,19 +534,19 @@
      "chance": 94.2,
      "cote_mini": 1.06,
      "ev": null,
-     "moyenne": 12.58,
+     "moyenne": 12.49,
      "minutes": 33.8,
      "correction": "",
      "poste": "G",
-     "rang_poste": 24,
+     "rang_poste": 21,
      "defense": [
-      24,
-      9,
+      21,
+      12,
       3
      ],
      "couleurs": [
       "vert",
-      "rouge",
+      "orange",
       "rouge"
      ],
      "forme5": 12.4,
@@ -592,8 +555,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 70.4,
-      "cote_mini": 1.42,
+      "chance": 70.8,
+      "cote_mini": 1.41,
       "tout_vert": false
      }
     },
@@ -612,11 +575,11 @@
      "minutes": 31.9,
      "correction": "",
      "poste": "C",
-     "rang_poste": 17,
+     "rang_poste": 16,
      "defense": [
-      28,
-      7,
-      17
+      26,
+      9,
+      16
      ],
      "couleurs": [
       "vert",
@@ -629,7 +592,7 @@
      "monter": {
       "ligne": 6.5,
       "cote": null,
-      "chance": 76.9,
+      "chance": 77.1,
       "cote_mini": 1.3,
       "tout_vert": false
      }
@@ -642,18 +605,18 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 89.5,
-     "cote_mini": 1.12,
+     "chance": 89.8,
+     "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 5.16,
+     "moyenne": 5.13,
      "minutes": 33.8,
      "correction": "",
      "poste": "G",
-     "rang_poste": 28,
+     "rang_poste": 26,
      "defense": [
-      28,
-      7,
-      17
+      26,
+      9,
+      16
      ],
      "couleurs": [
       "vert",
@@ -666,7 +629,7 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 63.0,
+      "chance": 62.8,
       "cote_mini": 1.59,
       "tout_vert": false
      }
@@ -679,22 +642,22 @@
      "bookmaker": "Winamax",
      "ligne": 14.5,
      "cote": null,
-     "chance": 86.1,
-     "cote_mini": 1.16,
+     "chance": 86.7,
+     "cote_mini": 1.15,
      "ev": null,
-     "moyenne": 22.5,
+     "moyenne": 22.57,
      "minutes": 33.6,
      "correction": "",
      "poste": "G",
-     "rang_poste": 24,
+     "rang_poste": 21,
      "defense": [
-      24,
-      9,
+      21,
+      12,
       3
      ],
      "couleurs": [
       "vert",
-      "rouge",
+      "orange",
       "rouge"
      ],
      "forme5": 20.8,
@@ -703,8 +666,8 @@
      "monter": {
       "ligne": 19.5,
       "cote": null,
-      "chance": 64.0,
-      "cote_mini": 1.56,
+      "chance": 64.9,
+      "cote_mini": 1.54,
       "tout_vert": false
      }
     }
@@ -741,8 +704,8 @@
    ],
    "tipoff_utc": "2026-12-18T00:00:00Z",
    "score_m20": [
-    108.8,
-    113.5
+    108.7,
+    113.3
    ],
    "handicap": "PHI -7.5"
   },
@@ -758,18 +721,18 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 95.3,
-     "cote_mini": 1.05,
+     "chance": 95.7,
+     "cote_mini": 1.04,
      "ev": null,
-     "moyenne": 15.36,
+     "moyenne": 15.44,
      "minutes": 30.6,
      "correction": "",
      "poste": "F",
      "rang_poste": 30,
      "defense": [
-      4,
+      5,
       30,
-      16
+      14
      ],
      "couleurs": [
       "rouge",
@@ -782,8 +745,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 78.7,
-      "cote_mini": 1.27,
+      "chance": 79.3,
+      "cote_mini": 1.26,
       "tout_vert": true
      }
     },
@@ -795,16 +758,16 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 92.6,
+     "chance": 92.9,
      "cote_mini": 1.08,
      "ev": null,
-     "moyenne": 7.94,
+     "moyenne": 7.98,
      "minutes": 35.6,
      "correction": "",
      "poste": "C",
      "rang_poste": 30,
      "defense": [
-      13,
+      14,
       7,
       30
      ],
@@ -819,8 +782,8 @@
      "monter": {
       "ligne": 6.5,
       "cote": null,
-      "chance": 77.9,
-      "cote_mini": 1.28,
+      "chance": 78.5,
+      "cote_mini": 1.27,
       "tout_vert": true
      }
     },
@@ -832,10 +795,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 91.9,
+     "chance": 91.6,
      "cote_mini": 1.09,
      "ev": null,
-     "moyenne": 5.97,
+     "moyenne": 5.99,
      "minutes": 27.4,
      "correction": "",
      "poste": "G",
@@ -856,8 +819,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 73.7,
-      "cote_mini": 1.36,
+      "chance": 73.2,
+      "cote_mini": 1.37,
       "tout_vert": false
      }
     },
@@ -869,10 +832,10 @@
      "bookmaker": "Winamax",
      "ligne": 14.5,
      "cote": null,
-     "chance": 91.4,
-     "cote_mini": 1.09,
+     "chance": 91.1,
+     "cote_mini": 1.1,
      "ev": null,
-     "moyenne": 23.48,
+     "moyenne": 23.51,
      "minutes": 35.6,
      "correction": "",
      "poste": "C",
@@ -893,8 +856,8 @@
      "monter": {
       "ligne": 19.5,
       "cote": null,
-      "chance": 72.9,
-      "cote_mini": 1.37,
+      "chance": 72.6,
+      "cote_mini": 1.38,
       "tout_vert": false
      }
     },
@@ -906,10 +869,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 90.4,
-     "cote_mini": 1.11,
+     "chance": 90.5,
+     "cote_mini": 1.1,
      "ev": null,
-     "moyenne": 6.07,
+     "moyenne": 6.09,
      "minutes": 34.2,
      "correction": "",
      "poste": "G",
@@ -930,8 +893,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 70.1,
-      "cote_mini": 1.43,
+      "chance": 70.5,
+      "cote_mini": 1.42,
       "tout_vert": false
      }
     },
@@ -943,10 +906,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 90.3,
+     "chance": 90.2,
      "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 11.13,
+     "moyenne": 11.09,
      "minutes": 28.0,
      "correction": "",
      "poste": "F",
@@ -967,8 +930,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 64.2,
-      "cote_mini": 1.56,
+      "chance": 63.8,
+      "cote_mini": 1.57,
       "tout_vert": false
      }
     },
@@ -980,17 +943,17 @@
      "bookmaker": "Winamax",
      "ligne": 6.5,
      "cote": null,
-     "chance": 90.2,
-     "cote_mini": 1.11,
+     "chance": 89.4,
+     "cote_mini": 1.12,
      "ev": null,
-     "moyenne": 10.68,
+     "moyenne": 10.66,
      "minutes": 35.6,
-     "correction": "",
+     "correction": "rebonds corrigés des absents adverses (Jalen Johnson) : x0.984",
      "poste": "C",
      "rang_poste": 30,
      "defense": [
-      3,
-      16,
+      4,
+      15,
       30
      ],
      "couleurs": [
@@ -1004,45 +967,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 62.0,
-      "cote_mini": 1.61,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Dyson Daniels",
-     "equipe": "Atlanta Hawks",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 87.9,
-     "cote_mini": 1.14,
-     "ev": null,
-     "moyenne": 8.8,
-     "minutes": 34.2,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 16,
-     "defense": [
-      16,
-      13,
-      22
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "forme5": 9.0,
-     "moy20": 9.05,
-     "min20": 33.1,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 70.1,
-      "cote_mini": 1.43,
+      "chance": 59.5,
+      "cote_mini": 1.68,
       "tout_vert": false
      }
     },
@@ -1054,18 +980,18 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 87.0,
+     "chance": 87.1,
      "cote_mini": 1.15,
      "ev": null,
-     "moyenne": 1.88,
+     "moyenne": 1.86,
      "minutes": 28.0,
      "correction": "",
      "poste": "F",
-     "rang_poste": 25,
+     "rang_poste": 24,
      "defense": [
-      2,
-      25,
-      18
+      3,
+      24,
+      20
      ],
      "couleurs": [
       "rouge",
@@ -1078,45 +1004,8 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 63.1,
-      "cote_mini": 1.58,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Aaron Gordon",
-     "equipe": "Denver Nuggets",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 85.2,
-     "cote_mini": 1.17,
-     "ev": null,
-     "moyenne": 4.8,
-     "minutes": 27.0,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 16,
-     "defense": [
-      3,
-      16,
-      30
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "vert"
-     ],
-     "forme5": 4.8,
-     "moy20": 4.9,
-     "min20": 27.9,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 55.9,
-      "cote_mini": 1.79,
+      "chance": 62.6,
+      "cote_mini": 1.6,
       "tout_vert": false
      }
     }
@@ -1124,8 +1013,8 @@
    "ecartees": [],
    "tipoff_utc": "2026-12-18T02:00:00Z",
    "score_m20": [
-    114.4,
-    117.4
+    114.8,
+    117.6
    ],
    "handicap": "DEN -4.5"
   }
