@@ -1,5 +1,5 @@
 {
- "calcule_utc": "2026-12-17T07:51Z",
+ "calcule_utc": "2026-12-17T07:56Z",
  "matchs": [
   {
    "ligue": "NBL",
@@ -10,8 +10,8 @@
    ],
    "tipoff_utc": "2026-12-17T08:30Z",
    "score_m20": [
-    78.6,
-    85.6
+    80.3,
+    84.9
    ],
    "lignes": [],
    "sures": [
@@ -23,11 +23,11 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 96.2,
-     "cote_mini": 1.04,
+     "chance": 97.0,
+     "cote_mini": 1.03,
      "ev": null,
-     "moyenne": 12.53,
-     "minutes": 29.1,
+     "moyenne": 12.9,
+     "minutes": 29.5,
      "poste": "F",
      "rang_poste": 6,
      "sur": 10,
@@ -47,82 +47,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 77.5,
+      "chance": 77.8,
       "cote_mini": 1.29,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Torrey Craig",
-     "equipe": "Sydney Kings",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 95.0,
-     "cote_mini": 1.05,
-     "ev": null,
-     "moyenne": 13.6,
-     "minutes": 25.6,
-     "poste": "F",
-     "rang_poste": 6,
-     "sur": 10,
-     "forme5": 13.0,
-     "moy20": 16.05,
-     "min20": 28.9,
-     "defense": [
-      5,
-      6,
-      10
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 77.5,
-      "cote_mini": 1.29,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Kendric Davis",
-     "equipe": "Sydney Kings",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 94.7,
-     "cote_mini": 1.06,
-     "ev": null,
-     "moyenne": 6.92,
-     "minutes": 36.4,
-     "poste": "G",
-     "rang_poste": 6,
-     "sur": 10,
-     "forme5": 6.4,
-     "moy20": 8.45,
-     "min20": 35.6,
-     "defense": [
-      6,
-      1,
-      4
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "orange"
-     ],
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 81.8,
-      "cote_mini": 1.22,
       "tout_vert": false
      }
     },
@@ -134,11 +60,11 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 93.1,
-     "cote_mini": 1.07,
+     "chance": 96.8,
+     "cote_mini": 1.03,
      "ev": null,
-     "moyenne": 6.16,
-     "minutes": 17.0,
+     "moyenne": 7.04,
+     "minutes": 19.7,
      "poste": "F",
      "rang_poste": 9,
      "sur": 10,
@@ -158,45 +84,82 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 78.1,
-      "cote_mini": 1.28,
+      "chance": 84.6,
+      "cote_mini": 1.18,
       "tout_vert": false
      }
     },
     {
-     "joueur": "Keanu Pinder",
-     "equipe": "Cairns Taipans",
-     "stat": "rebonds",
+     "joueur": "Torrey Craig",
+     "equipe": "Sydney Kings",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 96.1,
+     "cote_mini": 1.04,
+     "ev": null,
+     "moyenne": 14.02,
+     "minutes": 26.3,
+     "poste": "F",
+     "rang_poste": 6,
+     "sur": 10,
+     "forme5": 13.0,
+     "moy20": 16.05,
+     "min20": 28.9,
+     "defense": [
+      5,
+      6,
+      10
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 80.2,
+      "cote_mini": 1.25,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Kendric Davis",
+     "equipe": "Sydney Kings",
+     "stat": "passes",
      "sens": "plus de",
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 91.6,
-     "cote_mini": 1.09,
+     "chance": 95.9,
+     "cote_mini": 1.04,
      "ev": null,
-     "moyenne": 6.18,
-     "minutes": 23.9,
-     "poste": "F",
-     "rang_poste": 9,
+     "moyenne": 7.07,
+     "minutes": 34.5,
+     "poste": "G",
+     "rang_poste": 6,
      "sur": 10,
-     "forme5": 7.4,
-     "moy20": 6.05,
-     "min20": 23.6,
+     "forme5": 6.4,
+     "moy20": 8.45,
+     "min20": 35.6,
      "defense": [
+      6,
       1,
-      9,
-      8
+      4
      ],
      "couleurs": [
+      "orange",
       "rouge",
-      "vert",
-      "vert"
+      "orange"
      ],
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 76.5,
-      "cote_mini": 1.31,
+      "chance": 82.7,
+      "cote_mini": 1.21,
       "tout_vert": false
      }
     },
@@ -208,11 +171,11 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 90.0,
+     "chance": 90.4,
      "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 10.27,
-     "minutes": 22.7,
+     "moyenne": 10.79,
+     "minutes": 24.2,
      "poste": "F",
      "rang_poste": 6,
      "sur": 10,
@@ -232,8 +195,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 62.3,
-      "cote_mini": 1.6,
+      "chance": 66.4,
+      "cote_mini": 1.51,
       "tout_vert": false
      }
     },
@@ -245,11 +208,11 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 89.9,
+     "chance": 89.7,
      "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 2.2,
-     "minutes": 31.5,
+     "moyenne": 2.38,
+     "minutes": 31.6,
      "poste": "G",
      "rang_poste": 10,
      "sur": 10,
@@ -269,8 +232,8 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 71.3,
-      "cote_mini": 1.4,
+      "chance": 73.5,
+      "cote_mini": 1.36,
       "tout_vert": false
      }
     },
@@ -282,11 +245,11 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 87.0,
-     "cote_mini": 1.15,
+     "chance": 89.0,
+     "cote_mini": 1.12,
      "ev": null,
-     "moyenne": 1.99,
-     "minutes": 22.2,
+     "moyenne": 2.27,
+     "minutes": 22.9,
      "poste": "G",
      "rang_poste": 10,
      "sur": 10,
@@ -306,14 +269,51 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 63.8,
-      "cote_mini": 1.57,
+      "chance": 70.8,
+      "cote_mini": 1.41,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Reyne Smith",
+     "equipe": "Cairns Taipans",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 86.1,
+     "cote_mini": 1.16,
+     "ev": null,
+     "moyenne": 2.02,
+     "minutes": 21.4,
+     "poste": "G",
+     "rang_poste": 10,
+     "sur": 10,
+     "forme5": 1.8,
+     "moy20": 2.15,
+     "min20": 20.3,
+     "defense": [
+      10,
+      10,
+      5
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 65.8,
+      "cote_mini": 1.52,
       "tout_vert": false
      }
     }
    ],
    "ecartees": [],
-   "note": "NBL : pas de rapport de blessures branché ; seuils « tout vert » transposés de la NBA (non backtestés en NBL)"
+   "note": "NBL : absents = liste NBL du Wednesday, December 16, 6:25pm AEDT (via basketball.com.au) ; seuils « tout vert » transposés de la NBA (non backtestés en NBL)"
   },
   {
    "ligue": "NBL",
@@ -324,8 +324,8 @@
    ],
    "tipoff_utc": "2026-12-18T08:30Z",
    "score_m20": [
-    78.1,
-    81.0
+    77.3,
+    81.4
    ],
    "lignes": [],
    "sures": [
@@ -340,8 +340,8 @@
      "chance": 97.2,
      "cote_mini": 1.03,
      "ev": null,
-     "moyenne": 13.95,
-     "minutes": 30.4,
+     "moyenne": 13.9,
+     "minutes": 30.5,
      "poste": "G",
      "rang_poste": 6,
      "sur": 10,
@@ -361,8 +361,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 80.8,
-      "cote_mini": 1.24,
+      "chance": 81.5,
+      "cote_mini": 1.23,
       "tout_vert": false
      }
     },
@@ -374,11 +374,11 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 95.3,
+     "chance": 95.2,
      "cote_mini": 1.05,
      "ev": null,
-     "moyenne": 6.57,
-     "minutes": 31.8,
+     "moyenne": 6.51,
+     "minutes": 31.4,
      "poste": "C",
      "rang_poste": 9,
      "sur": 10,
@@ -398,8 +398,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 82.2,
-      "cote_mini": 1.22,
+      "chance": 81.4,
+      "cote_mini": 1.23,
       "tout_vert": false
      }
     },
@@ -411,11 +411,11 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 92.0,
+     "chance": 91.5,
      "cote_mini": 1.09,
      "ev": null,
-     "moyenne": 12.13,
-     "minutes": 20.8,
+     "moyenne": 12.11,
+     "minutes": 21.0,
      "poste": "G",
      "rang_poste": 6,
      "sur": 10,
@@ -448,11 +448,11 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 91.2,
+     "chance": 90.8,
      "cote_mini": 1.1,
      "ev": null,
-     "moyenne": 12.01,
-     "minutes": 33.0,
+     "moyenne": 11.86,
+     "minutes": 32.8,
      "poste": "G",
      "rang_poste": 6,
      "sur": 10,
@@ -472,8 +472,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 68.9,
-      "cote_mini": 1.45,
+      "chance": 69.3,
+      "cote_mini": 1.44,
       "tout_vert": false
      }
     },
@@ -485,11 +485,11 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 88.2,
+     "chance": 88.7,
      "cote_mini": 1.13,
      "ev": null,
-     "moyenne": 8.12,
-     "minutes": 32.3,
+     "moyenne": 8.18,
+     "minutes": 32.5,
      "poste": "F",
      "rang_poste": 8,
      "sur": 10,
@@ -509,8 +509,8 @@
      "monter": {
       "ligne": 6.5,
       "cote": null,
-      "chance": 72.7,
-      "cote_mini": 1.38,
+      "chance": 73.6,
+      "cote_mini": 1.36,
       "tout_vert": false
      }
     },
@@ -522,11 +522,11 @@
      "bookmaker": "Winamax",
      "ligne": 9.5,
      "cote": null,
-     "chance": 88.2,
+     "chance": 88.4,
      "cote_mini": 1.13,
      "ev": null,
-     "moyenne": 15.59,
-     "minutes": 31.8,
+     "moyenne": 15.68,
+     "minutes": 31.4,
      "poste": "C",
      "rang_poste": 9,
      "sur": 10,
@@ -546,45 +546,8 @@
      "monter": {
       "ligne": 14.5,
       "cote": null,
-      "chance": 63.8,
-      "cote_mini": 1.57,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Dakota Mathias",
-     "equipe": "Tasmania JackJumpers",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 86.9,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 2.1,
-     "minutes": 33.0,
-     "poste": "G",
-     "rang_poste": 8,
-     "sur": 10,
-     "forme5": 1.6,
-     "moy20": 2.7,
-     "min20": 32.2,
-     "defense": [
-      8,
-      1,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "rouge"
-     ],
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 66.2,
-      "cote_mini": 1.51,
+      "chance": 64.3,
+      "cote_mini": 1.56,
       "tout_vert": false
      }
     },
@@ -596,11 +559,11 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 86.2,
-     "cote_mini": 1.16,
+     "chance": 88.0,
+     "cote_mini": 1.14,
      "ev": null,
-     "moyenne": 5.26,
-     "minutes": 19.7,
+     "moyenne": 5.41,
+     "minutes": 21.3,
      "poste": "C",
      "rang_poste": 9,
      "sur": 10,
@@ -620,14 +583,51 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 64.8,
-      "cote_mini": 1.54,
+      "chance": 66.9,
+      "cote_mini": 1.49,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Dakota Mathias",
+     "equipe": "Tasmania JackJumpers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 85.8,
+     "cote_mini": 1.17,
+     "ev": null,
+     "moyenne": 2.09,
+     "minutes": 32.8,
+     "poste": "G",
+     "rang_poste": 8,
+     "sur": 10,
+     "forme5": 1.6,
+     "moy20": 2.7,
+     "min20": 32.2,
+     "defense": [
+      8,
+      1,
+      3
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "rouge"
+     ],
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 65.9,
+      "cote_mini": 1.52,
       "tout_vert": false
      }
     }
    ],
    "ecartees": [],
-   "note": "NBL : pas de rapport de blessures branché ; seuils « tout vert » transposés de la NBA (non backtestés en NBL)"
+   "note": "NBL : absents = liste NBL du Wednesday, December 16, 6:25pm AEDT (via basketball.com.au) ; seuils « tout vert » transposés de la NBA (non backtestés en NBL)"
   },
   {
    "ligue": "NBL",
@@ -638,8 +638,8 @@
    ],
    "tipoff_utc": "2026-12-19T06:30Z",
    "score_m20": [
-    78.9,
-    80.4
+    78.6,
+    80.8
    ],
    "lignes": [],
    "sures": [
@@ -651,11 +651,11 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 90.5,
-     "cote_mini": 1.11,
+     "chance": 91.4,
+     "cote_mini": 1.09,
      "ev": null,
-     "moyenne": 2.5,
-     "minutes": 23.7,
+     "moyenne": 2.47,
+     "minutes": 23.8,
      "poste": "G",
      "rang_poste": 9,
      "sur": 10,
@@ -675,8 +675,8 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 75.5,
-      "cote_mini": 1.32,
+      "chance": 76.7,
+      "cote_mini": 1.3,
       "tout_vert": true
      }
     },
@@ -688,11 +688,11 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 95.6,
+     "chance": 95.5,
      "cote_mini": 1.05,
      "ev": null,
-     "moyenne": 12.47,
-     "minutes": 25.9,
+     "moyenne": 12.4,
+     "minutes": 26.3,
      "poste": "F",
      "rang_poste": 9,
      "sur": 10,
@@ -712,8 +712,45 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 75.4,
-      "cote_mini": 1.33,
+      "chance": 75.8,
+      "cote_mini": 1.32,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Zylan Cheatham",
+     "equipe": "Adelaide 36ers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 94.2,
+     "cote_mini": 1.06,
+     "ev": null,
+     "moyenne": 11.76,
+     "minutes": 31.4,
+     "poste": "F",
+     "rang_poste": 9,
+     "sur": 10,
+     "forme5": 9.0,
+     "moy20": 13.95,
+     "min20": 33.2,
+     "defense": [
+      10,
+      9,
+      1
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "rouge"
+     ],
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 71.9,
+      "cote_mini": 1.39,
       "tout_vert": false
      }
     },
@@ -725,11 +762,11 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 93.6,
-     "cote_mini": 1.07,
+     "chance": 92.9,
+     "cote_mini": 1.08,
      "ev": null,
-     "moyenne": 10.9,
-     "minutes": 20.1,
+     "moyenne": 10.78,
+     "minutes": 20.2,
      "poste": "C",
      "rang_poste": 6,
      "sur": 10,
@@ -762,11 +799,11 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 93.6,
-     "cote_mini": 1.07,
+     "chance": 92.6,
+     "cote_mini": 1.08,
      "ev": null,
-     "moyenne": 2.74,
-     "minutes": 39.1,
+     "moyenne": 2.71,
+     "minutes": 38.8,
      "poste": "G",
      "rang_poste": 9,
      "sur": 10,
@@ -786,82 +823,8 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 79.0,
-      "cote_mini": 1.27,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Zylan Cheatham",
-     "equipe": "Adelaide 36ers",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 93.0,
-     "cote_mini": 1.07,
-     "ev": null,
-     "moyenne": 11.76,
-     "minutes": 31.0,
-     "poste": "F",
-     "rang_poste": 9,
-     "sur": 10,
-     "forme5": 9.0,
-     "moy20": 13.95,
-     "min20": 33.2,
-     "defense": [
-      10,
-      9,
-      1
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "rouge"
-     ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 71.2,
-      "cote_mini": 1.4,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Nick Rakocevic",
-     "equipe": "Adelaide 36ers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 92.4,
-     "cote_mini": 1.08,
-     "ev": null,
-     "moyenne": 8.56,
-     "minutes": 25.9,
-     "poste": "F",
-     "rang_poste": 6,
-     "sur": 10,
-     "forme5": 10.2,
-     "moy20": 10.85,
-     "min20": 29.9,
-     "defense": [
-      4,
-      6,
-      2
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "rouge"
-     ],
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 77.5,
-      "cote_mini": 1.29,
+      "chance": 79.1,
+      "cote_mini": 1.26,
       "tout_vert": false
      }
     },
@@ -873,11 +836,11 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 91.2,
-     "cote_mini": 1.1,
+     "chance": 92.0,
+     "cote_mini": 1.09,
      "ev": null,
-     "moyenne": 11.89,
-     "minutes": 23.7,
+     "moyenne": 11.72,
+     "minutes": 23.8,
      "poste": "G",
      "rang_poste": 10,
      "sur": 10,
@@ -897,8 +860,82 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 70.5,
-      "cote_mini": 1.42,
+      "chance": 69.9,
+      "cote_mini": 1.43,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Nick Rakocevic",
+     "equipe": "Adelaide 36ers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 91.8,
+     "cote_mini": 1.09,
+     "ev": null,
+     "moyenne": 8.6,
+     "minutes": 26.3,
+     "poste": "F",
+     "rang_poste": 6,
+     "sur": 10,
+     "forme5": 10.2,
+     "moy20": 10.85,
+     "min20": 29.9,
+     "defense": [
+      4,
+      6,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "rouge"
+     ],
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 77.7,
+      "cote_mini": 1.29,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Zylan Cheatham",
+     "equipe": "Adelaide 36ers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 88.1,
+     "cote_mini": 1.14,
+     "ev": null,
+     "moyenne": 7.98,
+     "minutes": 31.4,
+     "poste": "F",
+     "rang_poste": 6,
+     "sur": 10,
+     "forme5": 8.6,
+     "moy20": 8.35,
+     "min20": 33.2,
+     "defense": [
+      4,
+      6,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "rouge"
+     ],
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 71.8,
+      "cote_mini": 1.39,
       "tout_vert": false
      }
     },
@@ -910,10 +947,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 88.6,
-     "cote_mini": 1.13,
+     "chance": 87.2,
+     "cote_mini": 1.15,
      "ev": null,
-     "moyenne": 8.56,
+     "moyenne": 8.55,
      "minutes": 28.0,
      "poste": "G",
      "rang_poste": 10,
@@ -934,45 +971,8 @@
      "monter": {
       "ligne": 6.5,
       "cote": null,
-      "chance": 73.9,
-      "cote_mini": 1.35,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Zylan Cheatham",
-     "equipe": "Adelaide 36ers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 87.3,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 7.92,
-     "minutes": 31.0,
-     "poste": "F",
-     "rang_poste": 6,
-     "sur": 10,
-     "forme5": 8.6,
-     "moy20": 8.35,
-     "min20": 33.2,
-     "defense": [
-      4,
-      6,
-      2
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "rouge"
-     ],
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 72.2,
-      "cote_mini": 1.38,
+      "chance": 73.2,
+      "cote_mini": 1.37,
       "tout_vert": false
      }
     },
@@ -984,11 +984,11 @@
      "bookmaker": "Winamax",
      "ligne": 14.5,
      "cote": null,
-     "chance": 85.5,
-     "cote_mini": 1.17,
+     "chance": 86.2,
+     "cote_mini": 1.16,
      "ev": null,
-     "moyenne": 22.41,
-     "minutes": 39.1,
+     "moyenne": 22.3,
+     "minutes": 38.8,
      "poste": "G",
      "rang_poste": 10,
      "sur": 10,
@@ -1008,14 +1008,14 @@
      "monter": {
       "ligne": 19.5,
       "cote": null,
-      "chance": 69.2,
-      "cote_mini": 1.45,
+      "chance": 68.4,
+      "cote_mini": 1.46,
       "tout_vert": false
      }
     }
    ],
    "ecartees": [],
-   "note": "NBL : pas de rapport de blessures branché ; seuils « tout vert » transposés de la NBA (non backtestés en NBL)"
+   "note": "NBL : absents = liste NBL du Wednesday, December 16, 6:25pm AEDT (via basketball.com.au) ; seuils « tout vert » transposés de la NBA (non backtestés en NBL)"
   },
   {
    "ligue": "NBL",
@@ -1026,48 +1026,11 @@
    ],
    "tipoff_utc": "2026-12-19T09:00Z",
    "score_m20": [
-    84.3,
-    81.0
+    84.2,
+    80.4
    ],
    "lignes": [],
    "sures": [
-    {
-     "joueur": "Kendric Davis",
-     "equipe": "Sydney Kings",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 14.5,
-     "cote": null,
-     "chance": 89.6,
-     "cote_mini": 1.12,
-     "ev": null,
-     "moyenne": 23.61,
-     "minutes": 36.9,
-     "poste": "G",
-     "rang_poste": 8,
-     "sur": 10,
-     "forme5": 26.2,
-     "moy20": 24.45,
-     "min20": 35.6,
-     "defense": [
-      8,
-      8,
-      7
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "monter": {
-      "ligne": 19.5,
-      "cote": null,
-      "chance": 75.3,
-      "cote_mini": 1.33,
-      "tout_vert": true
-     }
-    },
     {
      "joueur": "Xavier Cooks",
      "equipe": "Sydney Kings",
@@ -1076,11 +1039,11 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 95.8,
-     "cote_mini": 1.04,
+     "chance": 96.9,
+     "cote_mini": 1.03,
      "ev": null,
-     "moyenne": 12.51,
-     "minutes": 28.9,
+     "moyenne": 12.89,
+     "minutes": 29.8,
      "poste": "F",
      "rang_poste": 8,
      "sur": 10,
@@ -1100,9 +1063,9 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 74.6,
-      "cote_mini": 1.34,
-      "tout_vert": false
+      "chance": 79.3,
+      "cote_mini": 1.26,
+      "tout_vert": true
      }
     },
     {
@@ -1113,11 +1076,11 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 95.5,
-     "cote_mini": 1.05,
+     "chance": 95.7,
+     "cote_mini": 1.04,
      "ev": null,
-     "moyenne": 13.53,
-     "minutes": 25.1,
+     "moyenne": 13.99,
+     "minutes": 26.3,
      "poste": "F",
      "rang_poste": 8,
      "sur": 10,
@@ -1137,82 +1100,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 77.8,
-      "cote_mini": 1.29,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Kendric Davis",
-     "equipe": "Sydney Kings",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 95.1,
-     "cote_mini": 1.05,
-     "ev": null,
-     "moyenne": 6.86,
-     "minutes": 36.9,
-     "poste": "G",
-     "rang_poste": 7,
-     "sur": 10,
-     "forme5": 6.4,
-     "moy20": 8.45,
-     "min20": 35.6,
-     "defense": [
-      7,
-      3,
-      9
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 80.2,
-      "cote_mini": 1.25,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Xavier Cooks",
-     "equipe": "Sydney Kings",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 94.8,
-     "cote_mini": 1.05,
-     "ev": null,
-     "moyenne": 7.12,
-     "minutes": 28.9,
-     "poste": "F",
-     "rang_poste": 7,
-     "sur": 10,
-     "forme5": 8.6,
-     "moy20": 7.4,
-     "min20": 29.1,
-     "defense": [
-      9,
-      7,
-      3
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 81.4,
-      "cote_mini": 1.23,
+      "chance": 78.8,
+      "cote_mini": 1.27,
       "tout_vert": false
      }
     },
@@ -1224,11 +1113,11 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 93.2,
-     "cote_mini": 1.07,
+     "chance": 94.8,
+     "cote_mini": 1.05,
      "ev": null,
-     "moyenne": 6.89,
-     "minutes": 22.1,
+     "moyenne": 6.97,
+     "minutes": 23.5,
      "poste": "F",
      "rang_poste": 7,
      "sur": 10,
@@ -1248,82 +1137,82 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 79.7,
-      "cote_mini": 1.25,
+      "chance": 81.6,
+      "cote_mini": 1.23,
       "tout_vert": false
      }
     },
     {
-     "joueur": "Nathan Sobey",
-     "equipe": "South East Melbourne Phoenix",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 91.5,
-     "cote_mini": 1.09,
-     "ev": null,
-     "moyenne": 2.46,
-     "minutes": 33.2,
-     "poste": "G",
-     "rang_poste": 10,
-     "sur": 10,
-     "forme5": 2.2,
-     "moy20": 2.85,
-     "min20": 31.0,
-     "defense": [
-      10,
-      10,
-      5
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 75.0,
-      "cote_mini": 1.33,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Yannis Morin",
-     "equipe": "South East Melbourne Phoenix",
-     "stat": "rebonds",
+     "joueur": "Kendric Davis",
+     "equipe": "Sydney Kings",
+     "stat": "passes",
      "sens": "plus de",
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 90.5,
-     "cote_mini": 1.11,
+     "chance": 94.3,
+     "cote_mini": 1.06,
      "ev": null,
-     "moyenne": 5.7,
-     "minutes": 19.6,
-     "poste": "F",
-     "rang_poste": 9,
+     "moyenne": 6.98,
+     "minutes": 35.3,
+     "poste": "G",
+     "rang_poste": 7,
      "sur": 10,
-     "forme5": 7.2,
-     "moy20": 5.83,
-     "min20": 20.2,
+     "forme5": 6.4,
+     "moy20": 8.45,
+     "min20": 35.6,
      "defense": [
-      1,
-      9,
-      8
+      7,
+      3,
+      9
      ],
      "couleurs": [
+      "orange",
       "rouge",
-      "vert",
       "vert"
      ],
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 71.1,
-      "cote_mini": 1.41,
+      "chance": 81.6,
+      "cote_mini": 1.23,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Xavier Cooks",
+     "equipe": "Sydney Kings",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 93.7,
+     "cote_mini": 1.07,
+     "ev": null,
+     "moyenne": 6.93,
+     "minutes": 29.8,
+     "poste": "F",
+     "rang_poste": 7,
+     "sur": 10,
+     "forme5": 8.6,
+     "moy20": 7.4,
+     "min20": 29.1,
+     "defense": [
+      9,
+      7,
+      3
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 79.1,
+      "cote_mini": 1.26,
       "tout_vert": false
      }
     },
@@ -1335,11 +1224,11 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 88.9,
-     "cote_mini": 1.13,
+     "chance": 91.1,
+     "cote_mini": 1.1,
      "ev": null,
-     "moyenne": 10.03,
-     "minutes": 22.1,
+     "moyenne": 10.69,
+     "minutes": 23.5,
      "poste": "F",
      "rang_poste": 8,
      "sur": 10,
@@ -1359,14 +1248,125 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 60.7,
-      "cote_mini": 1.65,
+      "chance": 64.6,
+      "cote_mini": 1.55,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Nathan Sobey",
+     "equipe": "South East Melbourne Phoenix",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 91.0,
+     "cote_mini": 1.1,
+     "ev": null,
+     "moyenne": 2.46,
+     "minutes": 33.3,
+     "poste": "G",
+     "rang_poste": 10,
+     "sur": 10,
+     "forme5": 2.2,
+     "moy20": 2.85,
+     "min20": 31.0,
+     "defense": [
+      10,
+      10,
+      5
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 75.8,
+      "cote_mini": 1.32,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Yannis Morin",
+     "equipe": "South East Melbourne Phoenix",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 90.9,
+     "cote_mini": 1.1,
+     "ev": null,
+     "moyenne": 5.73,
+     "minutes": 20.1,
+     "poste": "F",
+     "rang_poste": 9,
+     "sur": 10,
+     "forme5": 7.2,
+     "moy20": 5.83,
+     "min20": 20.2,
+     "defense": [
+      1,
+      9,
+      8
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "vert"
+     ],
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 71.7,
+      "cote_mini": 1.39,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Kendric Davis",
+     "equipe": "Sydney Kings",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 14.5,
+     "cote": null,
+     "chance": 89.7,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 23.21,
+     "minutes": 35.3,
+     "poste": "G",
+     "rang_poste": 8,
+     "sur": 10,
+     "forme5": 26.2,
+     "moy20": 24.45,
+     "min20": 35.6,
+     "defense": [
+      8,
+      8,
+      7
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "monter": {
+      "ligne": 19.5,
+      "cote": null,
+      "chance": 73.7,
+      "cote_mini": 1.36,
       "tout_vert": false
      }
     }
    ],
    "ecartees": [],
-   "note": "NBL : pas de rapport de blessures branché ; seuils « tout vert » transposés de la NBA (non backtestés en NBL)"
+   "note": "NBL : absents = liste NBL du Wednesday, December 16, 6:25pm AEDT (via basketball.com.au) ; seuils « tout vert » transposés de la NBA (non backtestés en NBL)"
   },
   {
    "ligue": "NBL",
@@ -1377,85 +1377,11 @@
    ],
    "tipoff_utc": "2026-12-20T04:00Z",
    "score_m20": [
-    87.4,
-    82.4
+    88.0,
+    82.3
    ],
    "lignes": [],
    "sures": [
-    {
-     "joueur": "Josh Oduro",
-     "equipe": "Melbourne United",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 92.5,
-     "cote_mini": 1.08,
-     "ev": null,
-     "moyenne": 17.75,
-     "minutes": 29.5,
-     "poste": "F",
-     "rang_poste": 10,
-     "sur": 10,
-     "forme5": 18.2,
-     "moy20": 19.22,
-     "min20": 28.2,
-     "defense": [
-      9,
-      10,
-      4
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 73.3,
-      "cote_mini": 1.36,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Luke Travers",
-     "equipe": "Melbourne United",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 90.8,
-     "cote_mini": 1.1,
-     "ev": null,
-     "moyenne": 5.65,
-     "minutes": 26.2,
-     "poste": "G",
-     "rang_poste": 7,
-     "sur": 10,
-     "forme5": 9.2,
-     "moy20": 7.4,
-     "min20": 29.3,
-     "defense": [
-      7,
-      10,
-      6
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "orange"
-     ],
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 70.5,
-      "cote_mini": 1.42,
-      "tout_vert": false
-     }
-    },
     {
      "joueur": "Cole Anthony",
      "equipe": "Melbourne United",
@@ -1464,11 +1390,11 @@
      "bookmaker": "Winamax",
      "ligne": 14.5,
      "cote": null,
-     "chance": 88.8,
-     "cote_mini": 1.13,
+     "chance": 90.2,
+     "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 23.65,
-     "minutes": 23.9,
+     "moyenne": 23.87,
+     "minutes": 24.4,
      "poste": "G",
      "rang_poste": 9,
      "sur": 10,
@@ -1488,8 +1414,82 @@
      "monter": {
       "ligne": 19.5,
       "cote": null,
-      "chance": 73.8,
+      "chance": 75.6,
+      "cote_mini": 1.32,
+      "tout_vert": true
+     }
+    },
+    {
+     "joueur": "Josh Oduro",
+     "equipe": "Melbourne United",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 92.9,
+     "cote_mini": 1.08,
+     "ev": null,
+     "moyenne": 17.87,
+     "minutes": 29.4,
+     "poste": "F",
+     "rang_poste": 10,
+     "sur": 10,
+     "forme5": 18.2,
+     "moy20": 19.22,
+     "min20": 28.2,
+     "defense": [
+      9,
+      10,
+      4
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 74.2,
       "cote_mini": 1.35,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Luke Travers",
+     "equipe": "Melbourne United",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 91.3,
+     "cote_mini": 1.1,
+     "ev": null,
+     "moyenne": 5.64,
+     "minutes": 26.8,
+     "poste": "G",
+     "rang_poste": 7,
+     "sur": 10,
+     "forme5": 9.2,
+     "moy20": 7.4,
+     "min20": 29.3,
+     "defense": [
+      7,
+      10,
+      6
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 71.0,
+      "cote_mini": 1.41,
       "tout_vert": false
      }
     },
@@ -1501,11 +1501,11 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 88.3,
-     "cote_mini": 1.13,
+     "chance": 89.3,
+     "cote_mini": 1.12,
      "ev": null,
-     "moyenne": 9.57,
-     "minutes": 26.2,
+     "moyenne": 9.58,
+     "minutes": 26.8,
      "poste": "G",
      "rang_poste": 9,
      "sur": 10,
@@ -1525,7 +1525,7 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 56.1,
+      "chance": 56.2,
       "cote_mini": 1.78,
       "tout_vert": false
      }
@@ -1538,11 +1538,11 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 87.7,
-     "cote_mini": 1.14,
+     "chance": 88.3,
+     "cote_mini": 1.13,
      "ev": null,
-     "moyenne": 2.03,
-     "minutes": 23.9,
+     "moyenne": 2.06,
+     "minutes": 24.4,
      "poste": "G",
      "rang_poste": 6,
      "sur": 10,
@@ -1562,45 +1562,8 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 64.5,
-      "cote_mini": 1.55,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Josh Oduro",
-     "equipe": "Melbourne United",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 87.7,
-     "cote_mini": 1.14,
-     "ev": null,
-     "moyenne": 7.9,
-     "minutes": 29.5,
-     "poste": "F",
-     "rang_poste": 10,
-     "sur": 10,
-     "forme5": 9.6,
-     "moy20": 8.39,
-     "min20": 28.2,
-     "defense": [
-      7,
-      10,
-      6
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "orange"
-     ],
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 69.9,
-      "cote_mini": 1.43,
+      "chance": 67.7,
+      "cote_mini": 1.48,
       "tout_vert": false
      }
     },
@@ -1612,11 +1575,11 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 87.6,
-     "cote_mini": 1.14,
+     "chance": 86.5,
+     "cote_mini": 1.16,
      "ev": null,
-     "moyenne": 1.98,
-     "minutes": 24.7,
+     "moyenne": 1.97,
+     "minutes": 24.8,
      "poste": "F",
      "rang_poste": 6,
      "sur": 10,
@@ -1636,14 +1599,88 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 65.9,
-      "cote_mini": 1.52,
+      "chance": 64.7,
+      "cote_mini": 1.55,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Josh Oduro",
+     "equipe": "Melbourne United",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 86.3,
+     "cote_mini": 1.16,
+     "ev": null,
+     "moyenne": 7.73,
+     "minutes": 29.4,
+     "poste": "F",
+     "rang_poste": 10,
+     "sur": 10,
+     "forme5": 9.6,
+     "moy20": 8.39,
+     "min20": 28.2,
+     "defense": [
+      7,
+      10,
+      6
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 69.2,
+      "cote_mini": 1.45,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Sam Waardenburg",
+     "equipe": "Melbourne United",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 85.2,
+     "cote_mini": 1.17,
+     "ev": null,
+     "moyenne": 4.99,
+     "minutes": 24.8,
+     "poste": "F",
+     "rang_poste": 10,
+     "sur": 10,
+     "forme5": 5.6,
+     "moy20": 5.35,
+     "min20": 26.2,
+     "defense": [
+      7,
+      10,
+      6
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 62.3,
+      "cote_mini": 1.61,
       "tout_vert": false
      }
     }
    ],
    "ecartees": [],
-   "note": "NBL : pas de rapport de blessures branché ; seuils « tout vert » transposés de la NBA (non backtestés en NBL)"
+   "note": "NBL : absents = liste NBL du Wednesday, December 16, 6:25pm AEDT (via basketball.com.au) ; seuils « tout vert » transposés de la NBA (non backtestés en NBL)"
   },
   {
    "ligue": "NBL",
@@ -1654,11 +1691,48 @@
    ],
    "tipoff_utc": "2026-12-20T06:00Z",
    "score_m20": [
-    82.7,
-    82.9
+    82.8,
+    83.9
    ],
    "lignes": [],
    "sures": [
+    {
+     "joueur": "Dylan Windler",
+     "equipe": "Perth Wildcats",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 95.3,
+     "cote_mini": 1.05,
+     "ev": null,
+     "moyenne": 7.14,
+     "minutes": 34.1,
+     "poste": "G",
+     "rang_poste": 10,
+     "sur": 10,
+     "forme5": 10.8,
+     "moy20": 7.55,
+     "min20": 31.8,
+     "defense": [
+      10,
+      4,
+      10
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 84.2,
+      "cote_mini": 1.19,
+      "tout_vert": true
+     }
+    },
     {
      "joueur": "Jaylon Brown",
      "equipe": "Cairns Taipans",
@@ -1667,11 +1741,11 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 92.5,
-     "cote_mini": 1.08,
+     "chance": 96.2,
+     "cote_mini": 1.04,
      "ev": null,
-     "moyenne": 12.8,
-     "minutes": 21.3,
+     "moyenne": 14.19,
+     "minutes": 22.0,
      "poste": "G",
      "rang_poste": 7,
      "sur": 10,
@@ -1691,8 +1765,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 73.5,
-      "cote_mini": 1.36,
+      "chance": 79.4,
+      "cote_mini": 1.26,
       "tout_vert": false
      }
     },
@@ -1704,11 +1778,11 @@
      "bookmaker": "Winamax",
      "ligne": 9.5,
      "cote": null,
-     "chance": 92.1,
-     "cote_mini": 1.09,
+     "chance": 95.0,
+     "cote_mini": 1.05,
      "ev": null,
-     "moyenne": 17.71,
-     "minutes": 32.8,
+     "moyenne": 19.74,
+     "minutes": 32.9,
      "poste": "G",
      "rang_poste": 7,
      "sur": 10,
@@ -1728,82 +1802,8 @@
      "monter": {
       "ligne": 14.5,
       "cote": null,
-      "chance": 73.2,
-      "cote_mini": 1.37,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Jack McVeigh",
-     "equipe": "Cairns Taipans",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 90.4,
-     "cote_mini": 1.11,
-     "ev": null,
-     "moyenne": 2.34,
-     "minutes": 32.8,
-     "poste": "G",
-     "rang_poste": 7,
-     "sur": 10,
-     "forme5": 3.6,
-     "moy20": 2.85,
-     "min20": 31.9,
-     "defense": [
-      7,
-      8,
-      10
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 73.5,
-      "cote_mini": 1.36,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Dylan Windler",
-     "equipe": "Perth Wildcats",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 88.0,
-     "cote_mini": 1.14,
-     "ev": null,
-     "moyenne": 7.62,
-     "minutes": 33.8,
-     "poste": "G",
-     "rang_poste": 10,
-     "sur": 10,
-     "forme5": 10.8,
-     "moy20": 7.55,
-     "min20": 31.8,
-     "defense": [
-      10,
-      4,
-      10
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 70.2,
-      "cote_mini": 1.42,
+      "chance": 79.8,
+      "cote_mini": 1.25,
       "tout_vert": false
      }
     },
@@ -1815,11 +1815,11 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 88.0,
-     "cote_mini": 1.14,
+     "chance": 91.4,
+     "cote_mini": 1.09,
      "ev": null,
-     "moyenne": 2.14,
-     "minutes": 21.3,
+     "moyenne": 2.35,
+     "minutes": 22.0,
      "poste": "G",
      "rang_poste": 7,
      "sur": 10,
@@ -1839,8 +1839,45 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 67.2,
-      "cote_mini": 1.49,
+      "chance": 72.7,
+      "cote_mini": 1.38,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Jack McVeigh",
+     "equipe": "Cairns Taipans",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 90.7,
+     "cote_mini": 1.1,
+     "ev": null,
+     "moyenne": 2.54,
+     "minutes": 32.9,
+     "poste": "G",
+     "rang_poste": 7,
+     "sur": 10,
+     "forme5": 3.6,
+     "moy20": 2.85,
+     "min20": 31.9,
+     "defense": [
+      7,
+      8,
+      10
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 76.3,
+      "cote_mini": 1.31,
       "tout_vert": false
      }
     },
@@ -1852,11 +1889,11 @@
      "bookmaker": "Winamax",
      "ligne": 9.5,
      "cote": null,
-     "chance": 85.1,
-     "cote_mini": 1.18,
+     "chance": 86.4,
+     "cote_mini": 1.16,
      "ev": null,
-     "moyenne": 15.24,
-     "minutes": 35.1,
+     "moyenne": 15.3,
+     "minutes": 35.2,
      "poste": "F",
      "rang_poste": 6,
      "sur": 10,
@@ -1876,14 +1913,88 @@
      "monter": {
       "ligne": 14.5,
       "cote": null,
-      "chance": 62.0,
-      "cote_mini": 1.61,
+      "chance": 61.0,
+      "cote_mini": 1.64,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Reyne Smith",
+     "equipe": "Cairns Taipans",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 86.0,
+     "cote_mini": 1.16,
+     "ev": null,
+     "moyenne": 2.0,
+     "minutes": 21.2,
+     "poste": "G",
+     "rang_poste": 7,
+     "sur": 10,
+     "forme5": 1.8,
+     "moy20": 2.15,
+     "min20": 20.3,
+     "defense": [
+      7,
+      8,
+      10
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 64.1,
+      "cote_mini": 1.56,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Reyne Smith",
+     "equipe": "Cairns Taipans",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 85.4,
+     "cote_mini": 1.17,
+     "ev": null,
+     "moyenne": 9.96,
+     "minutes": 21.2,
+     "poste": "G",
+     "rang_poste": 7,
+     "sur": 10,
+     "forme5": 8.6,
+     "moy20": 9.85,
+     "min20": 20.3,
+     "defense": [
+      7,
+      4,
+      8
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 58.4,
+      "cote_mini": 1.71,
       "tout_vert": false
      }
     }
    ],
    "ecartees": [],
-   "note": "NBL : pas de rapport de blessures branché ; seuils « tout vert » transposés de la NBA (non backtestés en NBL)"
+   "note": "NBL : absents = liste NBL du Wednesday, December 16, 6:25pm AEDT (via basketball.com.au) ; seuils « tout vert » transposés de la NBA (non backtestés en NBL)"
   }
  ]
 }
