@@ -1,0 +1,204 @@
+{
+ "date": "2026-12-16",
+ "lu_utc": "2026-12-17T02:38Z",
+ "lu_paris": "17/12 03h38",
+ "source": "Betclic (lecture navigateur) + M20",
+ "espn": "OK",
+ "matchs": [
+  {
+   "match": "LAL@MIN",
+   "lignes": [
+    {
+     "joueur": "Luka Doncic",
+     "equipe": "Los Angeles Lakers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 31.5,
+     "cote": 1.82,
+     "chance": 59.5,
+     "cote_mini": 1.68,
+     "ev": 0.082,
+     "moyenne": 29.69,
+     "minutes": 37.1,
+     "defense": [
+      9,
+      10,
+      12
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "joueur": "Luka Doncic",
+     "equipe": "Los Angeles Lakers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 3.5,
+     "cote": 1.93,
+     "chance": 55.6,
+     "cote_mini": 1.8,
+     "ev": 0.073,
+     "moyenne": 3.52,
+     "minutes": 37.1,
+     "defense": [
+      5,
+      2,
+      17
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "joueur": "Austin Reaves",
+     "equipe": "Los Angeles Lakers",
+     "stat": "rebonds",
+     "sens": "moins de",
+     "ligne": 4.5,
+     "cote": 1.65,
+     "chance": 64.5,
+     "cote_mini": 1.55,
+     "ev": 0.064,
+     "moyenne": 3.75,
+     "minutes": 36.1,
+     "defense": [
+      18,
+      10,
+      16
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "joueur": "Austin Reaves",
+     "equipe": "Los Angeles Lakers",
+     "stat": "trois-points",
+     "sens": "moins de",
+     "ligne": 1.5,
+     "cote": 2.25,
+     "chance": 46.2,
+     "cote_mini": 2.16,
+     "ev": 0.04,
+     "moyenne": 2.04,
+     "minutes": 36.1,
+     "defense": [
+      5,
+      2,
+      17
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "joueur": "Walker Kessler",
+     "equipe": "Los Angeles Lakers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 11.5,
+     "cote": 1.79,
+     "chance": 56.4,
+     "cote_mini": 1.77,
+     "ev": 0.01,
+     "moyenne": 10.55,
+     "minutes": 33.3,
+     "defense": [
+      9,
+      10,
+      12
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "joueur": "Austin Reaves",
+     "equipe": "Los Angeles Lakers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 23.5,
+     "cote": 1.74,
+     "chance": 56.2,
+     "cote_mini": 1.78,
+     "ev": -0.022,
+     "moyenne": 24.63,
+     "minutes": 36.1,
+     "defense": [
+      9,
+      10,
+      12
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "joueur": "Jake LaRavia",
+     "equipe": "Los Angeles Lakers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 5.5,
+     "cote": 1.77,
+     "chance": 48.1,
+     "cote_mini": 2.08,
+     "ev": -0.149,
+     "moyenne": 6.23,
+     "minutes": 26.9,
+     "defense": [
+      9,
+      10,
+      12
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "joueur": "Matisse Thybulle",
+     "equipe": "Los Angeles Lakers",
+     "stat": "pts",
+     "sens": "moins de",
+     "ligne": 5.5,
+     "cote": 1.7,
+     "chance": 47.0,
+     "cote_mini": 2.13,
+     "ev": -0.2,
+     "moyenne": 6.6,
+     "minutes": 23.0,
+     "defense": [
+      9,
+      10,
+      12
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    }
+   ],
+   "ecartees": [],
+   "tipoff_utc": "2026-12-17T02:30:00Z",
+   "score_m20": [
+    111.8,
+    114.6
+   ]
+  }
+ ]
+}
