@@ -1,1 +1,1133 @@
-{"date": "2026-12-17", "lu_utc": "", "lu_paris": "pas encore lu", "source": "Betclic + M20", "espn": "-", "matchs": []}
+{
+ "date": "2026-12-17",
+ "lu_utc": "2026-12-17T07:07Z",
+ "lu_paris": "17/12 08h07",
+ "source": "Betclic (lecture navigateur) + M20",
+ "espn": "rapport NBA 17/12 02:00 AM ET + ESPN",
+ "matchs": [
+  {
+   "match": "POR@IND",
+   "lignes": [],
+   "sures": [
+    {
+     "joueur": "Deni Avdija",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 94.1,
+     "cote_mini": 1.06,
+     "ev": null,
+     "moyenne": 7.59,
+     "minutes": 33.0,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 25,
+     "defense": [
+      19,
+      25,
+      19
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "forme5": 7.4,
+     "moy20": 7.05,
+     "min20": 33.1,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 80.6,
+      "cote_mini": 1.24,
+      "tout_vert": true
+     }
+    },
+    {
+     "joueur": "Deni Avdija",
+     "equipe": "Portland Trail Blazers",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 93.4,
+     "cote_mini": 1.07,
+     "ev": null,
+     "moyenne": 6.42,
+     "minutes": 33.0,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 19,
+     "defense": [
+      16,
+      19,
+      9
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 7.2,
+     "moy20": 6.1,
+     "min20": 33.1,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 75.7,
+      "cote_mini": 1.32,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Scoot Henderson",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 93.4,
+     "cote_mini": 1.07,
+     "ev": null,
+     "moyenne": 13.85,
+     "minutes": 28.4,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 20,
+     "defense": [
+      20,
+      13,
+      15
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "forme5": 16.0,
+     "moy20": 12.8,
+     "min20": 26.0,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 75.0,
+      "cote_mini": 1.33,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Ja Morant",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 93.2,
+     "cote_mini": 1.07,
+     "ev": null,
+     "moyenne": 17.97,
+     "minutes": 30.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 20,
+     "defense": [
+      20,
+      13,
+      15
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "forme5": 18.6,
+     "moy20": 18.65,
+     "min20": 27.6,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 76.7,
+      "cote_mini": 1.3,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Ivica Zubac",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 92.7,
+     "cote_mini": 1.08,
+     "ev": null,
+     "moyenne": 12.6,
+     "minutes": 28.3,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 17,
+     "defense": [
+      17,
+      7,
+      17
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "forme5": 15.0,
+     "moy20": 11.85,
+     "min20": 25.9,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 71.5,
+      "cote_mini": 1.4,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Andrew Nembhard",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 92.1,
+     "cote_mini": 1.09,
+     "ev": null,
+     "moyenne": 11.82,
+     "minutes": 31.5,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 17,
+     "defense": [
+      17,
+      7,
+      17
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "forme5": 7.0,
+     "moy20": 13.3,
+     "min20": 32.4,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 68.2,
+      "cote_mini": 1.47,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Aaron Nesmith",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 90.3,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 12.59,
+     "minutes": 31.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 17,
+     "defense": [
+      17,
+      7,
+      17
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "forme5": 16.2,
+     "moy20": 12.2,
+     "min20": 29.6,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 64.7,
+      "cote_mini": 1.55,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Ja Morant",
+     "equipe": "Portland Trail Blazers",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 90.1,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 4.72,
+     "minutes": 30.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 16,
+     "defense": [
+      16,
+      19,
+      9
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 3.4,
+     "moy20": 6.2,
+     "min20": 27.6,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 67.7,
+      "cote_mini": 1.48,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Donovan Clingan",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 6.5,
+     "cote": null,
+     "chance": 89.9,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 11.08,
+     "minutes": 29.6,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 19,
+     "defense": [
+      19,
+      25,
+      19
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "forme5": 10.0,
+     "moy20": 11.25,
+     "min20": 28.4,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 64.8,
+      "cote_mini": 1.54,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Toumani Camara",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 89.8,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 2.66,
+     "minutes": 33.7,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 17,
+     "defense": [
+      26,
+      17,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "forme5": 3.2,
+     "moy20": 2.3,
+     "min20": 32.8,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 72.1,
+      "cote_mini": 1.39,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 89.2,
+     "cote_mini": 1.12,
+     "ev": null,
+     "moyenne": 12.02,
+     "minutes": 28.3,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 17,
+     "defense": [
+      17,
+      7,
+      17
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "forme5": 13.8,
+     "moy20": 13.6,
+     "min20": 26.6,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 61.9,
+      "cote_mini": 1.62,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Donovan Clingan",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 88.8,
+     "cote_mini": 1.13,
+     "ev": null,
+     "moyenne": 11.03,
+     "minutes": 29.6,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 15,
+     "defense": [
+      20,
+      13,
+      15
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "forme5": 10.8,
+     "moy20": 11.75,
+     "min20": 28.4,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 59.9,
+      "cote_mini": 1.67,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Pascal Siakam",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 88.8,
+     "cote_mini": 1.13,
+     "ev": null,
+     "moyenne": 5.08,
+     "minutes": 30.2,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 23,
+     "defense": [
+      9,
+      23,
+      11
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "forme5": 4.4,
+     "moy20": 5.2,
+     "min20": 31.4,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 64.3,
+      "cote_mini": 1.56,
+      "tout_vert": false
+     }
+    }
+   ],
+   "ecartees": [
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Tyrese Haliburton : Day-To-Day (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)",
+    "Quenton Jackson : Out (ESPN)"
+   ],
+   "tipoff_utc": "2026-12-18T00:00:00Z",
+   "score_m20": [
+    115.8,
+    111.7
+   ],
+   "handicap": "POR -1.5"
+  },
+  {
+   "match": "DAL@PHI",
+   "lignes": [],
+   "sures": [
+    {
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 94.2,
+     "cote_mini": 1.06,
+     "ev": null,
+     "moyenne": 12.58,
+     "minutes": 33.8,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 24,
+     "defense": [
+      24,
+      9,
+      3
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 12.4,
+     "moy20": 13.9,
+     "min20": 34.3,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 70.4,
+      "cote_mini": 1.42,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 91.7,
+     "cote_mini": 1.09,
+     "ev": null,
+     "moyenne": 9.05,
+     "minutes": 31.9,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 17,
+     "defense": [
+      28,
+      7,
+      17
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "forme5": 9.2,
+     "moy20": 9.1,
+     "min20": 31.9,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 76.9,
+      "cote_mini": 1.3,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 89.5,
+     "cote_mini": 1.12,
+     "ev": null,
+     "moyenne": 5.16,
+     "minutes": 33.8,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 28,
+     "defense": [
+      28,
+      7,
+      17
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "forme5": 4.0,
+     "moy20": 5.1,
+     "min20": 34.3,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 63.0,
+      "cote_mini": 1.59,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 14.5,
+     "cote": null,
+     "chance": 86.1,
+     "cote_mini": 1.16,
+     "ev": null,
+     "moyenne": 22.5,
+     "minutes": 33.6,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 24,
+     "defense": [
+      24,
+      9,
+      3
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 20.8,
+     "moy20": 23.1,
+     "min20": 34.4,
+     "monter": {
+      "ligne": 19.5,
+      "cote": null,
+      "chance": 64.0,
+      "cote_mini": 1.56,
+      "tout_vert": false
+     }
+    }
+   ],
+   "ecartees": [
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)",
+    "P.J. Washington : Out (ESPN)"
+   ],
+   "tipoff_utc": "2026-12-18T00:00:00Z",
+   "score_m20": [
+    108.8,
+    113.5
+   ],
+   "handicap": "PHI -7.5"
+  },
+  {
+   "match": "ATL@DEN",
+   "lignes": [],
+   "sures": [
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 95.3,
+     "cote_mini": 1.05,
+     "ev": null,
+     "moyenne": 15.36,
+     "minutes": 30.6,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 30,
+     "defense": [
+      4,
+      30,
+      16
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "forme5": 16.0,
+     "moy20": 15.45,
+     "min20": 31.6,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 78.7,
+      "cote_mini": 1.27,
+      "tout_vert": true
+     }
+    },
+    {
+     "joueur": "Nikola Jokic",
+     "equipe": "Denver Nuggets",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 92.6,
+     "cote_mini": 1.08,
+     "ev": null,
+     "moyenne": 7.94,
+     "minutes": 35.6,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 30,
+     "defense": [
+      13,
+      7,
+      30
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 8.8,
+     "moy20": 8.75,
+     "min20": 36.1,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 77.9,
+      "cote_mini": 1.28,
+      "tout_vert": true
+     }
+    },
+    {
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 91.9,
+     "cote_mini": 1.09,
+     "ev": null,
+     "moyenne": 5.97,
+     "minutes": 27.4,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 21,
+     "defense": [
+      21,
+      30,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "forme5": 7.8,
+     "moy20": 5.15,
+     "min20": 25.0,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 73.7,
+      "cote_mini": 1.36,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Nikola Jokic",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 14.5,
+     "cote": null,
+     "chance": 91.4,
+     "cote_mini": 1.09,
+     "ev": null,
+     "moyenne": 23.48,
+     "minutes": 35.6,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 30,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "forme5": 23.0,
+     "moy20": 24.5,
+     "min20": 36.1,
+     "monter": {
+      "ligne": 19.5,
+      "cote": null,
+      "chance": 72.9,
+      "cote_mini": 1.37,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 90.4,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 6.07,
+     "minutes": 34.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 21,
+     "defense": [
+      21,
+      30,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "forme5": 5.4,
+     "moy20": 6.05,
+     "min20": 33.1,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 70.1,
+      "cote_mini": 1.43,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Cameron Johnson",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 90.3,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 11.13,
+     "minutes": 28.0,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 16,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "forme5": 9.8,
+     "moy20": 12.6,
+     "min20": 29.1,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 64.2,
+      "cote_mini": 1.56,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Nikola Jokic",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 6.5,
+     "cote": null,
+     "chance": 90.2,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 10.68,
+     "minutes": 35.6,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 30,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "forme5": 8.2,
+     "moy20": 10.45,
+     "min20": 36.1,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 62.0,
+      "cote_mini": 1.61,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 87.9,
+     "cote_mini": 1.14,
+     "ev": null,
+     "moyenne": 8.8,
+     "minutes": 34.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 16,
+     "defense": [
+      16,
+      13,
+      22
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "forme5": 9.0,
+     "moy20": 9.05,
+     "min20": 33.1,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 70.1,
+      "cote_mini": 1.43,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Cameron Johnson",
+     "equipe": "Denver Nuggets",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 87.0,
+     "cote_mini": 1.15,
+     "ev": null,
+     "moyenne": 1.88,
+     "minutes": 28.0,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 25,
+     "defense": [
+      2,
+      25,
+      18
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "forme5": 2.0,
+     "moy20": 2.05,
+     "min20": 29.1,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 63.1,
+      "cote_mini": 1.58,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Aaron Gordon",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 85.2,
+     "cote_mini": 1.17,
+     "ev": null,
+     "moyenne": 4.8,
+     "minutes": 27.0,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 16,
+     "defense": [
+      3,
+      16,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "forme5": 4.8,
+     "moy20": 4.9,
+     "min20": 27.9,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 55.9,
+      "cote_mini": 1.79,
+      "tout_vert": false
+     }
+    }
+   ],
+   "ecartees": [],
+   "tipoff_utc": "2026-12-18T02:00:00Z",
+   "score_m20": [
+    114.4,
+    117.4
+   ],
+   "handicap": "DEN -4.5"
+  }
+ ]
+}
