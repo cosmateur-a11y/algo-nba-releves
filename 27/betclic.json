@@ -1,9 +1,9 @@
 {
  "date": "2026-12-18",
- "lu_utc": "2026-12-18T05:23Z",
- "lu_paris": "18/12 06h23",
+ "lu_utc": "2026-12-18T13:43Z",
+ "lu_paris": "18/12 14h43",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 18/12 12:15 AM ET + ESPN",
+ "espn": "rapport NBA 18/12 08:30 AM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -10776,10 +10776,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 94.7,
-     "cote_mini": 1.06,
+     "chance": 96.1,
+     "cote_mini": 1.04,
      "ev": null,
-     "moyenne": 15.02,
+     "moyenne": 16.11,
      "minutes": 34.5,
      "correction": "",
      "poste": "C",
@@ -10801,8 +10801,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 78.1,
-      "cote_mini": 1.28,
+      "chance": 81.4,
+      "cote_mini": 1.23,
       "tout_vert": false
      }
     },
@@ -10814,10 +10814,10 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 92.9,
-     "cote_mini": 1.08,
+     "chance": 93.4,
+     "cote_mini": 1.07,
      "ev": null,
-     "moyenne": 2.56,
+     "moyenne": 2.78,
      "minutes": 33.1,
      "correction": "",
      "poste": "F",
@@ -10839,8 +10839,8 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 78.5,
-      "cote_mini": 1.27,
+      "chance": 80.9,
+      "cote_mini": 1.24,
       "tout_vert": false
      }
     },
@@ -10852,10 +10852,10 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 90.3,
-     "cote_mini": 1.11,
+     "chance": 92.5,
+     "cote_mini": 1.08,
      "ev": null,
-     "moyenne": 2.37,
+     "moyenne": 2.65,
      "minutes": 29.1,
      "correction": "",
      "poste": "G",
@@ -10877,8 +10877,8 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 72.7,
-      "cote_mini": 1.38,
+      "chance": 77.5,
+      "cote_mini": 1.29,
       "tout_vert": false
      }
     },
@@ -10890,10 +10890,10 @@
      "bookmaker": "Winamax",
      "ligne": 9.5,
      "cote": null,
-     "chance": 89.8,
-     "cote_mini": 1.11,
+     "chance": 92.2,
+     "cote_mini": 1.08,
      "ev": null,
-     "moyenne": 18.91,
+     "moyenne": 20.34,
      "minutes": 33.1,
      "correction": "",
      "poste": "F",
@@ -10915,8 +10915,46 @@
      "monter": {
       "ligne": 14.5,
       "cote": null,
-      "chance": 72.3,
-      "cote_mini": 1.38,
+      "chance": 76.8,
+      "cote_mini": 1.3,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Moussa Diabate",
+     "equipe": "Charlotte Hornets",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 88.1,
+     "cote_mini": 1.14,
+     "ev": null,
+     "moyenne": 11.19,
+     "minutes": 31.2,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 18,
+     "postes_ok": false,
+     "defense": [
+      5,
+      18,
+      22
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "forme5": 13.0,
+     "moy20": 10.45,
+     "min20": 30.6,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 55.0,
+      "cote_mini": 1.82,
       "tout_vert": false
      }
     },
@@ -10928,10 +10966,10 @@
      "bookmaker": "Winamax",
      "ligne": 6.5,
      "cote": null,
-     "chance": 85.9,
+     "chance": 86.2,
      "cote_mini": 1.16,
      "ev": null,
-     "moyenne": 10.43,
+     "moyenne": 10.38,
      "minutes": 31.2,
      "correction": "rebonds corrigés des absents adverses (Alex Caruso) : x0.989",
      "poste": "F",
@@ -10953,8 +10991,46 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 56.2,
-      "cote_mini": 1.78,
+      "chance": 57.2,
+      "cote_mini": 1.75,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Jared McCain",
+     "equipe": "Oklahoma City Thunder",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 85.8,
+     "cote_mini": 1.17,
+     "ev": null,
+     "moyenne": 2.27,
+     "minutes": 30.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 15,
+     "postes_ok": true,
+     "defense": [
+      15,
+      21,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "forme5": 2.8,
+     "moy20": 2.4,
+     "min20": 29.6,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 62.5,
+      "cote_mini": 1.6,
       "tout_vert": false
      }
     },
@@ -10966,10 +11042,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 85.3,
+     "chance": 85.2,
      "cote_mini": 1.17,
      "ev": null,
-     "moyenne": 8.22,
+     "moyenne": 8.24,
      "minutes": 34.5,
      "correction": "rebonds corrigés des absents adverses (Alex Caruso) : x0.989",
      "poste": "C",
@@ -10995,151 +11071,18 @@
       "cote_mini": 1.55,
       "tout_vert": false
      }
-    },
-    {
-     "joueur": "Moussa Diabate",
-     "equipe": "Charlotte Hornets",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 85.2,
-     "cote_mini": 1.17,
-     "ev": null,
-     "moyenne": 9.96,
-     "minutes": 31.2,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 18,
-     "postes_ok": false,
-     "defense": [
-      5,
-      18,
-      22
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "vert"
-     ],
-     "forme5": 13.0,
-     "moy20": 10.45,
-     "min20": 30.6,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 49.4,
-      "cote_mini": 2.02,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Jared McCain",
-     "equipe": "Oklahoma City Thunder",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 85.0,
-     "cote_mini": 1.18,
-     "ev": null,
-     "moyenne": 2.2,
-     "minutes": 30.2,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 15,
-     "postes_ok": true,
-     "defense": [
-      15,
-      21,
-      23
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "forme5": 2.8,
-     "moy20": 2.4,
-     "min20": 29.6,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 60.7,
-      "cote_mini": 1.65,
-      "tout_vert": false
-     }
     }
    ],
    "toutes": [],
-   "ecartees": [
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Alex Caruso : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)"
-   ],
+   "ecartees": [],
    "tipoff_utc": "2026-12-19T00:00:00Z",
    "equipes": [
     "Oklahoma City Thunder",
     "Charlotte Hornets"
    ],
    "score_m20": [
-    111.0,
-    105.6
+    111.1,
+    106.2
    ],
    "handicap": "OKC -4.5"
   },
@@ -11155,10 +11098,10 @@
      "bookmaker": "Winamax",
      "ligne": 6.5,
      "cote": null,
-     "chance": 96.7,
+     "chance": 96.8,
      "cote_mini": 1.03,
      "ev": null,
-     "moyenne": 12.9,
+     "moyenne": 12.99,
      "minutes": 32.7,
      "correction": "",
      "poste": "C",
@@ -11180,8 +11123,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 79.0,
-      "cote_mini": 1.27,
+      "chance": 80.0,
+      "cote_mini": 1.25,
       "tout_vert": false
      }
     },
@@ -11193,7 +11136,7 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 95.8,
+     "chance": 95.7,
      "cote_mini": 1.04,
      "ev": null,
      "moyenne": 7.65,
@@ -11218,7 +11161,7 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 84.7,
+      "chance": 84.4,
       "cote_mini": 1.18,
       "tout_vert": false
      }
@@ -11231,10 +11174,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 95.0,
+     "chance": 94.8,
      "cote_mini": 1.05,
      "ev": null,
-     "moyenne": 15.16,
+     "moyenne": 15.08,
      "minutes": 33.4,
      "correction": "",
      "poste": "F",
@@ -11256,46 +11199,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 79.4,
+      "chance": 79.1,
       "cote_mini": 1.26,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Josh Hart",
-     "equipe": "New York Knicks",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 94.7,
-     "cote_mini": 1.06,
-     "ev": null,
-     "moyenne": 6.26,
-     "minutes": 33.2,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 28,
-     "postes_ok": true,
-     "defense": [
-      28,
-      12,
-      29
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "forme5": 5.2,
-     "moy20": 6.1,
-     "min20": 31.1,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 80.4,
-      "cote_mini": 1.24,
       "tout_vert": false
      }
     },
@@ -11307,10 +11212,10 @@
      "bookmaker": "Winamax",
      "ligne": 9.5,
      "cote": null,
-     "chance": 94.1,
+     "chance": 94.7,
      "cote_mini": 1.06,
      "ev": null,
-     "moyenne": 19.86,
+     "moyenne": 19.93,
      "minutes": 32.7,
      "correction": "",
      "poste": "C",
@@ -11332,7 +11237,45 @@
      "monter": {
       "ligne": 14.5,
       "cote": null,
-      "chance": 79.8,
+      "chance": 80.4,
+      "cote_mini": 1.24,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Josh Hart",
+     "equipe": "New York Knicks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 94.5,
+     "cote_mini": 1.06,
+     "ev": null,
+     "moyenne": 6.29,
+     "minutes": 33.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 28,
+     "postes_ok": true,
+     "defense": [
+      28,
+      12,
+      29
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 5.2,
+     "moy20": 6.1,
+     "min20": 31.1,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 80.3,
       "cote_mini": 1.25,
       "tout_vert": false
      }
@@ -11348,7 +11291,7 @@
      "chance": 94.1,
      "cote_mini": 1.06,
      "ev": null,
-     "moyenne": 5.92,
+     "moyenne": 5.98,
      "minutes": 36.7,
      "correction": "",
      "poste": "G",
@@ -11386,7 +11329,7 @@
      "chance": 93.8,
      "cote_mini": 1.07,
      "ev": null,
-     "moyenne": 11.84,
+     "moyenne": 11.77,
      "minutes": 35.5,
      "correction": "",
      "poste": "F",
@@ -11408,7 +11351,7 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 71.0,
+      "chance": 70.9,
       "cote_mini": 1.41,
       "tout_vert": false
      }
@@ -11421,10 +11364,10 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 89.4,
-     "cote_mini": 1.12,
+     "chance": 89.9,
+     "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 2.3,
+     "moyenne": 2.29,
      "minutes": 34.4,
      "correction": "",
      "poste": "F",
@@ -11446,84 +11389,8 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 69.3,
-      "cote_mini": 1.44,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "AJ Dybantsa",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 88.7,
-     "cote_mini": 1.13,
-     "ev": null,
-     "moyenne": 16.73,
-     "minutes": 34.9,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 16,
-     "postes_ok": false,
-     "defense": [
-      3,
-      16,
-      4
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "forme5": 16.8,
-     "moy20": 16.8,
-     "min20": 35.0,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 65.6,
-      "cote_mini": 1.52,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Anthony Davis",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 14.5,
-     "cote": null,
-     "chance": 88.5,
-     "cote_mini": 1.13,
-     "ev": null,
-     "moyenne": 23.37,
-     "minutes": 35.5,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 16,
-     "postes_ok": false,
-     "defense": [
-      3,
-      16,
-      4
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "forme5": 24.0,
-     "moy20": 25.15,
-     "min20": 35.0,
-     "monter": {
-      "ligne": 19.5,
-      "cote": null,
-      "chance": 70.4,
-      "cote_mini": 1.42,
+      "chance": 69.7,
+      "cote_mini": 1.43,
       "tout_vert": false
      }
     },
@@ -11535,10 +11402,10 @@
      "bookmaker": "Winamax",
      "ligne": 9.5,
      "cote": null,
-     "chance": 88.3,
+     "chance": 88.5,
      "cote_mini": 1.13,
      "ev": null,
-     "moyenne": 16.22,
+     "moyenne": 16.43,
      "minutes": 34.4,
      "correction": "",
      "poste": "F",
@@ -11560,8 +11427,84 @@
      "monter": {
       "ligne": 14.5,
       "cote": null,
-      "chance": 65.1,
-      "cote_mini": 1.54,
+      "chance": 65.6,
+      "cote_mini": 1.52,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "AJ Dybantsa",
+     "equipe": "Washington Wizards",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 88.3,
+     "cote_mini": 1.13,
+     "ev": null,
+     "moyenne": 16.66,
+     "minutes": 34.9,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 16,
+     "postes_ok": false,
+     "defense": [
+      3,
+      16,
+      4
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 16.8,
+     "moy20": 16.8,
+     "min20": 35.0,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 64.7,
+      "cote_mini": 1.55,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Anthony Davis",
+     "equipe": "Washington Wizards",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 14.5,
+     "cote": null,
+     "chance": 87.5,
+     "cote_mini": 1.14,
+     "ev": null,
+     "moyenne": 23.39,
+     "minutes": 35.5,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 16,
+     "postes_ok": false,
+     "defense": [
+      3,
+      16,
+      4
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 24.0,
+     "moy20": 25.15,
+     "min20": 35.0,
+     "monter": {
+      "ligne": 19.5,
+      "cote": null,
+      "chance": 69.6,
+      "cote_mini": 1.44,
       "tout_vert": false
      }
     },
@@ -11576,7 +11519,7 @@
      "chance": 87.2,
      "cote_mini": 1.15,
      "ev": null,
-     "moyenne": 2.06,
+     "moyenne": 2.07,
      "minutes": 33.4,
      "correction": "",
      "poste": "F",
@@ -11598,7 +11541,7 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 65.4,
+      "chance": 65.3,
       "cote_mini": 1.53,
       "tout_vert": false
      }
@@ -11612,8 +11555,8 @@
     "Washington Wizards"
    ],
    "score_m20": [
-    114.4,
-    106.1
+    113.7,
+    105.5
    ],
    "handicap": "NY -6.5"
   },
@@ -11629,10 +11572,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 94.0,
-     "cote_mini": 1.06,
+     "chance": 95.7,
+     "cote_mini": 1.04,
      "ev": null,
-     "moyenne": 7.49,
+     "moyenne": 7.84,
      "minutes": 32.9,
      "correction": "",
      "poste": "G",
@@ -11654,8 +11597,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 78.4,
-      "cote_mini": 1.28,
+      "chance": 82.2,
+      "cote_mini": 1.22,
       "tout_vert": true
      }
     },
@@ -11667,7 +11610,7 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 95.7,
+     "chance": 96.2,
      "cote_mini": 1.04,
      "ev": null,
      "moyenne": 16.28,
@@ -11692,46 +11635,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 82.0,
+      "chance": 82.2,
       "cote_mini": 1.22,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "RJ Barrett",
-     "equipe": "Toronto Raptors",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 90.2,
-     "cote_mini": 1.11,
-     "ev": null,
-     "moyenne": 16.99,
-     "minutes": 33.5,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 28,
-     "postes_ok": false,
-     "defense": [
-      10,
-      28,
-      17
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "orange"
-     ],
-     "forme5": 17.2,
-     "moy20": 20.7,
-     "min20": 34.3,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 71.5,
-      "cote_mini": 1.4,
       "tout_vert": false
      }
     },
@@ -11743,10 +11648,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 89.7,
-     "cote_mini": 1.11,
+     "chance": 95.3,
+     "cote_mini": 1.05,
      "ev": null,
-     "moyenne": 11.37,
+     "moyenne": 14.24,
      "minutes": 29.7,
      "correction": "",
      "poste": "C",
@@ -11768,8 +11673,84 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 62.2,
-      "cote_mini": 1.61,
+      "chance": 77.4,
+      "cote_mini": 1.29,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "RJ Barrett",
+     "equipe": "Toronto Raptors",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 93.2,
+     "cote_mini": 1.07,
+     "ev": null,
+     "moyenne": 18.95,
+     "minutes": 33.5,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 28,
+     "postes_ok": false,
+     "defense": [
+      10,
+      28,
+      17
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "forme5": 17.2,
+     "moy20": 20.7,
+     "min20": 34.3,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 77.5,
+      "cote_mini": 1.29,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Jamal Shead",
+     "equipe": "Toronto Raptors",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 90.2,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 6.2,
+     "minutes": 22.5,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 25,
+     "postes_ok": true,
+     "defense": [
+      25,
+      29,
+      20
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 4.6,
+     "moy20": 6.2,
+     "min20": 23.2,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 66.8,
+      "cote_mini": 1.5,
       "tout_vert": false
      }
     },
@@ -11781,10 +11762,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 87.5,
-     "cote_mini": 1.14,
+     "chance": 89.7,
+     "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 5.68,
+     "moyenne": 6.28,
      "minutes": 33.5,
      "correction": "",
      "poste": "F",
@@ -11806,8 +11787,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 61.1,
-      "cote_mini": 1.64,
+      "chance": 66.1,
+      "cote_mini": 1.51,
       "tout_vert": false
      }
     }
@@ -11925,63 +11906,7 @@
     "Jamison Battle : Day-To-Day (ESPN)",
     "Jamison Battle : Day-To-Day (ESPN)",
     "Jamison Battle : Day-To-Day (ESPN)",
-    "Jamison Battle : Day-To-Day (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Scottie Barnes : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)",
-    "Collin Murray-Boyles : Out (ESPN)"
+    "Jamison Battle : Day-To-Day (ESPN)"
    ],
    "tipoff_utc": "2026-12-19T00:00:00Z",
    "equipes": [
@@ -11990,7 +11915,7 @@
    ],
    "score_m20": [
     110.5,
-    113.2
+    112.0
    ],
    "handicap": "TOR -1.5"
   },
@@ -12000,62 +11925,6 @@
    "sures": [],
    "toutes": [],
    "ecartees": [
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Darryn Peterson : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
-    "Payton Pritchard : Out (ESPN)",
     "Baylor Scheierman : Day-To-Day (ESPN)",
     "Baylor Scheierman : Day-To-Day (ESPN)",
     "Baylor Scheierman : Day-To-Day (ESPN)",
@@ -12091,54 +11960,16 @@
     "Boston Celtics"
    ],
    "score_m20": [
-    104.2,
-    117.2
+    103.8,
+    118.0
    ],
-   "handicap": "BOS -13.5",
-   "note": "handicap BOS -13.5 : risque de match à sens unique (45 % des cas), « plus de » retirés"
+   "handicap": "BOS -12.5",
+   "note": "handicap BOS -12.5 : risque de match à sens unique (45 % des cas), « plus de » retirés"
   },
   {
    "match": "ORL@BKN",
    "lignes": [],
    "sures": [
-    {
-     "joueur": "Julius Randle",
-     "equipe": "Brooklyn Nets",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 96.0,
-     "cote_mini": 1.04,
-     "ev": null,
-     "moyenne": 22.99,
-     "minutes": 35.2,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 15,
-     "postes_ok": false,
-     "defense": [
-      9,
-      15,
-      15
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "orange"
-     ],
-     "forme5": 27.0,
-     "moy20": 23.5,
-     "min20": 33.9,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 84.8,
-      "cote_mini": 1.18,
-      "tout_vert": false
-     }
-    },
     {
      "joueur": "Michael Porter Jr.",
      "equipe": "Brooklyn Nets",
@@ -12147,10 +11978,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 95.5,
-     "cote_mini": 1.05,
+     "chance": 95.8,
+     "cote_mini": 1.04,
      "ev": null,
-     "moyenne": 16.14,
+     "moyenne": 16.07,
      "minutes": 34.7,
      "correction": "",
      "poste": "F",
@@ -12172,24 +12003,24 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 83.3,
-      "cote_mini": 1.2,
+      "chance": 84.1,
+      "cote_mini": 1.19,
       "tout_vert": false
      }
     },
     {
-     "joueur": "Trey Murphy III",
+     "joueur": "Julius Randle",
      "equipe": "Brooklyn Nets",
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 4.5,
+     "ligne": 9.5,
      "cote": null,
-     "chance": 91.9,
-     "cote_mini": 1.09,
+     "chance": 95.5,
+     "cote_mini": 1.05,
      "ev": null,
-     "moyenne": 13.91,
-     "minutes": 33.5,
+     "moyenne": 22.7,
+     "minutes": 35.2,
      "correction": "",
      "poste": "F",
      "rang_poste": 15,
@@ -12204,52 +12035,14 @@
       "orange",
       "orange"
      ],
-     "forme5": 17.2,
-     "moy20": 16.95,
-     "min20": 33.0,
+     "forme5": 27.0,
+     "moy20": 23.5,
+     "min20": 33.9,
      "monter": {
-      "ligne": 9.5,
+      "ligne": 14.5,
       "cote": null,
-      "chance": 72.4,
-      "cote_mini": 1.38,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Trey Murphy III",
-     "equipe": "Brooklyn Nets",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 90.7,
-     "cote_mini": 1.1,
-     "ev": null,
-     "moyenne": 2.27,
-     "minutes": 33.5,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 19,
-     "postes_ok": false,
-     "defense": [
-      20,
-      19,
-      15
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "orange"
-     ],
-     "forme5": 3.0,
-     "moy20": 2.4,
-     "min20": 33.0,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 72.5,
-      "cote_mini": 1.38,
+      "chance": 84.4,
+      "cote_mini": 1.18,
       "tout_vert": false
      }
     },
@@ -12261,10 +12054,10 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 89.9,
-     "cote_mini": 1.11,
+     "chance": 92.3,
+     "cote_mini": 1.08,
      "ev": null,
-     "moyenne": 2.93,
+     "moyenne": 3.3,
      "minutes": 29.5,
      "correction": "",
      "poste": "F",
@@ -12286,160 +12079,46 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 70.1,
-      "cote_mini": 1.43,
+      "chance": 76.5,
+      "cote_mini": 1.31,
       "tout_vert": false
      }
     },
     {
-     "joueur": "Michael Porter Jr.",
+     "joueur": "Trey Murphy III",
      "equipe": "Brooklyn Nets",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 89.7,
-     "cote_mini": 1.11,
-     "ev": null,
-     "moyenne": 2.43,
-     "minutes": 34.7,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 19,
-     "postes_ok": false,
-     "defense": [
-      20,
-      19,
-      15
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "orange"
-     ],
-     "forme5": 3.4,
-     "moy20": 3.3,
-     "min20": 34.5,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 72.6,
-      "cote_mini": 1.38,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Mikel Brown Jr.",
-     "equipe": "Brooklyn Nets",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 88.7,
-     "cote_mini": 1.13,
-     "ev": null,
-     "moyenne": 2.47,
-     "minutes": 28.9,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 20,
-     "postes_ok": false,
-     "defense": [
-      20,
-      19,
-      15
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "orange"
-     ],
-     "forme5": 3.8,
-     "moy20": 2.65,
-     "min20": 26.5,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 67.8,
-      "cote_mini": 1.47,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Jalen Suggs",
-     "equipe": "Orlando Magic",
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 88.6,
-     "cote_mini": 1.13,
+     "chance": 92.1,
+     "cote_mini": 1.09,
      "ev": null,
-     "moyenne": 11.72,
-     "minutes": 27.1,
+     "moyenne": 14.18,
+     "minutes": 33.5,
      "correction": "",
-     "poste": "G",
+     "poste": "F",
      "rang_poste": 15,
-     "postes_ok": true,
+     "postes_ok": false,
      "defense": [
+      9,
       15,
-      25,
-      21
+      15
      ],
      "couleurs": [
+      "rouge",
       "orange",
-      "vert",
-      "vert"
+      "orange"
      ],
-     "forme5": 15.0,
-     "moy20": 10.1,
-     "min20": 29.4,
+     "forme5": 17.2,
+     "moy20": 16.95,
+     "min20": 33.0,
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 61.3,
-      "cote_mini": 1.63,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Desmond Bane",
-     "equipe": "Orlando Magic",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 88.4,
-     "cote_mini": 1.13,
-     "ev": null,
-     "moyenne": 17.91,
-     "minutes": 33.0,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 15,
-     "postes_ok": true,
-     "defense": [
-      15,
-      25,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "forme5": 19.8,
-     "moy20": 19.8,
-     "min20": 34.5,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 69.4,
-      "cote_mini": 1.44,
+      "chance": 73.5,
+      "cote_mini": 1.36,
       "tout_vert": false
      }
     },
@@ -12451,10 +12130,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 88.3,
-     "cote_mini": 1.13,
+     "chance": 91.7,
+     "cote_mini": 1.09,
      "ev": null,
-     "moyenne": 12.46,
+     "moyenne": 14.01,
      "minutes": 29.5,
      "correction": "",
      "poste": "F",
@@ -12476,8 +12155,122 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 60.9,
-      "cote_mini": 1.64,
+      "chance": 69.8,
+      "cote_mini": 1.43,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Jalen Suggs",
+     "equipe": "Orlando Magic",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 91.1,
+     "cote_mini": 1.1,
+     "ev": null,
+     "moyenne": 13.02,
+     "minutes": 27.1,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 15,
+     "postes_ok": true,
+     "defense": [
+      15,
+      25,
+      21
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "forme5": 15.0,
+     "moy20": 10.1,
+     "min20": 29.4,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 68.4,
+      "cote_mini": 1.46,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Desmond Bane",
+     "equipe": "Orlando Magic",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 90.8,
+     "cote_mini": 1.1,
+     "ev": null,
+     "moyenne": 19.15,
+     "minutes": 33.0,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 15,
+     "postes_ok": true,
+     "defense": [
+      15,
+      25,
+      21
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "forme5": 19.8,
+     "moy20": 19.8,
+     "min20": 34.5,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 74.2,
+      "cote_mini": 1.35,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Trey Murphy III",
+     "equipe": "Brooklyn Nets",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 90.8,
+     "cote_mini": 1.1,
+     "ev": null,
+     "moyenne": 2.31,
+     "minutes": 33.5,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 19,
+     "postes_ok": false,
+     "defense": [
+      20,
+      19,
+      15
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "forme5": 3.0,
+     "moy20": 2.4,
+     "min20": 33.0,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 72.7,
+      "cote_mini": 1.38,
       "tout_vert": false
      }
     },
@@ -12489,10 +12282,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 88.1,
-     "cote_mini": 1.14,
+     "chance": 90.4,
+     "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 10.35,
+     "moyenne": 11.26,
      "minutes": 30.0,
      "correction": "",
      "poste": "C",
@@ -12514,8 +12307,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 57.8,
-      "cote_mini": 1.73,
+      "chance": 62.6,
+      "cote_mini": 1.6,
       "tout_vert": false
      }
     },
@@ -12527,10 +12320,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 86.7,
-     "cote_mini": 1.15,
+     "chance": 90.3,
+     "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 11.34,
+     "moyenne": 12.59,
      "minutes": 29.8,
      "correction": "",
      "poste": "G",
@@ -12552,8 +12345,84 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 55.8,
-      "cote_mini": 1.79,
+      "chance": 64.6,
+      "cote_mini": 1.55,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Michael Porter Jr.",
+     "equipe": "Brooklyn Nets",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 90.1,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 2.45,
+     "minutes": 34.7,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 19,
+     "postes_ok": false,
+     "defense": [
+      20,
+      19,
+      15
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "forme5": 3.4,
+     "moy20": 3.3,
+     "min20": 34.5,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 74.2,
+      "cote_mini": 1.35,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Mikel Brown Jr.",
+     "equipe": "Brooklyn Nets",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 89.0,
+     "cote_mini": 1.12,
+     "ev": null,
+     "moyenne": 2.53,
+     "minutes": 28.9,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 20,
+     "postes_ok": false,
+     "defense": [
+      20,
+      19,
+      15
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "forme5": 3.8,
+     "moy20": 2.65,
+     "min20": 26.5,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 68.5,
+      "cote_mini": 1.46,
       "tout_vert": false
      }
     },
@@ -12565,10 +12434,10 @@
      "bookmaker": "Winamax",
      "ligne": 1.5,
      "cote": null,
-     "chance": 86.4,
-     "cote_mini": 1.16,
+     "chance": 88.0,
+     "cote_mini": 1.14,
      "ev": null,
-     "moyenne": 3.88,
+     "moyenne": 4.15,
      "minutes": 33.0,
      "correction": "",
      "poste": "G",
@@ -12590,53 +12459,24 @@
      "monter": {
       "ligne": 2.5,
       "cote": null,
-      "chance": 70.8,
-      "cote_mini": 1.41,
+      "chance": 73.4,
+      "cote_mini": 1.36,
       "tout_vert": false
      }
     }
    ],
    "toutes": [],
-   "ecartees": [
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)",
-    "Franz Wagner : Out (ESPN)"
-   ],
+   "ecartees": [],
    "tipoff_utc": "2026-12-19T00:30:00Z",
    "equipes": [
     "Orlando Magic",
     "Brooklyn Nets"
    ],
    "score_m20": [
-    110.2,
-    106.6
+    109.9,
+    106.9
    ],
-   "handicap": "ORL -2.5"
+   "handicap": "ORL -4.5"
   },
   {
    "match": "CLE@DET",
@@ -12650,10 +12490,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 95.6,
+     "chance": 95.5,
      "cote_mini": 1.05,
      "ev": null,
-     "moyenne": 15.93,
+     "moyenne": 16.34,
      "minutes": 32.9,
      "correction": "",
      "poste": "G",
@@ -12675,47 +12515,9 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 82.2,
-      "cote_mini": 1.22,
+      "chance": 82.5,
+      "cote_mini": 1.21,
       "tout_vert": true
-     }
-    },
-    {
-     "joueur": "Evan Mobley",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 94.2,
-     "cote_mini": 1.06,
-     "ev": null,
-     "moyenne": 14.22,
-     "minutes": 31.9,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 24,
-     "postes_ok": false,
-     "defense": [
-      2,
-      17,
-      24
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "vert"
-     ],
-     "forme5": 14.6,
-     "moy20": 16.7,
-     "min20": 33.1,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 77.4,
-      "cote_mini": 1.29,
-      "tout_vert": false
      }
     },
     {
@@ -12726,10 +12528,10 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 93.8,
-     "cote_mini": 1.07,
+     "chance": 94.2,
+     "cote_mini": 1.06,
      "ev": null,
-     "moyenne": 3.04,
+     "moyenne": 3.07,
      "minutes": 29.4,
      "correction": "",
      "poste": "F",
@@ -12751,8 +12553,46 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 81.0,
-      "cote_mini": 1.23,
+      "chance": 82.0,
+      "cote_mini": 1.22,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Evan Mobley",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 94.0,
+     "cote_mini": 1.06,
+     "ev": null,
+     "moyenne": 14.17,
+     "minutes": 31.9,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 24,
+     "postes_ok": false,
+     "defense": [
+      2,
+      17,
+      24
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "forme5": 14.6,
+     "moy20": 16.7,
+     "min20": 33.1,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 77.6,
+      "cote_mini": 1.29,
       "tout_vert": false
      }
     },
@@ -12764,10 +12604,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 92.4,
-     "cote_mini": 1.08,
+     "chance": 93.1,
+     "cote_mini": 1.07,
      "ev": null,
-     "moyenne": 11.44,
+     "moyenne": 12.06,
      "minutes": 30.9,
      "correction": "",
      "poste": "G",
@@ -12789,46 +12629,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 65.4,
-      "cote_mini": 1.53,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Jarrett Allen",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 89.6,
-     "cote_mini": 1.12,
-     "ev": null,
-     "moyenne": 11.4,
-     "minutes": 29.8,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 24,
-     "postes_ok": false,
-     "defense": [
-      2,
-      17,
-      24
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "vert"
-     ],
-     "forme5": 10.8,
-     "moy20": 12.75,
-     "min20": 28.1,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 64.1,
-      "cote_mini": 1.56,
+      "chance": 68.8,
+      "cote_mini": 1.45,
       "tout_vert": false
      }
     },
@@ -12840,10 +12642,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 89.6,
-     "cote_mini": 1.12,
+     "chance": 89.7,
+     "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 8.8,
+     "moyenne": 8.95,
      "minutes": 30.9,
      "correction": "",
      "poste": "G",
@@ -12865,8 +12667,46 @@
      "monter": {
       "ligne": 6.5,
       "cote": null,
-      "chance": 73.7,
-      "cote_mini": 1.36,
+      "chance": 74.3,
+      "cote_mini": 1.35,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Jarrett Allen",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 89.5,
+     "cote_mini": 1.12,
+     "ev": null,
+     "moyenne": 11.41,
+     "minutes": 29.8,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 24,
+     "postes_ok": false,
+     "defense": [
+      2,
+      17,
+      24
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "forme5": 10.8,
+     "moy20": 12.75,
+     "min20": 28.1,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 64.2,
+      "cote_mini": 1.56,
       "tout_vert": false
      }
     },
@@ -12881,7 +12721,7 @@
      "chance": 88.4,
      "cote_mini": 1.13,
      "ev": null,
-     "moyenne": 2.53,
+     "moyenne": 2.56,
      "minutes": 32.9,
      "correction": "",
      "poste": "G",
@@ -12903,84 +12743,8 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 69.0,
-      "cote_mini": 1.45,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Jarrett Allen",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 87.3,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 8.14,
-     "minutes": 29.8,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 27,
-     "postes_ok": false,
-     "defense": [
-      2,
-      26,
-      27
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "vert"
-     ],
-     "forme5": 7.0,
-     "moy20": 8.25,
-     "min20": 28.1,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 71.6,
-      "cote_mini": 1.4,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Evan Mobley",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 87.1,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 7.53,
-     "minutes": 31.9,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 27,
-     "postes_ok": false,
-     "defense": [
-      2,
-      26,
-      27
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "vert"
-     ],
-     "forme5": 8.2,
-     "moy20": 7.85,
-     "min20": 33.1,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 67.6,
-      "cote_mini": 1.48,
+      "chance": 68.5,
+      "cote_mini": 1.46,
       "tout_vert": false
      }
     },
@@ -12992,10 +12756,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 86.2,
-     "cote_mini": 1.16,
+     "chance": 88.3,
+     "cote_mini": 1.13,
      "ev": null,
-     "moyenne": 5.57,
+     "moyenne": 5.95,
      "minutes": 30.9,
      "correction": "",
      "poste": "G",
@@ -13017,70 +12781,90 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 58.5,
-      "cote_mini": 1.71,
+      "chance": 63.4,
+      "cote_mini": 1.58,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Jarrett Allen",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 87.2,
+     "cote_mini": 1.15,
+     "ev": null,
+     "moyenne": 8.07,
+     "minutes": 29.8,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 27,
+     "postes_ok": false,
+     "defense": [
+      2,
+      26,
+      27
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "vert"
+     ],
+     "forme5": 7.0,
+     "moy20": 8.25,
+     "min20": 28.1,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 71.2,
+      "cote_mini": 1.4,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Evan Mobley",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 86.8,
+     "cote_mini": 1.15,
+     "ev": null,
+     "moyenne": 7.52,
+     "minutes": 31.9,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 27,
+     "postes_ok": false,
+     "defense": [
+      2,
+      26,
+      27
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "vert"
+     ],
+     "forme5": 8.2,
+     "moy20": 7.85,
+     "min20": 33.1,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 67.2,
+      "cote_mini": 1.49,
       "tout_vert": false
      }
     }
    ],
    "toutes": [],
    "ecartees": [
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Javonte Green : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
-    "Paul Reed : Out (ESPN)",
     "Isaiah Joe : Day-To-Day (ESPN)",
     "Isaiah Joe : Day-To-Day (ESPN)",
     "Isaiah Joe : Day-To-Day (ESPN)",
@@ -13116,7 +12900,7 @@
     "Detroit Pistons"
    ],
    "score_m20": [
-    109.7,
+    109.8,
     113.2
    ],
    "handicap": "DET -1.5"
@@ -13523,10 +13307,10 @@
     "Miami Heat"
    ],
    "score_m20": [
-    107.5,
-    115.9
+    107.3,
+    116.1
    ],
-   "handicap": "MIA -10.5"
+   "handicap": "MIA -11.5"
   },
   {
    "match": "HOU@MEM",
@@ -13540,10 +13324,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 97.1,
+     "chance": 97.0,
      "cote_mini": 1.03,
      "ev": null,
-     "moyenne": 16.68,
+     "moyenne": 16.61,
      "minutes": 32.4,
      "correction": "",
      "poste": "G",
@@ -13565,7 +13349,7 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 84.2,
+      "chance": 84.0,
       "cote_mini": 1.19,
       "tout_vert": false
      }
@@ -13578,10 +13362,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 94.8,
-     "cote_mini": 1.05,
+     "chance": 95.8,
+     "cote_mini": 1.04,
      "ev": null,
-     "moyenne": 8.25,
+     "moyenne": 8.37,
      "minutes": 30.7,
      "correction": "",
      "poste": "F",
@@ -13603,46 +13387,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 82.3,
-      "cote_mini": 1.22,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 93.7,
-     "cote_mini": 1.07,
-     "ev": null,
-     "moyenne": 7.06,
-     "minutes": 33.4,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 15,
-     "postes_ok": false,
-     "defense": [
-      3,
-      12,
-      15
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "orange"
-     ],
-     "forme5": 8.4,
-     "moy20": 7.45,
-     "min20": 32.9,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 75.6,
-      "cote_mini": 1.32,
+      "chance": 84.3,
+      "cote_mini": 1.19,
       "tout_vert": false
      }
     },
@@ -13654,10 +13400,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 92.5,
-     "cote_mini": 1.08,
+     "chance": 95.4,
+     "cote_mini": 1.05,
      "ev": null,
-     "moyenne": 14.1,
+     "moyenne": 15.2,
      "minutes": 29.8,
      "correction": "",
      "poste": "G",
@@ -13679,8 +13425,46 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 71.8,
-      "cote_mini": 1.39,
+      "chance": 79.4,
+      "cote_mini": 1.26,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Alperen Sengun",
+     "equipe": "Houston Rockets",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 93.7,
+     "cote_mini": 1.07,
+     "ev": null,
+     "moyenne": 7.08,
+     "minutes": 33.4,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 15,
+     "postes_ok": false,
+     "defense": [
+      3,
+      12,
+      15
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "orange"
+     ],
+     "forme5": 8.4,
+     "moy20": 7.45,
+     "min20": 32.9,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 76.0,
+      "cote_mini": 1.32,
       "tout_vert": false
      }
     },
@@ -13692,10 +13476,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 90.1,
+     "chance": 90.0,
      "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 6.35,
+     "moyenne": 6.21,
      "minutes": 30.9,
      "correction": "rebonds corrigés des absents adverses (Ty Jerome) : x0.978",
      "poste": "F",
@@ -13717,8 +13501,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 68.5,
-      "cote_mini": 1.46,
+      "chance": 67.7,
+      "cote_mini": 1.48,
       "tout_vert": false
      }
     },
@@ -13730,10 +13514,10 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 88.6,
-     "cote_mini": 1.13,
+     "chance": 89.1,
+     "cote_mini": 1.12,
      "ev": null,
-     "moyenne": 2.11,
+     "moyenne": 2.15,
      "minutes": 29.1,
      "correction": "",
      "poste": "G",
@@ -13755,51 +13539,60 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 66.1,
-      "cote_mini": 1.51,
+      "chance": 66.7,
+      "cote_mini": 1.5,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Cam Spencer",
+     "equipe": "Memphis Grizzlies",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 87.3,
+     "cote_mini": 1.15,
+     "ev": null,
+     "moyenne": 2.16,
+     "minutes": 29.8,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 18,
+     "postes_ok": false,
+     "defense": [
+      18,
+      5,
+      3
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 3.4,
+     "moy20": 2.3,
+     "min20": 27.6,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 63.8,
+      "cote_mini": 1.57,
       "tout_vert": false
      }
     }
    ],
    "toutes": [],
-   "ecartees": [
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)",
-    "Ty Jerome : Out (ESPN)"
-   ],
+   "ecartees": [],
    "tipoff_utc": "2026-12-19T01:00:00Z",
    "equipes": [
     "Houston Rockets",
     "Memphis Grizzlies"
    ],
    "score_m20": [
-    115.2,
-    113.3
+    115.5,
+    113.9
    ],
    "handicap": "HOU -4.5"
   },
@@ -13815,10 +13608,10 @@
      "bookmaker": "Winamax",
      "ligne": 14.5,
      "cote": null,
-     "chance": 93.6,
-     "cote_mini": 1.07,
+     "chance": 94.2,
+     "cote_mini": 1.06,
      "ev": null,
-     "moyenne": 26.54,
+     "moyenne": 26.64,
      "minutes": 35.9,
      "correction": "",
      "poste": "G",
@@ -13840,7 +13633,7 @@
      "monter": {
       "ligne": 19.5,
       "cote": null,
-      "chance": 81.9,
+      "chance": 82.2,
       "cote_mini": 1.22,
       "tout_vert": true
      }
@@ -13853,10 +13646,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 96.1,
-     "cote_mini": 1.04,
+     "chance": 96.7,
+     "cote_mini": 1.03,
      "ev": null,
-     "moyenne": 14.75,
+     "moyenne": 15.22,
      "minutes": 28.5,
      "correction": "",
      "poste": "F",
@@ -13878,46 +13671,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 81.9,
-      "cote_mini": 1.22,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Miles Bridges",
-     "equipe": "Phoenix Suns",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 94.3,
-     "cote_mini": 1.06,
-     "ev": null,
-     "moyenne": 7.21,
-     "minutes": 28.5,
-     "correction": "rebonds corrigés des absents adverses (Jaime Jaquez Jr., Kyle Kuzma) : x0.969",
-     "poste": "F",
-     "rang_poste": 24,
-     "postes_ok": true,
-     "defense": [
-      22,
-      24,
-      24
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "vert"
-     ],
-     "forme5": 6.0,
-     "moy20": 6.75,
-     "min20": 27.9,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 77.8,
-      "cote_mini": 1.29,
+      "chance": 84.5,
+      "cote_mini": 1.18,
       "tout_vert": false
      }
     },
@@ -13929,10 +13684,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 93.6,
-     "cote_mini": 1.07,
+     "chance": 94.5,
+     "cote_mini": 1.06,
      "ev": null,
-     "moyenne": 11.13,
+     "moyenne": 11.88,
      "minutes": 26.5,
      "correction": "",
      "poste": "G",
@@ -13954,8 +13709,46 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 71.8,
-      "cote_mini": 1.39,
+      "chance": 76.5,
+      "cote_mini": 1.31,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Miles Bridges",
+     "equipe": "Phoenix Suns",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 94.5,
+     "cote_mini": 1.06,
+     "ev": null,
+     "moyenne": 7.23,
+     "minutes": 28.5,
+     "correction": "rebonds corrigés des absents adverses (Jaime Jaquez Jr., Kyle Kuzma) : x0.969",
+     "poste": "F",
+     "rang_poste": 24,
+     "postes_ok": true,
+     "defense": [
+      22,
+      24,
+      24
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "forme5": 6.0,
+     "moy20": 6.75,
+     "min20": 27.9,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 79.3,
+      "cote_mini": 1.26,
       "tout_vert": false
      }
     },
@@ -13967,10 +13760,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 92.9,
-     "cote_mini": 1.08,
+     "chance": 94.2,
+     "cote_mini": 1.06,
      "ev": null,
-     "moyenne": 6.98,
+     "moyenne": 7.3,
      "minutes": 21.7,
      "correction": "rebonds corrigés des absents adverses (Jaime Jaquez Jr., Kyle Kuzma) : x0.969",
      "poste": "C",
@@ -13992,122 +13785,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 74.5,
-      "cote_mini": 1.34,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Dillon Brooks",
-     "equipe": "Phoenix Suns",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 91.2,
-     "cote_mini": 1.1,
-     "ev": null,
-     "moyenne": 19.63,
-     "minutes": 31.2,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 27,
-     "postes_ok": true,
-     "defense": [
-      22,
-      27,
-      25
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "vert"
-     ],
-     "forme5": 27.4,
-     "moy20": 18.15,
-     "min20": 29.8,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 74.7,
-      "cote_mini": 1.34,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Ryan Rollins",
-     "equipe": "Milwaukee Bucks",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 91.2,
-     "cote_mini": 1.1,
-     "ev": null,
-     "moyenne": 12.27,
-     "minutes": 27.5,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 26,
-     "postes_ok": false,
-     "defense": [
-      26,
-      2,
-      26
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 12.2,
-     "moy20": 11.8,
-     "min20": 24.9,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 70.5,
-      "cote_mini": 1.42,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Kel'el Ware",
-     "equipe": "Milwaukee Bucks",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 89.6,
-     "cote_mini": 1.12,
-     "ev": null,
-     "moyenne": 8.46,
-     "minutes": 27.9,
-     "correction": "rebonds corrigés des absents adverses (Collin Gillespie) : x0.994",
-     "poste": "C",
-     "rang_poste": 25,
-     "postes_ok": false,
-     "defense": [
-      25,
-      3,
-      25
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 9.0,
-     "moy20": 7.55,
-     "min20": 23.6,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 73.3,
-      "cote_mini": 1.36,
+      "chance": 79.5,
+      "cote_mini": 1.26,
       "tout_vert": false
      }
     },
@@ -14119,10 +13798,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 89.0,
-     "cote_mini": 1.12,
+     "chance": 92.8,
+     "cote_mini": 1.08,
      "ev": null,
-     "moyenne": 12.31,
+     "moyenne": 13.95,
      "minutes": 24.6,
      "correction": "",
      "poste": "G",
@@ -14144,8 +13823,122 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 64.9,
-      "cote_mini": 1.54,
+      "chance": 72.1,
+      "cote_mini": 1.39,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Ryan Rollins",
+     "equipe": "Milwaukee Bucks",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 92.7,
+     "cote_mini": 1.08,
+     "ev": null,
+     "moyenne": 13.4,
+     "minutes": 27.5,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 26,
+     "postes_ok": false,
+     "defense": [
+      26,
+      2,
+      26
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 12.2,
+     "moy20": 11.8,
+     "min20": 24.9,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 74.4,
+      "cote_mini": 1.34,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Dillon Brooks",
+     "equipe": "Phoenix Suns",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 92.1,
+     "cote_mini": 1.09,
+     "ev": null,
+     "moyenne": 20.26,
+     "minutes": 31.2,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 27,
+     "postes_ok": true,
+     "defense": [
+      22,
+      27,
+      25
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "forme5": 27.4,
+     "moy20": 18.15,
+     "min20": 29.8,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 76.8,
+      "cote_mini": 1.3,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Kel'el Ware",
+     "equipe": "Milwaukee Bucks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 91.5,
+     "cote_mini": 1.09,
+     "ev": null,
+     "moyenne": 8.86,
+     "minutes": 27.9,
+     "correction": "rebonds corrigés des absents adverses (Collin Gillespie) : x0.994",
+     "poste": "C",
+     "rang_poste": 25,
+     "postes_ok": false,
+     "defense": [
+      25,
+      3,
+      25
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 9.0,
+     "moy20": 7.55,
+     "min20": 23.6,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 76.4,
+      "cote_mini": 1.31,
       "tout_vert": false
      }
     },
@@ -14157,10 +13950,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 88.3,
-     "cote_mini": 1.13,
+     "chance": 91.2,
+     "cote_mini": 1.1,
      "ev": null,
-     "moyenne": 11.01,
+     "moyenne": 12.53,
      "minutes": 27.9,
      "correction": "",
      "poste": "C",
@@ -14182,8 +13975,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 60.1,
-      "cote_mini": 1.66,
+      "chance": 68.0,
+      "cote_mini": 1.47,
       "tout_vert": false
      }
     },
@@ -14195,10 +13988,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 88.0,
-     "cote_mini": 1.14,
+     "chance": 88.4,
+     "cote_mini": 1.13,
      "ev": null,
-     "moyenne": 4.49,
+     "moyenne": 4.62,
      "minutes": 35.9,
      "correction": "",
      "poste": "G",
@@ -14220,8 +14013,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 60.8,
-      "cote_mini": 1.64,
+      "chance": 63.0,
+      "cote_mini": 1.59,
       "tout_vert": false
      }
     },
@@ -14233,10 +14026,10 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 87.0,
-     "cote_mini": 1.15,
+     "chance": 87.5,
+     "cote_mini": 1.14,
      "ev": null,
-     "moyenne": 2.24,
+     "moyenne": 2.25,
      "minutes": 35.9,
      "correction": "",
      "poste": "G",
@@ -14258,7 +14051,45 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 63.0,
+      "chance": 63.4,
+      "cote_mini": 1.58,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Brayden Burries",
+     "equipe": "Milwaukee Bucks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 87.3,
+     "cote_mini": 1.15,
+     "ev": null,
+     "moyenne": 5.71,
+     "minutes": 24.6,
+     "correction": "rebonds corrigés des absents adverses (Collin Gillespie) : x0.994",
+     "poste": "G",
+     "rang_poste": 25,
+     "postes_ok": false,
+     "defense": [
+      25,
+      3,
+      25
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 4.4,
+     "moy20": 5.95,
+     "min20": 25.9,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 62.8,
       "cote_mini": 1.59,
       "tout_vert": false
      }
@@ -14271,10 +14102,10 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 85.9,
-     "cote_mini": 1.16,
+     "chance": 86.9,
+     "cote_mini": 1.15,
      "ev": null,
-     "moyenne": 2.04,
+     "moyenne": 2.11,
      "minutes": 31.2,
      "correction": "",
      "poste": "F",
@@ -14296,70 +14127,14 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 62.6,
-      "cote_mini": 1.6,
+      "chance": 64.5,
+      "cote_mini": 1.55,
       "tout_vert": false
      }
     }
    ],
    "toutes": [],
    "ecartees": [
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
-    "Kyle Kuzma : Out (ESPN)",
     "Tyler Herro : Day-To-Day (ESPN)",
     "Tyler Herro : Day-To-Day (ESPN)",
     "Tyler Herro : Day-To-Day (ESPN)",
@@ -14388,34 +14163,6 @@
     "Tyler Herro : Day-To-Day (ESPN)",
     "Tyler Herro : Day-To-Day (ESPN)",
     "Tyler Herro : Day-To-Day (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
-    "Jaime Jaquez Jr. : Out (ESPN)",
     "Nate Ament : Day-To-Day (ESPN)",
     "Nate Ament : Day-To-Day (ESPN)",
     "Nate Ament : Day-To-Day (ESPN)",
@@ -14451,53 +14198,15 @@
     "Milwaukee Bucks"
    ],
    "score_m20": [
-    114.6,
-    108.7
+    114.2,
+    108.3
    ],
-   "handicap": "PHX -7.5"
+   "handicap": "PHX -6.5"
   },
   {
    "match": "LAL@MIN",
    "lignes": [],
    "sures": [
-    {
-     "joueur": "LaMelo Ball",
-     "equipe": "Minnesota Timberwolves",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 96.0,
-     "cote_mini": 1.04,
-     "ev": null,
-     "moyenne": 6.18,
-     "minutes": 30.5,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 30,
-     "postes_ok": false,
-     "defense": [
-      30,
-      3,
-      4
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 8.4,
-     "moy20": 6.35,
-     "min20": 29.1,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 84.7,
-      "cote_mini": 1.18,
-      "tout_vert": false
-     }
-    },
     {
      "joueur": "Walker Kessler",
      "equipe": "Los Angeles Lakers",
@@ -14506,10 +14215,10 @@
      "bookmaker": "Winamax",
      "ligne": 6.5,
      "cote": null,
-     "chance": 91.1,
-     "cote_mini": 1.1,
+     "chance": 91.5,
+     "cote_mini": 1.09,
      "ev": null,
-     "moyenne": 11.54,
+     "moyenne": 11.56,
      "minutes": 33.6,
      "correction": "rebonds corrigés des absents adverses (Terrence Shannon Jr.) : x0.977",
      "poste": "C",
@@ -14531,8 +14240,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 65.7,
-      "cote_mini": 1.52,
+      "chance": 66.7,
+      "cote_mini": 1.5,
       "tout_vert": false
      }
     },
@@ -14544,10 +14253,10 @@
      "bookmaker": "Winamax",
      "ligne": 9.5,
      "cote": null,
-     "chance": 89.9,
-     "cote_mini": 1.11,
+     "chance": 91.0,
+     "cote_mini": 1.1,
      "ev": null,
-     "moyenne": 17.53,
+     "moyenne": 18.32,
      "minutes": 30.5,
      "correction": "",
      "poste": "G",
@@ -14569,8 +14278,8 @@
      "monter": {
       "ligne": 14.5,
       "cote": null,
-      "chance": 71.1,
-      "cote_mini": 1.41,
+      "chance": 74.2,
+      "cote_mini": 1.35,
       "tout_vert": false
      }
     },
@@ -14582,10 +14291,10 @@
      "bookmaker": "Winamax",
      "ligne": 9.5,
      "cote": null,
-     "chance": 89.5,
-     "cote_mini": 1.12,
+     "chance": 90.4,
+     "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 18.82,
+     "moyenne": 19.37,
      "minutes": 35.9,
      "correction": "",
      "poste": "G",
@@ -14607,8 +14316,46 @@
      "monter": {
       "ligne": 14.5,
       "cote": null,
-      "chance": 70.4,
-      "cote_mini": 1.42,
+      "chance": 72.4,
+      "cote_mini": 1.38,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "LaMelo Ball",
+     "equipe": "Minnesota Timberwolves",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 87.5,
+     "cote_mini": 1.14,
+     "ev": null,
+     "moyenne": 6.5,
+     "minutes": 30.5,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 30,
+     "postes_ok": false,
+     "defense": [
+      30,
+      3,
+      4
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 8.4,
+     "moy20": 6.35,
+     "min20": 29.1,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 68.8,
+      "cote_mini": 1.45,
       "tout_vert": false
      }
     },
@@ -14620,10 +14367,10 @@
      "bookmaker": "Winamax",
      "ligne": 1.5,
      "cote": null,
-     "chance": 85.1,
-     "cote_mini": 1.18,
+     "chance": 86.5,
+     "cote_mini": 1.16,
      "ev": null,
-     "moyenne": 3.28,
+     "moyenne": 3.42,
      "minutes": 30.5,
      "correction": "",
      "poste": "G",
@@ -14645,8 +14392,8 @@
      "monter": {
       "ligne": 2.5,
       "cote": null,
-      "chance": 68.3,
-      "cote_mini": 1.46,
+      "chance": 70.1,
+      "cote_mini": 1.43,
       "tout_vert": false
      }
     }
@@ -14681,34 +14428,6 @@
     "Luka Doncic : Day-To-Day (ESPN)",
     "Luka Doncic : Day-To-Day (ESPN)",
     "Luka Doncic : Day-To-Day (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
-    "Terrence Shannon Jr. : Out (ESPN)",
     "Jonathan Kuminga : Day-To-Day (ESPN)",
     "Jonathan Kuminga : Day-To-Day (ESPN)",
     "Jonathan Kuminga : Day-To-Day (ESPN)",
@@ -14773,7 +14492,7 @@
    ],
    "score_m20": [
     112.9,
-    114.8
+    115.3
    ],
    "handicap": "MIN -2.5"
   },
@@ -14789,7 +14508,7 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 95.3,
+     "chance": 95.4,
      "cote_mini": 1.05,
      "ev": null,
      "moyenne": 13.88,
@@ -14814,46 +14533,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 79.4,
-      "cote_mini": 1.26,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Darius Acuff Jr.",
-     "equipe": "Sacramento Kings",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 95.0,
-     "cote_mini": 1.05,
-     "ev": null,
-     "moyenne": 6.06,
-     "minutes": 37.2,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 19,
-     "postes_ok": false,
-     "defense": [
-      19,
-      25,
-      12
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "orange"
-     ],
-     "forme5": 5.6,
-     "moy20": 6.9,
-     "min20": 37.0,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 77.2,
-      "cote_mini": 1.3,
+      "chance": 79.7,
+      "cote_mini": 1.25,
       "tout_vert": false
      }
     },
@@ -14865,10 +14546,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 93.9,
-     "cote_mini": 1.06,
+     "chance": 95.3,
+     "cote_mini": 1.05,
      "ev": null,
-     "moyenne": 12.57,
+     "moyenne": 13.44,
      "minutes": 27.8,
      "correction": "",
      "poste": "F",
@@ -14890,8 +14571,46 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 74.2,
-      "cote_mini": 1.35,
+      "chance": 78.1,
+      "cote_mini": 1.28,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Darius Acuff Jr.",
+     "equipe": "Sacramento Kings",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 94.9,
+     "cote_mini": 1.05,
+     "ev": null,
+     "moyenne": 6.13,
+     "minutes": 37.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 19,
+     "postes_ok": false,
+     "defense": [
+      19,
+      25,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "forme5": 5.6,
+     "moy20": 6.9,
+     "min20": 37.0,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 78.4,
+      "cote_mini": 1.28,
       "tout_vert": false
      }
     },
@@ -14903,10 +14622,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 93.5,
-     "cote_mini": 1.07,
+     "chance": 94.6,
+     "cote_mini": 1.06,
      "ev": null,
-     "moyenne": 14.04,
+     "moyenne": 14.69,
      "minutes": 36.0,
      "correction": "",
      "poste": "F",
@@ -14928,8 +14647,84 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 75.5,
-      "cote_mini": 1.32,
+      "chance": 79.3,
+      "cote_mini": 1.26,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Domantas Sabonis",
+     "equipe": "Sacramento Kings",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 6.5,
+     "cote": null,
+     "chance": 93.6,
+     "cote_mini": 1.07,
+     "ev": null,
+     "moyenne": 12.29,
+     "minutes": 27.8,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 29,
+     "postes_ok": false,
+     "defense": [
+      3,
+      29,
+      11
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "forme5": 10.8,
+     "moy20": 12.0,
+     "min20": 30.1,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 73.9,
+      "cote_mini": 1.35,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Jalen Green",
+     "equipe": "New Orleans Pelicans",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 93.2,
+     "cote_mini": 1.07,
+     "ev": null,
+     "moyenne": 13.11,
+     "minutes": 28.8,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 23,
+     "postes_ok": true,
+     "defense": [
+      23,
+      26,
+      20
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 14.8,
+     "moy20": 14.0,
+     "min20": 27.4,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 72.8,
+      "cote_mini": 1.37,
       "tout_vert": false
      }
     },
@@ -14941,8 +14736,8 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 93.0,
-     "cote_mini": 1.08,
+     "chance": 93.1,
+     "cote_mini": 1.07,
      "ev": null,
      "moyenne": 14.2,
      "minutes": 33.5,
@@ -14966,84 +14761,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 74.4,
-      "cote_mini": 1.34,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Jalen Green",
-     "equipe": "New Orleans Pelicans",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 92.9,
-     "cote_mini": 1.08,
-     "ev": null,
-     "moyenne": 13.17,
-     "minutes": 28.8,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 23,
-     "postes_ok": true,
-     "defense": [
-      23,
-      26,
-      20
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "forme5": 14.8,
-     "moy20": 14.0,
-     "min20": 27.4,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 72.7,
-      "cote_mini": 1.38,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Domantas Sabonis",
-     "equipe": "Sacramento Kings",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 6.5,
-     "cote": null,
-     "chance": 91.7,
-     "cote_mini": 1.09,
-     "ev": null,
-     "moyenne": 11.88,
-     "minutes": 27.8,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 29,
-     "postes_ok": false,
-     "defense": [
-      3,
-      29,
-      11
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "orange"
-     ],
-     "forme5": 10.8,
-     "moy20": 12.0,
-     "min20": 30.1,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 67.2,
-      "cote_mini": 1.49,
+      "chance": 74.3,
+      "cote_mini": 1.35,
       "tout_vert": false
      }
     },
@@ -15055,10 +14774,10 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 91.4,
+     "chance": 91.8,
      "cote_mini": 1.09,
      "ev": null,
-     "moyenne": 2.73,
+     "moyenne": 2.8,
      "minutes": 37.2,
      "correction": "",
      "poste": "G",
@@ -15080,8 +14799,8 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 78.5,
-      "cote_mini": 1.27,
+      "chance": 80.1,
+      "cote_mini": 1.25,
       "tout_vert": false
      }
     },
@@ -15093,10 +14812,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 90.1,
-     "cote_mini": 1.11,
+     "chance": 90.6,
+     "cote_mini": 1.1,
      "ev": null,
-     "moyenne": 7.26,
+     "moyenne": 7.16,
      "minutes": 20.6,
      "correction": "rebonds corrigés des absents adverses (Keegan Murray) : x0.992",
      "poste": "C",
@@ -15118,8 +14837,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 71.5,
-      "cote_mini": 1.4,
+      "chance": 71.7,
+      "cote_mini": 1.39,
       "tout_vert": false
      }
     },
@@ -15131,10 +14850,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 89.6,
+     "chance": 89.1,
      "cote_mini": 1.12,
      "ev": null,
-     "moyenne": 5.71,
+     "moyenne": 5.63,
      "minutes": 35.7,
      "correction": "rebonds corrigés des absents adverses (Keegan Murray) : x0.992",
      "poste": "F",
@@ -15156,84 +14875,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 65.0,
-      "cote_mini": 1.54,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Derik Queen",
-     "equipe": "New Orleans Pelicans",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 88.3,
-     "cote_mini": 1.13,
-     "ev": null,
-     "moyenne": 6.62,
-     "minutes": 21.6,
-     "correction": "rebonds corrigés des absents adverses (Keegan Murray) : x0.992",
-     "poste": "C",
-     "rang_poste": 23,
-     "postes_ok": false,
-     "defense": [
-      16,
-      19,
-      23
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "forme5": 6.2,
-     "moy20": 6.75,
-     "min20": 21.1,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 66.0,
-      "cote_mini": 1.52,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Zach LaVine",
-     "equipe": "Sacramento Kings",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 88.2,
-     "cote_mini": 1.13,
-     "ev": null,
-     "moyenne": 2.05,
-     "minutes": 32.1,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 24,
-     "postes_ok": false,
-     "defense": [
-      24,
-      18,
-      9
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "forme5": 2.6,
-     "moy20": 2.5,
-     "min20": 31.4,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 66.2,
-      "cote_mini": 1.51,
+      "chance": 64.0,
+      "cote_mini": 1.56,
       "tout_vert": false
      }
     },
@@ -15245,10 +14888,10 @@
      "bookmaker": "Winamax",
      "ligne": 14.5,
      "cote": null,
-     "chance": 88.1,
-     "cote_mini": 1.14,
+     "chance": 89.0,
+     "cote_mini": 1.12,
      "ev": null,
-     "moyenne": 23.67,
+     "moyenne": 24.19,
      "minutes": 37.2,
      "correction": "",
      "poste": "G",
@@ -15270,8 +14913,84 @@
      "monter": {
       "ligne": 19.5,
       "cote": null,
-      "chance": 72.7,
-      "cote_mini": 1.38,
+      "chance": 75.6,
+      "cote_mini": 1.32,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Zach LaVine",
+     "equipe": "Sacramento Kings",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 88.7,
+     "cote_mini": 1.13,
+     "ev": null,
+     "moyenne": 2.15,
+     "minutes": 32.1,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 24,
+     "postes_ok": false,
+     "defense": [
+      24,
+      18,
+      9
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 2.6,
+     "moy20": 2.5,
+     "min20": 31.4,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 67.9,
+      "cote_mini": 1.47,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Precious Achiuwa",
+     "equipe": "Sacramento Kings",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 88.6,
+     "cote_mini": 1.13,
+     "ev": null,
+     "moyenne": 5.78,
+     "minutes": 20.3,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 29,
+     "postes_ok": false,
+     "defense": [
+      3,
+      29,
+      11
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "forme5": 5.6,
+     "moy20": 5.65,
+     "min20": 22.3,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 66.6,
+      "cote_mini": 1.5,
       "tout_vert": false
      }
     },
@@ -15283,10 +15002,10 @@
      "bookmaker": "Winamax",
      "ligne": 14.5,
      "cote": null,
-     "chance": 88.0,
-     "cote_mini": 1.14,
+     "chance": 88.4,
+     "cote_mini": 1.13,
      "ev": null,
-     "moyenne": 22.97,
+     "moyenne": 23.16,
      "minutes": 35.7,
      "correction": "",
      "poste": "F",
@@ -15308,8 +15027,46 @@
      "monter": {
       "ligne": 19.5,
       "cote": null,
-      "chance": 68.5,
-      "cote_mini": 1.46,
+      "chance": 69.4,
+      "cote_mini": 1.44,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Derik Queen",
+     "equipe": "New Orleans Pelicans",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 88.1,
+     "cote_mini": 1.13,
+     "ev": null,
+     "moyenne": 6.52,
+     "minutes": 21.6,
+     "correction": "rebonds corrigés des absents adverses (Keegan Murray) : x0.992",
+     "poste": "C",
+     "rang_poste": 23,
+     "postes_ok": false,
+     "defense": [
+      16,
+      19,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "forme5": 6.2,
+     "moy20": 6.75,
+     "min20": 21.1,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 64.5,
+      "cote_mini": 1.55,
       "tout_vert": false
      }
     },
@@ -15321,8 +15078,8 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 87.7,
-     "cote_mini": 1.14,
+     "chance": 87.2,
+     "cote_mini": 1.15,
      "ev": null,
      "moyenne": 5.7,
      "minutes": 32.7,
@@ -15346,84 +15103,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 64.6,
-      "cote_mini": 1.55,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Michael Porter Jr.",
-     "equipe": "New Orleans Pelicans",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 85.6,
-     "cote_mini": 1.17,
-     "ev": null,
-     "moyenne": 16.93,
-     "minutes": 32.7,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 26,
-     "postes_ok": true,
-     "defense": [
-      23,
-      26,
-      20
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "forme5": 19.6,
-     "moy20": 19.95,
-     "min20": 34.5,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
       "chance": 64.8,
       "cote_mini": 1.54,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Derik Queen",
-     "equipe": "New Orleans Pelicans",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 85.4,
-     "cote_mini": 1.17,
-     "ev": null,
-     "moyenne": 10.63,
-     "minutes": 21.6,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 20,
-     "postes_ok": true,
-     "defense": [
-      23,
-      26,
-      20
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "forme5": 11.0,
-     "moy20": 11.45,
-     "min20": 21.1,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 46.9,
-      "cote_mini": 2.13,
       "tout_vert": false
      }
     },
@@ -15435,10 +15116,10 @@
      "bookmaker": "Winamax",
      "ligne": 9.5,
      "cote": null,
-     "chance": 85.2,
-     "cote_mini": 1.17,
+     "chance": 86.1,
+     "cote_mini": 1.16,
      "ev": null,
-     "moyenne": 15.19,
+     "moyenne": 15.58,
      "minutes": 32.1,
      "correction": "",
      "poste": "G",
@@ -15460,51 +15141,136 @@
      "monter": {
       "ligne": 14.5,
       "cote": null,
-      "chance": 62.6,
-      "cote_mini": 1.6,
+      "chance": 64.8,
+      "cote_mini": 1.54,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Michael Porter Jr.",
+     "equipe": "New Orleans Pelicans",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 85.7,
+     "cote_mini": 1.17,
+     "ev": null,
+     "moyenne": 16.88,
+     "minutes": 32.7,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 26,
+     "postes_ok": true,
+     "defense": [
+      23,
+      26,
+      20
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 19.6,
+     "moy20": 19.95,
+     "min20": 34.5,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 64.7,
+      "cote_mini": 1.55,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Jeremiah Fears",
+     "equipe": "New Orleans Pelicans",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 85.5,
+     "cote_mini": 1.17,
+     "ev": null,
+     "moyenne": 5.19,
+     "minutes": 30.7,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 20,
+     "postes_ok": false,
+     "defense": [
+      20,
+      18,
+      8
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 3.8,
+     "moy20": 5.75,
+     "min20": 31.4,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 53.9,
+      "cote_mini": 1.86,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Derik Queen",
+     "equipe": "New Orleans Pelicans",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 85.0,
+     "cote_mini": 1.18,
+     "ev": null,
+     "moyenne": 10.68,
+     "minutes": 21.6,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 20,
+     "postes_ok": true,
+     "defense": [
+      23,
+      26,
+      20
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 11.0,
+     "moy20": 11.45,
+     "min20": 21.1,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 47.5,
+      "cote_mini": 2.11,
       "tout_vert": false
      }
     }
    ],
    "toutes": [],
-   "ecartees": [
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)",
-    "Keegan Murray : Out (ESPN)"
-   ],
+   "ecartees": [],
    "tipoff_utc": "2026-12-19T01:00:00Z",
    "equipes": [
     "Sacramento Kings",
     "New Orleans Pelicans"
    ],
    "score_m20": [
-    107.5,
-    114.5
+    107.3,
+    114.1
    ],
    "handicap": "NO -8.5"
   },
@@ -15513,71 +15279,14 @@
    "lignes": [],
    "sures": [],
    "toutes": [],
-   "ecartees": [
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "De'Aaron Fox : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)",
-    "Keldon Johnson : Out (ESPN)"
-   ],
+   "ecartees": [],
    "tipoff_utc": "2026-12-19T01:00:00Z",
    "equipes": [
     "Chicago Bulls",
     "San Antonio Spurs"
    ],
    "score_m20": [
-    106.9,
+    107.6,
     120.6
    ],
    "handicap": "SA -13.5",
