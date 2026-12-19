@@ -1,9 +1,9 @@
 {
  "date": "2026-12-19",
- "lu_utc": "2026-12-19T14:52Z",
- "lu_paris": "19/12 15h52",
+ "lu_utc": "2026-12-19T15:43Z",
+ "lu_paris": "19/12 16h43",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 19/12 09:45 AM ET + ESPN",
+ "espn": "rapport NBA 19/12 10:30 AM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -21932,6 +21932,45 @@
      }
     },
     {
+     "joueur": "Moussa Diabate",
+     "equipe": "Charlotte Hornets",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 90.7,
+     "cote_mini": 1.1,
+     "ev": null,
+     "moyenne": 9.6,
+     "minutes": 29.8,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 22,
+     "postes_ok": false,
+     "defense": [
+      9,
+      22,
+      10
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "forme5": 10.0,
+     "moy20": 10.9,
+     "min20": 30.3,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 76.1,
+      "cote_mini": 1.31,
+      "tout_vert": false
+     }
+    },
+    {
      "joueur": "Toumani Camara",
      "equipe": "Portland Trail Blazers",
      "stat": "pts",
@@ -21967,45 +22006,6 @@
       "cote": null,
       "chance": 66.1,
       "cote_mini": 1.51,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Moussa Diabate",
-     "equipe": "Charlotte Hornets",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 90.1,
-     "cote_mini": 1.11,
-     "ev": null,
-     "moyenne": 9.6,
-     "minutes": 29.8,
-     "correction": "rebonds corrigés des absents adverses (Jrue Holiday) : x0.984",
-     "poste": "F",
-     "rang_poste": 22,
-     "postes_ok": false,
-     "defense": [
-      9,
-      22,
-      10
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "rouge"
-     ],
-     "forme5": 10.0,
-     "moy20": 10.9,
-     "min20": 30.3,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 75.0,
-      "cote_mini": 1.33,
       "tout_vert": false
      }
     },
@@ -22414,51 +22414,497 @@
     109.0,
     103.0
    ],
-   "handicap": "POR -4.5"
+   "handicap": "POR -4.5",
+   "pm": [
+    {
+     "sens": "moins de",
+     "ligne_moy": 3.5,
+     "chance_moy": 44.8,
+     "ligne70": 5.5,
+     "chance70": 74.3,
+     "joueur": "Coby White",
+     "equipe": "Charlotte Hornets",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 4.18,
+     "minutes": 30.0,
+     "defense": [
+      1,
+      7,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 1.5,
+     "chance_moy": 35.6,
+     "ligne70": 3.5,
+     "chance70": 80.2,
+     "joueur": "Coby White",
+     "equipe": "Charlotte Hornets",
+     "stat": "trois-points",
+     "poste": "G",
+     "moyenne": 2.18,
+     "minutes": 30.0,
+     "defense": [
+      4,
+      10,
+      19
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 3.5,
+     "chance_moy": 61.1,
+     "ligne70": 4.5,
+     "chance70": 77.3,
+     "joueur": "Dennis Schroder",
+     "equipe": "Charlotte Hornets",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 3.51,
+     "minutes": 21.2,
+     "defense": [
+      1,
+      7,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 1.5,
+     "chance_moy": 54.9,
+     "ligne70": 2.5,
+     "chance70": 77.6,
+     "joueur": "Grant Williams",
+     "equipe": "Charlotte Hornets",
+     "stat": "trois-points",
+     "poste": "F",
+     "moyenne": 1.62,
+     "minutes": 21.1,
+     "defense": [
+      4,
+      10,
+      19
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 2.5,
+     "chance_moy": 51.7,
+     "ligne70": 4.5,
+     "chance70": 85.1,
+     "joueur": "Grayson Allen",
+     "equipe": "Charlotte Hornets",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 2.95,
+     "minutes": 29.3,
+     "defense": [
+      1,
+      7,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 2.5,
+     "chance_moy": 53.0,
+     "ligne70": 3.5,
+     "chance70": 71.0,
+     "joueur": "Grayson Allen",
+     "equipe": "Charlotte Hornets",
+     "stat": "trois-points",
+     "poste": "G",
+     "moyenne": 2.62,
+     "minutes": 29.3,
+     "defense": [
+      4,
+      10,
+      19
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 1.5,
+     "chance_moy": 51.5,
+     "ligne70": 2.5,
+     "chance70": 77.2,
+     "joueur": "Moussa Diabate",
+     "equipe": "Charlotte Hornets",
+     "stat": "passes",
+     "poste": "F",
+     "moyenne": 1.75,
+     "minutes": 29.8,
+     "defense": [
+      1,
+      7,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 2.5,
+     "chance_moy": 60.9,
+     "ligne70": 3.5,
+     "chance70": 75.5,
+     "joueur": "Naz Reid",
+     "equipe": "Charlotte Hornets",
+     "stat": "passes",
+     "poste": "C",
+     "moyenne": 2.28,
+     "minutes": 34.3,
+     "defense": [
+      1,
+      7,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 1.5,
+     "chance_moy": 36.7,
+     "ligne70": 3.5,
+     "chance70": 81.8,
+     "joueur": "Naz Reid",
+     "equipe": "Charlotte Hornets",
+     "stat": "trois-points",
+     "poste": "C",
+     "moyenne": 2.01,
+     "minutes": 34.3,
+     "defense": [
+      4,
+      10,
+      19
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 23.5,
+     "chance_moy": 47.6,
+     "ligne70": 28.5,
+     "chance70": 74.4,
+     "joueur": "Deni Avdija",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "poste": "F",
+     "moyenne": 23.52,
+     "minutes": 33.6,
+     "defense": [
+      10,
+      17,
+      2
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 7.5,
+     "chance_moy": 58.2,
+     "ligne70": 8.5,
+     "chance70": 71.3,
+     "joueur": "Deni Avdija",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "poste": "F",
+     "moyenne": 7.63,
+     "minutes": 33.6,
+     "defense": [
+      15,
+      7,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 10.5,
+     "chance_moy": 51.6,
+     "ligne70": 13.5,
+     "chance70": 72.5,
+     "joueur": "Donovan Clingan",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "poste": "C",
+     "moyenne": 10.34,
+     "minutes": 29.7,
+     "defense": [
+      10,
+      17,
+      2
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 10.5,
+     "chance_moy": 50.9,
+     "ligne70": 12.5,
+     "chance70": 71.5,
+     "joueur": "Donovan Clingan",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "poste": "C",
+     "moyenne": 10.72,
+     "minutes": 29.7,
+     "defense": [
+      15,
+      7,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 17.5,
+     "chance_moy": 38.1,
+     "ligne70": 23.5,
+     "chance70": 71.6,
+     "joueur": "Ja Morant",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 17.89,
+     "minutes": 31.1,
+     "defense": [
+      10,
+      17,
+      2
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 2.5,
+     "chance_moy": 35.6,
+     "ligne70": 4.5,
+     "chance70": 72.6,
+     "joueur": "Ja Morant",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "poste": "G",
+     "moyenne": 3.12,
+     "minutes": 31.1,
+     "defense": [
+      15,
+      7,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 11.5,
+     "chance_moy": 51.8,
+     "ligne70": 14.5,
+     "chance70": 72.3,
+     "joueur": "Scoot Henderson",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 11.82,
+     "minutes": 28.0,
+     "defense": [
+      10,
+      17,
+      2
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 2.5,
+     "chance_moy": 57.0,
+     "ligne70": 3.5,
+     "chance70": 72.7,
+     "joueur": "Scoot Henderson",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "poste": "G",
+     "moyenne": 2.6,
+     "minutes": 28.0,
+     "defense": [
+      15,
+      7,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 6.5,
+     "chance_moy": 49.8,
+     "ligne70": 9.5,
+     "chance70": 72.9,
+     "joueur": "Sidy Cissoko",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 7.12,
+     "minutes": 27.7,
+     "defense": [
+      10,
+      17,
+      2
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 3.5,
+     "chance_moy": 55.6,
+     "ligne70": 4.5,
+     "chance70": 74.2,
+     "joueur": "Sidy Cissoko",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "poste": "G",
+     "moyenne": 3.58,
+     "minutes": 27.7,
+     "defense": [
+      15,
+      7,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 13.5,
+     "chance_moy": 57.6,
+     "ligne70": 16.5,
+     "chance70": 72.3,
+     "joueur": "Toumani Camara",
+     "equipe": "Portland Trail Blazers",
+     "stat": "pts",
+     "poste": "F",
+     "moyenne": 13.31,
+     "minutes": 34.5,
+     "defense": [
+      10,
+      17,
+      2
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 4.5,
+     "chance_moy": 56.1,
+     "ligne70": 6.5,
+     "chance70": 83.5,
+     "joueur": "Toumani Camara",
+     "equipe": "Portland Trail Blazers",
+     "stat": "rebonds",
+     "poste": "F",
+     "moyenne": 4.52,
+     "minutes": 34.5,
+     "defense": [
+      15,
+      7,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ]
+    }
+   ]
   },
   {
    "match": "ORL@ATL",
    "lignes": [],
    "sures": [
-    {
-     "joueur": "Goga Bitadze",
-     "equipe": "Orlando Magic",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 95.0,
-     "cote_mini": 1.05,
-     "ev": null,
-     "moyenne": 7.45,
-     "minutes": 26.6,
-     "correction": "rebonds corrigés des absents adverses (Aaron Wiggins, Jalen Johnson) : x0.967",
-     "poste": "C",
-     "rang_poste": 30,
-     "postes_ok": false,
-     "defense": [
-      3,
-      15,
-      30
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "vert"
-     ],
-     "forme5": 9.6,
-     "moy20": 6.35,
-     "min20": 20.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 83.5,
-      "cote_mini": 1.2,
-      "tout_vert": false
-     }
-    },
     {
      "joueur": "Onyeka Okongwu",
      "equipe": "Atlanta Hawks",
@@ -22573,6 +23019,44 @@
       "cote": null,
       "chance": 78.1,
       "cote_mini": 1.28,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Goga Bitadze",
+     "equipe": "Orlando Magic",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 85.2,
+     "cote_mini": 1.17,
+     "ev": null,
+     "moyenne": 7.45,
+     "minutes": 26.6,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 30,
+     "postes_ok": false,
+     "defense": [
+      3,
+      15,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "forme5": 9.6,
+     "moy20": 6.35,
+     "min20": 20.4,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 65.4,
+      "cote_mini": 1.53,
       "tout_vert": false
      }
     },
@@ -22788,7 +23272,8 @@
     107.8,
     113.2
    ],
-   "handicap": "ATL -4.5"
+   "handicap": "ATL -4.5",
+   "pm": []
   },
   {
    "match": "CHI@DAL",
@@ -22834,6 +23319,45 @@
      }
     },
     {
+     "joueur": "Josh Giddey",
+     "equipe": "Chicago Bulls",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 94.1,
+     "cote_mini": 1.06,
+     "ev": null,
+     "moyenne": 6.89,
+     "minutes": 30.1,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 26,
+     "postes_ok": false,
+     "defense": [
+      26,
+      9,
+      14
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "forme5": 8.0,
+     "moy20": 6.9,
+     "min20": 29.2,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 78.7,
+      "cote_mini": 1.27,
+      "tout_vert": false
+     }
+    },
+    {
      "joueur": "Daniel Gafford",
      "equipe": "Dallas Mavericks",
      "stat": "pts",
@@ -22869,45 +23393,6 @@
       "cote": null,
       "chance": 73.9,
       "cote_mini": 1.35,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Josh Giddey",
-     "equipe": "Chicago Bulls",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 93.6,
-     "cote_mini": 1.07,
-     "ev": null,
-     "moyenne": 6.89,
-     "minutes": 30.1,
-     "correction": "rebonds corrigés des absents adverses (Kyrie Irving, P.J. Washington) : x0.979",
-     "poste": "G",
-     "rang_poste": 26,
-     "postes_ok": false,
-     "defense": [
-      26,
-      9,
-      14
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "orange"
-     ],
-     "forme5": 8.0,
-     "moy20": 6.9,
-     "min20": 29.2,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 77.5,
-      "cote_mini": 1.29,
       "tout_vert": false
      }
     },
@@ -23410,7 +23895,193 @@
     109.5,
     115.8
    ],
-   "handicap": "DAL -6.5"
+   "handicap": "DAL -6.5",
+   "pm": [
+    {
+     "sens": "plus de",
+     "ligne_moy": 7.5,
+     "chance_moy": 51.4,
+     "ligne70": 4.5,
+     "chance70": 73.7,
+     "joueur": "Caleb Martin",
+     "equipe": "Dallas Mavericks",
+     "stat": "pts",
+     "poste": "F",
+     "moyenne": 7.46,
+     "minutes": 25.1,
+     "defense": [
+      24,
+      16,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ]
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 3.5,
+     "chance_moy": 43.3,
+     "ligne70": 1.5,
+     "chance70": 74.8,
+     "joueur": "Caleb Martin",
+     "equipe": "Dallas Mavericks",
+     "stat": "passes",
+     "poste": "F",
+     "moyenne": 3.67,
+     "minutes": 25.1,
+     "defense": [
+      23,
+      22,
+      20
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ]
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 27.5,
+     "chance_moy": 52.1,
+     "ligne70": 23.5,
+     "chance70": 71.1,
+     "joueur": "Cooper Flagg",
+     "equipe": "Dallas Mavericks",
+     "stat": "pts",
+     "poste": "F",
+     "moyenne": 27.84,
+     "minutes": 37.1,
+     "defense": [
+      24,
+      16,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ]
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 7.5,
+     "chance_moy": 60.8,
+     "ligne70": 6.5,
+     "chance70": 75.7,
+     "joueur": "Cooper Flagg",
+     "equipe": "Dallas Mavericks",
+     "stat": "passes",
+     "poste": "F",
+     "moyenne": 8.15,
+     "minutes": 37.1,
+     "defense": [
+      23,
+      22,
+      20
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ]
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 12.5,
+     "chance_moy": 55.0,
+     "ligne70": 9.5,
+     "chance70": 73.9,
+     "joueur": "Daniel Gafford",
+     "equipe": "Dallas Mavericks",
+     "stat": "pts",
+     "poste": "F",
+     "moyenne": 12.87,
+     "minutes": 27.6,
+     "defense": [
+      24,
+      16,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ]
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 11.5,
+     "chance_moy": 51.0,
+     "ligne70": 7.5,
+     "chance70": 74.1,
+     "joueur": "Naji Marshall",
+     "equipe": "Dallas Mavericks",
+     "stat": "pts",
+     "poste": "F",
+     "moyenne": 12.0,
+     "minutes": 21.4,
+     "defense": [
+      24,
+      16,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ]
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 2.5,
+     "chance_moy": 57.6,
+     "ligne70": 1.5,
+     "chance70": 71.7,
+     "joueur": "Naji Marshall",
+     "equipe": "Dallas Mavericks",
+     "stat": "passes",
+     "poste": "F",
+     "moyenne": 2.96,
+     "minutes": 21.4,
+     "defense": [
+      23,
+      22,
+      20
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ]
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 10.5,
+     "chance_moy": 53.0,
+     "ligne70": 7.5,
+     "chance70": 70.8,
+     "joueur": "Zaccharie Risacher",
+     "equipe": "Dallas Mavericks",
+     "stat": "pts",
+     "poste": "F",
+     "moyenne": 10.58,
+     "minutes": 24.1,
+     "defense": [
+      24,
+      16,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ]
+    }
+   ]
   },
   {
    "match": "LAL@DEN",
@@ -23975,7 +24646,55 @@
     116.0,
     117.7
    ],
-   "handicap": "DEN -5.5"
+   "handicap": "DEN -5.5",
+   "pm": [
+    {
+     "sens": "plus de",
+     "ligne_moy": 4.5,
+     "chance_moy": 60.3,
+     "ligne70": 3.5,
+     "chance70": 73.4,
+     "joueur": "Austin Reaves",
+     "equipe": "Los Angeles Lakers",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 4.82,
+     "minutes": 36.3,
+     "defense": [
+      22,
+      29,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ]
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 6.5,
+     "chance_moy": 66.2,
+     "ligne70": 5.5,
+     "chance70": 76.5,
+     "joueur": "Luka Doncic",
+     "equipe": "Los Angeles Lakers",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 7.2,
+     "minutes": 36.5,
+     "defense": [
+      22,
+      29,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ]
+    }
+   ]
   },
   {
    "ligue": "NBL",
