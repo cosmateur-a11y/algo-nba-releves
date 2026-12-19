@@ -1,9 +1,9 @@
 {
  "date": "2026-12-19",
- "lu_utc": "2026-12-19T08:36Z",
- "lu_paris": "19/12 09h36",
+ "lu_utc": "2026-12-19T14:48Z",
+ "lu_paris": "19/12 15h48",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 19/12 03:30 AM ET + ESPN",
+ "espn": "rapport NBA 19/12 09:45 AM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -21883,6 +21883,7 @@
      "forme5": 11.0,
      "moy20": 16.75,
      "min20": 34.0,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 9.5,
       "cote": null,
@@ -21921,6 +21922,7 @@
      "forme5": 15.2,
      "moy20": 14.4,
      "min20": 28.6,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 9.5,
       "cote": null,
@@ -21959,6 +21961,7 @@
      "forme5": 14.6,
      "moy20": 12.75,
      "min20": 33.0,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 9.5,
       "cote": null,
@@ -21997,6 +22000,7 @@
      "forme5": 10.0,
      "moy20": 10.9,
      "min20": 30.3,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 6.5,
       "cote": null,
@@ -22035,6 +22039,7 @@
      "forme5": 3.6,
      "moy20": 2.55,
      "min20": 33.0,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 1.5,
       "cote": null,
@@ -22073,6 +22078,7 @@
      "forme5": 24.4,
      "moy20": 24.25,
      "min20": 33.5,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 19.5,
       "cote": null,
@@ -22111,6 +22117,7 @@
      "forme5": 2.0,
      "moy20": 2.1,
      "min20": 34.0,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 1.5,
       "cote": null,
@@ -22156,6 +22163,123 @@
       "cote_mini": 1.53,
       "tout_vert": false
      }
+    },
+    {
+     "joueur": "Deni Avdija",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 83.0,
+     "cote_mini": 1.2,
+     "ev": null,
+     "moyenne": 2.06,
+     "minutes": 33.6,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 15,
+     "postes_ok": false,
+     "defense": [
+      19,
+      15,
+      24
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "forme5": 2.4,
+     "moy20": 2.25,
+     "min20": 33.5,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 55.4,
+      "cote_mini": 1.81,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Scoot Henderson",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 77.9,
+     "cote_mini": 1.28,
+     "ev": null,
+     "moyenne": 1.72,
+     "minutes": 28.0,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 19,
+     "postes_ok": false,
+     "defense": [
+      19,
+      15,
+      24
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "forme5": 2.6,
+     "moy20": 1.8,
+     "min20": 26.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 49.6,
+      "cote_mini": 2.02,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Ja Morant",
+     "equipe": "Portland Trail Blazers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 75.9,
+     "cote_mini": 1.32,
+     "ev": null,
+     "moyenne": 1.63,
+     "minutes": 31.1,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 19,
+     "postes_ok": false,
+     "defense": [
+      19,
+      15,
+      24
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "forme5": 1.6,
+     "moy20": 1.45,
+     "min20": 29.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 45.6,
+      "cote_mini": 2.19,
+      "tout_vert": false
+     }
     }
    ],
    "toutes": [],
@@ -22188,7 +22312,6 @@
     "Jrue Holiday : Out (ESPN)",
     "Jrue Holiday : Out (ESPN)",
     "Jrue Holiday : Out (ESPN)",
-    "Brandon Miller : Day-To-Day (ESPN)",
     "Brandon Miller : Day-To-Day (ESPN)",
     "Brandon Miller : Day-To-Day (ESPN)",
     "Brandon Miller : Day-To-Day (ESPN)",
@@ -22327,6 +22450,7 @@
      "forme5": 9.6,
      "moy20": 6.35,
      "min20": 20.4,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 4.5,
       "cote": null,
@@ -22365,6 +22489,7 @@
      "forme5": 17.2,
      "moy20": 14.85,
      "min20": 31.4,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 9.5,
       "cote": null,
@@ -22403,6 +22528,7 @@
      "forme5": 3.0,
      "moy20": 3.05,
      "min20": 32.1,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 1.5,
       "cote": null,
@@ -22441,11 +22567,90 @@
      "forme5": 2.6,
      "moy20": 3.4,
      "min20": 30.0,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 1.5,
       "cote": null,
       "chance": 78.1,
       "cote_mini": 1.28,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 83.2,
+     "cote_mini": 1.2,
+     "ev": null,
+     "moyenne": 2.28,
+     "minutes": 30.1,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 22,
+     "postes_ok": false,
+     "defense": [
+      20,
+      22,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "forme5": 2.8,
+     "moy20": 2.05,
+     "min20": 31.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 57.6,
+      "cote_mini": 1.74,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Luguentz Dort",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 82.6,
+     "cote_mini": 1.21,
+     "ev": null,
+     "moyenne": 1.66,
+     "minutes": 26.4,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 20,
+     "postes_ok": false,
+     "defense": [
+      20,
+      22,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "forme5": 1.0,
+     "moy20": 1.65,
+     "min20": 25.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 56.5,
+      "cote_mini": 1.77,
       "tout_vert": false
      }
     }
@@ -22619,6 +22824,7 @@
      "forme5": 11.0,
      "moy20": 7.95,
      "min20": 35.6,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 6.5,
       "cote": null,
@@ -22657,6 +22863,7 @@
      "forme5": 19.4,
      "moy20": 11.1,
      "min20": 24.2,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 9.5,
       "cote": null,
@@ -22695,6 +22902,7 @@
      "forme5": 8.0,
      "moy20": 6.9,
      "min20": 29.2,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 4.5,
       "cote": null,
@@ -22733,6 +22941,7 @@
      "forme5": 20.4,
      "moy20": 20.0,
      "min20": 27.9,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 14.5,
       "cote": null,
@@ -22771,6 +22980,7 @@
      "forme5": 10.2,
      "moy20": 10.0,
      "min20": 22.3,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 9.5,
       "cote": null,
@@ -22809,6 +23019,7 @@
      "forme5": 2.6,
      "moy20": 2.3,
      "min20": 27.9,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 1.5,
       "cote": null,
@@ -22847,6 +23058,7 @@
      "forme5": 13.8,
      "moy20": 12.65,
      "min20": 21.0,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 9.5,
       "cote": null,
@@ -22885,6 +23097,7 @@
      "forme5": 12.6,
      "moy20": 11.55,
      "min20": 29.2,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 9.5,
       "cote": null,
@@ -22923,6 +23136,7 @@
      "forme5": 7.6,
      "moy20": 9.05,
      "min20": 29.2,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 6.5,
       "cote": null,
@@ -22961,6 +23175,7 @@
      "forme5": 10.4,
      "moy20": 8.9,
      "min20": 22.1,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 9.5,
       "cote": null,
@@ -22999,6 +23214,7 @@
      "forme5": 30.4,
      "moy20": 25.5,
      "min20": 35.6,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 24.5,
       "cote": null,
@@ -23037,11 +23253,90 @@
      "forme5": 2.2,
      "moy20": 2.4,
      "min20": 29.4,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 1.5,
       "cote": null,
       "chance": 61.3,
       "cote_mini": 1.63,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Buddy Hield",
+     "equipe": "Chicago Bulls",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 82.9,
+     "cote_mini": 1.21,
+     "ev": null,
+     "moyenne": 2.14,
+     "minutes": 21.1,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 27,
+     "postes_ok": false,
+     "defense": [
+      27,
+      16,
+      1
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 2.4,
+     "moy20": 2.95,
+     "min20": 21.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 57.6,
+      "cote_mini": 1.74,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Jalen Smith",
+     "equipe": "Chicago Bulls",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 81.0,
+     "cote_mini": 1.23,
+     "ev": null,
+     "moyenne": 1.77,
+     "minutes": 25.9,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 16,
+     "postes_ok": false,
+     "defense": [
+      27,
+      16,
+      1
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 1.4,
+     "moy20": 2.1,
+     "min20": 26.3,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 53.1,
+      "cote_mini": 1.88,
       "tout_vert": false
      }
     }
@@ -23151,6 +23446,7 @@
      "forme5": 6.8,
      "moy20": 6.55,
      "min20": 36.6,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 4.5,
       "cote": null,
@@ -23189,6 +23485,7 @@
      "forme5": 2.6,
      "moy20": 2.95,
      "min20": 35.7,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 1.5,
       "cote": null,
@@ -23227,6 +23524,7 @@
      "forme5": 10.4,
      "moy20": 11.6,
      "min20": 32.3,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 9.5,
       "cote": null,
@@ -23265,6 +23563,7 @@
      "forme5": 5.6,
      "moy20": 5.2,
      "min20": 35.7,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 4.5,
       "cote": null,
@@ -23303,6 +23602,7 @@
      "forme5": 14.4,
      "moy20": 9.75,
      "min20": 21.1,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 9.5,
       "cote": null,
@@ -23341,6 +23641,7 @@
      "forme5": 10.2,
      "moy20": 13.2,
      "min20": 32.5,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 9.5,
       "cote": null,
@@ -23379,6 +23680,7 @@
      "forme5": 23.2,
      "moy20": 26.6,
      "min20": 35.7,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 19.5,
       "cote": null,
@@ -23455,11 +23757,129 @@
      "forme5": 7.0,
      "moy20": 5.0,
      "min20": 36.5,
+     "plus_bas_propose": true,
      "monter": {
       "ligne": 4.5,
       "cote": null,
       "chance": 60.3,
       "cote_mini": 1.66,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Christian Braun",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 79.7,
+     "cote_mini": 1.25,
+     "ev": null,
+     "moyenne": 4.75,
+     "minutes": 32.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 22,
+     "postes_ok": false,
+     "defense": [
+      22,
+      12,
+      6
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 3.6,
+     "moy20": 4.45,
+     "min20": 32.5,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 46.3,
+      "cote_mini": 2.16,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 77.4,
+     "cote_mini": 1.29,
+     "ev": null,
+     "moyenne": 4.25,
+     "minutes": 35.8,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 22,
+     "postes_ok": false,
+     "defense": [
+      22,
+      12,
+      6
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 3.4,
+     "moy20": 4.25,
+     "min20": 35.7,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 43.4,
+      "cote_mini": 2.3,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Austin Reaves",
+     "equipe": "Los Angeles Lakers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 75.6,
+     "cote_mini": 1.32,
+     "ev": null,
+     "moyenne": 4.31,
+     "minutes": 36.3,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 18,
+     "postes_ok": false,
+     "defense": [
+      18,
+      14,
+      22
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "forme5": 5.6,
+     "moy20": 4.2,
+     "min20": 36.5,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 42.6,
+      "cote_mini": 2.35,
       "tout_vert": false
      }
     }
