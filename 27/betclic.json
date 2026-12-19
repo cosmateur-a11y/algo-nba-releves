@@ -1,9 +1,9 @@
 {
  "date": "2026-12-19",
- "lu_utc": "2026-12-19T15:43Z",
- "lu_paris": "19/12 16h43",
+ "lu_utc": "2026-12-19T16:37Z",
+ "lu_paris": "19/12 17h37",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 19/12 10:30 AM ET + ESPN",
+ "espn": "rapport NBA 19/12 11:30 AM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -21932,45 +21932,6 @@
      }
     },
     {
-     "joueur": "Moussa Diabate",
-     "equipe": "Charlotte Hornets",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 90.7,
-     "cote_mini": 1.1,
-     "ev": null,
-     "moyenne": 9.6,
-     "minutes": 29.8,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 22,
-     "postes_ok": false,
-     "defense": [
-      9,
-      22,
-      10
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "rouge"
-     ],
-     "forme5": 10.0,
-     "moy20": 10.9,
-     "min20": 30.3,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 76.1,
-      "cote_mini": 1.31,
-      "tout_vert": false
-     }
-    },
-    {
      "joueur": "Toumani Camara",
      "equipe": "Portland Trail Blazers",
      "stat": "pts",
@@ -22006,6 +21967,45 @@
       "cote": null,
       "chance": 66.1,
       "cote_mini": 1.51,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Moussa Diabate",
+     "equipe": "Charlotte Hornets",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 90.1,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 9.6,
+     "minutes": 29.8,
+     "correction": "rebonds corrigés des absents adverses (Jrue Holiday) : x0.984",
+     "poste": "F",
+     "rang_poste": 22,
+     "postes_ok": false,
+     "defense": [
+      9,
+      22,
+      10
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "forme5": 10.0,
+     "moy20": 10.9,
+     "min20": 30.3,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 75.0,
+      "cote_mini": 1.33,
       "tout_vert": false
      }
     },
@@ -22414,6 +22414,9 @@
     109.0,
     103.0
    ],
+   "releve": {
+    "home_win": 0.46
+   },
    "handicap": "POR -4.5",
    "pm": [
     {
@@ -22906,6 +22909,45 @@
    "lignes": [],
    "sures": [
     {
+     "joueur": "Goga Bitadze",
+     "equipe": "Orlando Magic",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 95.0,
+     "cote_mini": 1.05,
+     "ev": null,
+     "moyenne": 7.45,
+     "minutes": 26.6,
+     "correction": "rebonds corrigés des absents adverses (Aaron Wiggins, Jalen Johnson) : x0.967",
+     "poste": "C",
+     "rang_poste": 30,
+     "postes_ok": false,
+     "defense": [
+      3,
+      15,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "vert"
+     ],
+     "forme5": 9.6,
+     "moy20": 6.35,
+     "min20": 20.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 83.5,
+      "cote_mini": 1.2,
+      "tout_vert": false
+     }
+    },
+    {
      "joueur": "Onyeka Okongwu",
      "equipe": "Atlanta Hawks",
      "stat": "pts",
@@ -23019,44 +23061,6 @@
       "cote": null,
       "chance": 78.1,
       "cote_mini": 1.28,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Goga Bitadze",
-     "equipe": "Orlando Magic",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 85.2,
-     "cote_mini": 1.17,
-     "ev": null,
-     "moyenne": 7.45,
-     "minutes": 26.6,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 30,
-     "postes_ok": false,
-     "defense": [
-      3,
-      15,
-      30
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "vert"
-     ],
-     "forme5": 9.6,
-     "moy20": 6.35,
-     "min20": 20.4,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 65.4,
-      "cote_mini": 1.53,
       "tout_vert": false
      }
     },
@@ -23272,6 +23276,9 @@
     107.8,
     113.2
    ],
+   "releve": {
+    "home_win": 0.564
+   },
    "handicap": "ATL -4.5",
    "pm": []
   },
@@ -23319,45 +23326,6 @@
      }
     },
     {
-     "joueur": "Josh Giddey",
-     "equipe": "Chicago Bulls",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 94.1,
-     "cote_mini": 1.06,
-     "ev": null,
-     "moyenne": 6.89,
-     "minutes": 30.1,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 26,
-     "postes_ok": false,
-     "defense": [
-      26,
-      9,
-      14
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "orange"
-     ],
-     "forme5": 8.0,
-     "moy20": 6.9,
-     "min20": 29.2,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 78.7,
-      "cote_mini": 1.27,
-      "tout_vert": false
-     }
-    },
-    {
      "joueur": "Daniel Gafford",
      "equipe": "Dallas Mavericks",
      "stat": "pts",
@@ -23393,6 +23361,45 @@
       "cote": null,
       "chance": 73.9,
       "cote_mini": 1.35,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Josh Giddey",
+     "equipe": "Chicago Bulls",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 93.6,
+     "cote_mini": 1.07,
+     "ev": null,
+     "moyenne": 6.89,
+     "minutes": 30.1,
+     "correction": "rebonds corrigés des absents adverses (Kyrie Irving, P.J. Washington) : x0.979",
+     "poste": "G",
+     "rang_poste": 26,
+     "postes_ok": false,
+     "defense": [
+      26,
+      9,
+      14
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "forme5": 8.0,
+     "moy20": 6.9,
+     "min20": 29.2,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 77.5,
+      "cote_mini": 1.29,
       "tout_vert": false
      }
     },
@@ -23895,6 +23902,9 @@
     109.5,
     115.8
    ],
+   "releve": {
+    "home_win": 0.606
+   },
    "handicap": "DAL -6.5",
    "pm": [
     {
@@ -24095,10 +24105,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 92.2,
+     "chance": 92.4,
      "cote_mini": 1.08,
      "ev": null,
-     "moyenne": 6.15,
+     "moyenne": 6.16,
      "minutes": 36.5,
      "correction": "",
      "poste": "G",
@@ -24121,8 +24131,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 73.8,
-      "cote_mini": 1.36,
+      "chance": 73.9,
+      "cote_mini": 1.35,
       "tout_vert": false
      }
     },
@@ -24137,7 +24147,7 @@
      "chance": 91.6,
      "cote_mini": 1.09,
      "ev": null,
-     "moyenne": 2.63,
+     "moyenne": 2.64,
      "minutes": 35.8,
      "correction": "",
      "poste": "G",
@@ -24173,10 +24183,10 @@
      "bookmaker": "Winamax",
      "ligne": 6.5,
      "cote": null,
-     "chance": 90.6,
+     "chance": 90.7,
      "cote_mini": 1.1,
      "ev": null,
-     "moyenne": 10.9,
+     "moyenne": 10.96,
      "minutes": 33.6,
      "correction": "",
      "poste": "C",
@@ -24199,8 +24209,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 62.1,
-      "cote_mini": 1.61,
+      "chance": 61.7,
+      "cote_mini": 1.62,
       "tout_vert": false
      }
     },
@@ -24238,7 +24248,7 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 67.5,
+      "chance": 67.4,
       "cote_mini": 1.48,
       "tout_vert": false
      }
@@ -24251,10 +24261,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 89.4,
-     "cote_mini": 1.12,
+     "chance": 89.9,
+     "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 10.89,
+     "moyenne": 10.93,
      "minutes": 20.5,
      "correction": "",
      "poste": "G",
@@ -24277,7 +24287,7 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 63.1,
+      "chance": 63.3,
       "cote_mini": 1.58,
       "tout_vert": false
      }
@@ -24290,10 +24300,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 89.4,
-     "cote_mini": 1.12,
+     "chance": 89.7,
+     "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 11.89,
+     "moyenne": 11.86,
      "minutes": 32.2,
      "correction": "",
      "poste": "G",
@@ -24329,10 +24339,10 @@
      "bookmaker": "Winamax",
      "ligne": 14.5,
      "cote": null,
-     "chance": 89.0,
+     "chance": 89.5,
      "cote_mini": 1.12,
      "ev": null,
-     "moyenne": 24.8,
+     "moyenne": 24.84,
      "minutes": 35.8,
      "correction": "",
      "poste": "G",
@@ -24355,8 +24365,8 @@
      "monter": {
       "ligne": 19.5,
       "cote": null,
-      "chance": 73.1,
-      "cote_mini": 1.37,
+      "chance": 73.8,
+      "cote_mini": 1.36,
       "tout_vert": false
      }
     },
@@ -24368,7 +24378,7 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 86.7,
+     "chance": 86.8,
      "cote_mini": 1.15,
      "ev": null,
      "moyenne": 7.2,
@@ -24393,8 +24403,8 @@
      "monter": {
       "ligne": 6.5,
       "cote": null,
-      "chance": 66.2,
-      "cote_mini": 1.51,
+      "chance": 66.7,
+      "cote_mini": 1.5,
       "tout_vert": false
      }
     },
@@ -24406,10 +24416,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 86.5,
-     "cote_mini": 1.16,
+     "chance": 86.6,
+     "cote_mini": 1.15,
      "ev": null,
-     "moyenne": 4.82,
+     "moyenne": 4.84,
      "minutes": 36.3,
      "correction": "",
      "poste": "G",
@@ -24432,8 +24442,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 60.3,
-      "cote_mini": 1.66,
+      "chance": 61.2,
+      "cote_mini": 1.63,
       "tout_vert": false
      }
     },
@@ -24445,10 +24455,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 79.7,
-     "cote_mini": 1.25,
+     "chance": 79.4,
+     "cote_mini": 1.26,
      "ev": null,
-     "moyenne": 4.75,
+     "moyenne": 4.74,
      "minutes": 32.2,
      "correction": "",
      "poste": "G",
@@ -24471,8 +24481,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 46.3,
-      "cote_mini": 2.16,
+      "chance": 46.7,
+      "cote_mini": 2.14,
       "tout_vert": false
      }
     },
@@ -24484,10 +24494,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 77.4,
-     "cote_mini": 1.29,
+     "chance": 78.3,
+     "cote_mini": 1.28,
      "ev": null,
-     "moyenne": 4.25,
+     "moyenne": 4.29,
      "minutes": 35.8,
      "correction": "",
      "poste": "G",
@@ -24510,8 +24520,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 43.4,
-      "cote_mini": 2.3,
+      "chance": 43.6,
+      "cote_mini": 2.29,
       "tout_vert": false
      }
     },
@@ -24523,10 +24533,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 75.6,
+     "chance": 75.5,
      "cote_mini": 1.32,
      "ev": null,
-     "moyenne": 4.31,
+     "moyenne": 4.3,
      "minutes": 36.3,
      "correction": "",
      "poste": "G",
@@ -24549,8 +24559,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 42.6,
-      "cote_mini": 2.35,
+      "chance": 41.7,
+      "cote_mini": 2.4,
       "tout_vert": false
      }
     }
@@ -24644,21 +24654,24 @@
    ],
    "score_m20": [
     116.0,
-    117.7
+    117.5
    ],
+   "releve": {
+    "home_win": 0.425
+   },
    "handicap": "DEN -5.5",
    "pm": [
     {
      "sens": "plus de",
      "ligne_moy": 4.5,
-     "chance_moy": 60.3,
+     "chance_moy": 61.2,
      "ligne70": 3.5,
-     "chance70": 73.4,
+     "chance70": 73.9,
      "joueur": "Austin Reaves",
      "equipe": "Los Angeles Lakers",
      "stat": "passes",
      "poste": "G",
-     "moyenne": 4.82,
+     "moyenne": 4.84,
      "minutes": 36.3,
      "defense": [
       22,
@@ -24674,9 +24687,9 @@
     {
      "sens": "plus de",
      "ligne_moy": 6.5,
-     "chance_moy": 66.2,
+     "chance_moy": 66.7,
      "ligne70": 5.5,
-     "chance70": 76.5,
+     "chance70": 76.8,
      "joueur": "Luka Doncic",
      "equipe": "Los Angeles Lakers",
      "stat": "passes",
