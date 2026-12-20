@@ -1,9 +1,9 @@
 {
  "date": "2026-12-20",
- "lu_utc": "2026-12-20T20:10Z",
- "lu_paris": "20/12 21h10",
+ "lu_utc": "2026-12-20T20:37Z",
+ "lu_paris": "20/12 21h37",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 20/12 03:00 PM ET + ESPN",
+ "espn": "rapport NBA 20/12 03:30 PM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -33099,1235 +33099,6 @@
    ]
   },
   {
-   "match": "HOU@TOR",
-   "lignes": [],
-   "sures": [
-    {
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 94.4,
-     "cote_mini": 1.06,
-     "ev": null,
-     "moyenne": 20.91,
-     "minutes": 33.2,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 22,
-     "postes_ok": false,
-     "defense": [
-      23,
-      3,
-      22
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 22.8,
-     "moy20": 22.05,
-     "min20": 32.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 82.7,
-      "cote_mini": 1.21,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 92.8,
-     "cote_mini": 1.08,
-     "ev": null,
-     "moyenne": 6.99,
-     "minutes": 33.2,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 23,
-     "postes_ok": false,
-     "defense": [
-      15,
-      2,
-      23
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 8.4,
-     "moy20": 7.35,
-     "min20": 32.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 74.5,
-      "cote_mini": 1.34,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "RJ Barrett",
-     "equipe": "Toronto Raptors",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 90.2,
-     "cote_mini": 1.11,
-     "ev": null,
-     "moyenne": 6.72,
-     "minutes": 34.1,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 17,
-     "postes_ok": false,
-     "defense": [
-      1,
-      17,
-      3
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "forme5": 4.4,
-     "moy20": 6.0,
-     "min20": 34.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 69.6,
-      "cote_mini": 1.44,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 89.2,
-     "cote_mini": 1.12,
-     "ev": null,
-     "moyenne": 8.78,
-     "minutes": 33.2,
-     "correction": "rebonds corrigés des absents adverses (Jakob Poeltl, Scottie Barnes) : x0.954",
-     "poste": "C",
-     "rang_poste": 20,
-     "postes_ok": false,
-     "defense": [
-      11,
-      5,
-      20
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "orange"
-     ],
-     "forme5": 8.4,
-     "moy20": 8.75,
-     "min20": 32.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 71.1,
-      "cote_mini": 1.41,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Immanuel Quickley",
-     "equipe": "Toronto Raptors",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 89.2,
-     "cote_mini": 1.12,
-     "ev": null,
-     "moyenne": 2.58,
-     "minutes": 33.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 17,
-     "postes_ok": false,
-     "defense": [
-      17,
-      6,
-      3
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 1.8,
-     "moy20": 2.4,
-     "min20": 33.5,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 68.6,
-      "cote_mini": 1.46,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Ja'Kobe Walter",
-     "equipe": "Toronto Raptors",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 89.1,
-     "cote_mini": 1.12,
-     "ev": null,
-     "moyenne": 12.5,
-     "minutes": 30.9,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 16,
-     "postes_ok": false,
-     "defense": [
-      16,
-      8,
-      5
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 11.2,
-     "moy20": 11.1,
-     "min20": 32.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 64.6,
-      "cote_mini": 1.55,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Immanuel Quickley",
-     "equipe": "Toronto Raptors",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 88.7,
-     "cote_mini": 1.13,
-     "ev": null,
-     "moyenne": 18.72,
-     "minutes": 33.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 16,
-     "postes_ok": false,
-     "defense": [
-      16,
-      8,
-      5
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 16.8,
-     "moy20": 17.05,
-     "min20": 33.5,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 68.4,
-      "cote_mini": 1.46,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Collin Murray-Boyles",
-     "equipe": "Toronto Raptors",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 87.8,
-     "cote_mini": 1.14,
-     "ev": null,
-     "moyenne": 6.07,
-     "minutes": 24.6,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 17,
-     "postes_ok": false,
-     "defense": [
-      1,
-      17,
-      3
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "forme5": 5.2,
-     "moy20": 5.0,
-     "min20": 23.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 64.1,
-      "cote_mini": 1.56,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Fred VanVleet",
-     "equipe": "Houston Rockets",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 87.3,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 5.85,
-     "minutes": 29.1,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 15,
-     "postes_ok": false,
-     "defense": [
-      15,
-      2,
-      23
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 6.6,
-     "moy20": 5.75,
-     "min20": 29.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 56.1,
-      "cote_mini": 1.78,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Fred VanVleet",
-     "equipe": "Houston Rockets",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 86.9,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 10.2,
-     "minutes": 29.1,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 23,
-     "postes_ok": false,
-     "defense": [
-      23,
-      3,
-      22
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 8.0,
-     "moy20": 12.9,
-     "min20": 29.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 59.1,
-      "cote_mini": 1.69,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Amen Thompson",
-     "equipe": "Houston Rockets",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 86.7,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 16.58,
-     "minutes": 32.8,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 23,
-     "postes_ok": false,
-     "defense": [
-      23,
-      3,
-      22
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 19.0,
-     "moy20": 17.4,
-     "min20": 32.1,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 60.9,
-      "cote_mini": 1.64,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Ja'Kobe Walter",
-     "equipe": "Toronto Raptors",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 86.3,
-     "cote_mini": 1.16,
-     "ev": null,
-     "moyenne": 2.32,
-     "minutes": 30.9,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 17,
-     "postes_ok": false,
-     "defense": [
-      17,
-      6,
-      3
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 2.0,
-     "moy20": 2.05,
-     "min20": 32.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 63.8,
-      "cote_mini": 1.57,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Allen Graves",
-     "equipe": "Toronto Raptors",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 85.4,
-     "cote_mini": 1.17,
-     "ev": null,
-     "moyenne": 5.63,
-     "minutes": 24.5,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 17,
-     "postes_ok": false,
-     "defense": [
-      1,
-      17,
-      3
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "forme5": 4.8,
-     "moy20": 4.55,
-     "min20": 22.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 59.2,
-      "cote_mini": 1.69,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Jamal Shead",
-     "equipe": "Toronto Raptors",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 81.2,
-     "cote_mini": 1.23,
-     "ev": null,
-     "moyenne": 9.12,
-     "minutes": 23.0,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 16,
-     "postes_ok": false,
-     "defense": [
-      16,
-      8,
-      5
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 5.8,
-     "moy20": 8.3,
-     "min20": 23.8,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 45.5,
-      "cote_mini": 2.2,
-      "tout_vert": false
-     }
-    }
-   ],
-   "toutes": [],
-   "ecartees": [],
-   "tipoff_utc": "2026-12-20T20:30:00Z",
-   "equipes": [
-    "Houston Rockets",
-    "Toronto Raptors"
-   ],
-   "absents": [
-    {
-     "joueur": "Bruce Thornton",
-     "equipe": "Houston Rockets",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": ""
-    },
-    {
-     "joueur": "Julian Phillips",
-     "equipe": "Houston Rockets",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": ""
-    },
-    {
-     "joueur": "Quadir Copeland",
-     "equipe": "Houston Rockets",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": ""
-    },
-    {
-     "joueur": "Steven Adams",
-     "equipe": "Houston Rockets",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Adams (back) won't play Sunday in Toronto."
-    },
-    {
-     "joueur": "Jaden Bradley",
-     "equipe": "Toronto Raptors",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": ""
-    },
-    {
-     "joueur": "Jakob Poeltl",
-     "equipe": "Toronto Raptors",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Poeltl (oblique) is listed as out for Sunday's game versus the Rockets, Blake Murphy of Sportsnet.ca reports."
-    },
-    {
-     "joueur": "Kawhi Leonard",
-     "equipe": "Toronto Raptors",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter M"
-    },
-    {
-     "joueur": "Scottie Barnes",
-     "equipe": "Toronto Raptors",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided st"
-    },
-    {
-     "joueur": "Trayce Jackson-Davis",
-     "equipe": "Toronto Raptors",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports."
-    }
-   ],
-   "score_m20": [
-    115.4,
-    109.5
-   ],
-   "releve": {
-    "home_win": 0.331
-   },
-   "handicap": "HOU -8.5",
-   "pm": [
-    {
-     "sens": "moins de",
-     "ligne_moy": 8.5,
-     "chance_moy": 50.8,
-     "ligne70": 12.5,
-     "chance70": 73.4,
-     "joueur": "Allen Graves",
-     "equipe": "Toronto Raptors",
-     "stat": "pts",
-     "poste": "F",
-     "moyenne": 9.1,
-     "minutes": 24.5,
-     "defense": [
-      16,
-      8,
-      5
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 5.5,
-     "chance_moy": 55.2,
-     "ligne70": 7.5,
-     "chance70": 79.0,
-     "joueur": "Allen Graves",
-     "equipe": "Toronto Raptors",
-     "stat": "rebonds",
-     "poste": "F",
-     "moyenne": 5.63,
-     "minutes": 24.5,
-     "defense": [
-      1,
-      17,
-      3
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 0.5,
-     "chance_moy": 34.9,
-     "ligne70": 2.5,
-     "chance70": 86.5,
-     "joueur": "Allen Graves",
-     "equipe": "Toronto Raptors",
-     "stat": "trois-points",
-     "poste": "F",
-     "moyenne": 1.23,
-     "minutes": 24.5,
-     "defense": [
-      17,
-      6,
-      3
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 10.5,
-     "chance_moy": 45.9,
-     "ligne70": 14.5,
-     "chance70": 72.7,
-     "joueur": "Collin Murray-Boyles",
-     "equipe": "Toronto Raptors",
-     "stat": "pts",
-     "poste": "F",
-     "moyenne": 10.88,
-     "minutes": 24.6,
-     "defense": [
-      16,
-      8,
-      5
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 5.5,
-     "chance_moy": 49.8,
-     "ligne70": 7.5,
-     "chance70": 74.3,
-     "joueur": "Collin Murray-Boyles",
-     "equipe": "Toronto Raptors",
-     "stat": "rebonds",
-     "poste": "F",
-     "moyenne": 6.07,
-     "minutes": 24.6,
-     "defense": [
-      1,
-      17,
-      3
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 1.5,
-     "chance_moy": 42.5,
-     "ligne70": 3.5,
-     "chance70": 77.8,
-     "joueur": "Collin Murray-Boyles",
-     "equipe": "Toronto Raptors",
-     "stat": "passes",
-     "poste": "F",
-     "moyenne": 1.93,
-     "minutes": 24.6,
-     "defense": [
-      8,
-      11,
-      7
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 18.5,
-     "chance_moy": 54.4,
-     "ligne70": 22.5,
-     "chance70": 72.0,
-     "joueur": "Immanuel Quickley",
-     "equipe": "Toronto Raptors",
-     "stat": "pts",
-     "poste": "G",
-     "moyenne": 18.72,
-     "minutes": 33.4,
-     "defense": [
-      16,
-      8,
-      5
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 4.5,
-     "chance_moy": 65.3,
-     "ligne70": 5.5,
-     "chance70": 76.1,
-     "joueur": "Immanuel Quickley",
-     "equipe": "Toronto Raptors",
-     "stat": "rebonds",
-     "poste": "G",
-     "moyenne": 4.6,
-     "minutes": 33.4,
-     "defense": [
-      1,
-      17,
-      3
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 7.5,
-     "chance_moy": 56.8,
-     "ligne70": 9.5,
-     "chance70": 72.6,
-     "joueur": "Immanuel Quickley",
-     "equipe": "Toronto Raptors",
-     "stat": "passes",
-     "poste": "G",
-     "moyenne": 7.63,
-     "minutes": 33.4,
-     "defense": [
-      8,
-      11,
-      7
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 55.2,
-     "ligne70": 3.5,
-     "chance70": 72.9,
-     "joueur": "Immanuel Quickley",
-     "equipe": "Toronto Raptors",
-     "stat": "trois-points",
-     "poste": "G",
-     "moyenne": 2.58,
-     "minutes": 33.4,
-     "defense": [
-      17,
-      6,
-      3
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 12.5,
-     "chance_moy": 54.2,
-     "ligne70": 15.5,
-     "chance70": 70.8,
-     "joueur": "Ja'Kobe Walter",
-     "equipe": "Toronto Raptors",
-     "stat": "pts",
-     "poste": "G",
-     "moyenne": 12.5,
-     "minutes": 30.9,
-     "defense": [
-      16,
-      8,
-      5
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 4.5,
-     "chance_moy": 67.0,
-     "ligne70": 5.5,
-     "chance70": 77.3,
-     "joueur": "Ja'Kobe Walter",
-     "equipe": "Toronto Raptors",
-     "stat": "rebonds",
-     "poste": "G",
-     "moyenne": 4.43,
-     "minutes": 30.9,
-     "defense": [
-      1,
-      17,
-      3
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 1.5,
-     "chance_moy": 44.0,
-     "ligne70": 3.5,
-     "chance70": 79.4,
-     "joueur": "Ja'Kobe Walter",
-     "equipe": "Toronto Raptors",
-     "stat": "passes",
-     "poste": "G",
-     "moyenne": 2.08,
-     "minutes": 30.9,
-     "defense": [
-      8,
-      11,
-      7
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 59.2,
-     "ligne70": 3.5,
-     "chance70": 76.5,
-     "joueur": "Ja'Kobe Walter",
-     "equipe": "Toronto Raptors",
-     "stat": "trois-points",
-     "poste": "G",
-     "moyenne": 2.32,
-     "minutes": 30.9,
-     "defense": [
-      17,
-      6,
-      3
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 8.5,
-     "chance_moy": 47.4,
-     "ligne70": 12.5,
-     "chance70": 70.5,
-     "joueur": "Jamal Shead",
-     "equipe": "Toronto Raptors",
-     "stat": "pts",
-     "poste": "G",
-     "moyenne": 9.12,
-     "minutes": 23.0,
-     "defense": [
-      16,
-      8,
-      5
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 66.4,
-     "ligne70": 3.5,
-     "chance70": 79.2,
-     "joueur": "Jamal Shead",
-     "equipe": "Toronto Raptors",
-     "stat": "rebonds",
-     "poste": "G",
-     "moyenne": 2.34,
-     "minutes": 23.0,
-     "defense": [
-      1,
-      17,
-      3
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 6.5,
-     "chance_moy": 51.9,
-     "ligne70": 8.5,
-     "chance70": 72.9,
-     "joueur": "Jamal Shead",
-     "equipe": "Toronto Raptors",
-     "stat": "passes",
-     "poste": "G",
-     "moyenne": 6.51,
-     "minutes": 23.0,
-     "defense": [
-      8,
-      11,
-      7
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 0.5,
-     "chance_moy": 31.1,
-     "ligne70": 2.5,
-     "chance70": 85.5,
-     "joueur": "Jamal Shead",
-     "equipe": "Toronto Raptors",
-     "stat": "trois-points",
-     "poste": "G",
-     "moyenne": 1.18,
-     "minutes": 23.0,
-     "defense": [
-      17,
-      6,
-      3
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 9.5,
-     "chance_moy": 50.4,
-     "ligne70": 13.5,
-     "chance70": 74.5,
-     "joueur": "Jamison Battle",
-     "equipe": "Toronto Raptors",
-     "stat": "pts",
-     "poste": "F",
-     "moyenne": 9.71,
-     "minutes": 22.6,
-     "defense": [
-      16,
-      8,
-      5
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 3.5,
-     "chance_moy": 55.2,
-     "ligne70": 4.5,
-     "chance70": 72.7,
-     "joueur": "Jamison Battle",
-     "equipe": "Toronto Raptors",
-     "stat": "rebonds",
-     "poste": "F",
-     "moyenne": 4.1,
-     "minutes": 22.6,
-     "defense": [
-      1,
-      17,
-      3
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 1.5,
-     "chance_moy": 43.3,
-     "ligne70": 3.5,
-     "chance70": 82.1,
-     "joueur": "Jamison Battle",
-     "equipe": "Toronto Raptors",
-     "stat": "trois-points",
-     "poste": "F",
-     "moyenne": 1.92,
-     "minutes": 22.6,
-     "defense": [
-      17,
-      6,
-      3
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 19.5,
-     "chance_moy": 41.8,
-     "ligne70": 24.5,
-     "chance70": 70.7,
-     "joueur": "RJ Barrett",
-     "equipe": "Toronto Raptors",
-     "stat": "pts",
-     "poste": "F",
-     "moyenne": 19.95,
-     "minutes": 34.1,
-     "defense": [
-      16,
-      8,
-      5
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 6.5,
-     "chance_moy": 60.2,
-     "ligne70": 7.5,
-     "chance70": 71.2,
-     "joueur": "RJ Barrett",
-     "equipe": "Toronto Raptors",
-     "stat": "rebonds",
-     "poste": "F",
-     "moyenne": 6.72,
-     "minutes": 34.1,
-     "defense": [
-      1,
-      17,
-      3
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 4.5,
-     "chance_moy": 57.6,
-     "ligne70": 6.5,
-     "chance70": 80.9,
-     "joueur": "RJ Barrett",
-     "equipe": "Toronto Raptors",
-     "stat": "passes",
-     "poste": "F",
-     "moyenne": 4.31,
-     "minutes": 34.1,
-     "defense": [
-      8,
-      11,
-      7
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 1.5,
-     "chance_moy": 46.7,
-     "ligne70": 2.5,
-     "chance70": 71.6,
-     "joueur": "RJ Barrett",
-     "equipe": "Toronto Raptors",
-     "stat": "trois-points",
-     "poste": "F",
-     "moyenne": 1.61,
-     "minutes": 34.1,
-     "defense": [
-      17,
-      6,
-      3
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    }
-   ]
-  },
-  {
    "match": "PHX@MEM",
    "lignes": [],
    "sures": [
@@ -34339,10 +33110,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 96.4,
+     "chance": 95.8,
      "cote_mini": 1.04,
      "ev": null,
-     "moyenne": 15.85,
+     "moyenne": 15.73,
      "minutes": 30.1,
      "correction": "",
      "poste": "G",
@@ -34365,50 +33136,11 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 83.3,
+      "chance": 83.0,
       "cote_mini": 1.2,
       "tout_vert": false
      },
      "cinq": "probable"
-    },
-    {
-     "joueur": "Dejounte Murray",
-     "equipe": "Phoenix Suns",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 95.2,
-     "cote_mini": 1.05,
-     "ev": null,
-     "moyenne": 12.67,
-     "minutes": 26.2,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 19,
-     "postes_ok": false,
-     "defense": [
-      19,
-      4,
-      11
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "orange"
-     ],
-     "forme5": 9.4,
-     "moy20": 12.2,
-     "min20": 28.2,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 75.1,
-      "cote_mini": 1.33,
-      "tout_vert": false
-     }
     },
     {
      "joueur": "Zach Edey",
@@ -34418,10 +33150,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 93.9,
+     "chance": 94.5,
      "cote_mini": 1.06,
      "ev": null,
-     "moyenne": 7.12,
+     "moyenne": 7.27,
      "minutes": 20.1,
      "correction": "rebonds corrigés des absents adverses (Collin Gillespie, Dillon Brooks) : x0.956",
      "poste": "C",
@@ -34444,8 +33176,87 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 79.7,
-      "cote_mini": 1.25,
+      "chance": 80.8,
+      "cote_mini": 1.24,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Dejounte Murray",
+     "equipe": "Phoenix Suns",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 93.4,
+     "cote_mini": 1.07,
+     "ev": null,
+     "moyenne": 11.57,
+     "minutes": 26.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 19,
+     "postes_ok": false,
+     "defense": [
+      19,
+      4,
+      11
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "forme5": 9.4,
+     "moy20": 12.2,
+     "min20": 28.2,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 70.6,
+      "cote_mini": 1.42,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Devin Booker",
+     "equipe": "Phoenix Suns",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 14.5,
+     "cote": null,
+     "chance": 92.6,
+     "cote_mini": 1.08,
+     "ev": null,
+     "moyenne": 26.8,
+     "minutes": 35.9,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 19,
+     "postes_ok": false,
+     "defense": [
+      19,
+      4,
+      11
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "orange"
+     ],
+     "forme5": 29.6,
+     "moy20": 25.8,
+     "min20": 35.2,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 19.5,
+      "cote": null,
+      "chance": 78.1,
+      "cote_mini": 1.28,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -34458,10 +33269,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 92.4,
+     "chance": 92.6,
      "cote_mini": 1.08,
      "ev": null,
-     "moyenne": 6.7,
+     "moyenne": 6.73,
      "minutes": 29.4,
      "correction": "rebonds corrigés des absents adverses (Ty Jerome) : x0.977",
      "poste": "F",
@@ -34484,7 +33295,7 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 71.7,
+      "chance": 72.2,
       "cote_mini": 1.39,
       "tout_vert": false
      },
@@ -34498,10 +33309,10 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 87.7,
+     "chance": 87.8,
      "cote_mini": 1.14,
      "ev": null,
-     "moyenne": 2.19,
+     "moyenne": 2.18,
      "minutes": 30.1,
      "correction": "",
      "poste": "G",
@@ -34524,8 +33335,8 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 64.8,
-      "cote_mini": 1.54,
+      "chance": 65.2,
+      "cote_mini": 1.53,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -34538,10 +33349,10 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 87.0,
-     "cote_mini": 1.15,
+     "chance": 85.9,
+     "cote_mini": 1.16,
      "ev": null,
-     "moyenne": 2.57,
+     "moyenne": 2.4,
      "minutes": 35.9,
      "correction": "",
      "poste": "G",
@@ -34564,48 +33375,8 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 62.3,
-      "cote_mini": 1.61,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Devin Booker",
-     "equipe": "Phoenix Suns",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 19.5,
-     "cote": null,
-     "chance": 82.2,
-     "cote_mini": 1.22,
-     "ev": null,
-     "moyenne": 28.51,
-     "minutes": 35.9,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 19,
-     "postes_ok": false,
-     "defense": [
-      19,
-      4,
-      11
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "orange"
-     ],
-     "forme5": 29.6,
-     "moy20": 25.8,
-     "min20": 35.2,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 24.5,
-      "cote": null,
-      "chance": 60.7,
-      "cote_mini": 1.65,
+      "chance": 59.7,
+      "cote_mini": 1.68,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -34618,10 +33389,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 81.2,
-     "cote_mini": 1.23,
+     "chance": 80.4,
+     "cote_mini": 1.24,
      "ev": null,
-     "moyenne": 8.59,
+     "moyenne": 8.56,
      "minutes": 20.1,
      "correction": "",
      "poste": "C",
@@ -34644,132 +33415,43 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 44.8,
-      "cote_mini": 2.23,
+      "chance": 44.5,
+      "cote_mini": 2.25,
       "tout_vert": false
      },
      "cinq": "probable"
-    },
-    {
-     "joueur": "Jordan Goodwin",
-     "equipe": "Phoenix Suns",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 75.5,
-     "cote_mini": 1.32,
-     "ev": null,
-     "moyenne": 1.59,
-     "minutes": 22.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 15,
-     "postes_ok": false,
-     "defense": [
-      15,
-      5,
-      14
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "orange"
-     ],
-     "forme5": 1.2,
-     "moy20": 1.5,
-     "min20": 21.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 47.5,
-      "cote_mini": 2.11,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Jordan Goodwin",
-     "equipe": "Phoenix Suns",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 75.0,
-     "cote_mini": 1.33,
-     "ev": null,
-     "moyenne": 8.57,
-     "minutes": 22.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 19,
-     "postes_ok": false,
-     "defense": [
-      19,
-      4,
-      11
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "orange"
-     ],
-     "forme5": 7.2,
-     "moy20": 7.5,
-     "min20": 21.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 38.3,
-      "cote_mini": 2.61,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Oso Ighodaro",
-     "equipe": "Phoenix Suns",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 75.0,
-     "cote_mini": 1.33,
-     "ev": null,
-     "moyenne": 4.68,
-     "minutes": 22.0,
-     "correction": "rebonds corrigés des absents adverses (Ty Jerome) : x0.977",
-     "poste": "F",
-     "rang_poste": 16,
-     "postes_ok": false,
-     "defense": [
-      8,
-      16,
-      5
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "forme5": 4.0,
-     "moy20": 4.65,
-     "min20": 23.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 44.6,
-      "cote_mini": 2.24,
-      "tout_vert": false
-     }
     }
    ],
    "toutes": [],
-   "ecartees": [],
+   "ecartees": [
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)",
+    "Dillon Brooks : Out (ESPN)"
+   ],
    "tipoff_utc": "2026-12-20T21:00:00Z",
    "equipes": [
     "Phoenix Suns",
@@ -34829,7 +33511,7 @@
      "joueur": "Olivier-Maxence Prosper",
      "equipe": "Memphis Grizzlies",
      "statut": "incertain",
-     "source": "ESPN + rapport NBA",
+     "source": "ESPN",
      "detail": "Prosper (head) has been downgraded to questionable for Sunday's game against Phoenix."
     },
     {
@@ -34847,6 +33529,13 @@
      "detail": "Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports."
     },
     {
+     "joueur": "Drew Timme",
+     "equipe": "Phoenix Suns",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": ""
+    },
+    {
      "joueur": "Koa Peat",
      "equipe": "Phoenix Suns",
      "statut": "out",
@@ -34859,35 +33548,28 @@
      "statut": "out",
      "source": "ESPN + rapport NBA",
      "detail": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of"
-    },
-    {
-     "joueur": "Luke Kennard",
-     "equipe": "Phoenix Suns",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Kennard (back) is questionable to play Sunday against the Grizzlies."
     }
    ],
    "score_m20": [
-    110.3,
-    114.3
+    110.6,
+    114.8
    ],
    "releve": {
-    "home_win": 0.599
+    "home_win": 0.577
    },
    "handicap": "MEM -5.5",
    "pm": [
     {
      "sens": "moins de",
-     "ligne_moy": 4.5,
-     "chance_moy": 50.4,
+     "ligne_moy": 3.5,
+     "chance_moy": 36.0,
      "ligne70": 6.5,
-     "chance70": 79.0,
+     "chance70": 81.5,
      "joueur": "Dejounte Murray",
      "equipe": "Phoenix Suns",
      "stat": "rebonds",
      "poste": "G",
-     "moyenne": 4.25,
+     "moyenne": 4.16,
      "minutes": 26.2,
      "defense": [
       8,
@@ -34903,14 +33585,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 2.5,
-     "chance_moy": 41.0,
+     "chance_moy": 40.9,
      "ligne70": 4.5,
-     "chance70": 75.6,
+     "chance70": 75.7,
      "joueur": "Devin Booker",
      "equipe": "Phoenix Suns",
      "stat": "rebonds",
      "poste": "G",
-     "moyenne": 3.08,
+     "moyenne": 3.02,
      "minutes": 35.9,
      "defense": [
       8,
@@ -34927,14 +33609,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 4.5,
-     "chance_moy": 49.7,
+     "chance_moy": 51.4,
      "ligne70": 6.5,
-     "chance70": 77.8,
+     "chance70": 79.1,
      "joueur": "Jordan Goodwin",
      "equipe": "Phoenix Suns",
      "stat": "rebonds",
      "poste": "G",
-     "moyenne": 5.03,
+     "moyenne": 5.01,
      "minutes": 22.4,
      "defense": [
       8,
@@ -34950,14 +33632,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 7.5,
-     "chance_moy": 48.3,
+     "chance_moy": 49.0,
      "ligne70": 9.5,
-     "chance70": 74.4,
+     "chance70": 74.2,
      "joueur": "Khaman Maluach",
      "equipe": "Phoenix Suns",
      "stat": "rebonds",
      "poste": "C",
-     "moyenne": 7.63,
+     "moyenne": 7.71,
      "minutes": 22.3,
      "defense": [
       8,
@@ -34974,14 +33656,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 6.5,
-     "chance_moy": 54.3,
+     "chance_moy": 54.2,
      "ligne70": 8.5,
      "chance70": 79.5,
      "joueur": "Miles Bridges",
      "equipe": "Phoenix Suns",
      "stat": "rebonds",
      "poste": "F",
-     "moyenne": 6.7,
+     "moyenne": 6.73,
      "minutes": 29.4,
      "defense": [
       8,
@@ -34998,14 +33680,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 4.5,
-     "chance_moy": 53.9,
-     "ligne70": 6.5,
-     "chance70": 79.7,
+     "chance_moy": 60.0,
+     "ligne70": 5.5,
+     "chance70": 71.8,
      "joueur": "Oso Ighodaro",
      "equipe": "Phoenix Suns",
      "stat": "rebonds",
      "poste": "F",
-     "moyenne": 4.68,
+     "moyenne": 4.43,
      "minutes": 22.0,
      "defense": [
       8,
@@ -40375,6 +39057,13 @@
      "detail": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic"
     },
     {
+     "joueur": "Yanic Konan Niederhauser",
+     "equipe": "LA Clippers",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "Niederhauser (toe) is listed as questionable for Sunday's game against the Pacers."
+    },
+    {
      "joueur": "Brandon Ingram",
      "equipe": "LA Clippers",
      "statut": "incertain",
@@ -40386,14 +39075,7 @@
      "equipe": "LA Clippers",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Jackson (head) is listed as questionable for Sunday's game against the Pacers."
-    },
-    {
-     "joueur": "Yanic Konan Niederhauser",
-     "equipe": "LA Clippers",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Niederhauser (toe) is listed as questionable for Sunday's game against the Pacers."
+     "detail": "Jackson (head) has been upgraded to probable for Sunday's game against Indiana, NBA writer Justin Russo reports."
     }
    ],
    "score_m20": [
@@ -40403,7 +39085,7 @@
    "releve": {
     "home_win": 0.356
    },
-   "handicap": "IND -5.5",
+   "handicap": "IND -4.5",
    "pm": []
   }
  ]
