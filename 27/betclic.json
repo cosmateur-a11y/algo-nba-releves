@@ -1,9 +1,9 @@
 {
  "date": "2026-12-20",
- "lu_utc": "2026-12-20T22:31Z",
- "lu_paris": "20/12 23h31",
+ "lu_utc": "2026-12-20T23:49Z",
+ "lu_paris": "21/12 00h49",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 20/12 05:30 PM ET + ESPN",
+ "espn": "rapport NBA 20/12 06:45 PM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -33101,7 +33101,763 @@
   {
    "match": "SAC@MIA",
    "lignes": [],
-   "sures": [],
+   "sures": [
+    {
+     "joueur": "Bam Adebayo",
+     "equipe": "Miami Heat",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 94.4,
+     "cote_mini": 1.06,
+     "ev": null,
+     "moyenne": 20.31,
+     "minutes": 34.3,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 19,
+     "postes_ok": true,
+     "defense": [
+      22,
+      25,
+      19
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 21.8,
+     "moy20": 20.7,
+     "min20": 34.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 81.0,
+      "cote_mini": 1.23,
+      "tout_vert": true
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Darius Acuff Jr.",
+     "equipe": "Sacramento Kings",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 90.8,
+     "cote_mini": 1.1,
+     "ev": null,
+     "moyenne": 2.59,
+     "minutes": 36.9,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 30,
+     "postes_ok": false,
+     "defense": [
+      30,
+      3,
+      17
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "forme5": 2.8,
+     "moy20": 2.8,
+     "min20": 37.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 76.0,
+      "cote_mini": 1.32,
+      "tout_vert": true
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Darius Acuff Jr.",
+     "equipe": "Sacramento Kings",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 96.4,
+     "cote_mini": 1.04,
+     "ev": null,
+     "moyenne": 6.27,
+     "minutes": 36.9,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 28,
+     "postes_ok": false,
+     "defense": [
+      28,
+      15,
+      1
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 7.0,
+     "moy20": 7.2,
+     "min20": 37.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 83.7,
+      "cote_mini": 1.19,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Davion Mitchell",
+     "equipe": "Miami Heat",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 95.9,
+     "cote_mini": 1.04,
+     "ev": null,
+     "moyenne": 14.32,
+     "minutes": 35.5,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 22,
+     "postes_ok": true,
+     "defense": [
+      22,
+      25,
+      19
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 11.8,
+     "moy20": 15.6,
+     "min20": 35.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 81.3,
+      "cote_mini": 1.23,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Giannis Antetokounmpo",
+     "equipe": "Miami Heat",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 6.5,
+     "cote": null,
+     "chance": 95.1,
+     "cote_mini": 1.05,
+     "ev": null,
+     "moyenne": 13.23,
+     "minutes": 32.5,
+     "correction": "rebonds corrigés des absents adverses (Keegan Murray) : x0.995",
+     "poste": "F",
+     "rang_poste": 18,
+     "postes_ok": false,
+     "defense": [
+      16,
+      18,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "forme5": 13.4,
+     "moy20": 13.4,
+     "min20": 32.5,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 80.0,
+      "cote_mini": 1.25,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Klay Thompson",
+     "equipe": "Miami Heat",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 94.3,
+     "cote_mini": 1.06,
+     "ev": null,
+     "moyenne": 14.03,
+     "minutes": 24.9,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 22,
+     "postes_ok": true,
+     "defense": [
+      22,
+      25,
+      19
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 13.2,
+     "moy20": 15.3,
+     "min20": 25.8,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 76.4,
+      "cote_mini": 1.31,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Davion Mitchell",
+     "equipe": "Miami Heat",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 92.0,
+     "cote_mini": 1.09,
+     "ev": null,
+     "moyenne": 8.97,
+     "minutes": 35.5,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 20,
+     "postes_ok": false,
+     "defense": [
+      20,
+      17,
+      11
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "forme5": 8.8,
+     "moy20": 9.1,
+     "min20": 35.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 75.5,
+      "cote_mini": 1.32,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Bam Adebayo",
+     "equipe": "Miami Heat",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 91.5,
+     "cote_mini": 1.09,
+     "ev": null,
+     "moyenne": 8.74,
+     "minutes": 34.3,
+     "correction": "rebonds corrigés des absents adverses (Keegan Murray) : x0.995",
+     "poste": "C",
+     "rang_poste": 23,
+     "postes_ok": false,
+     "defense": [
+      16,
+      18,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "forme5": 9.4,
+     "moy20": 8.65,
+     "min20": 34.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 79.3,
+      "cote_mini": 1.26,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Zach LaVine",
+     "equipe": "Sacramento Kings",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 90.9,
+     "cote_mini": 1.1,
+     "ev": null,
+     "moyenne": 2.39,
+     "minutes": 31.3,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 30,
+     "postes_ok": false,
+     "defense": [
+      30,
+      3,
+      17
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "forme5": 3.2,
+     "moy20": 2.7,
+     "min20": 31.6,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 73.4,
+      "cote_mini": 1.36,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Darius Acuff Jr.",
+     "equipe": "Sacramento Kings",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 14.5,
+     "cote": null,
+     "chance": 89.8,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 23.73,
+     "minutes": 36.9,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 30,
+     "postes_ok": false,
+     "defense": [
+      30,
+      1,
+      9
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 23.4,
+     "moy20": 24.25,
+     "min20": 37.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 19.5,
+      "cote": null,
+      "chance": 75.7,
+      "cote_mini": 1.32,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Pelle Larsson",
+     "equipe": "Miami Heat",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 89.7,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 10.67,
+     "minutes": 27.0,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 22,
+     "postes_ok": true,
+     "defense": [
+      22,
+      25,
+      19
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 11.4,
+     "moy20": 11.35,
+     "min20": 27.6,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 63.1,
+      "cote_mini": 1.58,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Giannis Antetokounmpo",
+     "equipe": "Miami Heat",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 88.3,
+     "cote_mini": 1.13,
+     "ev": null,
+     "moyenne": 4.95,
+     "minutes": 32.5,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 17,
+     "postes_ok": false,
+     "defense": [
+      20,
+      17,
+      11
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "forme5": 6.6,
+     "moy20": 5.55,
+     "min20": 32.5,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 63.3,
+      "cote_mini": 1.58,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Zach LaVine",
+     "equipe": "Sacramento Kings",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 87.6,
+     "cote_mini": 1.14,
+     "ev": null,
+     "moyenne": 16.43,
+     "minutes": 31.3,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 30,
+     "postes_ok": false,
+     "defense": [
+      30,
+      1,
+      9
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 17.8,
+     "moy20": 19.45,
+     "min20": 31.6,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 67.7,
+      "cote_mini": 1.48,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Giannis Antetokounmpo",
+     "equipe": "Miami Heat",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 19.5,
+     "cote": null,
+     "chance": 86.9,
+     "cote_mini": 1.15,
+     "ev": null,
+     "moyenne": 26.11,
+     "minutes": 32.5,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 25,
+     "postes_ok": true,
+     "defense": [
+      22,
+      25,
+      19
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 22.8,
+     "moy20": 27.25,
+     "min20": 32.5,
+     "monter": {
+      "ligne": 24.5,
+      "cote": null,
+      "chance": 67.6,
+      "cote_mini": 1.48,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Klay Thompson",
+     "equipe": "Miami Heat",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 1.5,
+     "cote": null,
+     "chance": 85.9,
+     "cote_mini": 1.16,
+     "ev": null,
+     "moyenne": 3.39,
+     "minutes": 24.9,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 16,
+     "postes_ok": false,
+     "defense": [
+      16,
+      16,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 3.6,
+     "moy20": 3.75,
+     "min20": 25.8,
+     "monter": {
+      "ligne": 2.5,
+      "cote": null,
+      "chance": 69.6,
+      "cote_mini": 1.44,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Ryan Conwell",
+     "equipe": "Miami Heat",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 84.6,
+     "cote_mini": 1.18,
+     "ev": null,
+     "moyenne": 2.19,
+     "minutes": 22.7,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 16,
+     "postes_ok": false,
+     "defense": [
+      16,
+      16,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 3.6,
+     "moy20": 2.3,
+     "min20": 23.8,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 62.2,
+      "cote_mini": 1.61,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Davion Mitchell",
+     "equipe": "Miami Heat",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 83.5,
+     "cote_mini": 1.2,
+     "ev": null,
+     "moyenne": 1.77,
+     "minutes": 35.5,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 16,
+     "postes_ok": false,
+     "defense": [
+      16,
+      16,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 1.2,
+     "moy20": 2.15,
+     "min20": 35.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 55.5,
+      "cote_mini": 1.8,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Domantas Sabonis",
+     "equipe": "Sacramento Kings",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 82.7,
+     "cote_mini": 1.21,
+     "ev": null,
+     "moyenne": 3.96,
+     "minutes": 28.3,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 15,
+     "postes_ok": false,
+     "defense": [
+      28,
+      15,
+      1
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 2.2,
+     "moy20": 4.0,
+     "min20": 30.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 52.7,
+      "cote_mini": 1.9,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Ryan Conwell",
+     "equipe": "Miami Heat",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 79.7,
+     "cote_mini": 1.25,
+     "ev": null,
+     "moyenne": 9.32,
+     "minutes": 22.7,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 22,
+     "postes_ok": true,
+     "defense": [
+      22,
+      25,
+      19
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 13.6,
+     "moy20": 10.2,
+     "min20": 23.8,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 41.8,
+      "cote_mini": 2.39,
+      "tout_vert": false
+     }
+    }
+   ],
    "toutes": [],
    "ecartees": [],
    "tipoff_utc": "2026-12-20T23:00:00Z",
@@ -33115,7 +33871,7 @@
      "equipe": "Miami Heat",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Wiggins (personal) is available for Sunday's game against the Kings."
+     "detail": "Wiggins (back) has been ruled out for Sunday's game against the Kings."
     },
     {
      "joueur": "Keshad Johnson",
@@ -33174,9 +33930,151 @@
    "releve": {
     "home_win": 0.785
    },
-   "handicap": "MIA -14.5",
-   "note": "handicap MIA -14.5 : risque de match à sens unique (45 % des cas), « plus de » retirés",
-   "pm": []
+   "pm": [
+    {
+     "sens": "plus de",
+     "ligne_moy": 20.5,
+     "chance_moy": 51.7,
+     "ligne70": 16.5,
+     "chance70": 71.5,
+     "joueur": "Bam Adebayo",
+     "equipe": "Miami Heat",
+     "stat": "pts",
+     "poste": "C",
+     "moyenne": 20.31,
+     "minutes": 34.3,
+     "defense": [
+      22,
+      25,
+      19
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 14.5,
+     "chance_moy": 53.7,
+     "ligne70": 11.5,
+     "chance70": 70.3,
+     "joueur": "Davion Mitchell",
+     "equipe": "Miami Heat",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 14.32,
+     "minutes": 35.5,
+     "defense": [
+      22,
+      25,
+      19
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 25.5,
+     "chance_moy": 60.9,
+     "ligne70": 23.5,
+     "chance70": 71.5,
+     "joueur": "Giannis Antetokounmpo",
+     "equipe": "Miami Heat",
+     "stat": "pts",
+     "poste": "F",
+     "moyenne": 26.11,
+     "minutes": 32.5,
+     "defense": [
+      22,
+      25,
+      19
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 13.5,
+     "chance_moy": 54.0,
+     "ligne70": 10.5,
+     "chance70": 70.8,
+     "joueur": "Klay Thompson",
+     "equipe": "Miami Heat",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 14.03,
+     "minutes": 24.9,
+     "defense": [
+      22,
+      25,
+      19
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 10.5,
+     "chance_moy": 55.9,
+     "ligne70": 7.5,
+     "chance70": 73.7,
+     "joueur": "Pelle Larsson",
+     "equipe": "Miami Heat",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 10.67,
+     "minutes": 27.0,
+     "defense": [
+      22,
+      25,
+      19
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 9.5,
+     "chance_moy": 41.8,
+     "ligne70": 5.5,
+     "chance70": 72.1,
+     "joueur": "Ryan Conwell",
+     "equipe": "Miami Heat",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 9.32,
+     "minutes": 22.7,
+     "defense": [
+      22,
+      25,
+      19
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ]
+    }
+   ]
   },
   {
    "match": "UTA@CLE",
@@ -34015,7 +34913,6 @@
    "releve": {
     "home_win": 0.646
    },
-   "handicap": "CLE -8.5",
    "pm": [
     {
      "sens": "plus de",
@@ -34367,7 +35264,7 @@
       "cote_mini": 1.21,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Nickeil Alexander-Walker",
@@ -34407,7 +35304,7 @@
       "cote_mini": 1.2,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Onyeka Okongwu",
@@ -34447,7 +35344,7 @@
       "cote_mini": 1.3,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Aday Mara",
@@ -34526,7 +35423,7 @@
       "cote_mini": 1.6,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Aday Mara",
@@ -34605,7 +35502,7 @@
       "cote_mini": 1.68,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Onyeka Okongwu",
@@ -34645,7 +35542,7 @@
       "cote_mini": 1.76,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Isaiah Hartenstein",
@@ -34685,7 +35582,7 @@
       "cote_mini": 2.39,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Isaiah Hartenstein",
@@ -34725,7 +35622,7 @@
       "cote_mini": 2.51,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     }
    ],
    "toutes": [],
@@ -34781,7 +35678,7 @@
     {
      "joueur": "Rafael Castro",
      "equipe": "Atlanta Hawks",
-     "statut": "douteux",
+     "statut": "out",
      "source": "rapport NBA",
      "detail": ""
     },
@@ -34824,8 +35721,8 @@
      "joueur": "Jaylin Williams",
      "equipe": "Oklahoma City Thunder",
      "statut": "out",
-     "source": "rapport NBA",
-     "detail": "Williams (back) is listed as questionable for Sunday's game against the Hawks."
+     "source": "ESPN + rapport NBA",
+     "detail": "Williams (back) is out for Sunday's game against the Hawks."
     },
     {
      "joueur": "Thomas Sorber",
@@ -34842,7 +35739,7 @@
    "releve": {
     "home_win": 0.466
    },
-   "handicap": "OKC -1.5",
+   "handicap": "ATL -1.5",
    "pm": [
     {
      "sens": "plus de",
@@ -34866,7 +35763,7 @@
       "vert",
       "orange"
      ],
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "sens": "plus de",
@@ -34890,7 +35787,7 @@
       "vert",
       "orange"
      ],
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "sens": "plus de",
@@ -34914,7 +35811,7 @@
       "vert",
       "orange"
      ],
-     "cinq": "probable"
+     "cinq": "confirme"
     }
    ]
   },
@@ -34960,7 +35857,7 @@
       "cote_mini": 1.29,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Devin Vassell",
@@ -35000,7 +35897,7 @@
       "cote_mini": 1.35,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Stephon Castle",
@@ -35040,7 +35937,7 @@
       "cote_mini": 1.29,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Dylan Harper",
@@ -35080,7 +35977,7 @@
       "cote_mini": 1.3,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Julian Champagnie",
@@ -35120,7 +36017,7 @@
       "cote_mini": 1.32,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Stephon Castle",
@@ -35160,7 +36057,7 @@
       "cote_mini": 1.42,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Zion Williamson",
@@ -35280,7 +36177,7 @@
       "cote_mini": 1.48,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Victor Wembanyama",
@@ -35320,7 +36217,7 @@
       "cote_mini": 1.49,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Devin Vassell",
@@ -35360,7 +36257,7 @@
       "cote_mini": 1.52,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Derik Queen",
@@ -35439,7 +36336,7 @@
       "cote_mini": 1.89,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Julian Champagnie",
@@ -35479,7 +36376,7 @@
       "cote_mini": 1.76,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Julian Champagnie",
@@ -35519,7 +36416,7 @@
       "cote_mini": 1.76,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Victor Wembanyama",
@@ -35559,7 +36456,7 @@
       "cote_mini": 1.48,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Carter Bryant",
@@ -35695,15 +36592,8 @@
      "joueur": "Trendon Watford",
      "equipe": "New Orleans Pelicans",
      "statut": "out",
-     "source": "rapport NBA",
-     "detail": "Watford is questionable for Sunday's game against the Spurs due to a right ankle sprain."
-    },
-    {
-     "joueur": "Bryce McGowens",
-     "equipe": "New Orleans Pelicans",
-     "statut": "incertain",
-     "source": "ESPN",
-     "detail": "McGowens (illness) is probable to face the Spurs on Sunday."
+     "source": "ESPN + rapport NBA",
+     "detail": "Watford (ankle) has been ruled out for Sunday's game against the Spurs, Jim Eichenhofer of the Pelicans' official site reports."
     },
     {
      "joueur": "De'Aaron Fox",
@@ -36219,34 +37109,34 @@
    ],
    "toutes": [],
    "ecartees": [
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)",
-    "Neemias Queta : Day-To-Day (ESPN)"
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)",
+    "Neemias Queta : Out (ESPN)"
    ],
    "tipoff_utc": "2026-12-21T01:00:00Z",
    "equipes": [
@@ -36276,18 +37166,11 @@
      "detail": ""
     },
     {
-     "joueur": "Amari Williams",
-     "equipe": "Boston Celtics",
-     "statut": "incertain",
-     "source": "rapport NBA",
-     "detail": ""
-    },
-    {
      "joueur": "Neemias Queta",
      "equipe": "Boston Celtics",
-     "statut": "incertain",
+     "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Queta (knee) is questionable for Sunday's game against the Pistons."
+     "detail": "Queta (knee) is out for Sunday's game against the Pistons, Jack Simone of BostonSportsJournal.com reports."
     },
     {
      "joueur": "Cade Cunningham",
@@ -36346,7 +37229,7 @@
    "releve": {
     "home_win": 0.649
    },
-   "handicap": "BOS -9.5",
+   "handicap": "BOS -8.5",
    "pm": [
     {
      "sens": "moins de",
@@ -36933,46 +37816,6 @@
      "cinq": "probable"
     },
     {
-     "joueur": "Tyler Herro",
-     "equipe": "Milwaukee Bucks",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 85.5,
-     "cote_mini": 1.17,
-     "ev": null,
-     "moyenne": 4.64,
-     "minutes": 33.1,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 25,
-     "postes_ok": true,
-     "defense": [
-      25,
-      30,
-      16
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "forme5": 4.0,
-     "moy20": 4.7,
-     "min20": 32.0,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 57.7,
-      "cote_mini": 1.73,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
      "joueur": "Ryan Rollins",
      "equipe": "Milwaukee Bucks",
      "stat": "passes",
@@ -37285,6 +38128,33 @@
     "Draymond Green : Out (ESPN)",
     "Draymond Green : Out (ESPN)",
     "Draymond Green : Out (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
+    "Tyler Herro : Day-To-Day (ESPN)",
     "Nate Ament : Out (ESPN)",
     "Nate Ament : Out (ESPN)",
     "Nate Ament : Out (ESPN)",
@@ -37410,6 +38280,13 @@
      "statut": "out",
      "source": "ESPN + rapport NBA",
      "detail": "Ament (back) has been ruled out for Sunday's game against Golden State."
+    },
+    {
+     "joueur": "Tyler Herro",
+     "equipe": "Milwaukee Bucks",
+     "statut": "incertain",
+     "source": "ESPN + rapport NBA",
+     "detail": "Herro (back) is listed as questionable for Sunday's game versus the Warriors."
     }
    ],
    "score_m20": [
@@ -37419,7 +38296,7 @@
    "releve": {
     "home_win": 0.362
    },
-   "handicap": "GS -3.5",
+   "handicap": "GS -5.5",
    "pm": [
     {
      "sens": "plus de",
@@ -37648,30 +38525,6 @@
      "poste": "G",
      "moyenne": 4.49,
      "minutes": 28.9,
-     "defense": [
-      25,
-      30,
-      16
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 4.5,
-     "chance_moy": 57.7,
-     "ligne70": 3.5,
-     "chance70": 71.6,
-     "joueur": "Tyler Herro",
-     "equipe": "Milwaukee Bucks",
-     "stat": "passes",
-     "poste": "G",
-     "moyenne": 4.64,
-     "minutes": 33.1,
      "defense": [
       25,
       30,
