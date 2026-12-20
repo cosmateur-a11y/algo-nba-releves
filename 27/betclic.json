@@ -1,9 +1,9 @@
 {
  "date": "2026-12-20",
- "lu_utc": "2026-12-20T19:30Z",
- "lu_paris": "20/12 20h30",
+ "lu_utc": "2026-12-20T20:10Z",
+ "lu_paris": "20/12 21h10",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 20/12 02:30 PM ET + ESPN",
+ "espn": "rapport NBA 20/12 03:00 PM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -33099,1063 +33099,6 @@
    ]
   },
   {
-   "match": "WAS@BKN",
-   "lignes": [],
-   "sures": [
-    {
-     "joueur": "Trey Murphy III",
-     "equipe": "Brooklyn Nets",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 92.2,
-     "cote_mini": 1.08,
-     "ev": null,
-     "moyenne": 2.54,
-     "minutes": 34.0,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 24,
-     "postes_ok": false,
-     "defense": [
-      8,
-      24,
-      30
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "vert"
-     ],
-     "forme5": 3.0,
-     "moy20": 2.5,
-     "min20": 33.0,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 76.3,
-      "cote_mini": 1.31,
-      "tout_vert": true
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Trae Young",
-     "equipe": "Washington Wizards",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 93.7,
-     "cote_mini": 1.07,
-     "ev": null,
-     "moyenne": 8.89,
-     "minutes": 32.9,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 24,
-     "postes_ok": false,
-     "defense": [
-      24,
-      21,
-      2
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "rouge"
-     ],
-     "forme5": 8.8,
-     "moy20": 8.7,
-     "min20": 33.2,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 80.1,
-      "cote_mini": 1.25,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "AJ Dybantsa",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 91.2,
-     "cote_mini": 1.1,
-     "ev": null,
-     "moyenne": 17.45,
-     "minutes": 35.2,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 21,
-     "postes_ok": true,
-     "defense": [
-      18,
-      21,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "forme5": 16.0,
-     "moy20": 17.25,
-     "min20": 35.2,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 71.6,
-      "cote_mini": 1.4,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Day'Ron Sharpe",
-     "equipe": "Brooklyn Nets",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 90.7,
-     "cote_mini": 1.1,
-     "ev": null,
-     "moyenne": 8.64,
-     "minutes": 28.2,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 29,
-     "postes_ok": false,
-     "defense": [
-      27,
-      8,
-      29
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 10.6,
-     "moy20": 8.25,
-     "min20": 26.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 75.8,
-      "cote_mini": 1.32,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Trae Young",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 90.3,
-     "cote_mini": 1.11,
-     "ev": null,
-     "moyenne": 17.22,
-     "minutes": 32.9,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 18,
-     "postes_ok": true,
-     "defense": [
-      18,
-      21,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "forme5": 17.8,
-     "moy20": 16.4,
-     "min20": 33.2,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 69.6,
-      "cote_mini": 1.44,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Anthony Davis",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 14.5,
-     "cote": null,
-     "chance": 88.1,
-     "cote_mini": 1.14,
-     "ev": null,
-     "moyenne": 22.74,
-     "minutes": 35.5,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 21,
-     "postes_ok": true,
-     "defense": [
-      18,
-      21,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "forme5": 24.0,
-     "moy20": 25.15,
-     "min20": 35.0,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 19.5,
-      "cote": null,
-      "chance": 70.9,
-      "cote_mini": 1.41,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Trae Young",
-     "equipe": "Washington Wizards",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 87.4,
-     "cote_mini": 1.14,
-     "ev": null,
-     "moyenne": 2.23,
-     "minutes": 32.9,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 22,
-     "postes_ok": true,
-     "defense": [
-      22,
-      12,
-      21
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "forme5": 2.2,
-     "moy20": 2.45,
-     "min20": 33.2,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 66.3,
-      "cote_mini": 1.51,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Alex Sarr",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 86.3,
-     "cote_mini": 1.16,
-     "ev": null,
-     "moyenne": 10.43,
-     "minutes": 25.6,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 21,
-     "postes_ok": true,
-     "defense": [
-      18,
-      21,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "forme5": 11.8,
-     "moy20": 10.7,
-     "min20": 26.7,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 57.7,
-      "cote_mini": 1.73,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Kyshawn George",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 85.3,
-     "cote_mini": 1.17,
-     "ev": null,
-     "moyenne": 16.02,
-     "minutes": 33.2,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 21,
-     "postes_ok": true,
-     "defense": [
-      18,
-      21,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "forme5": 12.2,
-     "moy20": 17.0,
-     "min20": 34.0,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 63.4,
-      "cote_mini": 1.58,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Danny Wolf",
-     "equipe": "Brooklyn Nets",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 83.6,
-     "cote_mini": 1.2,
-     "ev": null,
-     "moyenne": 1.82,
-     "minutes": 25.6,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 24,
-     "postes_ok": false,
-     "defense": [
-      8,
-      24,
-      30
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "vert"
-     ],
-     "forme5": 2.2,
-     "moy20": 2.1,
-     "min20": 25.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 55.4,
-      "cote_mini": 1.81,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Julius Randle",
-     "equipe": "Brooklyn Nets",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 81.4,
-     "cote_mini": 1.23,
-     "ev": null,
-     "moyenne": 1.86,
-     "minutes": 35.0,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 24,
-     "postes_ok": false,
-     "defense": [
-      8,
-      24,
-      30
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "vert"
-     ],
-     "forme5": 2.2,
-     "moy20": 1.8,
-     "min20": 34.0,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 53.4,
-      "cote_mini": 1.87,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Day'Ron Sharpe",
-     "equipe": "Brooklyn Nets",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 81.3,
-     "cote_mini": 1.23,
-     "ev": null,
-     "moyenne": 8.21,
-     "minutes": 28.2,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 29,
-     "postes_ok": false,
-     "defense": [
-      12,
-      14,
-      29
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "forme5": 7.6,
-     "moy20": 9.55,
-     "min20": 26.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 47.5,
-      "cote_mini": 2.11,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Kyshawn George",
-     "equipe": "Washington Wizards",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 76.4,
-     "cote_mini": 1.31,
-     "ev": null,
-     "moyenne": 4.18,
-     "minutes": 33.2,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 21,
-     "postes_ok": false,
-     "defense": [
-      24,
-      21,
-      2
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "rouge"
-     ],
-     "forme5": 3.6,
-     "moy20": 4.2,
-     "min20": 34.0,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 43.0,
-      "cote_mini": 2.33,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Day'Ron Sharpe",
-     "equipe": "Brooklyn Nets",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 75.4,
-     "cote_mini": 1.33,
-     "ev": null,
-     "moyenne": 4.05,
-     "minutes": 28.2,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 28,
-     "postes_ok": false,
-     "defense": [
-      29,
-      8,
-      28
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 3.6,
-     "moy20": 4.75,
-     "min20": 26.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 37.5,
-      "cote_mini": 2.67,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Mikel Brown Jr.",
-     "equipe": "Brooklyn Nets",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 75.4,
-     "cote_mini": 1.33,
-     "ev": null,
-     "moyenne": 3.65,
-     "minutes": 29.8,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 29,
-     "postes_ok": false,
-     "defense": [
-      29,
-      8,
-      28
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 4.4,
-     "moy20": 3.75,
-     "min20": 26.7,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 40.1,
-      "cote_mini": 2.49,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    }
-   ],
-   "toutes": [],
-   "ecartees": [],
-   "tipoff_utc": "2026-12-20T20:00:00Z",
-   "equipes": [
-    "Washington Wizards",
-    "Brooklyn Nets"
-   ],
-   "absents": [
-    {
-     "joueur": "Ben Saraf",
-     "equipe": "Brooklyn Nets",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": ""
-    },
-    {
-     "joueur": "Chaney Johnson",
-     "equipe": "Brooklyn Nets",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": ""
-    },
-    {
-     "joueur": "Drake Powell",
-     "equipe": "Brooklyn Nets",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": ""
-    },
-    {
-     "joueur": "Joshua Jefferson",
-     "equipe": "Brooklyn Nets",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": ""
-    },
-    {
-     "joueur": "Nolan Traore",
-     "equipe": "Brooklyn Nets",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
-    },
-    {
-     "joueur": "Felix Okpara",
-     "equipe": "Washington Wizards",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": ""
-    },
-    {
-     "joueur": "Jamir Watkins",
-     "equipe": "Washington Wizards",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
-    },
-    {
-     "joueur": "John Ukomadu",
-     "equipe": "Washington Wizards",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": ""
-    },
-    {
-     "joueur": "Justin Champagnie",
-     "equipe": "Washington Wizards",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic."
-    },
-    {
-     "joueur": "Tre Johnson",
-     "equipe": "Washington Wizards",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Johnson (knee) has been ruled out for Sunday's game against the Nets."
-    },
-    {
-     "joueur": "Tristan Vukcevic",
-     "equipe": "Washington Wizards",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Vukcevic (hip) has been ruled out for Thursday's game at Miami."
-    }
-   ],
-   "score_m20": [
-    107.2,
-    109.7
-   ],
-   "releve": {
-    "home_win": 0.551
-   },
-   "handicap": "BKN -1.5",
-   "pm": [
-    {
-     "sens": "plus de",
-     "ligne_moy": 17.5,
-     "chance_moy": 50.1,
-     "ligne70": 14.5,
-     "chance70": 71.6,
-     "joueur": "AJ Dybantsa",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "poste": "F",
-     "moyenne": 17.45,
-     "minutes": 35.2,
-     "defense": [
-      18,
-      21,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 7.5,
-     "chance_moy": 58.6,
-     "ligne70": 8.5,
-     "chance70": 71.5,
-     "joueur": "AJ Dybantsa",
-     "equipe": "Washington Wizards",
-     "stat": "rebonds",
-     "poste": "F",
-     "moyenne": 7.4,
-     "minutes": 35.2,
-     "defense": [
-      19,
-      4,
-      7
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 1.5,
-     "chance_moy": 38.2,
-     "ligne70": 0.5,
-     "chance70": 70.6,
-     "joueur": "AJ Dybantsa",
-     "equipe": "Washington Wizards",
-     "stat": "trois-points",
-     "poste": "F",
-     "moyenne": 1.31,
-     "minutes": 35.2,
-     "defense": [
-      22,
-      12,
-      21
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 10.5,
-     "chance_moy": 51.2,
-     "ligne70": 6.5,
-     "chance70": 74.9,
-     "joueur": "Alex Sarr",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "poste": "C",
-     "moyenne": 10.43,
-     "minutes": 25.6,
-     "defense": [
-      18,
-      21,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 5.5,
-     "chance_moy": 45.6,
-     "ligne70": 7.5,
-     "chance70": 71.8,
-     "joueur": "Alex Sarr",
-     "equipe": "Washington Wizards",
-     "stat": "rebonds",
-     "poste": "C",
-     "moyenne": 5.76,
-     "minutes": 25.6,
-     "defense": [
-      19,
-      4,
-      7
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 22.5,
-     "chance_moy": 56.3,
-     "ligne70": 19.5,
-     "chance70": 70.9,
-     "joueur": "Anthony Davis",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "poste": "F",
-     "moyenne": 22.74,
-     "minutes": 35.5,
-     "defense": [
-      18,
-      21,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 11.5,
-     "chance_moy": 53.0,
-     "ligne70": 13.5,
-     "chance70": 70.7,
-     "joueur": "Anthony Davis",
-     "equipe": "Washington Wizards",
-     "stat": "rebonds",
-     "poste": "F",
-     "moyenne": 11.49,
-     "minutes": 35.5,
-     "defense": [
-      19,
-      4,
-      7
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 5.5,
-     "chance_moy": 55.0,
-     "ligne70": 3.5,
-     "chance70": 70.4,
-     "joueur": "Bilal Coulibaly",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "poste": "G",
-     "moyenne": 5.68,
-     "minutes": 21.9,
-     "defense": [
-      18,
-      21,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 3.5,
-     "chance_moy": 58.9,
-     "ligne70": 4.5,
-     "chance70": 77.4,
-     "joueur": "Bilal Coulibaly",
-     "equipe": "Washington Wizards",
-     "stat": "rebonds",
-     "poste": "G",
-     "moyenne": 3.33,
-     "minutes": 21.9,
-     "defense": [
-      19,
-      4,
-      7
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 15.5,
-     "chance_moy": 57.4,
-     "ligne70": 12.5,
-     "chance70": 72.2,
-     "joueur": "Kyshawn George",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "poste": "F",
-     "moyenne": 16.02,
-     "minutes": 33.2,
-     "defense": [
-      18,
-      21,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 4.5,
-     "chance_moy": 50.6,
-     "ligne70": 6.5,
-     "chance70": 78.3,
-     "joueur": "Kyshawn George",
-     "equipe": "Washington Wizards",
-     "stat": "rebonds",
-     "poste": "F",
-     "moyenne": 5.01,
-     "minutes": 33.2,
-     "defense": [
-      19,
-      4,
-      7
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 1.5,
-     "chance_moy": 65.6,
-     "ligne70": 0.5,
-     "chance70": 87.1,
-     "joueur": "Kyshawn George",
-     "equipe": "Washington Wizards",
-     "stat": "trois-points",
-     "poste": "F",
-     "moyenne": 2.19,
-     "minutes": 33.2,
-     "defense": [
-      22,
-      12,
-      21
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 16.5,
-     "chance_moy": 58.9,
-     "ligne70": 13.5,
-     "chance70": 73.7,
-     "joueur": "Trae Young",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "poste": "G",
-     "moyenne": 17.22,
-     "minutes": 32.9,
-     "defense": [
-      18,
-      21,
-      21
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 54.3,
-     "ligne70": 3.5,
-     "chance70": 70.4,
-     "joueur": "Trae Young",
-     "equipe": "Washington Wizards",
-     "stat": "rebonds",
-     "poste": "G",
-     "moyenne": 2.39,
-     "minutes": 32.9,
-     "defense": [
-      19,
-      4,
-      7
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 1.5,
-     "chance_moy": 66.3,
-     "ligne70": 0.5,
-     "chance70": 87.4,
-     "joueur": "Trae Young",
-     "equipe": "Washington Wizards",
-     "stat": "trois-points",
-     "poste": "G",
-     "moyenne": 2.23,
-     "minutes": 32.9,
-     "defense": [
-      22,
-      12,
-      21
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    }
-   ]
-  },
-  {
    "match": "HOU@TOR",
    "lignes": [],
    "sures": [
@@ -34170,7 +33113,7 @@
      "chance": 94.4,
      "cote_mini": 1.06,
      "ev": null,
-     "moyenne": 20.84,
+     "moyenne": 20.91,
      "minutes": 33.2,
      "correction": "",
      "poste": "C",
@@ -34193,8 +33136,8 @@
      "monter": {
       "ligne": 14.5,
       "cote": null,
-      "chance": 81.8,
-      "cote_mini": 1.22,
+      "chance": 82.7,
+      "cote_mini": 1.21,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -34207,10 +33150,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 92.6,
+     "chance": 92.8,
      "cote_mini": 1.08,
      "ev": null,
-     "moyenne": 6.97,
+     "moyenne": 6.99,
      "minutes": 33.2,
      "correction": "",
      "poste": "C",
@@ -34233,8 +33176,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 74.2,
-      "cote_mini": 1.35,
+      "chance": 74.5,
+      "cote_mini": 1.34,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -34247,10 +33190,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 89.7,
+     "chance": 90.2,
      "cote_mini": 1.11,
      "ev": null,
-     "moyenne": 6.28,
+     "moyenne": 6.72,
      "minutes": 34.1,
      "correction": "",
      "poste": "F",
@@ -34273,48 +33216,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 66.3,
-      "cote_mini": 1.51,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Immanuel Quickley",
-     "equipe": "Toronto Raptors",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 89.0,
-     "cote_mini": 1.12,
-     "ev": null,
-     "moyenne": 2.52,
-     "minutes": 33.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 17,
-     "postes_ok": false,
-     "defense": [
-      17,
-      6,
-      3
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 1.8,
-     "moy20": 2.4,
-     "min20": 33.5,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 67.5,
-      "cote_mini": 1.48,
+      "chance": 69.6,
+      "cote_mini": 1.44,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -34327,10 +33230,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 88.7,
-     "cote_mini": 1.13,
+     "chance": 89.2,
+     "cote_mini": 1.12,
      "ev": null,
-     "moyenne": 8.72,
+     "moyenne": 8.78,
      "minutes": 33.2,
      "correction": "rebonds corrigés des absents adverses (Jakob Poeltl, Scottie Barnes) : x0.954",
      "poste": "C",
@@ -34360,81 +33263,41 @@
      "cinq": "probable"
     },
     {
-     "joueur": "Fred VanVleet",
-     "equipe": "Houston Rockets",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 87.5,
-     "cote_mini": 1.14,
-     "ev": null,
-     "moyenne": 5.83,
-     "minutes": 29.1,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 15,
-     "postes_ok": false,
-     "defense": [
-      15,
-      2,
-      23
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 6.6,
-     "moy20": 5.75,
-     "min20": 29.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 56.3,
-      "cote_mini": 1.78,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
      "joueur": "Immanuel Quickley",
      "equipe": "Toronto Raptors",
-     "stat": "pts",
+     "stat": "trois-points",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 9.5,
+     "ligne": 0.5,
      "cote": null,
-     "chance": 87.3,
-     "cote_mini": 1.15,
+     "chance": 89.2,
+     "cote_mini": 1.12,
      "ev": null,
-     "moyenne": 17.86,
+     "moyenne": 2.58,
      "minutes": 33.4,
      "correction": "",
      "poste": "G",
-     "rang_poste": 16,
+     "rang_poste": 17,
      "postes_ok": false,
      "defense": [
-      16,
-      8,
-      5
+      17,
+      6,
+      3
      ],
      "couleurs": [
       "orange",
       "rouge",
       "rouge"
      ],
-     "forme5": 16.8,
-     "moy20": 17.05,
+     "forme5": 1.8,
+     "moy20": 2.4,
      "min20": 33.5,
      "plus_bas_propose": true,
      "monter": {
-      "ligne": 14.5,
+      "ligne": 1.5,
       "cote": null,
-      "chance": 65.4,
-      "cote_mini": 1.53,
+      "chance": 68.6,
+      "cote_mini": 1.46,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -34447,10 +33310,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 87.2,
-     "cote_mini": 1.15,
+     "chance": 89.1,
+     "cote_mini": 1.12,
      "ev": null,
-     "moyenne": 11.52,
+     "moyenne": 12.5,
      "minutes": 30.9,
      "correction": "",
      "poste": "G",
@@ -34473,128 +33336,50 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 59.9,
-      "cote_mini": 1.67,
+      "chance": 64.6,
+      "cote_mini": 1.55,
       "tout_vert": false
      }
     },
     {
-     "joueur": "Fred VanVleet",
-     "equipe": "Houston Rockets",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 87.0,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 10.24,
-     "minutes": 29.1,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 23,
-     "postes_ok": false,
-     "defense": [
-      23,
-      3,
-      22
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 8.0,
-     "moy20": 12.9,
-     "min20": 29.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 59.2,
-      "cote_mini": 1.69,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Amen Thompson",
-     "equipe": "Houston Rockets",
+     "joueur": "Immanuel Quickley",
+     "equipe": "Toronto Raptors",
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
      "ligne": 9.5,
      "cote": null,
-     "chance": 86.7,
-     "cote_mini": 1.15,
+     "chance": 88.7,
+     "cote_mini": 1.13,
      "ev": null,
-     "moyenne": 16.6,
-     "minutes": 32.8,
+     "moyenne": 18.72,
+     "minutes": 33.4,
      "correction": "",
      "poste": "G",
-     "rang_poste": 23,
+     "rang_poste": 16,
      "postes_ok": false,
      "defense": [
-      23,
-      3,
-      22
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 19.0,
-     "moy20": 17.4,
-     "min20": 32.1,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 61.2,
-      "cote_mini": 1.63,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Ja'Kobe Walter",
-     "equipe": "Toronto Raptors",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 85.5,
-     "cote_mini": 1.17,
-     "ev": null,
-     "moyenne": 2.18,
-     "minutes": 30.9,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 17,
-     "postes_ok": false,
-     "defense": [
-      17,
-      6,
-      3
+      16,
+      8,
+      5
      ],
      "couleurs": [
       "orange",
       "rouge",
       "rouge"
      ],
-     "forme5": 2.0,
-     "moy20": 2.05,
-     "min20": 32.1,
+     "forme5": 16.8,
+     "moy20": 17.05,
+     "min20": 33.5,
      "plus_bas_propose": true,
      "monter": {
-      "ligne": 1.5,
+      "ligne": 14.5,
       "cote": null,
-      "chance": 61.5,
-      "cote_mini": 1.63,
+      "chance": 68.4,
+      "cote_mini": 1.46,
       "tout_vert": false
-     }
+     },
+     "cinq": "probable"
     },
     {
      "joueur": "Collin Murray-Boyles",
@@ -34604,10 +33389,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 83.6,
-     "cote_mini": 1.2,
+     "chance": 87.8,
+     "cote_mini": 1.14,
      "ev": null,
-     "moyenne": 5.48,
+     "moyenne": 6.07,
      "minutes": 24.6,
      "correction": "",
      "poste": "F",
@@ -34630,8 +33415,166 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 57.3,
-      "cote_mini": 1.75,
+      "chance": 64.1,
+      "cote_mini": 1.56,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Fred VanVleet",
+     "equipe": "Houston Rockets",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 87.3,
+     "cote_mini": 1.15,
+     "ev": null,
+     "moyenne": 5.85,
+     "minutes": 29.1,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 15,
+     "postes_ok": false,
+     "defense": [
+      15,
+      2,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 6.6,
+     "moy20": 5.75,
+     "min20": 29.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 56.1,
+      "cote_mini": 1.78,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Fred VanVleet",
+     "equipe": "Houston Rockets",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 86.9,
+     "cote_mini": 1.15,
+     "ev": null,
+     "moyenne": 10.2,
+     "minutes": 29.1,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 23,
+     "postes_ok": false,
+     "defense": [
+      23,
+      3,
+      22
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 8.0,
+     "moy20": 12.9,
+     "min20": 29.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 59.1,
+      "cote_mini": 1.69,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Amen Thompson",
+     "equipe": "Houston Rockets",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 86.7,
+     "cote_mini": 1.15,
+     "ev": null,
+     "moyenne": 16.58,
+     "minutes": 32.8,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 23,
+     "postes_ok": false,
+     "defense": [
+      23,
+      3,
+      22
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 19.0,
+     "moy20": 17.4,
+     "min20": 32.1,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 60.9,
+      "cote_mini": 1.64,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Ja'Kobe Walter",
+     "equipe": "Toronto Raptors",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 86.3,
+     "cote_mini": 1.16,
+     "ev": null,
+     "moyenne": 2.32,
+     "minutes": 30.9,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 17,
+     "postes_ok": false,
+     "defense": [
+      17,
+      6,
+      3
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 2.0,
+     "moy20": 2.05,
+     "min20": 32.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 63.8,
+      "cote_mini": 1.57,
       "tout_vert": false
      }
     },
@@ -34643,10 +33586,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 80.4,
-     "cote_mini": 1.24,
+     "chance": 85.4,
+     "cote_mini": 1.17,
      "ev": null,
-     "moyenne": 4.97,
+     "moyenne": 5.63,
      "minutes": 24.5,
      "correction": "",
      "poste": "F",
@@ -34669,8 +33612,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 51.2,
-      "cote_mini": 1.95,
+      "chance": 59.2,
+      "cote_mini": 1.69,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -34683,10 +33626,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 75.6,
-     "cote_mini": 1.32,
+     "chance": 81.2,
+     "cote_mini": 1.23,
      "ev": null,
-     "moyenne": 8.03,
+     "moyenne": 9.12,
      "minutes": 23.0,
      "correction": "",
      "poste": "G",
@@ -34709,43 +33652,14 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 37.9,
-      "cote_mini": 2.64,
+      "chance": 45.5,
+      "cote_mini": 2.2,
       "tout_vert": false
      }
     }
    ],
    "toutes": [],
-   "ecartees": [
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)",
-    "Jakob Poeltl : Out (ESPN)"
-   ],
+   "ecartees": [],
    "tipoff_utc": "2026-12-20T20:30:00Z",
    "equipes": [
     "Houston Rockets",
@@ -34814,35 +33728,28 @@
      "statut": "out",
      "source": "ESPN + rapport NBA",
      "detail": "Jackson-Davis (ankle) will miss at least two weeks, Blake Murphy of Sportsnet.ca reports."
-    },
-    {
-     "joueur": "Kevin McCullar Jr.",
-     "equipe": "Toronto Raptors",
-     "statut": "incertain",
-     "source": "ESPN",
-     "detail": "McCullar (illness) has been transferred from the G League's Raptors 905 to Toronto and is listed as available for Wednesday's game against t"
     }
    ],
    "score_m20": [
-    115.6,
-    109.6
+    115.4,
+    109.5
    ],
    "releve": {
-    "home_win": 0.333
+    "home_win": 0.331
    },
    "handicap": "HOU -8.5",
    "pm": [
     {
      "sens": "moins de",
-     "ligne_moy": 7.5,
-     "chance_moy": 51.0,
-     "ligne70": 10.5,
-     "chance70": 70.4,
+     "ligne_moy": 8.5,
+     "chance_moy": 50.8,
+     "ligne70": 12.5,
+     "chance70": 73.4,
      "joueur": "Allen Graves",
      "equipe": "Toronto Raptors",
      "stat": "pts",
      "poste": "F",
-     "moyenne": 7.86,
+     "moyenne": 9.1,
      "minutes": 24.5,
      "defense": [
       16,
@@ -34858,15 +33765,15 @@
     },
     {
      "sens": "moins de",
-     "ligne_moy": 4.5,
-     "chance_moy": 48.8,
-     "ligne70": 6.5,
-     "chance70": 77.2,
+     "ligne_moy": 5.5,
+     "chance_moy": 55.2,
+     "ligne70": 7.5,
+     "chance70": 79.0,
      "joueur": "Allen Graves",
      "equipe": "Toronto Raptors",
      "stat": "rebonds",
      "poste": "F",
-     "moyenne": 4.97,
+     "moyenne": 5.63,
      "minutes": 24.5,
      "defense": [
       1,
@@ -34883,14 +33790,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 0.5,
-     "chance_moy": 38.6,
-     "ligne70": 1.5,
-     "chance70": 71.7,
+     "chance_moy": 34.9,
+     "ligne70": 2.5,
+     "chance70": 86.5,
      "joueur": "Allen Graves",
      "equipe": "Toronto Raptors",
      "stat": "trois-points",
      "poste": "F",
-     "moyenne": 1.09,
+     "moyenne": 1.23,
      "minutes": 24.5,
      "defense": [
       17,
@@ -34906,15 +33813,15 @@
     },
     {
      "sens": "moins de",
-     "ligne_moy": 9.5,
-     "chance_moy": 45.3,
-     "ligne70": 13.5,
-     "chance70": 70.0,
+     "ligne_moy": 10.5,
+     "chance_moy": 45.9,
+     "ligne70": 14.5,
+     "chance70": 72.7,
      "joueur": "Collin Murray-Boyles",
      "equipe": "Toronto Raptors",
      "stat": "pts",
      "poste": "F",
-     "moyenne": 9.91,
+     "moyenne": 10.88,
      "minutes": 24.6,
      "defense": [
       16,
@@ -34930,14 +33837,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 5.5,
-     "chance_moy": 56.5,
-     "ligne70": 6.5,
-     "chance70": 70.3,
+     "chance_moy": 49.8,
+     "ligne70": 7.5,
+     "chance70": 74.3,
      "joueur": "Collin Murray-Boyles",
      "equipe": "Toronto Raptors",
      "stat": "rebonds",
      "poste": "F",
-     "moyenne": 5.48,
+     "moyenne": 6.07,
      "minutes": 24.6,
      "defense": [
       1,
@@ -34953,14 +33860,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 1.5,
-     "chance_moy": 45.1,
+     "chance_moy": 42.5,
      "ligne70": 3.5,
-     "chance70": 80.2,
+     "chance70": 77.8,
      "joueur": "Collin Murray-Boyles",
      "equipe": "Toronto Raptors",
      "stat": "passes",
      "poste": "F",
-     "moyenne": 1.84,
+     "moyenne": 1.93,
      "minutes": 24.6,
      "defense": [
       8,
@@ -34975,15 +33882,15 @@
     },
     {
      "sens": "moins de",
-     "ligne_moy": 17.5,
-     "chance_moy": 51.8,
-     "ligne70": 21.5,
-     "chance70": 71.0,
+     "ligne_moy": 18.5,
+     "chance_moy": 54.4,
+     "ligne70": 22.5,
+     "chance70": 72.0,
      "joueur": "Immanuel Quickley",
      "equipe": "Toronto Raptors",
      "stat": "pts",
      "poste": "G",
-     "moyenne": 17.86,
+     "moyenne": 18.72,
      "minutes": 33.4,
      "defense": [
       16,
@@ -34999,15 +33906,15 @@
     },
     {
      "sens": "moins de",
-     "ligne_moy": 3.5,
-     "chance_moy": 50.5,
+     "ligne_moy": 4.5,
+     "chance_moy": 65.3,
      "ligne70": 5.5,
-     "chance70": 78.2,
+     "chance70": 76.1,
      "joueur": "Immanuel Quickley",
      "equipe": "Toronto Raptors",
      "stat": "rebonds",
      "poste": "G",
-     "moyenne": 4.24,
+     "moyenne": 4.6,
      "minutes": 33.4,
      "defense": [
       1,
@@ -35024,14 +33931,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 7.5,
-     "chance_moy": 57.3,
+     "chance_moy": 56.8,
      "ligne70": 9.5,
-     "chance70": 73.7,
+     "chance70": 72.6,
      "joueur": "Immanuel Quickley",
      "equipe": "Toronto Raptors",
      "stat": "passes",
      "poste": "G",
-     "moyenne": 7.66,
+     "moyenne": 7.63,
      "minutes": 33.4,
      "defense": [
       8,
@@ -35048,14 +33955,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 2.5,
-     "chance_moy": 56.3,
+     "chance_moy": 55.2,
      "ligne70": 3.5,
-     "chance70": 74.3,
+     "chance70": 72.9,
      "joueur": "Immanuel Quickley",
      "equipe": "Toronto Raptors",
      "stat": "trois-points",
      "poste": "G",
-     "moyenne": 2.52,
+     "moyenne": 2.58,
      "minutes": 33.4,
      "defense": [
       17,
@@ -35071,15 +33978,15 @@
     },
     {
      "sens": "moins de",
-     "ligne_moy": 11.5,
-     "chance_moy": 52.6,
-     "ligne70": 14.5,
-     "chance70": 71.4,
+     "ligne_moy": 12.5,
+     "chance_moy": 54.2,
+     "ligne70": 15.5,
+     "chance70": 70.8,
      "joueur": "Ja'Kobe Walter",
      "equipe": "Toronto Raptors",
      "stat": "pts",
      "poste": "G",
-     "moyenne": 11.52,
+     "moyenne": 12.5,
      "minutes": 30.9,
      "defense": [
       16,
@@ -35094,15 +34001,15 @@
     },
     {
      "sens": "moins de",
-     "ligne_moy": 3.5,
-     "chance_moy": 54.1,
-     "ligne70": 4.5,
-     "chance70": 72.2,
+     "ligne_moy": 4.5,
+     "chance_moy": 67.0,
+     "ligne70": 5.5,
+     "chance70": 77.3,
      "joueur": "Ja'Kobe Walter",
      "equipe": "Toronto Raptors",
      "stat": "rebonds",
      "poste": "G",
-     "moyenne": 3.98,
+     "moyenne": 4.43,
      "minutes": 30.9,
      "defense": [
       1,
@@ -35118,14 +34025,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 1.5,
-     "chance_moy": 46.3,
+     "chance_moy": 44.0,
      "ligne70": 3.5,
-     "chance70": 81.7,
+     "chance70": 79.4,
      "joueur": "Ja'Kobe Walter",
      "equipe": "Toronto Raptors",
      "stat": "passes",
      "poste": "G",
-     "moyenne": 2.02,
+     "moyenne": 2.08,
      "minutes": 30.9,
      "defense": [
       8,
@@ -35140,15 +34047,15 @@
     },
     {
      "sens": "moins de",
-     "ligne_moy": 1.5,
-     "chance_moy": 38.5,
+     "ligne_moy": 2.5,
+     "chance_moy": 59.2,
      "ligne70": 3.5,
-     "chance70": 79.0,
+     "chance70": 76.5,
      "joueur": "Ja'Kobe Walter",
      "equipe": "Toronto Raptors",
      "stat": "trois-points",
      "poste": "G",
-     "moyenne": 2.18,
+     "moyenne": 2.32,
      "minutes": 30.9,
      "defense": [
       17,
@@ -35163,15 +34070,15 @@
     },
     {
      "sens": "moins de",
-     "ligne_moy": 7.5,
-     "chance_moy": 47.0,
-     "ligne70": 11.5,
-     "chance70": 71.8,
+     "ligne_moy": 8.5,
+     "chance_moy": 47.4,
+     "ligne70": 12.5,
+     "chance70": 70.5,
      "joueur": "Jamal Shead",
      "equipe": "Toronto Raptors",
      "stat": "pts",
      "poste": "G",
-     "moyenne": 8.03,
+     "moyenne": 9.12,
      "minutes": 23.0,
      "defense": [
       16,
@@ -35186,15 +34093,38 @@
     },
     {
      "sens": "moins de",
+     "ligne_moy": 2.5,
+     "chance_moy": 66.4,
+     "ligne70": 3.5,
+     "chance70": 79.2,
+     "joueur": "Jamal Shead",
+     "equipe": "Toronto Raptors",
+     "stat": "rebonds",
+     "poste": "G",
+     "moyenne": 2.34,
+     "minutes": 23.0,
+     "defense": [
+      1,
+      17,
+      3
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
      "ligne_moy": 6.5,
-     "chance_moy": 58.3,
+     "chance_moy": 51.9,
      "ligne70": 8.5,
-     "chance70": 75.7,
+     "chance70": 72.9,
      "joueur": "Jamal Shead",
      "equipe": "Toronto Raptors",
      "stat": "passes",
      "poste": "G",
-     "moyenne": 6.25,
+     "moyenne": 6.51,
      "minutes": 23.0,
      "defense": [
       8,
@@ -35210,14 +34140,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 0.5,
-     "chance_moy": 34.9,
+     "chance_moy": 31.1,
      "ligne70": 2.5,
-     "chance70": 89.1,
+     "chance70": 85.5,
      "joueur": "Jamal Shead",
      "equipe": "Toronto Raptors",
      "stat": "trois-points",
      "poste": "G",
-     "moyenne": 1.03,
+     "moyenne": 1.18,
      "minutes": 23.0,
      "defense": [
       17,
@@ -35232,15 +34162,15 @@
     },
     {
      "sens": "moins de",
-     "ligne_moy": 8.5,
-     "chance_moy": 52.9,
-     "ligne70": 12.5,
-     "chance70": 74.8,
+     "ligne_moy": 9.5,
+     "chance_moy": 50.4,
+     "ligne70": 13.5,
+     "chance70": 74.5,
      "joueur": "Jamison Battle",
      "equipe": "Toronto Raptors",
      "stat": "pts",
      "poste": "F",
-     "moyenne": 8.64,
+     "moyenne": 9.71,
      "minutes": 22.6,
      "defense": [
       16,
@@ -35256,14 +34186,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 3.5,
-     "chance_moy": 63.0,
+     "chance_moy": 55.2,
      "ligne70": 4.5,
-     "chance70": 79.6,
+     "chance70": 72.7,
      "joueur": "Jamison Battle",
      "equipe": "Toronto Raptors",
      "stat": "rebonds",
      "poste": "F",
-     "moyenne": 3.6,
+     "moyenne": 4.1,
      "minutes": 22.6,
      "defense": [
       1,
@@ -35279,14 +34209,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 1.5,
-     "chance_moy": 49.9,
-     "ligne70": 2.5,
-     "chance70": 72.1,
+     "chance_moy": 43.3,
+     "ligne70": 3.5,
+     "chance70": 82.1,
      "joueur": "Jamison Battle",
      "equipe": "Toronto Raptors",
      "stat": "trois-points",
      "poste": "F",
-     "moyenne": 1.73,
+     "moyenne": 1.92,
      "minutes": 22.6,
      "defense": [
       17,
@@ -35302,14 +34232,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 19.5,
-     "chance_moy": 44.0,
+     "chance_moy": 41.8,
      "ligne70": 24.5,
-     "chance70": 72.4,
+     "chance70": 70.7,
      "joueur": "RJ Barrett",
      "equipe": "Toronto Raptors",
      "stat": "pts",
      "poste": "F",
-     "moyenne": 19.33,
+     "moyenne": 19.95,
      "minutes": 34.1,
      "defense": [
       16,
@@ -35326,14 +34256,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 6.5,
-     "chance_moy": 62.4,
+     "chance_moy": 60.2,
      "ligne70": 7.5,
-     "chance70": 73.2,
+     "chance70": 71.2,
      "joueur": "RJ Barrett",
      "equipe": "Toronto Raptors",
      "stat": "rebonds",
      "poste": "F",
-     "moyenne": 6.28,
+     "moyenne": 6.72,
      "minutes": 34.1,
      "defense": [
       1,
@@ -35350,14 +34280,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 4.5,
-     "chance_moy": 57.4,
+     "chance_moy": 57.6,
      "ligne70": 6.5,
-     "chance70": 82.5,
+     "chance70": 80.9,
      "joueur": "RJ Barrett",
      "equipe": "Toronto Raptors",
      "stat": "passes",
      "poste": "F",
-     "moyenne": 4.29,
+     "moyenne": 4.31,
      "minutes": 34.1,
      "defense": [
       8,
@@ -35374,14 +34304,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 1.5,
-     "chance_moy": 47.6,
+     "chance_moy": 46.7,
      "ligne70": 2.5,
-     "chance70": 73.4,
+     "chance70": 71.6,
      "joueur": "RJ Barrett",
      "equipe": "Toronto Raptors",
      "stat": "trois-points",
      "poste": "F",
-     "moyenne": 1.54,
+     "moyenne": 1.61,
      "minutes": 34.1,
      "defense": [
       17,
@@ -35488,12 +34418,12 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 94.7,
+     "chance": 93.9,
      "cote_mini": 1.06,
      "ev": null,
      "moyenne": 7.12,
      "minutes": 20.1,
-     "correction": "rebonds corrigés des absents adverses (Collin Gillespie) : x0.992",
+     "correction": "rebonds corrigés des absents adverses (Collin Gillespie, Dillon Brooks) : x0.956",
      "poste": "C",
      "rang_poste": 26,
      "postes_ok": false,
@@ -35514,8 +34444,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 81.9,
-      "cote_mini": 1.22,
+      "chance": 79.7,
+      "cote_mini": 1.25,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -35910,6 +34840,13 @@
      "detail": "Gillespie (ankle) has been ruled out for Sunday's game against Memphis."
     },
     {
+     "joueur": "Dillon Brooks",
+     "equipe": "Phoenix Suns",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports."
+    },
+    {
      "joueur": "Koa Peat",
      "equipe": "Phoenix Suns",
      "statut": "out",
@@ -35922,13 +34859,6 @@
      "statut": "out",
      "source": "ESPN + rapport NBA",
      "detail": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of"
-    },
-    {
-     "joueur": "Dillon Brooks",
-     "equipe": "Phoenix Suns",
-     "statut": "douteux",
-     "source": "rapport NBA",
-     "detail": "Brooks (knee) is listed as doubtful for Sunday's game against the Grizzlies."
     },
     {
      "joueur": "Luke Kennard",
