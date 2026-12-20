@@ -1,9 +1,9 @@
 {
  "date": "2026-12-20",
- "lu_utc": "2026-12-20T20:46Z",
- "lu_paris": "20/12 21h46",
+ "lu_utc": "2026-12-20T22:31Z",
+ "lu_paris": "20/12 23h31",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 20/12 03:45 PM ET + ESPN",
+ "espn": "rapport NBA 20/12 05:30 PM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -33099,690 +33099,84 @@
    ]
   },
   {
-   "match": "PHX@MEM",
+   "match": "SAC@MIA",
    "lignes": [],
-   "sures": [
-    {
-     "joueur": "Cam Spencer",
-     "equipe": "Memphis Grizzlies",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 96.4,
-     "cote_mini": 1.04,
-     "ev": null,
-     "moyenne": 15.85,
-     "minutes": 30.1,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 27,
-     "postes_ok": false,
-     "defense": [
-      27,
-      2,
-      28
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 19.4,
-     "moy20": 16.15,
-     "min20": 27.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 83.3,
-      "cote_mini": 1.2,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Dejounte Murray",
-     "equipe": "Phoenix Suns",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 95.2,
-     "cote_mini": 1.05,
-     "ev": null,
-     "moyenne": 12.67,
-     "minutes": 26.2,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 19,
-     "postes_ok": false,
-     "defense": [
-      19,
-      4,
-      11
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "orange"
-     ],
-     "forme5": 9.4,
-     "moy20": 12.2,
-     "min20": 28.2,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 75.1,
-      "cote_mini": 1.33,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Zach Edey",
-     "equipe": "Memphis Grizzlies",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 93.9,
-     "cote_mini": 1.06,
-     "ev": null,
-     "moyenne": 7.12,
-     "minutes": 20.1,
-     "correction": "rebonds corrigés des absents adverses (Collin Gillespie, Dillon Brooks) : x0.956",
-     "poste": "C",
-     "rang_poste": 26,
-     "postes_ok": false,
-     "defense": [
-      25,
-      3,
-      26
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 7.4,
-     "moy20": 6.95,
-     "min20": 20.5,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 79.7,
-      "cote_mini": 1.25,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Miles Bridges",
-     "equipe": "Phoenix Suns",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 92.4,
-     "cote_mini": 1.08,
-     "ev": null,
-     "moyenne": 6.7,
-     "minutes": 29.4,
-     "correction": "rebonds corrigés des absents adverses (Ty Jerome) : x0.977",
-     "poste": "F",
-     "rang_poste": 16,
-     "postes_ok": false,
-     "defense": [
-      8,
-      16,
-      5
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "forme5": 5.4,
-     "moy20": 6.35,
-     "min20": 28.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 71.7,
-      "cote_mini": 1.39,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Cam Spencer",
-     "equipe": "Memphis Grizzlies",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 87.7,
-     "cote_mini": 1.14,
-     "ev": null,
-     "moyenne": 2.19,
-     "minutes": 30.1,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 28,
-     "postes_ok": false,
-     "defense": [
-      28,
-      4,
-      26
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 2.8,
-     "moy20": 2.35,
-     "min20": 27.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 64.8,
-      "cote_mini": 1.54,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Devin Booker",
-     "equipe": "Phoenix Suns",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 87.0,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 2.57,
-     "minutes": 35.9,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 15,
-     "postes_ok": false,
-     "defense": [
-      15,
-      5,
-      14
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "orange"
-     ],
-     "forme5": 2.8,
-     "moy20": 2.3,
-     "min20": 35.2,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 62.3,
-      "cote_mini": 1.61,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Devin Booker",
-     "equipe": "Phoenix Suns",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 19.5,
-     "cote": null,
-     "chance": 82.2,
-     "cote_mini": 1.22,
-     "ev": null,
-     "moyenne": 28.51,
-     "minutes": 35.9,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 19,
-     "postes_ok": false,
-     "defense": [
-      19,
-      4,
-      11
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "orange"
-     ],
-     "forme5": 29.6,
-     "moy20": 25.8,
-     "min20": 35.2,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 24.5,
-      "cote": null,
-      "chance": 60.7,
-      "cote_mini": 1.65,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Zach Edey",
-     "equipe": "Memphis Grizzlies",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 81.2,
-     "cote_mini": 1.23,
-     "ev": null,
-     "moyenne": 8.59,
-     "minutes": 20.1,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 28,
-     "postes_ok": false,
-     "defense": [
-      27,
-      2,
-      28
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 9.8,
-     "moy20": 9.3,
-     "min20": 20.5,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 44.8,
-      "cote_mini": 2.23,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Jordan Goodwin",
-     "equipe": "Phoenix Suns",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 75.5,
-     "cote_mini": 1.32,
-     "ev": null,
-     "moyenne": 1.59,
-     "minutes": 22.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 15,
-     "postes_ok": false,
-     "defense": [
-      15,
-      5,
-      14
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "orange"
-     ],
-     "forme5": 1.2,
-     "moy20": 1.5,
-     "min20": 21.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 47.5,
-      "cote_mini": 2.11,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Jordan Goodwin",
-     "equipe": "Phoenix Suns",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 75.0,
-     "cote_mini": 1.33,
-     "ev": null,
-     "moyenne": 8.57,
-     "minutes": 22.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 19,
-     "postes_ok": false,
-     "defense": [
-      19,
-      4,
-      11
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "orange"
-     ],
-     "forme5": 7.2,
-     "moy20": 7.5,
-     "min20": 21.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 38.3,
-      "cote_mini": 2.61,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Oso Ighodaro",
-     "equipe": "Phoenix Suns",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 75.0,
-     "cote_mini": 1.33,
-     "ev": null,
-     "moyenne": 4.68,
-     "minutes": 22.0,
-     "correction": "rebonds corrigés des absents adverses (Ty Jerome) : x0.977",
-     "poste": "F",
-     "rang_poste": 16,
-     "postes_ok": false,
-     "defense": [
-      8,
-      16,
-      5
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "forme5": 4.0,
-     "moy20": 4.65,
-     "min20": 23.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 44.6,
-      "cote_mini": 2.24,
-      "tout_vert": false
-     }
-    }
-   ],
+   "sures": [],
    "toutes": [],
    "ecartees": [],
-   "tipoff_utc": "2026-12-20T21:00:00Z",
+   "tipoff_utc": "2026-12-20T23:00:00Z",
    "equipes": [
-    "Phoenix Suns",
-    "Memphis Grizzlies"
+    "Sacramento Kings",
+    "Miami Heat"
    ],
    "absents": [
     {
-     "joueur": "Cameron Boozer",
-     "equipe": "Memphis Grizzlies",
+     "joueur": "Andrew Wiggins",
+     "equipe": "Miami Heat",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Boozer (ankle) has been ruled out for Sunday's game against the Suns."
+     "detail": "Wiggins (personal) is available for Sunday's game against the Kings."
     },
     {
-     "joueur": "GG Jackson",
-     "equipe": "Memphis Grizzlies",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re"
-    },
-    {
-     "joueur": "Karim Lopez",
-     "equipe": "Memphis Grizzlies",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Lopez (hamstring) has been ruled out for Sunday's game against Phoenix."
-    },
-    {
-     "joueur": "Quinten Post",
-     "equipe": "Memphis Grizzlies",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Post (ankle) has been ruled out for Sunday's game against the Suns."
-    },
-    {
-     "joueur": "Richie Saunders",
-     "equipe": "Memphis Grizzlies",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Saunders signed a two-way contract with the Grizzlies on Saturday, Shams Charania of ESPN reports."
-    },
-    {
-     "joueur": "Ty Jerome",
-     "equipe": "Memphis Grizzlies",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
-    },
-    {
-     "joueur": "Lawson Lovering",
-     "equipe": "Memphis Grizzlies",
-     "statut": "incertain",
-     "source": "ESPN",
-     "detail": "Lovering will come off the bench in Tuesday's tilt with the 76ers."
-    },
-    {
-     "joueur": "Collin Gillespie",
-     "equipe": "Phoenix Suns",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Gillespie (ankle) has been ruled out for Sunday's game against Memphis."
-    },
-    {
-     "joueur": "Dillon Brooks",
-     "equipe": "Phoenix Suns",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Brooks (knee) is listed as out for Sunday's game in Memphis, Duane Rankin of The Arizona Republic reports."
-    },
-    {
-     "joueur": "Drew Timme",
-     "equipe": "Phoenix Suns",
+     "joueur": "Keshad Johnson",
+     "equipe": "Miami Heat",
      "statut": "out",
      "source": "rapport NBA",
      "detail": ""
     },
     {
-     "joueur": "Koa Peat",
-     "equipe": "Phoenix Suns",
+     "joueur": "Vladislav Goldin",
+     "equipe": "Miami Heat",
      "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Peat (ankle) has been ruled out for Sunday's game against the Grizzlies."
+     "source": "rapport NBA",
+     "detail": ""
     },
     {
-     "joueur": "Mark Williams",
-     "equipe": "Phoenix Suns",
+     "joueur": "Alex Karaban",
+     "equipe": "Sacramento Kings",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": ""
+    },
+    {
+     "joueur": "Ben Simmons",
+     "equipe": "Sacramento Kings",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of"
+     "detail": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports."
+    },
+    {
+     "joueur": "Jonathan Mogbo",
+     "equipe": "Sacramento Kings",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": ""
+    },
+    {
+     "joueur": "Keegan Murray",
+     "equipe": "Sacramento Kings",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Murray (ankle) has been ruled out for Sunday's game against the Heat."
+    },
+    {
+     "joueur": "Sean Pedulla",
+     "equipe": "Sacramento Kings",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": ""
     }
    ],
    "score_m20": [
-    110.3,
-    114.3
+    106.1,
+    120.1
    ],
    "releve": {
-    "home_win": 0.599
+    "home_win": 0.785
    },
-   "handicap": "MEM -5.5",
-   "pm": [
-    {
-     "sens": "moins de",
-     "ligne_moy": 4.5,
-     "chance_moy": 50.4,
-     "ligne70": 6.5,
-     "chance70": 79.0,
-     "joueur": "Dejounte Murray",
-     "equipe": "Phoenix Suns",
-     "stat": "rebonds",
-     "poste": "G",
-     "moyenne": 4.25,
-     "minutes": 26.2,
-     "defense": [
-      8,
-      16,
-      5
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 41.0,
-     "ligne70": 4.5,
-     "chance70": 75.6,
-     "joueur": "Devin Booker",
-     "equipe": "Phoenix Suns",
-     "stat": "rebonds",
-     "poste": "G",
-     "moyenne": 3.08,
-     "minutes": 35.9,
-     "defense": [
-      8,
-      16,
-      5
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 4.5,
-     "chance_moy": 49.7,
-     "ligne70": 6.5,
-     "chance70": 77.8,
-     "joueur": "Jordan Goodwin",
-     "equipe": "Phoenix Suns",
-     "stat": "rebonds",
-     "poste": "G",
-     "moyenne": 5.03,
-     "minutes": 22.4,
-     "defense": [
-      8,
-      16,
-      5
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 7.5,
-     "chance_moy": 48.3,
-     "ligne70": 9.5,
-     "chance70": 74.4,
-     "joueur": "Khaman Maluach",
-     "equipe": "Phoenix Suns",
-     "stat": "rebonds",
-     "poste": "C",
-     "moyenne": 7.63,
-     "minutes": 22.3,
-     "defense": [
-      8,
-      16,
-      5
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 6.5,
-     "chance_moy": 54.3,
-     "ligne70": 8.5,
-     "chance70": 79.5,
-     "joueur": "Miles Bridges",
-     "equipe": "Phoenix Suns",
-     "stat": "rebonds",
-     "poste": "F",
-     "moyenne": 6.7,
-     "minutes": 29.4,
-     "defense": [
-      8,
-      16,
-      5
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 4.5,
-     "chance_moy": 53.9,
-     "ligne70": 6.5,
-     "chance70": 79.7,
-     "joueur": "Oso Ighodaro",
-     "equipe": "Phoenix Suns",
-     "stat": "rebonds",
-     "poste": "F",
-     "moyenne": 4.68,
-     "minutes": 22.0,
-     "defense": [
-      8,
-      16,
-      5
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ]
-    }
-   ]
+   "handicap": "MIA -14.5",
+   "note": "handicap MIA -14.5 : risque de match à sens unique (45 % des cas), « plus de » retirés",
+   "pm": []
   },
   {
    "match": "UTA@CLE",
@@ -34621,7 +34015,7 @@
    "releve": {
     "home_win": 0.646
    },
-   "handicap": "CLE -7.5",
+   "handicap": "CLE -8.5",
    "pm": [
     {
      "sens": "plus de",
@@ -34930,79 +34324,6 @@
      ]
     }
    ]
-  },
-  {
-   "match": "SAC@MIA",
-   "lignes": [],
-   "sures": [],
-   "toutes": [],
-   "ecartees": [],
-   "tipoff_utc": "2026-12-20T23:00:00Z",
-   "equipes": [
-    "Sacramento Kings",
-    "Miami Heat"
-   ],
-   "absents": [
-    {
-     "joueur": "Keshad Johnson",
-     "equipe": "Miami Heat",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": ""
-    },
-    {
-     "joueur": "Vladislav Goldin",
-     "equipe": "Miami Heat",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": ""
-    },
-    {
-     "joueur": "Alex Karaban",
-     "equipe": "Sacramento Kings",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": ""
-    },
-    {
-     "joueur": "Ben Simmons",
-     "equipe": "Sacramento Kings",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports."
-    },
-    {
-     "joueur": "Jonathan Mogbo",
-     "equipe": "Sacramento Kings",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": ""
-    },
-    {
-     "joueur": "Keegan Murray",
-     "equipe": "Sacramento Kings",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Murray (ankle) has been ruled out for Sunday's game against the Heat."
-    },
-    {
-     "joueur": "Sean Pedulla",
-     "equipe": "Sacramento Kings",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": ""
-    }
-   ],
-   "score_m20": [
-    105.9,
-    119.6
-   ],
-   "releve": {
-    "home_win": 0.767
-   },
-   "handicap": "MIA -13.5",
-   "note": "handicap MIA -13.5 : risque de match à sens unique (45 % des cas), « plus de » retirés",
-   "pm": []
   },
   {
    "match": "OKC@ATL",
@@ -35500,18 +34821,18 @@
      "detail": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
     },
     {
+     "joueur": "Jaylin Williams",
+     "equipe": "Oklahoma City Thunder",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "Williams (back) is listed as questionable for Sunday's game against the Hawks."
+    },
+    {
      "joueur": "Thomas Sorber",
      "equipe": "Oklahoma City Thunder",
      "statut": "out",
      "source": "ESPN + rapport NBA",
      "detail": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expe"
-    },
-    {
-     "joueur": "Jaylin Williams",
-     "equipe": "Oklahoma City Thunder",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Williams (back) is listed as questionable for Sunday's game against the Hawks."
     }
    ],
    "score_m20": [
@@ -36371,18 +35692,18 @@
      "detail": ""
     },
     {
+     "joueur": "Trendon Watford",
+     "equipe": "New Orleans Pelicans",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "Watford is questionable for Sunday's game against the Spurs due to a right ankle sprain."
+    },
+    {
      "joueur": "Bryce McGowens",
      "equipe": "New Orleans Pelicans",
      "statut": "incertain",
-     "source": "ESPN + rapport NBA",
+     "source": "ESPN",
      "detail": "McGowens (illness) is probable to face the Spurs on Sunday."
-    },
-    {
-     "joueur": "Trendon Watford",
-     "equipe": "New Orleans Pelicans",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Watford is questionable for Sunday's game against the Spurs due to a right ankle sprain."
     },
     {
      "joueur": "De'Aaron Fox",
@@ -39142,15 +38463,15 @@
      "joueur": "Yanic Konan Niederhauser",
      "equipe": "LA Clippers",
      "statut": "out",
-     "source": "rapport NBA",
-     "detail": "Niederhauser (toe) is listed as questionable for Sunday's game against the Pacers."
+     "source": "ESPN + rapport NBA",
+     "detail": "Niederhauser (toe) is listed as out for Sunday's game versus the Pacers, NBA writer Justin Russo reports."
     },
     {
      "joueur": "Brandon Ingram",
      "equipe": "LA Clippers",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Ingram (head) is questionable for Sunday's game against the Pacers."
+     "detail": "Ingram (head) is listed as probable for Sunday's game versus Indiana, NBA writer Justin Russo reports."
     },
     {
      "joueur": "Isaiah Jackson",
