@@ -1,9 +1,9 @@
 {
  "date": "2026-12-22",
- "lu_utc": "2026-12-22T08:33Z",
- "lu_paris": "22/12 09h33",
+ "lu_utc": "2026-12-22T23:35Z",
+ "lu_paris": "23/12 00h35",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 22/12 03:30 AM ET + ESPN",
+ "espn": "rapport NBA 22/12 06:30 PM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -9988,10 +9988,10 @@
      "bookmaker": "Winamax",
      "ligne": 9.5,
      "cote": null,
-     "chance": 94.8,
+     "chance": 95.1,
      "cote_mini": 1.05,
      "ev": null,
-     "moyenne": 19.59,
+     "moyenne": 19.96,
      "minutes": 34.0,
      "correction": "",
      "poste": "F",
@@ -10028,10 +10028,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 93.5,
-     "cote_mini": 1.07,
+     "chance": 95.1,
+     "cote_mini": 1.05,
      "ev": null,
-     "moyenne": 6.24,
+     "moyenne": 6.66,
      "minutes": 23.9,
      "correction": "",
      "poste": "G",
@@ -10054,8 +10054,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 76.5,
-      "cote_mini": 1.31,
+      "chance": 81.4,
+      "cote_mini": 1.23,
       "tout_vert": false
      }
     },
@@ -10067,10 +10067,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 93.5,
+     "chance": 93.4,
      "cote_mini": 1.07,
      "ev": null,
-     "moyenne": 8.71,
+     "moyenne": 8.73,
      "minutes": 33.1,
      "correction": "",
      "poste": "G",
@@ -10093,8 +10093,8 @@
      "monter": {
       "ligne": 6.5,
       "cote": null,
-      "chance": 78.2,
-      "cote_mini": 1.28,
+      "chance": 77.6,
+      "cote_mini": 1.29,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -10107,10 +10107,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 90.1,
-     "cote_mini": 1.11,
+     "chance": 93.1,
+     "cote_mini": 1.07,
      "ev": null,
-     "moyenne": 11.84,
+     "moyenne": 13.11,
      "minutes": 23.7,
      "correction": "",
      "poste": "F",
@@ -10133,8 +10133,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 66.2,
-      "cote_mini": 1.51,
+      "chance": 72.9,
+      "cote_mini": 1.37,
       "tout_vert": false
      }
     },
@@ -10146,12 +10146,12 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 90.1,
-     "cote_mini": 1.11,
+     "chance": 90.6,
+     "cote_mini": 1.1,
      "ev": null,
-     "moyenne": 5.95,
+     "moyenne": 5.99,
      "minutes": 26.0,
-     "correction": "rebonds corrigés des absents adverses (Scottie Barnes) : x0.957",
+     "correction": "rebonds corrigés des absents adverses (Jakob Poeltl, Scottie Barnes) : x0.957",
      "poste": "C",
      "rang_poste": 21,
      "postes_ok": false,
@@ -10172,8 +10172,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 67.3,
-      "cote_mini": 1.49,
+      "chance": 67.4,
+      "cote_mini": 1.48,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -10186,10 +10186,10 @@
      "bookmaker": "Winamax",
      "ligne": 9.5,
      "cote": null,
-     "chance": 89.6,
+     "chance": 89.1,
      "cote_mini": 1.12,
      "ev": null,
-     "moyenne": 17.18,
+     "moyenne": 17.13,
      "minutes": 33.1,
      "correction": "",
      "poste": "G",
@@ -10211,128 +10211,8 @@
      "monter": {
       "ligne": 14.5,
       "cote": null,
-      "chance": 68.7,
+      "chance": 68.3,
       "cote_mini": 1.46,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Alex Sarr",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 84.9,
-     "cote_mini": 1.18,
-     "ev": null,
-     "moyenne": 10.08,
-     "minutes": 26.0,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 23,
-     "postes_ok": false,
-     "defense": [
-      19,
-      4,
-      23
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 12.8,
-     "moy20": 10.6,
-     "min20": 26.6,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 54.2,
-      "cote_mini": 1.85,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Immanuel Quickley",
-     "equipe": "Toronto Raptors",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 81.3,
-     "cote_mini": 1.23,
-     "ev": null,
-     "moyenne": 7.8,
-     "minutes": 33.1,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 28,
-     "postes_ok": true,
-     "defense": [
-      28,
-      11,
-      27
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "forme5": 6.4,
-     "moy20": 7.5,
-     "min20": 33.0,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 56.9,
-      "cote_mini": 1.76,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "RJ Barrett",
-     "equipe": "Toronto Raptors",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 80.3,
-     "cote_mini": 1.25,
-     "ev": null,
-     "moyenne": 1.48,
-     "minutes": 34.0,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 26,
-     "postes_ok": false,
-     "defense": [
-      8,
-      26,
-      30
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "vert"
-     ],
-     "forme5": 1.2,
-     "moy20": 1.4,
-     "min20": 34.0,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 53.8,
-      "cote_mini": 1.86,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -10345,10 +10225,10 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 80.2,
-     "cote_mini": 1.25,
+     "chance": 84.7,
+     "cote_mini": 1.18,
      "ev": null,
-     "moyenne": 1.92,
+     "moyenne": 2.08,
      "minutes": 22.8,
      "correction": "",
      "poste": "F",
@@ -10371,10 +10251,90 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 55.9,
-      "cote_mini": 1.79,
+      "chance": 62.0,
+      "cote_mini": 1.61,
       "tout_vert": false
      }
+    },
+    {
+     "joueur": "Alex Sarr",
+     "equipe": "Washington Wizards",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 84.3,
+     "cote_mini": 1.19,
+     "ev": null,
+     "moyenne": 10.17,
+     "minutes": 26.0,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 23,
+     "postes_ok": false,
+     "defense": [
+      19,
+      4,
+      23
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 12.8,
+     "moy20": 10.6,
+     "min20": 26.6,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 54.7,
+      "cote_mini": 1.83,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Immanuel Quickley",
+     "equipe": "Toronto Raptors",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 81.6,
+     "cote_mini": 1.23,
+     "ev": null,
+     "moyenne": 7.87,
+     "minutes": 33.1,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 28,
+     "postes_ok": true,
+     "defense": [
+      28,
+      11,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 6.4,
+     "moy20": 7.5,
+     "min20": 33.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 58.5,
+      "cote_mini": 1.71,
+      "tout_vert": false
+     },
+     "cinq": "probable"
     },
     {
      "joueur": "Jamison Battle",
@@ -10384,10 +10344,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 75.6,
-     "cote_mini": 1.32,
+     "chance": 81.2,
+     "cote_mini": 1.23,
      "ev": null,
-     "moyenne": 9.26,
+     "moyenne": 10.28,
      "minutes": 22.8,
      "correction": "",
      "poste": "F",
@@ -10410,71 +10370,173 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 44.6,
-      "cote_mini": 2.24,
+      "chance": 52.5,
+      "cote_mini": 1.9,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "RJ Barrett",
+     "equipe": "Toronto Raptors",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 81.1,
+     "cote_mini": 1.23,
+     "ev": null,
+     "moyenne": 1.55,
+     "minutes": 34.0,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 26,
+     "postes_ok": false,
+     "defense": [
+      8,
+      26,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "vert"
+     ],
+     "forme5": 1.2,
+     "moy20": 1.4,
+     "min20": 34.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 53.7,
+      "cote_mini": 1.86,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Allen Graves",
+     "equipe": "Toronto Raptors",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 77.9,
+     "cote_mini": 1.28,
+     "ev": null,
+     "moyenne": 8.65,
+     "minutes": 24.2,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 17,
+     "postes_ok": false,
+     "defense": [
+      11,
+      17,
+      29
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "forme5": 5.4,
+     "moy20": 7.1,
+     "min20": 22.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 42.3,
+      "cote_mini": 2.36,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Immanuel Quickley",
+     "equipe": "Toronto Raptors",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 75.2,
+     "cote_mini": 1.33,
+     "ev": null,
+     "moyenne": 4.64,
+     "minutes": 33.1,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 28,
+     "postes_ok": false,
+     "defense": [
+      28,
+      10,
+      29
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 3.4,
+     "moy20": 3.85,
+     "min20": 33.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 41.0,
+      "cote_mini": 2.44,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Ja'Kobe Walter",
+     "equipe": "Toronto Raptors",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 75.2,
+     "cote_mini": 1.33,
+     "ev": null,
+     "moyenne": 4.54,
+     "minutes": 31.7,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 28,
+     "postes_ok": false,
+     "defense": [
+      28,
+      10,
+      29
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 4.4,
+     "moy20": 3.95,
+     "min20": 32.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 39.9,
+      "cote_mini": 2.51,
       "tout_vert": false
      }
     }
    ],
    "toutes": [],
-   "ecartees": [
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)",
-    "Will Riley : Day-To-Day (ESPN)"
-   ],
+   "ecartees": [],
    "tipoff_utc": "2026-12-23T00:00:00Z",
    "equipes": [
     "Toronto Raptors",
@@ -10487,6 +10549,13 @@
      "statut": "out",
      "source": "rapport NBA",
      "detail": ""
+    },
+    {
+     "joueur": "Jakob Poeltl",
+     "equipe": "Toronto Raptors",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports."
     },
     {
      "joueur": "Kawhi Leonard",
@@ -10510,13 +10579,6 @@
      "detail": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports."
     },
     {
-     "joueur": "Jakob Poeltl",
-     "equipe": "Toronto Raptors",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Poeltl (oblique) is questionable for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports."
-    },
-    {
      "joueur": "Jamir Watkins",
      "equipe": "Washington Wizards",
      "statut": "out",
@@ -10536,42 +10598,28 @@
      "statut": "out",
      "source": "ESPN + rapport NBA",
      "detail": "Vukcevic (hip) has been ruled out for Thursday's game at Miami."
-    },
-    {
-     "joueur": "Tre Johnson",
-     "equipe": "Washington Wizards",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Johnson (knee) is listed as questionable for Tuesday's game against the Raptors."
-    },
-    {
-     "joueur": "Will Riley",
-     "equipe": "Washington Wizards",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Riley (toe) is listed as questionable for Tuesday's game against the Raptors."
     }
    ],
    "score_m20": [
-    111.4,
-    107.1
+    111.1,
+    107.0
    ],
    "releve": {
-    "home_win": 0.418
+    "home_win": 0.414
    },
-   "handicap": "WSH -1.5",
+   "handicap": "TOR -1.5",
    "pm": [
     {
      "sens": "plus de",
      "ligne_moy": 7.5,
-     "chance_moy": 47.0,
-     "ligne70": 4.5,
-     "chance70": 81.3,
+     "chance_moy": 48.1,
+     "ligne70": 5.5,
+     "chance70": 70.0,
      "joueur": "Immanuel Quickley",
      "equipe": "Toronto Raptors",
      "stat": "passes",
      "poste": "G",
-     "moyenne": 7.8,
+     "moyenne": 7.87,
      "minutes": 33.1,
      "defense": [
       28,
@@ -10587,15 +10635,15 @@
     },
     {
      "sens": "plus de",
-     "ligne_moy": 5.5,
-     "chance_moy": 61.9,
+     "ligne_moy": 6.5,
+     "chance_moy": 55.5,
      "ligne70": 4.5,
-     "chance70": 76.5,
+     "chance70": 81.4,
      "joueur": "Jamal Shead",
      "equipe": "Toronto Raptors",
      "stat": "passes",
      "poste": "G",
-     "moyenne": 6.24,
+     "moyenne": 6.66,
      "minutes": 23.9,
      "defense": [
       28,
@@ -10611,14 +10659,14 @@
     {
      "sens": "plus de",
      "ligne_moy": 4.5,
-     "chance_moy": 48.3,
+     "chance_moy": 48.5,
      "ligne70": 2.5,
-     "chance70": 82.4,
+     "chance70": 82.5,
      "joueur": "RJ Barrett",
      "equipe": "Toronto Raptors",
      "stat": "passes",
      "poste": "F",
-     "moyenne": 4.44,
+     "moyenne": 4.49,
      "minutes": 34.0,
      "defense": [
       28,
@@ -10758,46 +10806,6 @@
      }
     },
     {
-     "joueur": "John Collins",
-     "equipe": "Detroit Pistons",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 92.4,
-     "cote_mini": 1.08,
-     "ev": null,
-     "moyenne": 13.58,
-     "minutes": 27.0,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 21,
-     "postes_ok": false,
-     "defense": [
-      6,
-      21,
-      20
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "orange"
-     ],
-     "forme5": 14.2,
-     "moy20": 13.75,
-     "min20": 26.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 70.8,
-      "cote_mini": 1.41,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
      "joueur": "Isaiah Hartenstein",
      "equipe": "Oklahoma City Thunder",
      "stat": "rebonds",
@@ -10833,46 +10841,6 @@
       "cote": null,
       "chance": 69.5,
       "cote_mini": 1.44,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "John Collins",
-     "equipe": "Detroit Pistons",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 90.6,
-     "cote_mini": 1.1,
-     "ev": null,
-     "moyenne": 6.18,
-     "minutes": 27.0,
-     "correction": "rebonds corrigés des absents adverses (Ajay Mitchell, Alex Caruso) : x0.963",
-     "poste": "F",
-     "rang_poste": 27,
-     "postes_ok": false,
-     "defense": [
-      8,
-      27,
-      18
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "orange"
-     ],
-     "forme5": 7.6,
-     "moy20": 5.6,
-     "min20": 26.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 70.0,
-      "cote_mini": 1.43,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -11035,46 +11003,6 @@
      }
     },
     {
-     "joueur": "John Collins",
-     "equipe": "Detroit Pistons",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 80.5,
-     "cote_mini": 1.24,
-     "ev": null,
-     "moyenne": 1.74,
-     "minutes": 27.0,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 30,
-     "postes_ok": true,
-     "defense": [
-      26,
-      30,
-      15
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "forme5": 1.8,
-     "moy20": 2.0,
-     "min20": 26.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 52.5,
-      "cote_mini": 1.9,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
      "joueur": "Kevin Huerter",
      "equipe": "Detroit Pistons",
      "stat": "trois-points",
@@ -11155,7 +11083,36 @@
     }
    ],
    "toutes": [],
-   "ecartees": [],
+   "ecartees": [
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)",
+    "John Collins : Day-To-Day (ESPN)"
+   ],
    "tipoff_utc": "2026-12-23T01:00:00Z",
    "equipes": [
     "Detroit Pistons",
@@ -11198,6 +11155,13 @@
      "detail": ""
     },
     {
+     "joueur": "John Collins",
+     "equipe": "Detroit Pistons",
+     "statut": "incertain",
+     "source": "ESPN + rapport NBA",
+     "detail": "Collins (right hamstring soreness) is questionable for Tuesday's game against the Thunder."
+    },
+    {
      "joueur": "Ajay Mitchell",
      "equipe": "Oklahoma City Thunder",
      "statut": "out",
@@ -11233,18 +11197,18 @@
      "detail": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
     },
     {
+     "joueur": "Jaylin Williams",
+     "equipe": "Oklahoma City Thunder",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Williams (back) is out for Tuesday's game against the Pistons."
+    },
+    {
      "joueur": "Thomas Sorber",
      "equipe": "Oklahoma City Thunder",
      "statut": "out",
      "source": "ESPN + rapport NBA",
      "detail": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expe"
-    },
-    {
-     "joueur": "Jaylin Williams",
-     "equipe": "Oklahoma City Thunder",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Williams (back) is listed as questionable for Tuesday's game against the Pistons."
     }
    ],
    "score_m20": [
@@ -11254,7 +11218,7 @@
    "releve": {
     "home_win": 0.552
    },
-   "handicap": "OKC -2.5",
+   "handicap": "OKC -1.5",
    "pm": [
     {
      "sens": "plus de",
@@ -11316,30 +11280,6 @@
      "poste": "G",
      "moyenne": 2.49,
      "minutes": 31.7,
-     "defense": [
-      26,
-      30,
-      15
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 1.5,
-     "chance_moy": 52.5,
-     "ligne70": 0.5,
-     "chance70": 80.5,
-     "joueur": "John Collins",
-     "equipe": "Detroit Pistons",
-     "stat": "trois-points",
-     "poste": "F",
-     "moyenne": 1.74,
-     "minutes": 27.0,
      "defense": [
       26,
       30,
@@ -11664,12 +11604,12 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 94.5,
-     "cote_mini": 1.06,
+     "chance": 93.6,
+     "cote_mini": 1.07,
      "ev": null,
      "moyenne": 7.28,
      "minutes": 37.3,
-     "correction": "rebonds corrigés des absents adverses (De'Anthony Melton) : x0.991",
+     "correction": "rebonds corrigés des absents adverses (De'Anthony Melton, Draymond Green, Stephen Curry) : x0.943",
      "poste": "F",
      "rang_poste": 21,
      "postes_ok": false,
@@ -11690,8 +11630,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 81.5,
-      "cote_mini": 1.23,
+      "chance": 78.2,
+      "cote_mini": 1.28,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -11704,12 +11644,12 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 93.0,
-     "cote_mini": 1.08,
+     "chance": 91.7,
+     "cote_mini": 1.09,
      "ev": null,
      "moyenne": 6.55,
      "minutes": 26.8,
-     "correction": "rebonds corrigés des absents adverses (De'Anthony Melton) : x0.991",
+     "correction": "rebonds corrigés des absents adverses (De'Anthony Melton, Draymond Green, Stephen Curry) : x0.943",
      "poste": "F",
      "rang_poste": 21,
      "postes_ok": false,
@@ -11730,8 +11670,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 76.6,
-      "cote_mini": 1.31,
+      "chance": 73.5,
+      "cote_mini": 1.36,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -11896,46 +11836,6 @@
      }
     },
     {
-     "joueur": "Morez Johnson Jr.",
-     "equipe": "Dallas Mavericks",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 88.1,
-     "cote_mini": 1.14,
-     "ev": null,
-     "moyenne": 6.04,
-     "minutes": 21.0,
-     "correction": "rebonds corrigés des absents adverses (De'Anthony Melton) : x0.991",
-     "poste": "F",
-     "rang_poste": 21,
-     "postes_ok": false,
-     "defense": [
-      9,
-      21,
-      9
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "rouge"
-     ],
-     "forme5": 6.0,
-     "moy20": 5.4,
-     "min20": 19.7,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 65.6,
-      "cote_mini": 1.52,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
      "joueur": "Cooper Flagg",
      "equipe": "Dallas Mavericks",
      "stat": "pts",
@@ -11971,6 +11871,46 @@
       "cote": null,
       "chance": 70.5,
       "cote_mini": 1.42,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Morez Johnson Jr.",
+     "equipe": "Dallas Mavericks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 86.4,
+     "cote_mini": 1.16,
+     "ev": null,
+     "moyenne": 6.04,
+     "minutes": 21.0,
+     "correction": "rebonds corrigés des absents adverses (De'Anthony Melton, Draymond Green, Stephen Curry) : x0.943",
+     "poste": "F",
+     "rang_poste": 21,
+     "postes_ok": false,
+     "defense": [
+      9,
+      21,
+      9
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "forme5": 6.0,
+     "moy20": 5.4,
+     "min20": 19.7,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 62.2,
+      "cote_mini": 1.61,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -12014,45 +11954,6 @@
       "tout_vert": false
      },
      "cinq": "probable"
-    },
-    {
-     "joueur": "Zaccharie Risacher",
-     "equipe": "Dallas Mavericks",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 80.3,
-     "cote_mini": 1.25,
-     "ev": null,
-     "moyenne": 4.69,
-     "minutes": 24.6,
-     "correction": "rebonds corrigés des absents adverses (De'Anthony Melton) : x0.991",
-     "poste": "F",
-     "rang_poste": 21,
-     "postes_ok": false,
-     "defense": [
-      9,
-      21,
-      9
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "rouge"
-     ],
-     "forme5": 2.8,
-     "moy20": 3.9,
-     "min20": 22.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 49.9,
-      "cote_mini": 2.0,
-      "tout_vert": false
-     }
     },
     {
      "joueur": "Yaxel Lendeborg",
@@ -12135,6 +12036,45 @@
      "cinq": "probable"
     },
     {
+     "joueur": "Zaccharie Risacher",
+     "equipe": "Dallas Mavericks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 78.0,
+     "cote_mini": 1.28,
+     "ev": null,
+     "moyenne": 4.69,
+     "minutes": 24.6,
+     "correction": "rebonds corrigés des absents adverses (De'Anthony Melton, Draymond Green, Stephen Curry) : x0.943",
+     "poste": "F",
+     "rang_poste": 21,
+     "postes_ok": false,
+     "defense": [
+      9,
+      21,
+      9
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "forme5": 2.8,
+     "moy20": 3.9,
+     "min20": 22.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 46.1,
+      "cote_mini": 2.17,
+      "tout_vert": false
+     }
+    },
+    {
      "joueur": "Cooper Flagg",
      "equipe": "Dallas Mavericks",
      "stat": "trois-points",
@@ -12205,32 +12145,32 @@
     "Naji Marshall : Day-To-Day (ESPN)",
     "Naji Marshall : Day-To-Day (ESPN)",
     "Naji Marshall : Day-To-Day (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
-    "Stephen Curry : Questionable (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
+    "Stephen Curry : Out (ESPN)",
     "De'Anthony Melton : Out (ESPN)",
     "De'Anthony Melton : Out (ESPN)",
     "De'Anthony Melton : Out (ESPN)",
@@ -12259,34 +12199,62 @@
     "De'Anthony Melton : Out (ESPN)",
     "De'Anthony Melton : Out (ESPN)",
     "De'Anthony Melton : Out (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)",
-    "Draymond Green : Day-To-Day (ESPN)"
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Charles Bassey : Day-To-Day (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)",
+    "Draymond Green : Out (ESPN)"
    ],
    "tipoff_utc": "2026-12-23T03:30:00Z",
    "equipes": [
@@ -12325,9 +12293,9 @@
     {
      "joueur": "Tarik Biberovic",
      "equipe": "Dallas Mavericks",
-     "statut": "douteux",
+     "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Biberovic (heel) is listed as doubtful for Tuesday's game against the Warriors, Mike Curtis of The Dallas Morning News reports."
+     "detail": "Biberovic (heel) is listed as out for Tuesday's game against the Warriors."
     },
     {
      "joueur": "Naji Marshall",
@@ -12351,6 +12319,20 @@
      "detail": ""
     },
     {
+     "joueur": "Al Horford",
+     "equipe": "Golden State Warriors",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Horford (back) is out for Tuesday's game against the Mavericks."
+    },
+    {
+     "joueur": "Draymond Green",
+     "equipe": "Golden State Warriors",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks."
+    },
+    {
      "joueur": "Jimmy Butler III",
      "equipe": "Golden State Warriors",
      "statut": "out",
@@ -12372,11 +12354,18 @@
      "detail": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming"
     },
     {
-     "joueur": "Al Horford",
+     "joueur": "Stephen Curry",
+     "equipe": "Golden State Warriors",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com."
+    },
+    {
+     "joueur": "Charles Bassey",
      "equipe": "Golden State Warriors",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Horford (back) is questionable for Tuesday's game against the Mavericks."
+     "detail": "Bassey (illness) is expected to play Tuesday against Dallas."
     },
     {
      "joueur": "De'Anthony Melton",
@@ -12386,25 +12375,11 @@
      "detail": "Melton (knee) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports."
     },
     {
-     "joueur": "Draymond Green",
-     "equipe": "Golden State Warriors",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Green (abdomen) is questionable for Tuesday's game against the Mavericks, Anthony Slater of ESPN.com reports."
-    },
-    {
      "joueur": "Gary Payton II",
      "equipe": "Golden State Warriors",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
      "detail": "Payton is questionable for Tuesday's game against the Mavericks due to a left ankle sprain."
-    },
-    {
-     "joueur": "Stephen Curry",
-     "equipe": "Golden State Warriors",
-     "statut": "incertain",
-     "source": "rapport NBA",
-     "detail": ""
     }
    ],
    "score_m20": [
@@ -12414,7 +12389,7 @@
    "releve": {
     "home_win": 0.462
    },
-   "handicap": "GS -3.5",
+   "handicap": "DAL -3.5",
    "pm": [
     {
      "sens": "plus de",
