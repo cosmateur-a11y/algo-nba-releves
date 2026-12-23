@@ -1,9 +1,9 @@
 {
  "date": "2026-12-23",
- "lu_utc": "2026-12-23T21:06Z",
- "lu_paris": "23/12 22h06",
+ "lu_utc": "2026-12-23T23:07Z",
+ "lu_paris": "24/12 00h07",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 23/12 04:00 PM ET + ESPN",
+ "espn": "rapport NBA 23/12 06:00 PM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -29158,6 +29158,1262 @@
    }
   },
   {
+   "match": "CLE@WAS",
+   "lignes": [],
+   "sures": [
+    {
+     "joueur": "James Harden",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 95.6,
+     "cote_mini": 1.05,
+     "ev": null,
+     "moyenne": 6.78,
+     "minutes": 33.8,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 28,
+     "postes_ok": true,
+     "defense": [
+      28,
+      11,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 7.6,
+     "moy20": 6.7,
+     "min20": 33.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 80.8,
+      "cote_mini": 1.24,
+      "tout_vert": true
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Evan Mobley",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 96.6,
+     "cote_mini": 1.04,
+     "ev": null,
+     "moyenne": 15.6,
+     "minutes": 32.2,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 29,
+     "postes_ok": false,
+     "defense": [
+      11,
+      17,
+      29
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "forme5": 16.6,
+     "moy20": 16.4,
+     "min20": 32.5,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 84.9,
+      "cote_mini": 1.18,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Trae Young",
+     "equipe": "Washington Wizards",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 93.9,
+     "cote_mini": 1.06,
+     "ev": null,
+     "moyenne": 9.02,
+     "minutes": 33.4,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 27,
+     "postes_ok": false,
+     "defense": [
+      27,
+      6,
+      23
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 9.6,
+     "moy20": 9.05,
+     "min20": 33.5,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 80.4,
+      "cote_mini": 1.24,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Alex Sarr",
+     "equipe": "Washington Wizards",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 93.5,
+     "cote_mini": 1.07,
+     "ev": null,
+     "moyenne": 6.51,
+     "minutes": 25.8,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 28,
+     "postes_ok": false,
+     "defense": [
+      25,
+      1,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 6.2,
+     "moy20": 5.7,
+     "min20": 26.6,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 75.3,
+      "cote_mini": 1.33,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Jarrett Allen",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 91.7,
+     "cote_mini": 1.09,
+     "ev": null,
+     "moyenne": 11.79,
+     "minutes": 29.1,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 29,
+     "postes_ok": false,
+     "defense": [
+      11,
+      17,
+      29
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "forme5": 12.6,
+     "moy20": 11.8,
+     "min20": 28.3,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 67.4,
+      "cote_mini": 1.48,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Trae Young",
+     "equipe": "Washington Wizards",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 90.9,
+     "cote_mini": 1.1,
+     "ev": null,
+     "moyenne": 17.51,
+     "minutes": 33.4,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 24,
+     "postes_ok": true,
+     "defense": [
+      24,
+      12,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 16.0,
+     "moy20": 16.7,
+     "min20": 33.5,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 70.1,
+      "cote_mini": 1.43,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Evan Mobley",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 90.2,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 8.15,
+     "minutes": 32.2,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 27,
+     "postes_ok": true,
+     "defense": [
+      28,
+      12,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 9.4,
+     "moy20": 7.9,
+     "min20": 32.5,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 74.2,
+      "cote_mini": 1.35,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Jarrett Allen",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 90.1,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 8.37,
+     "minutes": 29.1,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 27,
+     "postes_ok": true,
+     "defense": [
+      28,
+      12,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 8.4,
+     "moy20": 8.15,
+     "min20": 28.3,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 75.6,
+      "cote_mini": 1.32,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Trae Young",
+     "equipe": "Washington Wizards",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 90.1,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 2.4,
+     "minutes": 33.4,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 28,
+     "postes_ok": true,
+     "defense": [
+      28,
+      17,
+      29
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 2.0,
+     "moy20": 2.6,
+     "min20": 33.5,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 72.6,
+      "cote_mini": 1.38,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Alex Sarr",
+     "equipe": "Washington Wizards",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 89.4,
+     "cote_mini": 1.12,
+     "ev": null,
+     "moyenne": 11.35,
+     "minutes": 25.8,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 28,
+     "postes_ok": true,
+     "defense": [
+      24,
+      12,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 12.6,
+     "moy20": 10.45,
+     "min20": 26.6,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 64.9,
+      "cote_mini": 1.54,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Kyshawn George",
+     "equipe": "Washington Wizards",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 88.5,
+     "cote_mini": 1.13,
+     "ev": null,
+     "moyenne": 2.33,
+     "minutes": 33.4,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 17,
+     "postes_ok": true,
+     "defense": [
+      28,
+      17,
+      29
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 1.4,
+     "moy20": 2.5,
+     "min20": 34.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 68.1,
+      "cote_mini": 1.47,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Donovan Mitchell",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 87.4,
+     "cote_mini": 1.14,
+     "ev": null,
+     "moyenne": 4.84,
+     "minutes": 35.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 28,
+     "postes_ok": true,
+     "defense": [
+      28,
+      11,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 5.6,
+     "moy20": 4.95,
+     "min20": 34.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 61.8,
+      "cote_mini": 1.62,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "James Harden",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 82.5,
+     "cote_mini": 1.21,
+     "ev": null,
+     "moyenne": 4.58,
+     "minutes": 33.8,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 28,
+     "postes_ok": true,
+     "defense": [
+      28,
+      12,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 4.4,
+     "moy20": 4.3,
+     "min20": 33.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 52.7,
+      "cote_mini": 1.9,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Donovan Mitchell",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 80.6,
+     "cote_mini": 1.24,
+     "ev": null,
+     "moyenne": 4.18,
+     "minutes": 35.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 28,
+     "postes_ok": true,
+     "defense": [
+      28,
+      12,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 3.6,
+     "moy20": 3.9,
+     "min20": 34.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 46.9,
+      "cote_mini": 2.13,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Will Riley",
+     "equipe": "Washington Wizards",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 76.8,
+     "cote_mini": 1.3,
+     "ev": null,
+     "moyenne": 6.93,
+     "minutes": 21.6,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 24,
+     "postes_ok": true,
+     "defense": [
+      24,
+      12,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 9.4,
+     "moy20": 5.8,
+     "min20": 15.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 44.9,
+      "cote_mini": 2.23,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Evan Mobley",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 75.6,
+     "cote_mini": 1.32,
+     "ev": null,
+     "moyenne": 1.59,
+     "minutes": 32.2,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 30,
+     "postes_ok": false,
+     "defense": [
+      8,
+      25,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "vert"
+     ],
+     "forme5": 2.2,
+     "moy20": 1.8,
+     "min20": 32.5,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 45.9,
+      "cote_mini": 2.18,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    }
+   ],
+   "toutes": [],
+   "ecartees": [
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)",
+    "Peyton Watson : Day-To-Day (ESPN)"
+   ],
+   "tipoff_utc": "2026-12-24T00:00:00Z",
+   "equipes": [
+    "Cleveland Cavaliers",
+    "Washington Wizards"
+   ],
+   "absents": [
+    {
+     "joueur": "Ernest Udeh Jr.",
+     "equipe": "Cleveland Cavaliers",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "",
+     "moy": [
+      0.0,
+      1.0,
+      0.0,
+      1.0
+     ],
+     "manques": 7,
+     "important": false
+    },
+    {
+     "joueur": "Jaylon Tyson",
+     "equipe": "Cleveland Cavaliers",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.",
+     "moy": [
+      6.1,
+      3.0,
+      1.9,
+      21.0
+     ],
+     "manques": 3,
+     "important": false,
+     "change": {
+      "avant": "incertain",
+      "quand": "2026-12-23T21:06Z"
+     }
+    },
+    {
+     "joueur": "Nae'Qwan Tomlin",
+     "equipe": "Cleveland Cavaliers",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs."
+    },
+    {
+     "joueur": "Norchad Omier",
+     "equipe": "Cleveland Cavaliers",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "",
+     "moy": [
+      3.1,
+      3.3,
+      0.8,
+      8.9
+     ],
+     "manques": 0,
+     "important": false,
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-23T21:06Z"
+     }
+    },
+    {
+     "joueur": "Zack Austin",
+     "equipe": "Cleveland Cavaliers",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "",
+     "moy": [
+      2.8,
+      0.0,
+      0.2,
+      5.2
+     ],
+     "manques": 5,
+     "important": false
+    },
+    {
+     "joueur": "Peyton Watson",
+     "equipe": "Cleveland Cavaliers",
+     "statut": "incertain",
+     "source": "ESPN + rapport NBA",
+     "detail": "Watson (back) is listed as questionable for Wednesday's game against the Wizards.",
+     "moy": [
+      11.1,
+      4.2,
+      1.9,
+      26.4
+     ],
+     "manques": 1,
+     "important": false
+    },
+    {
+     "joueur": "Anthony Davis",
+     "equipe": "Washington Wizards",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "Davis (back) is listed as questionable for Wednesday's game against Cleveland.",
+     "moy": [
+      24.9,
+      11.9,
+      2.6,
+      35.0
+     ],
+     "manques": 0,
+     "important": true,
+     "change": {
+      "avant": "incertain",
+      "quand": "2026-12-23T23:07Z"
+     }
+    },
+    {
+     "joueur": "Jamir Watkins",
+     "equipe": "Washington Wizards",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
+    },
+    {
+     "joueur": "Justin Champagnie",
+     "equipe": "Washington Wizards",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",
+     "moy": [
+      10.4,
+      5.8,
+      1.6,
+      22.1
+     ],
+     "manques": 26,
+     "important": false
+    },
+    {
+     "joueur": "Tristan Vukcevic",
+     "equipe": "Washington Wizards",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Vukcevic (hip) has been ruled out for Thursday's game at Miami."
+    }
+   ],
+   "score_m20": [
+    114.8,
+    106.0
+   ],
+   "releve": {
+    "home_win": 0.383
+   },
+   "handicap": "CLE -10.5",
+   "pm": [
+    {
+     "sens": "plus de",
+     "ligne_moy": 3.5,
+     "chance_moy": 63.8,
+     "ligne70": 2.5,
+     "chance70": 80.6,
+     "joueur": "Donovan Mitchell",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "rebonds",
+     "poste": "G",
+     "moyenne": 4.18,
+     "minutes": 35.2,
+     "defense": [
+      28,
+      12,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 4.5,
+     "chance_moy": 61.8,
+     "ligne70": 3.5,
+     "chance70": 74.6,
+     "joueur": "Donovan Mitchell",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 4.84,
+     "minutes": 35.2,
+     "defense": [
+      28,
+      11,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 7.5,
+     "chance_moy": 61.7,
+     "ligne70": 6.5,
+     "chance70": 74.2,
+     "joueur": "Evan Mobley",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "rebonds",
+     "poste": "C",
+     "moyenne": 8.15,
+     "minutes": 32.2,
+     "defense": [
+      28,
+      12,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 2.5,
+     "chance_moy": 62.0,
+     "ligne70": 1.5,
+     "chance70": 74.7,
+     "joueur": "Evan Mobley",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "passes",
+     "poste": "C",
+     "moyenne": 3.01,
+     "minutes": 32.2,
+     "defense": [
+      28,
+      11,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 4.5,
+     "chance_moy": 52.7,
+     "ligne70": 2.5,
+     "chance70": 82.5,
+     "joueur": "James Harden",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "rebonds",
+     "poste": "G",
+     "moyenne": 4.58,
+     "minutes": 33.8,
+     "defense": [
+      28,
+      12,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 6.5,
+     "chance_moy": 55.1,
+     "ligne70": 4.5,
+     "chance70": 80.8,
+     "joueur": "James Harden",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 6.78,
+     "minutes": 33.8,
+     "defense": [
+      28,
+      11,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 8.5,
+     "chance_moy": 51.5,
+     "ligne70": 6.5,
+     "chance70": 75.6,
+     "joueur": "Jarrett Allen",
+     "equipe": "Cleveland Cavaliers",
+     "stat": "rebonds",
+     "poste": "C",
+     "moyenne": 8.37,
+     "minutes": 29.1,
+     "defense": [
+      28,
+      12,
+      27
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 17.5,
+     "chance_moy": 50.9,
+     "ligne70": 14.5,
+     "chance70": 71.0,
+     "joueur": "AJ Dybantsa",
+     "equipe": "Washington Wizards",
+     "stat": "pts",
+     "poste": "F",
+     "moyenne": 17.63,
+     "minutes": 34.7,
+     "defense": [
+      24,
+      12,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 1.5,
+     "chance_moy": 37.7,
+     "ligne70": 0.5,
+     "chance70": 70.8,
+     "joueur": "AJ Dybantsa",
+     "equipe": "Washington Wizards",
+     "stat": "trois-points",
+     "poste": "F",
+     "moyenne": 1.3,
+     "minutes": 34.7,
+     "defense": [
+      28,
+      17,
+      29
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 11.5,
+     "chance_moy": 51.2,
+     "ligne70": 7.5,
+     "chance70": 74.7,
+     "joueur": "Alex Sarr",
+     "equipe": "Washington Wizards",
+     "stat": "pts",
+     "poste": "C",
+     "moyenne": 11.35,
+     "minutes": 25.8,
+     "defense": [
+      24,
+      12,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 1.5,
+     "chance_moy": 42.5,
+     "ligne70": 0.5,
+     "chance70": 73.6,
+     "joueur": "Alex Sarr",
+     "equipe": "Washington Wizards",
+     "stat": "trois-points",
+     "poste": "C",
+     "moyenne": 1.41,
+     "minutes": 25.8,
+     "defense": [
+      28,
+      17,
+      29
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 6.5,
+     "chance_moy": 55.4,
+     "ligne70": 4.5,
+     "chance70": 71.4,
+     "joueur": "Bilal Coulibaly",
+     "equipe": "Washington Wizards",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 6.45,
+     "minutes": 21.3,
+     "defense": [
+      24,
+      12,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ]
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 17.5,
+     "chance_moy": 47.3,
+     "ligne70": 13.5,
+     "chance70": 70.6,
+     "joueur": "Kyshawn George",
+     "equipe": "Washington Wizards",
+     "stat": "pts",
+     "poste": "F",
+     "moyenne": 17.27,
+     "minutes": 33.4,
+     "defense": [
+      24,
+      12,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 2.5,
+     "chance_moy": 42.2,
+     "ligne70": 0.5,
+     "chance70": 88.5,
+     "joueur": "Kyshawn George",
+     "equipe": "Washington Wizards",
+     "stat": "trois-points",
+     "poste": "F",
+     "moyenne": 2.33,
+     "minutes": 33.4,
+     "defense": [
+      28,
+      17,
+      29
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 17.5,
+     "chance_moy": 53.0,
+     "ligne70": 14.5,
+     "chance70": 70.1,
+     "joueur": "Trae Young",
+     "equipe": "Washington Wizards",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 17.51,
+     "minutes": 33.4,
+     "defense": [
+      24,
+      12,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 2.5,
+     "chance_moy": 47.9,
+     "ligne70": 1.5,
+     "chance70": 72.6,
+     "joueur": "Trae Young",
+     "equipe": "Washington Wizards",
+     "stat": "trois-points",
+     "poste": "G",
+     "moyenne": 2.4,
+     "minutes": 33.4,
+     "defense": [
+      28,
+      17,
+      29
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 6.5,
+     "chance_moy": 64.0,
+     "ligne70": 5.5,
+     "chance70": 70.4,
+     "joueur": "Will Riley",
+     "equipe": "Washington Wizards",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 6.93,
+     "minutes": 21.6,
+     "defense": [
+      24,
+      12,
+      28
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ]
+    }
+   ],
+   "aide": {
+    "star": {
+     "Cleveland Cavaliers": "Donovan Mitchell",
+     "Washington Wizards": "Anthony Davis"
+    },
+    "min5": {
+     "Evan Mobley": 1.7,
+     "Mario Hezonja": -6.0,
+     "Sam Merrill": 4.6,
+     "Jaylon Tyson": -1.6,
+     "Craig Porter Jr.": 4.8,
+     "Tyrese Proctor": -8.1,
+     "Meleek Thomas": -3.0,
+     "Norchad Omier": 1.7,
+     "Bilal Coulibaly": -2.6,
+     "Khris Middleton": -3.6,
+     "Bub Carrington": -2.3,
+     "Tre Johnson": -3.5,
+     "Will Riley": 9.0
+    }
+   }
+  },
+  {
    "match": "CHA@ORL",
    "lignes": [],
    "sures": [
@@ -29959,1247 +31215,6 @@
    }
   },
   {
-   "match": "CLE@WAS",
-   "lignes": [],
-   "sures": [
-    {
-     "joueur": "James Harden",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 95.6,
-     "cote_mini": 1.05,
-     "ev": null,
-     "moyenne": 6.79,
-     "minutes": 33.8,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 28,
-     "postes_ok": true,
-     "defense": [
-      28,
-      11,
-      27
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "forme5": 7.6,
-     "moy20": 6.7,
-     "min20": 33.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 81.2,
-      "cote_mini": 1.23,
-      "tout_vert": true
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Evan Mobley",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 91.0,
-     "cote_mini": 1.1,
-     "ev": null,
-     "moyenne": 8.32,
-     "minutes": 32.2,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 27,
-     "postes_ok": true,
-     "defense": [
-      28,
-      12,
-      27
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "forme5": 9.4,
-     "moy20": 7.9,
-     "min20": 32.5,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 75.4,
-      "cote_mini": 1.33,
-      "tout_vert": true
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Trae Young",
-     "equipe": "Washington Wizards",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 94.6,
-     "cote_mini": 1.06,
-     "ev": null,
-     "moyenne": 8.98,
-     "minutes": 33.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 27,
-     "postes_ok": false,
-     "defense": [
-      27,
-      6,
-      23
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 9.6,
-     "moy20": 9.05,
-     "min20": 33.5,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 81.7,
-      "cote_mini": 1.22,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Jarrett Allen",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 92.4,
-     "cote_mini": 1.08,
-     "ev": null,
-     "moyenne": 11.78,
-     "minutes": 29.1,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 29,
-     "postes_ok": false,
-     "defense": [
-      11,
-      17,
-      29
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "forme5": 12.6,
-     "moy20": 11.8,
-     "min20": 28.3,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 68.0,
-      "cote_mini": 1.47,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Alex Sarr",
-     "equipe": "Washington Wizards",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 91.6,
-     "cote_mini": 1.09,
-     "ev": null,
-     "moyenne": 5.74,
-     "minutes": 25.8,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 28,
-     "postes_ok": false,
-     "defense": [
-      25,
-      1,
-      28
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 6.2,
-     "moy20": 5.7,
-     "min20": 26.6,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 69.1,
-      "cote_mini": 1.45,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Jarrett Allen",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 90.5,
-     "cote_mini": 1.1,
-     "ev": null,
-     "moyenne": 8.58,
-     "minutes": 29.1,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 27,
-     "postes_ok": true,
-     "defense": [
-      28,
-      12,
-      27
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "forme5": 8.4,
-     "moy20": 8.15,
-     "min20": 28.3,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 76.7,
-      "cote_mini": 1.3,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Trae Young",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 90.3,
-     "cote_mini": 1.11,
-     "ev": null,
-     "moyenne": 16.66,
-     "minutes": 33.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 24,
-     "postes_ok": true,
-     "defense": [
-      24,
-      12,
-      28
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "forme5": 16.0,
-     "moy20": 16.7,
-     "min20": 33.5,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 68.9,
-      "cote_mini": 1.45,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Trae Young",
-     "equipe": "Washington Wizards",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 89.9,
-     "cote_mini": 1.11,
-     "ev": null,
-     "moyenne": 2.3,
-     "minutes": 33.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 28,
-     "postes_ok": true,
-     "defense": [
-      28,
-      17,
-      29
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "forme5": 2.0,
-     "moy20": 2.6,
-     "min20": 33.5,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 72.0,
-      "cote_mini": 1.39,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Kyshawn George",
-     "equipe": "Washington Wizards",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 88.2,
-     "cote_mini": 1.13,
-     "ev": null,
-     "moyenne": 2.22,
-     "minutes": 33.4,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 17,
-     "postes_ok": true,
-     "defense": [
-      28,
-      17,
-      29
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "forme5": 1.4,
-     "moy20": 2.5,
-     "min20": 34.0,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 66.6,
-      "cote_mini": 1.5,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Donovan Mitchell",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 87.7,
-     "cote_mini": 1.14,
-     "ev": null,
-     "moyenne": 4.85,
-     "minutes": 35.2,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 28,
-     "postes_ok": true,
-     "defense": [
-      28,
-      11,
-      27
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "forme5": 5.6,
-     "moy20": 4.95,
-     "min20": 34.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 62.0,
-      "cote_mini": 1.61,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Alex Sarr",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 86.5,
-     "cote_mini": 1.16,
-     "ev": null,
-     "moyenne": 10.32,
-     "minutes": 25.8,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 28,
-     "postes_ok": true,
-     "defense": [
-      24,
-      12,
-      28
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "forme5": 12.6,
-     "moy20": 10.45,
-     "min20": 26.6,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 58.6,
-      "cote_mini": 1.71,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Evan Mobley",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 85.0,
-     "cote_mini": 1.18,
-     "ev": null,
-     "moyenne": 15.69,
-     "minutes": 32.2,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 29,
-     "postes_ok": false,
-     "defense": [
-      11,
-      17,
-      29
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "forme5": 16.6,
-     "moy20": 16.4,
-     "min20": 32.5,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 61.2,
-      "cote_mini": 1.63,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "James Harden",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 83.6,
-     "cote_mini": 1.2,
-     "ev": null,
-     "moyenne": 4.7,
-     "minutes": 33.8,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 28,
-     "postes_ok": true,
-     "defense": [
-      28,
-      12,
-      27
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "forme5": 4.4,
-     "moy20": 4.3,
-     "min20": 33.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 54.0,
-      "cote_mini": 1.85,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Donovan Mitchell",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 81.6,
-     "cote_mini": 1.23,
-     "ev": null,
-     "moyenne": 4.3,
-     "minutes": 35.2,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 28,
-     "postes_ok": true,
-     "defense": [
-      28,
-      12,
-      27
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "forme5": 3.6,
-     "moy20": 3.9,
-     "min20": 34.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 47.9,
-      "cote_mini": 2.09,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Evan Mobley",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 75.8,
-     "cote_mini": 1.32,
-     "ev": null,
-     "moyenne": 1.6,
-     "minutes": 32.2,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 30,
-     "postes_ok": false,
-     "defense": [
-      8,
-      25,
-      30
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "vert"
-     ],
-     "forme5": 2.2,
-     "moy20": 1.8,
-     "min20": 32.5,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 46.7,
-      "cote_mini": 2.14,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    }
-   ],
-   "toutes": [],
-   "ecartees": [
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Peyton Watson : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)",
-    "Anthony Davis : Day-To-Day (ESPN)"
-   ],
-   "tipoff_utc": "2026-12-24T00:00:00Z",
-   "equipes": [
-    "Cleveland Cavaliers",
-    "Washington Wizards"
-   ],
-   "absents": [
-    {
-     "joueur": "Ernest Udeh Jr.",
-     "equipe": "Cleveland Cavaliers",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": "",
-     "moy": [
-      0.0,
-      1.0,
-      0.0,
-      1.0
-     ],
-     "manques": 7,
-     "important": false
-    },
-    {
-     "joueur": "Jaylon Tyson",
-     "equipe": "Cleveland Cavaliers",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Tyson is expected to miss at least the next 7-10 days while continuing treatment and rehabilitation of his right ankle.",
-     "moy": [
-      6.1,
-      3.0,
-      1.9,
-      21.0
-     ],
-     "manques": 3,
-     "important": false,
-     "change": {
-      "avant": "incertain",
-      "quand": "2026-12-23T21:06Z"
-     }
-    },
-    {
-     "joueur": "Nae'Qwan Tomlin",
-     "equipe": "Cleveland Cavaliers",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs."
-    },
-    {
-     "joueur": "Norchad Omier",
-     "equipe": "Cleveland Cavaliers",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": "",
-     "moy": [
-      3.1,
-      3.3,
-      0.8,
-      8.9
-     ],
-     "manques": 0,
-     "important": false,
-     "change": {
-      "avant": "présent",
-      "quand": "2026-12-23T21:06Z"
-     }
-    },
-    {
-     "joueur": "Zack Austin",
-     "equipe": "Cleveland Cavaliers",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": "",
-     "moy": [
-      2.8,
-      0.0,
-      0.2,
-      5.2
-     ],
-     "manques": 5,
-     "important": false
-    },
-    {
-     "joueur": "Peyton Watson",
-     "equipe": "Cleveland Cavaliers",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Watson (back) is listed as questionable for Wednesday's game against the Wizards.",
-     "moy": [
-      11.1,
-      4.2,
-      1.9,
-      26.4
-     ],
-     "manques": 1,
-     "important": false
-    },
-    {
-     "joueur": "Jamir Watkins",
-     "equipe": "Washington Wizards",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "The Wizards announced Thursday that Watkins has undergone surgery for a torn ACL."
-    },
-    {
-     "joueur": "Justin Champagnie",
-     "equipe": "Washington Wizards",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",
-     "moy": [
-      10.4,
-      5.8,
-      1.6,
-      22.1
-     ],
-     "manques": 26,
-     "important": false
-    },
-    {
-     "joueur": "Tristan Vukcevic",
-     "equipe": "Washington Wizards",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Vukcevic (hip) has been ruled out for Thursday's game at Miami."
-    },
-    {
-     "joueur": "Anthony Davis",
-     "equipe": "Washington Wizards",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Davis (back) is listed as questionable for Wednesday's game against Cleveland.",
-     "moy": [
-      24.9,
-      11.9,
-      2.6,
-      35.0
-     ],
-     "manques": 0,
-     "important": true,
-     "change": {
-      "avant": "présent",
-      "quand": "2026-12-23T21:06Z"
-     }
-    }
-   ],
-   "score_m20": [
-    115.7,
-    107.3
-   ],
-   "releve": {
-    "home_win": 0.397
-   },
-   "handicap": "CLE -8.5",
-   "pm": [
-    {
-     "sens": "plus de",
-     "ligne_moy": 4.5,
-     "chance_moy": 47.9,
-     "ligne70": 2.5,
-     "chance70": 81.6,
-     "joueur": "Donovan Mitchell",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "rebonds",
-     "poste": "G",
-     "moyenne": 4.3,
-     "minutes": 35.2,
-     "defense": [
-      28,
-      12,
-      27
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 4.5,
-     "chance_moy": 62.0,
-     "ligne70": 3.5,
-     "chance70": 74.8,
-     "joueur": "Donovan Mitchell",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "passes",
-     "poste": "G",
-     "moyenne": 4.85,
-     "minutes": 35.2,
-     "defense": [
-      28,
-      11,
-      27
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 8.5,
-     "chance_moy": 50.5,
-     "ligne70": 6.5,
-     "chance70": 75.4,
-     "joueur": "Evan Mobley",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "rebonds",
-     "poste": "C",
-     "moyenne": 8.32,
-     "minutes": 32.2,
-     "defense": [
-      28,
-      12,
-      27
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 2.5,
-     "chance_moy": 62.5,
-     "ligne70": 1.5,
-     "chance70": 75.0,
-     "joueur": "Evan Mobley",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "passes",
-     "poste": "C",
-     "moyenne": 3.0,
-     "minutes": 32.2,
-     "defense": [
-      28,
-      11,
-      27
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 4.5,
-     "chance_moy": 54.0,
-     "ligne70": 2.5,
-     "chance70": 83.6,
-     "joueur": "James Harden",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "rebonds",
-     "poste": "G",
-     "moyenne": 4.7,
-     "minutes": 33.8,
-     "defense": [
-      28,
-      12,
-      27
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 6.5,
-     "chance_moy": 55.4,
-     "ligne70": 4.5,
-     "chance70": 81.2,
-     "joueur": "James Harden",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "passes",
-     "poste": "G",
-     "moyenne": 6.79,
-     "minutes": 33.8,
-     "defense": [
-      28,
-      11,
-      27
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 8.5,
-     "chance_moy": 53.0,
-     "ligne70": 6.5,
-     "chance70": 76.7,
-     "joueur": "Jarrett Allen",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "rebonds",
-     "poste": "C",
-     "moyenne": 8.58,
-     "minutes": 29.1,
-     "defense": [
-      28,
-      12,
-      27
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 16.5,
-     "chance_moy": 54.9,
-     "ligne70": 13.5,
-     "chance70": 72.7,
-     "joueur": "AJ Dybantsa",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "poste": "F",
-     "moyenne": 16.73,
-     "minutes": 34.7,
-     "defense": [
-      24,
-      12,
-      28
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 0.5,
-     "chance_moy": 70.1,
-     "ligne70": 0.5,
-     "chance70": 70.1,
-     "joueur": "AJ Dybantsa",
-     "equipe": "Washington Wizards",
-     "stat": "trois-points",
-     "poste": "F",
-     "moyenne": 1.17,
-     "minutes": 34.7,
-     "defense": [
-      28,
-      17,
-      29
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 10.5,
-     "chance_moy": 51.8,
-     "ligne70": 6.5,
-     "chance70": 75.3,
-     "joueur": "Alex Sarr",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "poste": "C",
-     "moyenne": 10.32,
-     "minutes": 25.8,
-     "defense": [
-      24,
-      12,
-      28
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 1.5,
-     "chance_moy": 40.2,
-     "ligne70": 0.5,
-     "chance70": 71.8,
-     "joueur": "Alex Sarr",
-     "equipe": "Washington Wizards",
-     "stat": "trois-points",
-     "poste": "C",
-     "moyenne": 1.31,
-     "minutes": 25.8,
-     "defense": [
-      28,
-      17,
-      29
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 5.5,
-     "chance_moy": 53.5,
-     "ligne70": 2.5,
-     "chance70": 77.0,
-     "joueur": "Bilal Coulibaly",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "poste": "G",
-     "moyenne": 5.28,
-     "minutes": 21.3,
-     "defense": [
-      24,
-      12,
-      28
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ]
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 16.5,
-     "chance_moy": 51.9,
-     "ligne70": 12.5,
-     "chance70": 72.7,
-     "joueur": "Kyshawn George",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "poste": "F",
-     "moyenne": 16.62,
-     "minutes": 33.4,
-     "defense": [
-      24,
-      12,
-      28
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 1.5,
-     "chance_moy": 66.6,
-     "ligne70": 0.5,
-     "chance70": 88.2,
-     "joueur": "Kyshawn George",
-     "equipe": "Washington Wizards",
-     "stat": "trois-points",
-     "poste": "F",
-     "moyenne": 2.22,
-     "minutes": 33.4,
-     "defense": [
-      28,
-      17,
-      29
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 16.5,
-     "chance_moy": 57.6,
-     "ligne70": 13.5,
-     "chance70": 73.2,
-     "joueur": "Trae Young",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "poste": "G",
-     "moyenne": 16.66,
-     "minutes": 33.4,
-     "defense": [
-      24,
-      12,
-      28
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 2.5,
-     "chance_moy": 47.8,
-     "ligne70": 1.5,
-     "chance70": 72.0,
-     "joueur": "Trae Young",
-     "equipe": "Washington Wizards",
-     "stat": "trois-points",
-     "poste": "G",
-     "moyenne": 2.3,
-     "minutes": 33.4,
-     "defense": [
-      28,
-      17,
-      29
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 5.5,
-     "chance_moy": 55.6,
-     "ligne70": 3.5,
-     "chance70": 70.4,
-     "joueur": "Will Riley",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "poste": "G",
-     "moyenne": 5.42,
-     "minutes": 21.6,
-     "defense": [
-      24,
-      12,
-      28
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ]
-    }
-   ],
-   "aide": {
-    "star": {
-     "Cleveland Cavaliers": "Donovan Mitchell",
-     "Washington Wizards": "Anthony Davis"
-    },
-    "min5": {
-     "Evan Mobley": 1.7,
-     "Mario Hezonja": -6.0,
-     "Sam Merrill": 4.6,
-     "Jaylon Tyson": -1.6,
-     "Craig Porter Jr.": 4.8,
-     "Tyrese Proctor": -8.1,
-     "Meleek Thomas": -3.0,
-     "Norchad Omier": 1.7,
-     "Bilal Coulibaly": -2.6,
-     "Khris Middleton": -3.6,
-     "Bub Carrington": -2.3,
-     "Tre Johnson": -3.5,
-     "Will Riley": 9.0
-    }
-   }
-  },
-  {
    "match": "DET@ATL",
    "lignes": [],
    "sures": [
@@ -31408,9 +31423,13 @@
     {
      "joueur": "Rafael Castro",
      "equipe": "Atlanta Hawks",
-     "statut": "incertain",
+     "statut": "out",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "change": {
+      "avant": "incertain",
+      "quand": "2026-12-23T23:07Z"
+     }
     },
     {
      "joueur": "Cade Cunningham",
@@ -31783,6 +31802,1316 @@
      "Corey Kispert": 6.4,
      "Zuby Ejiofor": 4.1,
      "Jalen Wilson": 3.8
+    }
+   }
+  },
+  {
+   "match": "HOU@PHI",
+   "lignes": [],
+   "sures": [
+    {
+     "joueur": "Amen Thompson",
+     "equipe": "Houston Rockets",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 93.4,
+     "cote_mini": 1.07,
+     "ev": null,
+     "moyenne": 7.09,
+     "minutes": 32.3,
+     "correction": "rebonds corrigés des absents adverses (Joel Embiid, LeBron James) : x0.968",
+     "poste": "G",
+     "rang_poste": 30,
+     "postes_ok": true,
+     "defense": [
+      30,
+      11,
+      22
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 8.2,
+     "moy20": 7.35,
+     "min20": 32.5,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 77.7,
+      "cote_mini": 1.29,
+      "tout_vert": true
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 96.1,
+     "cote_mini": 1.04,
+     "ev": null,
+     "moyenne": 14.46,
+     "minutes": 34.4,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 17,
+     "postes_ok": false,
+     "defense": [
+      17,
+      9,
+      7
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 9.2,
+     "moy20": 13.55,
+     "min20": 34.8,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 77.0,
+      "cote_mini": 1.3,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Alperen Sengun",
+     "equipe": "Houston Rockets",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 95.0,
+     "cote_mini": 1.05,
+     "ev": null,
+     "moyenne": 21.41,
+     "minutes": 33.7,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 20,
+     "postes_ok": false,
+     "defense": [
+      10,
+      19,
+      20
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "orange"
+     ],
+     "forme5": 21.0,
+     "moy20": 22.05,
+     "min20": 32.8,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 83.6,
+      "cote_mini": 1.2,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Jaylen Brown",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 94.8,
+     "cote_mini": 1.05,
+     "ev": null,
+     "moyenne": 20.65,
+     "minutes": 29.9,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 17,
+     "postes_ok": false,
+     "defense": [
+      17,
+      9,
+      7
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 17.6,
+     "moy20": 21.2,
+     "min20": 32.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 83.1,
+      "cote_mini": 1.2,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Alperen Sengun",
+     "equipe": "Houston Rockets",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 92.8,
+     "cote_mini": 1.08,
+     "ev": null,
+     "moyenne": 6.95,
+     "minutes": 33.7,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 28,
+     "postes_ok": false,
+     "defense": [
+      16,
+      10,
+      28
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 8.2,
+     "moy20": 7.2,
+     "min20": 32.8,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 74.6,
+      "cote_mini": 1.34,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 14.5,
+     "cote": null,
+     "chance": 91.4,
+     "cote_mini": 1.09,
+     "ev": null,
+     "moyenne": 25.03,
+     "minutes": 33.3,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 17,
+     "postes_ok": false,
+     "defense": [
+      17,
+      9,
+      7
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 22.4,
+     "moy20": 22.35,
+     "min20": 34.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 19.5,
+      "cote": null,
+      "chance": 75.0,
+      "cote_mini": 1.33,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Alperen Sengun",
+     "equipe": "Houston Rockets",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 90.4,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 8.86,
+     "minutes": 33.7,
+     "correction": "rebonds corrigés des absents adverses (Joel Embiid, LeBron James) : x0.968",
+     "poste": "C",
+     "rang_poste": 22,
+     "postes_ok": true,
+     "defense": [
+      30,
+      11,
+      22
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 7.8,
+     "moy20": 8.9,
+     "min20": 32.8,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 74.6,
+      "cote_mini": 1.34,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Fred VanVleet",
+     "equipe": "Houston Rockets",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 87.7,
+     "cote_mini": 1.14,
+     "ev": null,
+     "moyenne": 5.66,
+     "minutes": 29.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 16,
+     "postes_ok": false,
+     "defense": [
+      16,
+      10,
+      28
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 5.6,
+     "moy20": 5.65,
+     "min20": 29.6,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 57.7,
+      "cote_mini": 1.73,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Kevin Durant",
+     "equipe": "Houston Rockets",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 14.5,
+     "cote": null,
+     "chance": 87.4,
+     "cote_mini": 1.14,
+     "ev": null,
+     "moyenne": 21.35,
+     "minutes": 32.9,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 19,
+     "postes_ok": false,
+     "defense": [
+      10,
+      19,
+      20
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "orange"
+     ],
+     "forme5": 22.2,
+     "moy20": 21.75,
+     "min20": 33.1,
+     "monter": {
+      "ligne": 19.5,
+      "cote": null,
+      "chance": 64.1,
+      "cote_mini": 1.56,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 86.7,
+     "cote_mini": 1.15,
+     "ev": null,
+     "moyenne": 2.17,
+     "minutes": 33.3,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 19,
+     "postes_ok": false,
+     "defense": [
+      19,
+      3,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 1.4,
+     "moy20": 1.9,
+     "min20": 34.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 63.7,
+      "cote_mini": 1.57,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 79.7,
+     "cote_mini": 1.25,
+     "ev": null,
+     "moyenne": 1.71,
+     "minutes": 34.4,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 19,
+     "postes_ok": false,
+     "defense": [
+      19,
+      3,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 1.0,
+     "moy20": 1.55,
+     "min20": 34.8,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 49.8,
+      "cote_mini": 2.01,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Jaylen Brown",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 79.5,
+     "cote_mini": 1.26,
+     "ev": null,
+     "moyenne": 1.57,
+     "minutes": 29.9,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 19,
+     "postes_ok": false,
+     "defense": [
+      19,
+      3,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 1.0,
+     "moy20": 1.7,
+     "min20": 32.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 51.6,
+      "cote_mini": 1.94,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Anfernee Simons",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 76.8,
+     "cote_mini": 1.3,
+     "ev": null,
+     "moyenne": 2.07,
+     "minutes": 20.4,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 19,
+     "postes_ok": false,
+     "defense": [
+      19,
+      3,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 1.2,
+     "moy20": 1.9,
+     "min20": 20.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 48.9,
+      "cote_mini": 2.04,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Anfernee Simons",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 75.5,
+     "cote_mini": 1.32,
+     "ev": null,
+     "moyenne": 9.84,
+     "minutes": 20.4,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 17,
+     "postes_ok": false,
+     "defense": [
+      17,
+      9,
+      7
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 6.0,
+     "moy20": 9.0,
+     "min20": 20.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 38.2,
+      "cote_mini": 2.62,
+      "tout_vert": false
+     }
+    }
+   ],
+   "toutes": [],
+   "ecartees": [
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Marcus Smart : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)",
+    "Tari Eason : Day-To-Day (ESPN)"
+   ],
+   "tipoff_utc": "2026-12-24T00:30:00Z",
+   "equipes": [
+    "Houston Rockets",
+    "Philadelphia 76ers"
+   ],
+   "absents": [
+    {
+     "joueur": "Jabari Smith Jr.",
+     "equipe": "Houston Rockets",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",
+     "moy": [
+      13.9,
+      6.5,
+      1.6,
+      30.2
+     ],
+     "manques": 0,
+     "important": true
+    },
+    {
+     "joueur": "Marcus Smart",
+     "equipe": "Houston Rockets",
+     "statut": "incertain",
+     "source": "ESPN + rapport NBA",
+     "detail": "Smart (back) is questionable for Wednesday's game against the 76ers.",
+     "moy": [
+      7.2,
+      2.7,
+      3.0,
+      22.4
+     ],
+     "manques": 0,
+     "important": false
+    },
+    {
+     "joueur": "Tari Eason",
+     "equipe": "Houston Rockets",
+     "statut": "incertain",
+     "source": "ESPN + rapport NBA",
+     "detail": "Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers.",
+     "moy": [
+      10.9,
+      5.7,
+      1.9,
+      23.9
+     ],
+     "manques": 0,
+     "important": false
+    },
+    {
+     "joueur": "Ariel Hukporti",
+     "equipe": "Philadelphia 76ers",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
+    },
+    {
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
+     "moy": [
+      20.4,
+      8.7,
+      4.2,
+      31.8
+     ],
+     "manques": 1,
+     "important": true
+    },
+    {
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "James (back) won't play in Wednesday's game against the Rockets.",
+     "moy": [
+      18.1,
+      6.3,
+      6.7,
+      32.8
+     ],
+     "manques": 0,
+     "important": true
+    }
+   ],
+   "score_m20": [
+    113.3,
+    108.4
+   ],
+   "releve": {
+    "home_win": 0.362
+   },
+   "handicap": "HOU -5.5",
+   "pm": [
+    {
+     "sens": "plus de",
+     "ligne_moy": 8.5,
+     "chance_moy": 54.5,
+     "ligne70": 6.5,
+     "chance70": 77.3,
+     "joueur": "Alperen Sengun",
+     "equipe": "Houston Rockets",
+     "stat": "rebonds",
+     "poste": "C",
+     "moyenne": 8.86,
+     "minutes": 33.7,
+     "defense": [
+      30,
+      11,
+      22
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 6.5,
+     "chance_moy": 54.1,
+     "ligne70": 4.5,
+     "chance70": 79.8,
+     "joueur": "Amen Thompson",
+     "equipe": "Houston Rockets",
+     "stat": "rebonds",
+     "poste": "G",
+     "moyenne": 7.09,
+     "minutes": 32.3,
+     "defense": [
+      30,
+      11,
+      22
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 4.5,
+     "chance_moy": 51.5,
+     "ligne70": 2.5,
+     "chance70": 81.8,
+     "joueur": "Kevin Durant",
+     "equipe": "Houston Rockets",
+     "stat": "rebonds",
+     "poste": "F",
+     "moyenne": 4.68,
+     "minutes": 32.9,
+     "defense": [
+      30,
+      11,
+      22
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 9.5,
+     "chance_moy": 61.8,
+     "ligne70": 11.5,
+     "chance70": 70.6,
+     "joueur": "Anfernee Simons",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 9.84,
+     "minutes": 20.4,
+     "defense": [
+      17,
+      9,
+      7
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 1.5,
+     "chance_moy": 51.1,
+     "ligne70": 2.5,
+     "chance70": 72.8,
+     "joueur": "Anfernee Simons",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "poste": "G",
+     "moyenne": 2.07,
+     "minutes": 20.4,
+     "defense": [
+      19,
+      3,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 4.5,
+     "chance_moy": 60.0,
+     "ligne70": 5.5,
+     "chance70": 71.7,
+     "joueur": "Dean Wade",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "poste": "F",
+     "moyenne": 4.76,
+     "minutes": 26.1,
+     "defense": [
+      1,
+      20,
+      3
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 1.5,
+     "chance_moy": 48.6,
+     "ligne70": 2.5,
+     "chance70": 72.9,
+     "joueur": "Dean Wade",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "poste": "F",
+     "moyenne": 1.83,
+     "minutes": 26.1,
+     "defense": [
+      7,
+      14,
+      6
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 0.5,
+     "chance_moy": 33.5,
+     "ligne70": 2.5,
+     "chance70": 87.8,
+     "joueur": "Dean Wade",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "poste": "F",
+     "moyenne": 1.07,
+     "minutes": 26.1,
+     "defense": [
+      19,
+      3,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 20.5,
+     "chance_moy": 41.8,
+     "ligne70": 26.5,
+     "chance70": 73.5,
+     "joueur": "Jaylen Brown",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 20.65,
+     "minutes": 29.9,
+     "defense": [
+      17,
+      9,
+      7
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 5.5,
+     "chance_moy": 58.5,
+     "ligne70": 6.5,
+     "chance70": 72.6,
+     "joueur": "Jaylen Brown",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "poste": "G",
+     "moyenne": 5.26,
+     "minutes": 29.9,
+     "defense": [
+      1,
+      20,
+      3
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 2.5,
+     "chance_moy": 32.0,
+     "ligne70": 4.5,
+     "chance70": 71.6,
+     "joueur": "Jaylen Brown",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 3.2,
+     "minutes": 29.9,
+     "defense": [
+      7,
+      14,
+      6
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 1.5,
+     "chance_moy": 48.4,
+     "ligne70": 2.5,
+     "chance70": 72.3,
+     "joueur": "Jaylen Brown",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "poste": "G",
+     "moyenne": 1.57,
+     "minutes": 29.9,
+     "defense": [
+      19,
+      3,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 6.5,
+     "chance_moy": 50.3,
+     "ligne70": 9.5,
+     "chance70": 73.5,
+     "joueur": "Kentavious Caldwell-Pope",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 6.91,
+     "minutes": 24.3,
+     "defense": [
+      17,
+      9,
+      7
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 2.5,
+     "chance_moy": 56.7,
+     "ligne70": 3.5,
+     "chance70": 72.0,
+     "joueur": "Kentavious Caldwell-Pope",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "poste": "G",
+     "moyenne": 2.64,
+     "minutes": 24.3,
+     "defense": [
+      1,
+      20,
+      3
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 1.5,
+     "chance_moy": 48.5,
+     "ligne70": 2.5,
+     "chance70": 72.7,
+     "joueur": "Kentavious Caldwell-Pope",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 1.7,
+     "minutes": 24.3,
+     "defense": [
+      7,
+      14,
+      6
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 1.5,
+     "chance_moy": 64.3,
+     "ligne70": 2.5,
+     "chance70": 84.6,
+     "joueur": "Kentavious Caldwell-Pope",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "poste": "G",
+     "moyenne": 1.32,
+     "minutes": 24.3,
+     "defense": [
+      19,
+      3,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 24.5,
+     "chance_moy": 52.6,
+     "ligne70": 29.5,
+     "chance70": 70.0,
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 25.03,
+     "minutes": 33.3,
+     "defense": [
+      17,
+      9,
+      7
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 3.5,
+     "chance_moy": 61.0,
+     "ligne70": 4.5,
+     "chance70": 77.7,
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "poste": "G",
+     "moyenne": 3.37,
+     "minutes": 33.3,
+     "defense": [
+      1,
+      20,
+      3
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 5.5,
+     "chance_moy": 51.5,
+     "ligne70": 7.5,
+     "chance70": 77.6,
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 5.28,
+     "minutes": 33.3,
+     "defense": [
+      7,
+      14,
+      6
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 1.5,
+     "chance_moy": 36.3,
+     "ligne70": 3.5,
+     "chance70": 81.1,
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "poste": "G",
+     "moyenne": 2.17,
+     "minutes": 33.3,
+     "defense": [
+      19,
+      3,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 14.5,
+     "chance_moy": 54.5,
+     "ligne70": 18.5,
+     "chance70": 72.7,
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 14.46,
+     "minutes": 34.4,
+     "defense": [
+      17,
+      9,
+      7
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 5.5,
+     "chance_moy": 55.1,
+     "ligne70": 6.5,
+     "chance70": 70.7,
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "poste": "G",
+     "moyenne": 5.6,
+     "minutes": 34.4,
+     "defense": [
+      1,
+      20,
+      3
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 5.5,
+     "chance_moy": 63.1,
+     "ligne70": 6.5,
+     "chance70": 76.1,
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 5.6,
+     "minutes": 34.4,
+     "defense": [
+      7,
+      14,
+      6
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 1.5,
+     "chance_moy": 50.2,
+     "ligne70": 2.5,
+     "chance70": 74.1,
+     "joueur": "VJ Edgecombe",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "poste": "G",
+     "moyenne": 1.71,
+     "minutes": 34.4,
+     "defense": [
+      19,
+      3,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "cinq": "probable"
+    }
+   ],
+   "aide": {
+    "star": {
+     "Houston Rockets": "Alperen Sengun",
+     "Philadelphia 76ers": "Tyrese Maxey"
+    },
+    "min5": {
+     "Jabari Smith Jr.": -2.8,
+     "Tari Eason": 2.9,
+     "Isaiah Crawford": -1.6,
+     "Clint Capela": -2.1,
+     "Steven Adams": -5.5,
+     "Oscar Tshiebwe": -4.7,
+     "Jaylen Brown": -5.7,
+     "Jabari Walker": -6.6,
+     "Adem Bona": -1.8,
+     "Justin Edwards": 5.3,
+     "Caleb Love": -7.2,
+     "Rayan Rupert": -10.4,
+     "Tacko Fall": 1.9,
+     "Dominick Barlow": 1.8
     }
    }
   },
@@ -34400,6 +35729,86 @@
      "cinq": "probable"
     },
     {
+     "joueur": "Jalen Brunson",
+     "equipe": "New York Knicks",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 14.5,
+     "cote": null,
+     "chance": 92.5,
+     "cote_mini": 1.08,
+     "ev": null,
+     "moyenne": 24.35,
+     "minutes": 36.8,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 29,
+     "postes_ok": false,
+     "defense": [
+      29,
+      20,
+      10
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 23.2,
+     "moy20": 25.25,
+     "min20": 35.8,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 19.5,
+      "cote": null,
+      "chance": 79.5,
+      "cote_mini": 1.26,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Jalen Brunson",
+     "equipe": "New York Knicks",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 92.5,
+     "cote_mini": 1.08,
+     "ev": null,
+     "moyenne": 6.1,
+     "minutes": 36.8,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 15,
+     "postes_ok": false,
+     "defense": [
+      15,
+      8,
+      21
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 6.0,
+     "moy20": 6.4,
+     "min20": 35.8,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 73.5,
+      "cote_mini": 1.36,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
      "joueur": "Lauri Markkanen",
      "equipe": "Utah Jazz",
      "stat": "trois-points",
@@ -34997,34 +36406,7 @@
     }
    ],
    "toutes": [],
-   "ecartees": [
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)",
-    "Jalen Brunson : Day-To-Day (ESPN)"
-   ],
+   "ecartees": [],
    "tipoff_utc": "2026-12-24T00:30:00Z",
    "equipes": [
     "Utah Jazz",
@@ -35090,21 +36472,6 @@
      ],
      "manques": 3,
      "important": false
-    },
-    {
-     "joueur": "Jalen Brunson",
-     "equipe": "New York Knicks",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz.",
-     "moy": [
-      25.2,
-      3.0,
-      6.4,
-      35.8
-     ],
-     "manques": 1,
-     "important": true
     },
     {
      "joueur": "Darryn Peterson",
@@ -35189,7 +36556,7 @@
    "releve": {
     "home_win": 0.621
    },
-   "handicap": "NY -6.5",
+   "handicap": "NY -8.5",
    "pm": [
     {
      "sens": "moins de",
@@ -35381,1336 +36748,20 @@
      "Mohamed Diawara": 3.8,
      "Dalton Knecht": 3.2
     }
-   }
-  },
-  {
-   "match": "HOU@PHI",
-   "lignes": [],
-   "sures": [
-    {
-     "joueur": "Amen Thompson",
-     "equipe": "Houston Rockets",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 93.3,
-     "cote_mini": 1.07,
-     "ev": null,
-     "moyenne": 7.11,
-     "minutes": 32.3,
-     "correction": "rebonds corrigés des absents adverses (Joel Embiid, LeBron James) : x0.968",
-     "poste": "G",
-     "rang_poste": 30,
-     "postes_ok": true,
-     "defense": [
-      30,
-      11,
-      22
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "forme5": 8.2,
-     "moy20": 7.35,
-     "min20": 32.5,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 77.5,
-      "cote_mini": 1.29,
-      "tout_vert": true
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "VJ Edgecombe",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 96.3,
-     "cote_mini": 1.04,
-     "ev": null,
-     "moyenne": 14.49,
-     "minutes": 34.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 17,
-     "postes_ok": false,
-     "defense": [
-      17,
-      9,
-      7
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 9.2,
-     "moy20": 13.55,
-     "min20": 34.8,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 78.3,
-      "cote_mini": 1.28,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Jaylen Brown",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 95.6,
-     "cote_mini": 1.05,
-     "ev": null,
-     "moyenne": 20.7,
-     "minutes": 29.9,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 17,
-     "postes_ok": false,
-     "defense": [
-      17,
-      9,
-      7
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 17.6,
-     "moy20": 21.2,
-     "min20": 32.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 83.6,
-      "cote_mini": 1.2,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 94.7,
-     "cote_mini": 1.06,
-     "ev": null,
-     "moyenne": 21.41,
-     "minutes": 33.7,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 20,
-     "postes_ok": false,
-     "defense": [
-      10,
-      19,
-      20
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "orange"
-     ],
-     "forme5": 21.0,
-     "moy20": 22.05,
-     "min20": 32.8,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 83.5,
-      "cote_mini": 1.2,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 92.9,
-     "cote_mini": 1.08,
-     "ev": null,
-     "moyenne": 6.95,
-     "minutes": 33.7,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 28,
-     "postes_ok": false,
-     "defense": [
-      16,
-      10,
-      28
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 8.2,
-     "moy20": 7.2,
-     "min20": 32.8,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 74.8,
-      "cote_mini": 1.34,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 14.5,
-     "cote": null,
-     "chance": 92.2,
-     "cote_mini": 1.08,
-     "ev": null,
-     "moyenne": 25.1,
-     "minutes": 33.3,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 17,
-     "postes_ok": false,
-     "defense": [
-      17,
-      9,
-      7
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 22.4,
-     "moy20": 22.35,
-     "min20": 34.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 19.5,
-      "cote": null,
-      "chance": 75.3,
-      "cote_mini": 1.33,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 90.5,
-     "cote_mini": 1.11,
-     "ev": null,
-     "moyenne": 8.85,
-     "minutes": 33.7,
-     "correction": "rebonds corrigés des absents adverses (Joel Embiid, LeBron James) : x0.968",
-     "poste": "C",
-     "rang_poste": 22,
-     "postes_ok": true,
-     "defense": [
-      30,
-      11,
-      22
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "forme5": 7.8,
-     "moy20": 8.9,
-     "min20": 32.8,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 74.6,
-      "cote_mini": 1.34,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Kevin Durant",
-     "equipe": "Houston Rockets",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 14.5,
-     "cote": null,
-     "chance": 87.4,
-     "cote_mini": 1.14,
-     "ev": null,
-     "moyenne": 21.35,
-     "minutes": 32.9,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 19,
-     "postes_ok": false,
-     "defense": [
-      10,
-      19,
-      20
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "orange"
-     ],
-     "forme5": 22.2,
-     "moy20": 21.75,
-     "min20": 33.1,
-     "monter": {
-      "ligne": 19.5,
-      "cote": null,
-      "chance": 64.1,
-      "cote_mini": 1.56,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Fred VanVleet",
-     "equipe": "Houston Rockets",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 87.0,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 5.64,
-     "minutes": 29.2,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 16,
-     "postes_ok": false,
-     "defense": [
-      16,
-      10,
-      28
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 5.6,
-     "moy20": 5.65,
-     "min20": 29.6,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 56.9,
-      "cote_mini": 1.76,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 86.8,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 2.17,
-     "minutes": 33.3,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 19,
-     "postes_ok": false,
-     "defense": [
-      19,
-      3,
-      2
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 1.4,
-     "moy20": 1.9,
-     "min20": 34.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 64.0,
-      "cote_mini": 1.56,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "VJ Edgecombe",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 79.6,
-     "cote_mini": 1.26,
-     "ev": null,
-     "moyenne": 1.71,
-     "minutes": 34.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 19,
-     "postes_ok": false,
-     "defense": [
-      19,
-      3,
-      2
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 1.0,
-     "moy20": 1.55,
-     "min20": 34.8,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 49.7,
-      "cote_mini": 2.01,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Jaylen Brown",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 79.3,
-     "cote_mini": 1.26,
-     "ev": null,
-     "moyenne": 1.54,
-     "minutes": 29.9,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 19,
-     "postes_ok": false,
-     "defense": [
-      19,
-      3,
-      2
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 1.0,
-     "moy20": 1.7,
-     "min20": 32.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 51.2,
-      "cote_mini": 1.95,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Anfernee Simons",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 76.8,
-     "cote_mini": 1.3,
-     "ev": null,
-     "moyenne": 2.03,
-     "minutes": 20.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 19,
-     "postes_ok": false,
-     "defense": [
-      19,
-      3,
-      2
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 1.2,
-     "moy20": 1.9,
-     "min20": 20.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 48.9,
-      "cote_mini": 2.04,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Anfernee Simons",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 75.1,
-     "cote_mini": 1.33,
-     "ev": null,
-     "moyenne": 9.73,
-     "minutes": 20.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 17,
-     "postes_ok": false,
-     "defense": [
-      17,
-      9,
-      7
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 6.0,
-     "moy20": 9.0,
-     "min20": 20.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 38.5,
-      "cote_mini": 2.6,
-      "tout_vert": false
-     }
-    }
-   ],
-   "toutes": [],
-   "ecartees": [
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)"
-   ],
-   "tipoff_utc": "2026-12-24T00:30:00Z",
-   "equipes": [
-    "Houston Rockets",
-    "Philadelphia 76ers"
-   ],
-   "absents": [
-    {
-     "joueur": "Jabari Smith Jr.",
-     "equipe": "Houston Rockets",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",
-     "moy": [
-      13.9,
-      6.5,
-      1.6,
-      30.2
-     ],
-     "manques": 0,
-     "important": true
-    },
-    {
-     "joueur": "Marcus Smart",
-     "equipe": "Houston Rockets",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Smart (back) is questionable for Wednesday's game against the 76ers.",
-     "moy": [
-      7.2,
-      2.7,
-      3.0,
-      22.4
-     ],
-     "manques": 0,
-     "important": false
-    },
-    {
-     "joueur": "Tari Eason",
-     "equipe": "Houston Rockets",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers.",
-     "moy": [
-      10.9,
-      5.7,
-      1.9,
-      23.9
-     ],
-     "manques": 0,
-     "important": false
-    },
-    {
-     "joueur": "Ariel Hukporti",
-     "equipe": "Philadelphia 76ers",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
-    },
-    {
-     "joueur": "Joel Embiid",
-     "equipe": "Philadelphia 76ers",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
-     "moy": [
-      20.4,
-      8.7,
-      4.2,
-      31.8
-     ],
-     "manques": 1,
-     "important": true
-    },
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "James (back) won't play in Wednesday's game against the Rockets.",
-     "moy": [
-      18.1,
-      6.3,
-      6.7,
-      32.8
-     ],
-     "manques": 0,
-     "important": true
-    },
-    {
-     "joueur": "Rayan Rupert",
-     "equipe": "Philadelphia 76ers",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Rupert (personal) has been upgraded to probable for Wednesday's game against Houston.",
-     "moy": [
-      10.3,
-      5.8,
-      1.9,
-      26.6
-     ],
-     "manques": 6,
-     "important": false,
-     "change": {
-      "avant": "douteux",
-      "quand": "2026-12-23T21:06Z"
-     }
-    }
-   ],
-   "score_m20": [
-    113.3,
-    108.4
-   ],
-   "releve": {
-    "home_win": 0.359
    },
-   "handicap": "HOU -5.5",
-   "pm": [
+   "retours": [
     {
-     "sens": "plus de",
-     "ligne_moy": 8.5,
-     "chance_moy": 54.5,
-     "ligne70": 6.5,
-     "chance70": 77.3,
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "rebonds",
-     "poste": "C",
-     "moyenne": 8.85,
-     "minutes": 33.7,
-     "defense": [
-      30,
-      11,
-      22
+     "joueur": "Jalen Brunson",
+     "equipe": "New York Knicks",
+     "moy": [
+      25.2,
+      3.0,
+      6.4,
+      35.8
      ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 6.5,
-     "chance_moy": 54.2,
-     "ligne70": 4.5,
-     "chance70": 79.6,
-     "joueur": "Amen Thompson",
-     "equipe": "Houston Rockets",
-     "stat": "rebonds",
-     "poste": "G",
-     "moyenne": 7.11,
-     "minutes": 32.3,
-     "defense": [
-      30,
-      11,
-      22
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 4.5,
-     "chance_moy": 51.6,
-     "ligne70": 2.5,
-     "chance70": 82.7,
-     "joueur": "Kevin Durant",
-     "equipe": "Houston Rockets",
-     "stat": "rebonds",
-     "poste": "F",
-     "moyenne": 4.7,
-     "minutes": 32.9,
-     "defense": [
-      30,
-      11,
-      22
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 9.5,
-     "chance_moy": 61.5,
-     "ligne70": 11.5,
-     "chance70": 70.7,
-     "joueur": "Anfernee Simons",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "poste": "G",
-     "moyenne": 9.73,
-     "minutes": 20.4,
-     "defense": [
-      17,
-      9,
-      7
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 1.5,
-     "chance_moy": 51.1,
-     "ligne70": 2.5,
-     "chance70": 73.2,
-     "joueur": "Anfernee Simons",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "poste": "G",
-     "moyenne": 2.03,
-     "minutes": 20.4,
-     "defense": [
-      19,
-      3,
-      2
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 4.5,
-     "chance_moy": 59.7,
-     "ligne70": 5.5,
-     "chance70": 71.4,
-     "joueur": "Dean Wade",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "poste": "F",
-     "moyenne": 4.8,
-     "minutes": 26.1,
-     "defense": [
-      1,
-      20,
-      3
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 1.5,
-     "chance_moy": 48.6,
-     "ligne70": 2.5,
-     "chance70": 72.9,
-     "joueur": "Dean Wade",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "poste": "F",
-     "moyenne": 1.83,
-     "minutes": 26.1,
-     "defense": [
-      7,
-      14,
-      6
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 0.5,
-     "chance_moy": 34.7,
-     "ligne70": 2.5,
-     "chance70": 87.3,
-     "joueur": "Dean Wade",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "poste": "F",
-     "moyenne": 1.05,
-     "minutes": 26.1,
-     "defense": [
-      19,
-      3,
-      2
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 20.5,
-     "chance_moy": 41.4,
-     "ligne70": 26.5,
-     "chance70": 73.8,
-     "joueur": "Jaylen Brown",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "poste": "G",
-     "moyenne": 20.7,
-     "minutes": 29.9,
-     "defense": [
-      17,
-      9,
-      7
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 5.5,
-     "chance_moy": 58.2,
-     "ligne70": 6.5,
-     "chance70": 72.5,
-     "joueur": "Jaylen Brown",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "poste": "G",
-     "moyenne": 5.27,
-     "minutes": 29.9,
-     "defense": [
-      1,
-      20,
-      3
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 31.9,
-     "ligne70": 4.5,
-     "chance70": 71.2,
-     "joueur": "Jaylen Brown",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "poste": "G",
-     "moyenne": 3.21,
-     "minutes": 29.9,
-     "defense": [
-      7,
-      14,
-      6
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 1.5,
-     "chance_moy": 48.8,
-     "ligne70": 2.5,
-     "chance70": 72.6,
-     "joueur": "Jaylen Brown",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "poste": "G",
-     "moyenne": 1.54,
-     "minutes": 29.9,
-     "defense": [
-      19,
-      3,
-      2
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 6.5,
-     "chance_moy": 50.5,
-     "ligne70": 9.5,
-     "chance70": 73.8,
-     "joueur": "Kentavious Caldwell-Pope",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "poste": "G",
-     "moyenne": 6.8,
-     "minutes": 24.3,
-     "defense": [
-      17,
-      9,
-      7
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 56.9,
-     "ligne70": 3.5,
-     "chance70": 72.2,
-     "joueur": "Kentavious Caldwell-Pope",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "poste": "G",
-     "moyenne": 2.62,
-     "minutes": 24.3,
-     "defense": [
-      1,
-      20,
-      3
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 1.5,
-     "chance_moy": 48.5,
-     "ligne70": 2.5,
-     "chance70": 72.7,
-     "joueur": "Kentavious Caldwell-Pope",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "poste": "G",
-     "moyenne": 1.7,
-     "minutes": 24.3,
-     "defense": [
-      7,
-      14,
-      6
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 1.5,
-     "chance_moy": 64.4,
-     "ligne70": 2.5,
-     "chance70": 84.6,
-     "joueur": "Kentavious Caldwell-Pope",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "poste": "G",
-     "moyenne": 1.31,
-     "minutes": 24.3,
-     "defense": [
-      19,
-      3,
-      2
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 24.5,
-     "chance_moy": 51.9,
-     "ligne70": 30.5,
-     "chance70": 73.1,
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "poste": "G",
-     "moyenne": 25.1,
-     "minutes": 33.3,
-     "defense": [
-      17,
-      9,
-      7
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 3.5,
-     "chance_moy": 60.6,
-     "ligne70": 4.5,
-     "chance70": 76.8,
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "poste": "G",
-     "moyenne": 3.38,
-     "minutes": 33.3,
-     "defense": [
-      1,
-      20,
-      3
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 5.5,
-     "chance_moy": 51.4,
-     "ligne70": 7.5,
-     "chance70": 77.3,
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "poste": "G",
-     "moyenne": 5.26,
-     "minutes": 33.3,
-     "defense": [
-      7,
-      14,
-      6
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 1.5,
-     "chance_moy": 36.0,
-     "ligne70": 3.5,
-     "chance70": 79.9,
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "poste": "G",
-     "moyenne": 2.17,
-     "minutes": 33.3,
-     "defense": [
-      19,
-      3,
-      2
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 14.5,
-     "chance_moy": 53.6,
-     "ligne70": 18.5,
-     "chance70": 72.5,
-     "joueur": "VJ Edgecombe",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "poste": "G",
-     "moyenne": 14.49,
-     "minutes": 34.4,
-     "defense": [
-      17,
-      9,
-      7
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 5.5,
-     "chance_moy": 54.5,
-     "ligne70": 7.5,
-     "chance70": 79.2,
-     "joueur": "VJ Edgecombe",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "poste": "G",
-     "moyenne": 5.63,
-     "minutes": 34.4,
-     "defense": [
-      1,
-      20,
-      3
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 5.5,
-     "chance_moy": 62.6,
-     "ligne70": 6.5,
-     "chance70": 75.5,
-     "joueur": "VJ Edgecombe",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "poste": "G",
-     "moyenne": 5.64,
-     "minutes": 34.4,
-     "defense": [
-      7,
-      14,
-      6
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 1.5,
-     "chance_moy": 50.3,
-     "ligne70": 2.5,
-     "chance70": 73.7,
-     "joueur": "VJ Edgecombe",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "poste": "G",
-     "moyenne": 1.71,
-     "minutes": 34.4,
-     "defense": [
-      19,
-      3,
-      2
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
+     "quand": "2026-12-23T23:07Z"
     }
-   ],
-   "aide": {
-    "star": {
-     "Houston Rockets": "Alperen Sengun",
-     "Philadelphia 76ers": "Tyrese Maxey"
-    },
-    "min5": {
-     "Jabari Smith Jr.": -2.8,
-     "Tari Eason": 2.9,
-     "Isaiah Crawford": -1.6,
-     "Clint Capela": -2.1,
-     "Steven Adams": -5.5,
-     "Oscar Tshiebwe": -4.7,
-     "Jaylen Brown": -5.7,
-     "Jabari Walker": -6.6,
-     "Adem Bona": -1.8,
-     "Justin Edwards": 5.3,
-     "Caleb Love": -7.2,
-     "Rayan Rupert": -10.4,
-     "Tacko Fall": 1.9,
-     "Dominick Barlow": 1.8
-    }
-   }
+   ]
   },
   {
    "match": "TOR@MEM",
@@ -41338,7 +41389,7 @@
    "releve": {
     "home_win": 0.485
    },
-   "handicap": "PHX -2.5",
+   "handicap": "PHX -1.5",
    "pm": [],
    "aide": {
     "star": {
@@ -41407,6 +41458,46 @@
       "cote": null,
       "chance": 84.8,
       "cote_mini": 1.18,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Domantas Sabonis",
+     "equipe": "Sacramento Kings",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 95.7,
+     "cote_mini": 1.04,
+     "ev": null,
+     "moyenne": 13.84,
+     "minutes": 27.4,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 15,
+     "postes_ok": false,
+     "defense": [
+      21,
+      15,
+      4
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 13.8,
+     "moy20": 13.85,
+     "min20": 29.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 79.8,
+      "cote_mini": 1.25,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -42090,6 +42181,46 @@
      "cinq": "probable"
     },
     {
+     "joueur": "Domantas Sabonis",
+     "equipe": "Sacramento Kings",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 80.4,
+     "cote_mini": 1.24,
+     "ev": null,
+     "moyenne": 3.87,
+     "minutes": 27.4,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 19,
+     "postes_ok": false,
+     "defense": [
+      24,
+      19,
+      11
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "forme5": 2.2,
+     "moy20": 3.65,
+     "min20": 29.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 46.7,
+      "cote_mini": 2.14,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
      "joueur": "Caleb Martin",
      "equipe": "Dallas Mavericks",
      "stat": "pts",
@@ -42198,33 +42329,7 @@
     "Naji Marshall : Day-To-Day (ESPN)",
     "Naji Marshall : Day-To-Day (ESPN)",
     "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)",
-    "Domantas Sabonis : Day-To-Day (ESPN)"
+    "Naji Marshall : Day-To-Day (ESPN)"
    ],
    "tipoff_utc": "2026-12-24T03:00:00Z",
    "equipes": [
@@ -42244,7 +42349,7 @@
      "equipe": "Dallas Mavericks",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.",
+     "detail": "Howard (knee) has been ruled out for Wednesday's game against the Kings.",
      "moy": [
       3.7,
       0.7,
@@ -42285,13 +42390,6 @@
      "important": false
     },
     {
-     "joueur": "Tarik Biberovic",
-     "equipe": "Dallas Mavericks",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Biberovic (heel) is listed as out for Tuesday's game against the Warriors."
-    },
-    {
      "joueur": "Tobi Lawal",
      "equipe": "Dallas Mavericks",
      "statut": "out",
@@ -42330,11 +42428,41 @@
      }
     },
     {
+     "joueur": "Tarik Biberovic",
+     "equipe": "Dallas Mavericks",
+     "statut": "incertain",
+     "source": "ESPN + rapport NBA",
+     "detail": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings.",
+     "change": {
+      "avant": "out",
+      "quand": "2026-12-23T23:07Z"
+     }
+    },
+    {
      "joueur": "Ben Simmons",
      "equipe": "Sacramento Kings",
      "statut": "out",
      "source": "ESPN + rapport NBA",
      "detail": "Simmons underwent successful surgery Tuesday to repair a torn right Achilles tendon, James Ham of ESPN 1320 Sacramento reports."
+    },
+    {
+     "joueur": "Jonathan Mogbo",
+     "equipe": "Sacramento Kings",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "",
+     "moy": [
+      2.4,
+      1.9,
+      0.8,
+      8.2
+     ],
+     "manques": 18,
+     "important": false,
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-23T23:07Z"
+     }
     },
     {
      "joueur": "Keegan Murray",
@@ -42354,9 +42482,9 @@
     {
      "joueur": "Leaky Black",
      "equipe": "Sacramento Kings",
-     "statut": "douteux",
-     "source": "rapport NBA",
-     "detail": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas.",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Black (ankle) is listed as out for Wednesday's game against Dallas.",
      "moy": [
       3.5,
       2.9,
@@ -42364,37 +42492,22 @@
       17.1
      ],
      "manques": 0,
-     "important": false
+     "important": false,
+     "change": {
+      "avant": "douteux",
+      "quand": "2026-12-23T23:07Z"
+     }
     },
     {
-     "joueur": "Daeqwon Plowden",
+     "joueur": "Sean Pedulla",
      "equipe": "Sacramento Kings",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness.",
-     "moy": [
-      3.1,
-      0.9,
-      0.5,
-      10.3
-     ],
-     "manques": 0,
-     "important": false
-    },
-    {
-     "joueur": "Domantas Sabonis",
-     "equipe": "Sacramento Kings",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.",
-     "moy": [
-      13.8,
-      12.3,
-      3.6,
-      29.4
-     ],
-     "manques": 0,
-     "important": true
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-23T23:07Z"
+     }
     }
    ],
    "score_m20": [
@@ -42575,7 +42688,20 @@
      "Dylan Cardwell": -6.6,
      "Maxime Raynaud": -8.1
     }
-   }
+   },
+   "retours": [
+    {
+     "joueur": "Domantas Sabonis",
+     "equipe": "Sacramento Kings",
+     "moy": [
+      13.8,
+      12.3,
+      3.6,
+      29.4
+     ],
+     "quand": "2026-12-23T23:07Z"
+    }
+   ]
   },
   {
    "match": "DEN@LAL",
@@ -43947,7 +44073,7 @@
      "equipe": "Golden State Warriors",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Bassey contributed 13 points (5-9 FG, 3-4 FT), 13 rebounds, two assists and one block across 30 minutes during Tuesday's 128-118 loss to the",
+     "detail": "Bassey (illness) is probable for Wednesday's game against the Clippers.",
      "moy": [
       10.5,
       7.5,
