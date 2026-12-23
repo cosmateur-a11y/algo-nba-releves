@@ -1,9 +1,9 @@
 {
  "date": "2026-12-22",
- "lu_utc": "2026-12-22T23:35Z",
- "lu_paris": "23/12 00h35",
+ "lu_utc": "2026-12-23T00:36Z",
+ "lu_paris": "23/12 01h36",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 22/12 06:30 PM ET + ESPN",
+ "espn": "rapport NBA 22/12 07:30 PM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -10607,7 +10607,6 @@
    "releve": {
     "home_win": 0.414
    },
-   "handicap": "TOR -1.5",
    "pm": [
     {
      "sens": "plus de",
@@ -10806,6 +10805,46 @@
      }
     },
     {
+     "joueur": "John Collins",
+     "equipe": "Detroit Pistons",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 92.4,
+     "cote_mini": 1.08,
+     "ev": null,
+     "moyenne": 13.58,
+     "minutes": 27.0,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 21,
+     "postes_ok": false,
+     "defense": [
+      6,
+      21,
+      20
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "forme5": 14.2,
+     "moy20": 13.75,
+     "min20": 26.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 70.8,
+      "cote_mini": 1.41,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
      "joueur": "Isaiah Hartenstein",
      "equipe": "Oklahoma City Thunder",
      "stat": "rebonds",
@@ -10841,6 +10880,46 @@
       "cote": null,
       "chance": 69.5,
       "cote_mini": 1.44,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "John Collins",
+     "equipe": "Detroit Pistons",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 90.6,
+     "cote_mini": 1.1,
+     "ev": null,
+     "moyenne": 6.18,
+     "minutes": 27.0,
+     "correction": "rebonds corrigés des absents adverses (Ajay Mitchell, Alex Caruso) : x0.963",
+     "poste": "F",
+     "rang_poste": 27,
+     "postes_ok": false,
+     "defense": [
+      8,
+      27,
+      18
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "orange"
+     ],
+     "forme5": 7.6,
+     "moy20": 5.6,
+     "min20": 26.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 70.0,
+      "cote_mini": 1.43,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -11003,6 +11082,46 @@
      }
     },
     {
+     "joueur": "John Collins",
+     "equipe": "Detroit Pistons",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 80.5,
+     "cote_mini": 1.24,
+     "ev": null,
+     "moyenne": 1.74,
+     "minutes": 27.0,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 30,
+     "postes_ok": true,
+     "defense": [
+      26,
+      30,
+      15
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 1.8,
+     "moy20": 2.0,
+     "min20": 26.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 52.5,
+      "cote_mini": 1.9,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
      "joueur": "Kevin Huerter",
      "equipe": "Detroit Pistons",
      "stat": "trois-points",
@@ -11083,36 +11202,7 @@
     }
    ],
    "toutes": [],
-   "ecartees": [
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)",
-    "John Collins : Day-To-Day (ESPN)"
-   ],
+   "ecartees": [],
    "tipoff_utc": "2026-12-23T01:00:00Z",
    "equipes": [
     "Detroit Pistons",
@@ -11153,13 +11243,6 @@
      "statut": "out",
      "source": "rapport NBA",
      "detail": ""
-    },
-    {
-     "joueur": "John Collins",
-     "equipe": "Detroit Pistons",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Collins (right hamstring soreness) is questionable for Tuesday's game against the Thunder."
     },
     {
      "joueur": "Ajay Mitchell",
@@ -11280,6 +11363,30 @@
      "poste": "G",
      "moyenne": 2.49,
      "minutes": 31.7,
+     "defense": [
+      26,
+      30,
+      15
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 1.5,
+     "chance_moy": 52.5,
+     "ligne70": 0.5,
+     "chance70": 80.5,
+     "joueur": "John Collins",
+     "equipe": "Detroit Pistons",
+     "stat": "trois-points",
+     "poste": "F",
+     "moyenne": 1.74,
+     "minutes": 27.0,
      "defense": [
       26,
       30,
