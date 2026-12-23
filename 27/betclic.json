@@ -1,9 +1,9 @@
 {
  "date": "2026-12-23",
- "lu_utc": "2026-12-23T11:44Z",
- "lu_paris": "23/12 12h44",
+ "lu_utc": "2026-12-23T13:08Z",
+ "lu_paris": "23/12 14h08",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 23/12 06:30 AM ET + ESPN",
+ "espn": "rapport NBA 23/12 08:00 AM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -4501,32 +4501,80 @@
     {
      "equipe": "Adelaide 36ers",
      "joueur": "Flynn Cameron",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      8.6,
+      3.8,
+      3.9,
+      26.4
+     ],
+     "manques": 0,
+     "important": true
     },
     {
      "equipe": "Adelaide 36ers",
      "joueur": "Matt Kenyon",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      3.3,
+      2.8,
+      1.1,
+      14.1
+     ],
+     "manques": 4,
+     "important": false
     },
     {
      "equipe": "Adelaide 36ers",
      "joueur": "Keanu Rasmussen",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      4.3,
+      1.2,
+      1.4,
+      14.2
+     ],
+     "manques": 0,
+     "important": false
     },
     {
      "equipe": "Tasmania JackJumpers",
      "joueur": "Majok Deng",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      10.1,
+      4.4,
+      1.1,
+      23.7
+     ],
+     "manques": 16,
+     "important": false
     },
     {
      "equipe": "Tasmania JackJumpers",
      "joueur": "Bryce Hamilton",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      18.2,
+      4.5,
+      3.2,
+      32.3
+     ],
+     "manques": 24,
+     "important": true
     },
     {
      "equipe": "Tasmania JackJumpers",
      "joueur": "David Johnson",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      16.6,
+      4.0,
+      2.4,
+      25.4
+     ],
+     "manques": 0,
+     "important": true
     }
    ]
   },
@@ -9962,17 +10010,41 @@
     {
      "equipe": "Brisbane Bullets",
      "joueur": "Jacob Holt",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      10.8,
+      4.9,
+      0.9,
+      18.8
+     ],
+     "manques": 1,
+     "important": false
     },
     {
      "equipe": "New Zealand Breakers",
      "joueur": "Parker Jackson-Cartwright",
-     "statut": "Out for the season"
+     "statut": "Out for the season",
+     "moy": [
+      19.8,
+      4.0,
+      7.6,
+      31.5
+     ],
+     "manques": 6,
+     "important": true
     },
     {
      "equipe": "New Zealand Breakers",
      "joueur": "Kouat Noi",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      5.7,
+      1.9,
+      0.2,
+      11.0
+     ],
+     "manques": 1,
+     "important": false
     }
    ]
   },
@@ -15643,22 +15715,54 @@
     {
      "equipe": "Cairns Taipans",
      "joueur": "Walter Brown",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      1.4,
+      1.0,
+      0.2,
+      6.0
+     ],
+     "manques": 11,
+     "important": false
     },
     {
      "equipe": "Cairns Taipans",
      "joueur": "Jaylin Galloway",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      11.3,
+      3.4,
+      1.9,
+      22.8
+     ],
+     "manques": 8,
+     "important": true
     },
     {
      "equipe": "Cairns Taipans",
      "joueur": "Luke Paul",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      4.6,
+      2.6,
+      2.6,
+      14.0
+     ],
+     "manques": 0,
+     "important": false
     },
     {
      "equipe": "Melbourne United",
      "joueur": "Chris Goulding",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      11.2,
+      1.5,
+      0.8,
+      22.3
+     ],
+     "manques": 3,
+     "important": true
     },
     {
      "equipe": "Melbourne United",
@@ -22196,12 +22300,28 @@
     {
      "equipe": "BCM Gravelines-Dunkerque",
      "joueur": "RJ Nembhard Jr.",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      8.0,
+      2.3,
+      2.7,
+      23.0
+     ],
+     "manques": 8,
+     "important": false
     },
     {
      "equipe": "Limoges CSP",
      "joueur": "Chris-Ebou Ndow",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      6.0,
+      3.8,
+      0.2,
+      17.8
+     ],
+     "manques": 2,
+     "important": false
     }
    ]
   },
@@ -28981,17 +29101,41 @@
     {
      "equipe": "Chorale Roanne Basket",
      "joueur": "Filip Stanic",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      1.0,
+      2.3,
+      0.3,
+      15.0
+     ],
+     "manques": 7,
+     "important": false
     },
     {
      "equipe": "Jeanne d'Arc Dijon Basket",
      "joueur": "David Holston",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      10.6,
+      1.3,
+      5.2,
+      21.0
+     ],
+     "manques": 1,
+     "important": true
     },
     {
      "equipe": "Jeanne d'Arc Dijon Basket",
      "joueur": "Justin Bibbins",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      12.9,
+      2.5,
+      6.2,
+      24.0
+     ],
+     "manques": 1,
+     "important": true
     }
    ]
   },
@@ -29132,21 +29276,45 @@
      "equipe": "Atlanta Hawks",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Netwo"
+     "detail": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Netwo",
+     "moy": [
+      13.2,
+      3.0,
+      2.2,
+      25.6
+     ],
+     "manques": 2,
+     "important": false
     },
     {
      "joueur": "Asa Newell",
      "equipe": "Atlanta Hawks",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, B"
+     "detail": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, B",
+     "moy": [
+      4.7,
+      2.4,
+      0.7,
+      11.8
+     ],
+     "manques": 19,
+     "important": false
     },
     {
      "joueur": "CJ McCollum",
      "equipe": "Atlanta Hawks",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 "
+     "detail": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 ",
+     "moy": [
+      15.9,
+      3.0,
+      3.3,
+      28.1
+     ],
+     "manques": 14,
+     "important": true
     },
     {
      "joueur": "Henri Veesaar",
@@ -29160,7 +29328,15 @@
      "equipe": "Atlanta Hawks",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports."
+     "detail": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
+     "moy": [
+      19.6,
+      8.6,
+      6.2,
+      33.3
+     ],
+     "manques": 4,
+     "important": true
     },
     {
      "joueur": "Mouhamed Gueye",
@@ -29181,21 +29357,45 @@
      "equipe": "Detroit Pistons",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN."
+     "detail": "Cunningham (knee) will miss at least two more weeks, per Shams Charania of ESPN.",
+     "moy": [
+      24.1,
+      5.1,
+      8.2,
+      36.5
+     ],
+     "manques": 13,
+     "important": true
     },
     {
      "joueur": "Jalen Duren",
      "equipe": "Detroit Pistons",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Duren (hamstring) has been ruled out for Tuesday's game against the Thunder."
+     "detail": "Duren (hamstring) has been ruled out for Tuesday's game against the Thunder.",
+     "moy": [
+      11.9,
+      8.3,
+      2.4,
+      27.9
+     ],
+     "manques": 3,
+     "important": true
     },
     {
      "joueur": "Taurean Prince",
      "equipe": "Detroit Pistons",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports."
+     "detail": "Prince underwent arthroscopic right knee surgery Nov. 18 and will be re-evaluated in four weeks, Eric Vincent of ClutchPoints.com reports.",
+     "moy": [
+      9.8,
+      3.4,
+      1.9,
+      22.4
+     ],
+     "manques": 17,
+     "important": false
     }
    ],
    "score_m20": [
@@ -29887,28 +30087,60 @@
      "equipe": "Charlotte Hornets",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers."
+     "detail": "Knueppel (hamstring) is listed as out for Monday's game against the 76ers.",
+     "moy": [
+      14.3,
+      5.0,
+      2.8,
+      29.1
+     ],
+     "manques": 19,
+     "important": true
     },
     {
      "joueur": "Moussa Diabate",
      "equipe": "Charlotte Hornets",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Diabate (concussion) is out for Wednesday's game against the Magic."
+     "detail": "Diabate (concussion) is out for Wednesday's game against the Magic.",
+     "moy": [
+      10.0,
+      10.4,
+      2.3,
+      29.6
+     ],
+     "manques": 0,
+     "important": true
     },
     {
      "joueur": "Franz Wagner",
      "equipe": "Orlando Magic",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Wagner (ankle) has been ruled out for Monday's game against Sacramento."
+     "detail": "Wagner (ankle) has been ruled out for Monday's game against Sacramento.",
+     "moy": [
+      25.2,
+      6.5,
+      7.9,
+      35.9
+     ],
+     "manques": 5,
+     "important": true
     },
     {
      "joueur": "Goga Bitadze",
      "equipe": "Orlando Magic",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando S"
+     "detail": "Bitadze was diagnosed with a ruptured left pectoral tendon and will miss the remainder of the 2026-27 campaign, Jason Beede of the Orlando S",
+     "moy": [
+      6.2,
+      6.9,
+      1.1,
+      21.4
+     ],
+     "manques": 1,
+     "important": false
     },
     {
      "joueur": "Izaiyah Nelson",
@@ -29936,7 +30168,15 @@
      "equipe": "Orlando Magic",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Banchero (ankle) has been ruled out for Monday's game against the Kings."
+     "detail": "Banchero (ankle) has been ruled out for Monday's game against the Kings.",
+     "moy": [
+      21.8,
+      8.2,
+      6.0,
+      35.1
+     ],
+     "manques": 26,
+     "important": true
     }
    ],
    "score_m20": [
@@ -30860,14 +31100,30 @@
      "equipe": "Cleveland Cavaliers",
      "statut": "out",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      0.0,
+      1.0,
+      0.0,
+      1.0
+     ],
+     "manques": 7,
+     "important": false
     },
     {
      "joueur": "Khalifa Diop",
      "equipe": "Cleveland Cavaliers",
      "statut": "out",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      0.5,
+      0.5,
+      0.0,
+      2.0
+     ],
+     "manques": 7,
+     "important": false
     },
     {
      "joueur": "Nae'Qwan Tomlin",
@@ -30881,21 +31137,45 @@
      "equipe": "Cleveland Cavaliers",
      "statut": "out",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      2.8,
+      0.0,
+      0.2,
+      5.2
+     ],
+     "manques": 5,
+     "important": false
     },
     {
      "joueur": "Jaylon Tyson",
      "equipe": "Cleveland Cavaliers",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Tyson (ankle management) is questionable for Wednesday's game against the Wizards."
+     "detail": "Tyson (ankle management) is questionable for Wednesday's game against the Wizards.",
+     "moy": [
+      6.1,
+      3.0,
+      1.9,
+      21.0
+     ],
+     "manques": 3,
+     "important": false
     },
     {
      "joueur": "Peyton Watson",
      "equipe": "Cleveland Cavaliers",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Watson (back) is listed as questionable for Wednesday's game against the Wizards."
+     "detail": "Watson (back) is listed as questionable for Wednesday's game against the Wizards.",
+     "moy": [
+      11.1,
+      4.2,
+      1.9,
+      26.4
+     ],
+     "manques": 1,
+     "important": false
     },
     {
      "joueur": "Jamir Watkins",
@@ -30909,7 +31189,15 @@
      "equipe": "Washington Wizards",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic."
+     "detail": "Champagnie (foot) is expected to miss several months, per Josh Robbins of The Athletic.",
+     "moy": [
+      10.4,
+      5.8,
+      1.6,
+      22.1
+     ],
+     "manques": 26,
+     "important": false
     },
     {
      "joueur": "Tristan Vukcevic",
@@ -31806,7 +32094,15 @@
      "equipe": "Boston Celtics",
      "statut": "incertain",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      1.4,
+      1.8,
+      0.5,
+      6.4
+     ],
+     "manques": 4,
+     "important": false
     },
     {
      "joueur": "Christopher Cenac Jr.",
@@ -31820,35 +32116,75 @@
      "equipe": "Boston Celtics",
      "statut": "incertain",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      10.3,
+      4.2,
+      3.1,
+      21.2
+     ],
+     "manques": 2,
+     "important": false
     },
     {
      "joueur": "Dillon Mitchell",
      "equipe": "Boston Celtics",
      "statut": "incertain",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      1.0,
+      0.0,
+      0.5,
+      4.0
+     ],
+     "manques": 3,
+     "important": false
     },
     {
      "joueur": "Neemias Queta",
      "equipe": "Boston Celtics",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Queta (right knee contusion) is listed as probable for Wednesday's game against Portland, per Taylor Snow of the Celtics' official site."
+     "detail": "Queta (right knee contusion) is listed as probable for Wednesday's game against Portland, per Taylor Snow of the Celtics' official site.",
+     "moy": [
+      10.8,
+      8.0,
+      2.6,
+      24.0
+     ],
+     "manques": 1,
+     "important": false
     },
     {
      "joueur": "Chris Youngblood",
      "equipe": "Portland Trail Blazers",
      "statut": "out",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      3.4,
+      0.9,
+      0.6,
+      8.4
+     ],
+     "manques": 2,
+     "important": false
     },
     {
      "joueur": "Damian Lillard",
      "equipe": "Portland Trail Blazers",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in"
+     "detail": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in",
+     "moy": [
+      20.9,
+      3.2,
+      4.2,
+      30.0
+     ],
+     "manques": 11,
+     "important": true
     },
     {
      "joueur": "Shaedon Sharpe",
@@ -31862,21 +32198,45 @@
      "equipe": "Portland Trail Blazers",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com rep"
+     "detail": "Krejci underwent surgery on his fractured left ankle Wednesday and will be re-evaluated in eight weeks, Brett Siegel of ClutchPoints.com rep",
+     "moy": [
+      3.2,
+      2.1,
+      1.2,
+      12.7
+     ],
+     "manques": 22,
+     "important": false
     },
     {
      "joueur": "Ja Morant",
      "equipe": "Portland Trail Blazers",
      "statut": "douteux",
      "source": "rapport NBA",
-     "detail": "Morant (nose) is doubtful for Wednesday's game against the Celtics."
+     "detail": "Morant (nose) is doubtful for Wednesday's game against the Celtics.",
+     "moy": [
+      19.8,
+      2.9,
+      6.7,
+      29.6
+     ],
+     "manques": 0,
+     "important": true
     },
     {
      "joueur": "Robert Williams III",
      "equipe": "Portland Trail Blazers",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Williams (knee) is questionable for Wednesday's game in Boston."
+     "detail": "Williams (knee) is questionable for Wednesday's game in Boston.",
+     "moy": [
+      5.1,
+      6.1,
+      0.9,
+      16.0
+     ],
+     "manques": 0,
+     "important": false
     }
    ],
    "score_m20": [
@@ -32214,21 +32574,45 @@
      "equipe": "Brooklyn Nets",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports."
+     "detail": "Traore will be re-evaluated in approximately 8-10 weeks due to a right hamstring strain, Michael Scotto of HoopsHype.com reports.",
+     "moy": [
+      13.1,
+      2.0,
+      3.0,
+      22.4
+     ],
+     "manques": 14,
+     "important": false
     },
     {
      "joueur": "Day'Ron Sharpe",
      "equipe": "Brooklyn Nets",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs."
+     "detail": "Sharpe (hip) is listed as questionable for Wednesday's game against the Spurs.",
+     "moy": [
+      9.8,
+      8.3,
+      4.5,
+      26.9
+     ],
+     "manques": 1,
+     "important": true
     },
     {
      "joueur": "De'Aaron Fox",
      "equipe": "San Antonio Spurs",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+     "detail": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+     "moy": [
+      11.6,
+      4.0,
+      5.3,
+      29.1
+     ],
+     "manques": 6,
+     "important": false
     },
     {
      "joueur": "Jayden Quaintance",
@@ -32242,14 +32626,30 @@
      "equipe": "San Antonio Spurs",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports."
+     "detail": "Johnson will miss at least a few weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+     "moy": [
+      8.0,
+      5.2,
+      2.4,
+      23.6
+     ],
+     "manques": 7,
+     "important": false
     },
     {
      "joueur": "Maliq Brown",
      "equipe": "San Antonio Spurs",
      "statut": "incertain",
      "source": "ESPN",
-     "detail": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss t"
+     "detail": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss t",
+     "moy": [
+      0.0,
+      0.3,
+      0.3,
+      1.3
+     ],
+     "manques": 3,
+     "important": false
     }
    ],
    "score_m20": [
@@ -33266,35 +33666,75 @@
      "equipe": "Chicago Bulls",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Smith (left calf strain) is out for Wednesday's game against the Heat."
+     "detail": "Smith (left calf strain) is out for Wednesday's game against the Heat.",
+     "moy": [
+      12.9,
+      7.5,
+      2.6,
+      26.3
+     ],
+     "manques": 2,
+     "important": true
     },
     {
      "joueur": "Caleb Wilson",
      "equipe": "Chicago Bulls",
      "statut": "douteux",
      "source": "ESPN + rapport NBA",
-     "detail": "Wilson (right metacarpal fracture) is doubtful for Wednesday's game against the Heat."
+     "detail": "Wilson (right metacarpal fracture) is doubtful for Wednesday's game against the Heat.",
+     "moy": [
+      18.9,
+      6.2,
+      1.9,
+      30.7
+     ],
+     "manques": 19,
+     "important": true
     },
     {
      "joueur": "Noa Essengue",
      "equipe": "Chicago Bulls",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Essengue (hip) is questionable for Wednesday's game against Miami."
+     "detail": "Essengue (hip) is questionable for Wednesday's game against Miami.",
+     "moy": [
+      6.5,
+      3.0,
+      0.7,
+      13.4
+     ],
+     "manques": 0,
+     "important": false
     },
     {
      "joueur": "Keshad Johnson",
      "equipe": "Miami Heat",
      "statut": "incertain",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      4.5,
+      1.6,
+      0.3,
+      8.0
+     ],
+     "manques": 6,
+     "important": false
     },
     {
      "joueur": "Tre Donaldson",
      "equipe": "Miami Heat",
      "statut": "incertain",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      0.5,
+      0.0,
+      0.0,
+      1.8
+     ],
+     "manques": 2,
+     "important": false
     },
     {
      "joueur": "Vladislav Goldin",
@@ -34384,70 +34824,150 @@
      "equipe": "New York Knicks",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports."
+     "detail": "Clarkson (foot) will be re-evaluated in one week, Stefan Bondy of The New York Post reports.",
+     "moy": [
+      4.2,
+      1.4,
+      0.3,
+      8.7
+     ],
+     "manques": 9,
+     "important": false
     },
     {
      "joueur": "Landry Shamet",
      "equipe": "New York Knicks",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz."
+     "detail": "Shamet (calf) has been ruled out for Wednesday's game against the Jazz.",
+     "moy": [
+      12.2,
+      2.7,
+      1.9,
+      29.7
+     ],
+     "manques": 2,
+     "important": false
     },
     {
      "joueur": "Miles McBride",
      "equipe": "New York Knicks",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "McBride (groin) won't play in Wednesday's game against the Jazz."
+     "detail": "McBride (groin) won't play in Wednesday's game against the Jazz.",
+     "moy": [
+      6.8,
+      1.8,
+      1.0,
+      18.2
+     ],
+     "manques": 5,
+     "important": false
     },
     {
      "joueur": "Mohamed Diawara",
      "equipe": "New York Knicks",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports."
+     "detail": "Diawara (calf) will miss at least one week, Kristian Winfield of the New York Daily News reports.",
+     "moy": [
+      2.8,
+      1.8,
+      1.1,
+      10.2
+     ],
+     "manques": 3,
+     "important": false
     },
     {
      "joueur": "Jalen Brunson",
      "equipe": "New York Knicks",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz."
+     "detail": "Brunson (wrist) is Ian Begley of SportsNet New York for Wednesday's game against the Jazz.",
+     "moy": [
+      25.2,
+      3.0,
+      6.4,
+      35.8
+     ],
+     "manques": 1,
+     "important": true
     },
     {
      "joueur": "Darryn Peterson",
      "equipe": "Utah Jazz",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports."
+     "detail": "Peterson is expected to miss one to two weeks with a strained groin, Tim MacMahon of ESPN.com reports.",
+     "moy": [
+      16.4,
+      3.9,
+      4.2,
+      30.8
+     ],
+     "manques": 3,
+     "important": true
     },
     {
      "joueur": "Harrison Ingram",
      "equipe": "Utah Jazz",
      "statut": "out",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      1.4,
+      0.4,
+      0.1,
+      3.4
+     ],
+     "manques": 11,
+     "important": false
     },
     {
      "joueur": "Jonas Aidoo",
      "equipe": "Utah Jazz",
      "statut": "out",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      0.0,
+      1.0,
+      0.0,
+      1.0
+     ],
+     "manques": 11,
+     "important": false
     },
     {
      "joueur": "Josh Green",
      "equipe": "Utah Jazz",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune."
+     "detail": "Green (ankle) was spotted participating in shooting drills during Tuesday's practice, per Shreyas Laddha of The Salt Lake Tribune.",
+     "moy": [
+      4.4,
+      1.8,
+      0.9,
+      19.9
+     ],
+     "manques": 8,
+     "important": false
     },
     {
      "joueur": "Kobe Bufkin",
      "equipe": "Utah Jazz",
      "statut": "out",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      2.7,
+      0.8,
+      0.6,
+      7.1
+     ],
+     "manques": 11,
+     "important": false
     }
    ],
    "score_m20": [
@@ -35258,21 +35778,45 @@
      "equipe": "Houston Rockets",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports."
+     "detail": "Smith (ankle) has been ruled out for Wednesday's game against the 76ers, Varun Shankar of the Houston Chronicle reports.",
+     "moy": [
+      13.9,
+      6.5,
+      1.6,
+      30.2
+     ],
+     "manques": 0,
+     "important": true
     },
     {
      "joueur": "Marcus Smart",
      "equipe": "Houston Rockets",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Smart (back) is questionable for Wednesday's game against the 76ers."
+     "detail": "Smart (back) is questionable for Wednesday's game against the 76ers.",
+     "moy": [
+      7.2,
+      2.7,
+      3.0,
+      22.4
+     ],
+     "manques": 0,
+     "important": false
     },
     {
      "joueur": "Tari Eason",
      "equipe": "Houston Rockets",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers."
+     "detail": "Eason (right big toe inflammation) is questionable for Wednesday's game against the 76ers.",
+     "moy": [
+      10.9,
+      5.7,
+      1.9,
+      23.9
+     ],
+     "manques": 0,
+     "important": false
     },
     {
      "joueur": "Ariel Hukporti",
@@ -35286,21 +35830,45 @@
      "equipe": "Philadelphia 76ers",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports."
+     "detail": "Embiid will be re-evaluated in one week due to a left ankle sprain/bone bruise, Kris Rhim of ESPN reports.",
+     "moy": [
+      20.4,
+      8.7,
+      4.2,
+      31.8
+     ],
+     "manques": 1,
+     "important": true
     },
     {
      "joueur": "LeBron James",
      "equipe": "Philadelphia 76ers",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "James (back) won't play in Wednesday's game against the Rockets."
+     "detail": "James (back) won't play in Wednesday's game against the Rockets.",
+     "moy": [
+      18.1,
+      6.3,
+      6.7,
+      32.8
+     ],
+     "manques": 0,
+     "important": true
     },
     {
      "joueur": "Rayan Rupert",
      "equipe": "Philadelphia 76ers",
      "statut": "douteux",
      "source": "rapport NBA",
-     "detail": "Rupert (personal) is doubtful to play Wednesday against the Rockets."
+     "detail": "Rupert (personal) is doubtful to play Wednesday against the Rockets.",
+     "moy": [
+      10.3,
+      5.8,
+      1.9,
+      26.6
+     ],
+     "manques": 6,
+     "important": false
     }
    ],
    "score_m20": [
@@ -36285,21 +36853,45 @@
      "equipe": "Memphis Grizzlies",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re"
+     "detail": "Jackson underwent a procedure Wednesday to repair a broken fifth metatarsal in his left foot. He is expected to recover fully and will be re",
+     "moy": [
+      11.2,
+      3.5,
+      1.4,
+      19.1
+     ],
+     "manques": 18,
+     "important": false
     },
     {
      "joueur": "Karim Lopez",
      "equipe": "Memphis Grizzlies",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans."
+     "detail": "Lopez (hamstring) has been ruled out for Monday's game at New Orleans.",
+     "moy": [
+      1.3,
+      0.9,
+      0.0,
+      3.1
+     ],
+     "manques": 12,
+     "important": false
     },
     {
      "joueur": "Quinten Post",
      "equipe": "Memphis Grizzlies",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Post (ankle) has been ruled out for Wednesday's game against the Raptors."
+     "detail": "Post (ankle) has been ruled out for Wednesday's game against the Raptors.",
+     "moy": [
+      3.6,
+      2.2,
+      0.5,
+      10.3
+     ],
+     "manques": 5,
+     "important": false
     },
     {
      "joueur": "Richie Saunders",
@@ -36313,56 +36905,120 @@
      "equipe": "Memphis Grizzlies",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports."
+     "detail": "Jerome will miss at least three weeks due to a moderate right hamstring strain, NBA reporter Marc Stein reports.",
+     "moy": [
+      21.6,
+      3.3,
+      4.8,
+      28.9
+     ],
+     "manques": 7,
+     "important": true
     },
     {
      "joueur": "Jaylen Wells",
      "equipe": "Memphis Grizzlies",
      "statut": "douteux",
      "source": "rapport NBA",
-     "detail": "Wells (neck) is doubtful for Wednesday's game against the Raptors."
+     "detail": "Wells (neck) is doubtful for Wednesday's game against the Raptors.",
+     "moy": [
+      8.9,
+      3.6,
+      1.1,
+      24.0
+     ],
+     "manques": 0,
+     "important": false
     },
     {
      "joueur": "Cedric Coward",
      "equipe": "Memphis Grizzlies",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Coward (neck) is questionable for Wednesday's game against the Raptors."
+     "detail": "Coward (neck) is questionable for Wednesday's game against the Raptors.",
+     "moy": [
+      20.1,
+      7.6,
+      3.9,
+      30.3
+     ],
+     "manques": 0,
+     "important": true
     },
     {
      "joueur": "Lawson Lovering",
      "equipe": "Memphis Grizzlies",
      "statut": "incertain",
      "source": "ESPN",
-     "detail": "Lovering will come off the bench in Tuesday's tilt with the 76ers."
+     "detail": "Lovering will come off the bench in Tuesday's tilt with the 76ers.",
+     "moy": [
+      2.3,
+      2.8,
+      0.6,
+      11.6
+     ],
+     "manques": 7,
+     "important": false
     },
     {
      "joueur": "Jakob Poeltl",
      "equipe": "Toronto Raptors",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports."
+     "detail": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
+     "moy": [
+      12.1,
+      7.6,
+      1.9,
+      27.3
+     ],
+     "manques": 2,
+     "important": false
     },
     {
      "joueur": "Kawhi Leonard",
      "equipe": "Toronto Raptors",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter M"
+     "detail": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter M",
+     "moy": [
+      26.7,
+      6.3,
+      3.1,
+      30.9
+     ],
+     "manques": 27,
+     "important": true
     },
     {
      "joueur": "Scottie Barnes",
      "equipe": "Toronto Raptors",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided st"
+     "detail": "Head coach Darko Rajakovic said Sunday that Barnes will miss at least one more week due to a right knee hyperextension, though he avoided st",
+     "moy": [
+      28.1,
+      6.8,
+      5.5,
+      35.0
+     ],
+     "manques": 3,
+     "important": true
     },
     {
      "joueur": "Trayce Jackson-Davis",
      "equipe": "Toronto Raptors",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports."
+     "detail": "Jackson-Davis (ankle) has been ruled out for Tuesday's game at Washington, Blake Murphy of Sportsnet.ca reports.",
+     "moy": [
+      2.8,
+      2.5,
+      0.4,
+      7.2
+     ],
+     "manques": 8,
+     "important": false
     }
    ],
    "score_m20": [
@@ -37864,42 +38520,90 @@
      "equipe": "Milwaukee Bucks",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "LeVert (knee) has been ruled out for Wednesday's game against Minnesota."
+     "detail": "LeVert (knee) has been ruled out for Wednesday's game against Minnesota.",
+     "moy": [
+      4.8,
+      1.8,
+      1.1,
+      14.6
+     ],
+     "manques": 3,
+     "important": false
     },
     {
      "joueur": "Jaime Jaquez Jr.",
      "equipe": "Milwaukee Bucks",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Jaquez (ankle) is out for Wednesday's game against Minnesota."
+     "detail": "Jaquez (ankle) is out for Wednesday's game against Minnesota.",
+     "moy": [
+      14.2,
+      4.4,
+      3.0,
+      27.4
+     ],
+     "manques": 5,
+     "important": true
     },
     {
      "joueur": "Myles Turner",
      "equipe": "Milwaukee Bucks",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-1"
+     "detail": "The Bucks announced Monday that Turner sustained a sprained right MCL sprain according to Marc J. Spears of ESPN.com during Saturday's 119-1",
+     "moy": [
+      8.2,
+      6.3,
+      2.5,
+      26.2
+     ],
+     "manques": 10,
+     "important": false
     },
     {
      "joueur": "Nate Ament",
      "equipe": "Milwaukee Bucks",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Ament is questionable for Wednesday's game against the Timberwolves due to a lumbar spine spasm."
+     "detail": "Ament is questionable for Wednesday's game against the Timberwolves due to a lumbar spine spasm.",
+     "moy": [
+      6.8,
+      3.3,
+      0.8,
+      20.4
+     ],
+     "manques": 0,
+     "important": false
     },
     {
      "joueur": "Tyler Herro",
      "equipe": "Milwaukee Bucks",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves."
+     "detail": "Herro (back) is listed as questionable for Wednesday's game against the Timberwolves.",
+     "moy": [
+      20.6,
+      3.8,
+      4.7,
+      32.0
+     ],
+     "manques": 3,
+     "important": true
     },
     {
      "joueur": "Anthony Edwards",
      "equipe": "Minnesota Timberwolves",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Edwards (knee) has been ruled out for Monday's game against the Suns."
+     "detail": "Edwards (knee) has been ruled out for Monday's game against the Suns.",
+     "moy": [
+      24.6,
+      4.9,
+      3.3,
+      32.2
+     ],
+     "manques": 26,
+     "important": true
     },
     {
      "joueur": "Donte DiVincenzo",
@@ -37913,28 +38617,60 @@
      "equipe": "Minnesota Timberwolves",
      "statut": "out",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      0.4,
+      0.2,
+      0.2,
+      3.1
+     ],
+     "manques": 4,
+     "important": false
     },
     {
      "joueur": "Joan Beringer",
      "equipe": "Minnesota Timberwolves",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days."
+     "detail": "Beringer has been diagnosed with a left knee posterior capsule sprain and will be re-evaluated in 7-10 days.",
+     "moy": [
+      4.9,
+      5.8,
+      0.6,
+      18.0
+     ],
+     "manques": 3,
+     "important": false
     },
     {
      "joueur": "Bones Hyland",
      "equipe": "Minnesota Timberwolves",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Hyland (ankle) is questionable for Wednesday's game in Milwaukee."
+     "detail": "Hyland (ankle) is questionable for Wednesday's game in Milwaukee.",
+     "moy": [
+      15.0,
+      2.6,
+      3.9,
+      20.4
+     ],
+     "manques": 1,
+     "important": false
     },
     {
      "joueur": "Terrence Shannon Jr.",
      "equipe": "Minnesota Timberwolves",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Shannon (wrist) is listed as questionable for Wednesday's game against the Bucks."
+     "detail": "Shannon (wrist) is listed as questionable for Wednesday's game against the Bucks.",
+     "moy": [
+      13.9,
+      3.0,
+      3.1,
+      25.1
+     ],
+     "manques": 0,
+     "important": false
     }
    ],
    "score_m20": [
@@ -39181,84 +39917,180 @@
      "equipe": "New Orleans Pelicans",
      "statut": "out",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      3.2,
+      0.8,
+      0.9,
+      8.9
+     ],
+     "manques": 13,
+     "important": false
     },
     {
      "joueur": "Bennedict Mathurin",
      "equipe": "New Orleans Pelicans",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Mathurin (foot) won't play in Sunday's game versus San Antonio."
+     "detail": "Mathurin (foot) won't play in Sunday's game versus San Antonio.",
+     "moy": [
+      7.5,
+      2.7,
+      1.9,
+      18.1
+     ],
+     "manques": 9,
+     "important": false
     },
     {
      "joueur": "Jaron Pierre Jr.",
      "equipe": "New Orleans Pelicans",
      "statut": "out",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      6.1,
+      2.4,
+      0.1,
+      14.1
+     ],
+     "manques": 13,
+     "important": false
     },
     {
      "joueur": "Julian Reese",
      "equipe": "New Orleans Pelicans",
      "statut": "out",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      8.4,
+      7.5,
+      1.3,
+      22.8
+     ],
+     "manques": 16,
+     "important": false
     },
     {
      "joueur": "Malik Dia",
      "equipe": "New Orleans Pelicans",
      "statut": "out",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      2.0,
+      0.5,
+      0.5,
+      4.5
+     ],
+     "manques": 16,
+     "important": false
     },
     {
      "joueur": "Karlo Matkovic",
      "equipe": "New Orleans Pelicans",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Matkovic (Achilles) is listed as questionable for Wednesday's game against the Thunder."
+     "detail": "Matkovic (Achilles) is listed as questionable for Wednesday's game against the Thunder.",
+     "moy": [
+      5.6,
+      3.5,
+      0.8,
+      16.0
+     ],
+     "manques": 9,
+     "important": false
     },
     {
      "joueur": "Ajay Mitchell",
      "equipe": "Oklahoma City Thunder",
      "statut": "out",
      "source": "ESPN",
-     "detail": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania o"
+     "detail": "The Thunder announced that Mitchell suffered a torn ACL and MCL in his left knee and will miss the remainder of the season, Shams Charania o",
+     "moy": [
+      16.8,
+      3.5,
+      4.0,
+      29.8
+     ],
+     "manques": 2,
+     "important": true
     },
     {
      "joueur": "Alex Caruso",
      "equipe": "Oklahoma City Thunder",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit."
+     "detail": "Caruso (ankle) has been ruled out for Tuesday's game against Detroit.",
+     "moy": [
+      8.8,
+      3.6,
+      2.8,
+      21.4
+     ],
+     "manques": 3,
+     "important": false
     },
     {
      "joueur": "Cason Wallace",
      "equipe": "Oklahoma City Thunder",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season,"
+     "detail": "Wallace underwent surgery Friday to repair a torn labrum in his left shoulder and will be re-evaluated before the end of the regular season,",
+     "moy": [
+      7.8,
+      3.5,
+      2.2,
+      23.3
+     ],
+     "manques": 26,
+     "important": false
     },
     {
      "joueur": "Chet Holmgren",
      "equipe": "Oklahoma City Thunder",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Sl"
+     "detail": "Holmgren underwent a biological treatment Friday to address a small patellar tendon tear and will miss at least 8-10 weeks, Nick Crain of Sl",
+     "moy": [
+      15.2,
+      8.8,
+      1.3,
+      30.1
+     ],
+     "manques": 26,
+     "important": true
     },
     {
      "joueur": "Jalen Williams",
      "equipe": "Oklahoma City Thunder",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report."
+     "detail": "Williams (ankle) has been ruled out for Monday's game against the Pacers, according to the NBA's official injury report.",
+     "moy": [
+      15.3,
+      3.8,
+      4.3,
+      25.1
+     ],
+     "manques": 26,
+     "important": true
     },
     {
      "joueur": "Jaylin Williams",
      "equipe": "Oklahoma City Thunder",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Williams (back) is out for Tuesday's game against the Pistons."
+     "detail": "Williams (back) is out for Tuesday's game against the Pistons.",
+     "moy": [
+      3.9,
+      4.3,
+      1.4,
+      17.5
+     ],
+     "manques": 2,
+     "important": false
     },
     {
      "joueur": "Thomas Sorber",
@@ -40032,63 +40864,135 @@
      "equipe": "Indiana Pacers",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East"
+     "detail": "Head coach Rick Carlise confirmed Sheppard will miss \"months\" after undergoing surgery to repair a torn meniscus in his left knee, Tony East",
+     "moy": [
+      7.8,
+      2.5,
+      1.4,
+      20.8
+     ],
+     "manques": 28,
+     "important": false
     },
     {
      "joueur": "Quenton Jackson",
      "equipe": "Indiana Pacers",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star."
+     "detail": "Jackson (foot) is expected to miss 10-to-12 weeks, per Dustin Dopirak of The Indianapolis Star.",
+     "moy": [
+      9.2,
+      3.1,
+      2.7,
+      21.2
+     ],
+     "manques": 7,
+     "important": false
     },
     {
      "joueur": "Tyrese Haliburton",
      "equipe": "Indiana Pacers",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports."
+     "detail": "Haliburton (hamstring) will be re-evaluated in approximately three weeks, Tony East of Forbes.com reports.",
+     "moy": [
+      19.9,
+      3.4,
+      7.9,
+      26.8
+     ],
+     "manques": 3,
+     "important": true
     },
     {
      "joueur": "Braden Smith",
      "equipe": "Indiana Pacers",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Smith (illness) is listed as questionable for Wednesday's game against the Suns."
+     "detail": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
+     "moy": [
+      4.2,
+      1.6,
+      3.2,
+      15.2
+     ],
+     "manques": 2,
+     "important": false
     },
     {
      "joueur": "Ivica Zubac",
      "equipe": "Indiana Pacers",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness."
+     "detail": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness.",
+     "moy": [
+      12.8,
+      10.8,
+      1.9,
+      26.9
+     ],
+     "manques": 0,
+     "important": true
     },
     {
      "joueur": "Johnny Furphy",
      "equipe": "Indiana Pacers",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Furphy (knee) is listed as questionable for Wednesday's game against the Suns."
+     "detail": "Furphy (knee) is listed as questionable for Wednesday's game against the Suns.",
+     "moy": [
+      5.2,
+      5.7,
+      1.8,
+      20.7
+     ],
+     "manques": 0,
+     "important": false
     },
     {
      "joueur": "T.J. McConnell",
      "equipe": "Indiana Pacers",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix."
+     "detail": "McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix.",
+     "moy": [
+      8.3,
+      2.0,
+      4.8,
+      15.3
+     ],
+     "manques": 1,
+     "important": false
     },
     {
      "joueur": "Dillon Brooks",
      "equipe": "Phoenix Suns",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Brooks (knee) has been ruled out for Wednesday's game against the Pacers."
+     "detail": "Brooks (knee) has been ruled out for Wednesday's game against the Pacers.",
+     "moy": [
+      17.2,
+      3.2,
+      2.1,
+      28.7
+     ],
+     "manques": 2,
+     "important": true
     },
     {
      "joueur": "Koa Peat",
      "equipe": "Phoenix Suns",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Peat (ankle) has been ruled out for Wednesday's game against Pacers."
+     "detail": "Peat (ankle) has been ruled out for Wednesday's game against Pacers.",
+     "moy": [
+      2.6,
+      0.6,
+      0.1,
+      4.4
+     ],
+     "manques": 5,
+     "important": false
     },
     {
      "joueur": "Mark Williams",
@@ -40102,14 +41006,30 @@
      "equipe": "Phoenix Suns",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Gillespie (ankle) is questionable for Wednesday's game against the Pacers."
+     "detail": "Gillespie (ankle) is questionable for Wednesday's game against the Pacers.",
+     "moy": [
+      11.1,
+      3.6,
+      3.6,
+      25.6
+     ],
+     "manques": 4,
+     "important": false
     },
     {
      "joueur": "Miles Bridges",
      "equipe": "Phoenix Suns",
      "statut": "incertain",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      15.2,
+      6.1,
+      2.6,
+      29.0
+     ],
+     "manques": 0,
+     "important": true
     }
    ],
    "score_m20": [
@@ -40119,7 +41039,7 @@
    "releve": {
     "home_win": 0.485
    },
-   "handicap": "PHX -3.5",
+   "handicap": "PHX -2.5",
    "pm": []
   },
   {
@@ -40617,21 +41537,45 @@
      "equipe": "Denver Nuggets",
      "statut": "out",
      "source": "rapport NBA",
-     "detail": ""
+     "detail": "",
+     "moy": [
+      8.5,
+      2.5,
+      0.6,
+      15.4
+     ],
+     "manques": 8,
+     "important": false
     },
     {
      "joueur": "Trevon Brazile",
      "equipe": "Denver Nuggets",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers."
+     "detail": "Brazile (thumb) will remain on the inactive list for Wednesday's game against the Lakers.",
+     "moy": [
+      5.5,
+      4.0,
+      0.3,
+      16.8
+     ],
+     "manques": 2,
+     "important": false
     },
     {
      "joueur": "Adou Thiero",
      "equipe": "Los Angeles Lakers",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Thiero (face) is questionable for Wednesday's game versus the Nuggets."
+     "detail": "Thiero (face) is questionable for Wednesday's game versus the Nuggets.",
+     "moy": [
+      2.4,
+      1.6,
+      0.6,
+      7.6
+     ],
+     "manques": 2,
+     "important": false
     }
    ],
    "score_m20": [
@@ -41581,21 +42525,45 @@
      "equipe": "Dallas Mavericks",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors."
+     "detail": "Howard (knee) will remain on the inactive list for Tuesday's game against the Warriors.",
+     "moy": [
+      3.7,
+      0.7,
+      0.3,
+      8.6
+     ],
+     "manques": 8,
+     "important": false
     },
     {
      "joueur": "Kyrie Irving",
      "equipe": "Dallas Mavericks",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Chr"
+     "detail": "Head coach Dusty May said Monday that Irving (knee) won't play in either leg of Dallas' upcoming back-to-back set Tuesday and Wednesday, Chr",
+     "moy": [
+      19.4,
+      3.6,
+      5.0,
+      30.7
+     ],
+     "manques": 3,
+     "important": true
     },
     {
      "joueur": "P.J. Washington",
      "equipe": "Dallas Mavericks",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports."
+     "detail": "Washington (finger) will miss at least one week, Mike Curtis of The Dallas Morning News reports.",
+     "moy": [
+      13.9,
+      6.5,
+      1.2,
+      30.4
+     ],
+     "manques": 4,
+     "important": false
     },
     {
      "joueur": "Tarik Biberovic",
@@ -41616,28 +42584,60 @@
      "equipe": "Sacramento Kings",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks."
+     "detail": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks.",
+     "moy": [
+      10.6,
+      4.3,
+      1.6,
+      30.1
+     ],
+     "manques": 3,
+     "important": false
     },
     {
      "joueur": "Leaky Black",
      "equipe": "Sacramento Kings",
      "statut": "douteux",
      "source": "rapport NBA",
-     "detail": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas."
+     "detail": "Black (ankle) is listed as doubtful for Wednesday's game against Dallas.",
+     "moy": [
+      3.5,
+      2.9,
+      1.4,
+      17.1
+     ],
+     "manques": 0,
+     "important": false
     },
     {
      "joueur": "Daeqwon Plowden",
      "equipe": "Sacramento Kings",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness."
+     "detail": "Plowden is questionable to play Wednesday against the Mavs due to left shoulder soreness.",
+     "moy": [
+      3.1,
+      0.9,
+      0.5,
+      10.3
+     ],
+     "manques": 0,
+     "important": false
     },
     {
      "joueur": "Domantas Sabonis",
      "equipe": "Sacramento Kings",
      "statut": "incertain",
      "source": "ESPN + rapport NBA",
-     "detail": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas."
+     "detail": "Sabonis (thigh) is listed as questionable for Wednesday's game against Dallas.",
+     "moy": [
+      13.8,
+      12.3,
+      3.6,
+      29.4
+     ],
+     "manques": 0,
+     "important": true
     }
    ],
    "score_m20": [
@@ -42552,21 +43552,45 @@
      "equipe": "Golden State Warriors",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Horford (back) is out for Tuesday's game against the Mavericks."
+     "detail": "Horford (back) is out for Tuesday's game against the Mavericks.",
+     "moy": [
+      4.2,
+      3.7,
+      2.2,
+      16.1
+     ],
+     "manques": 1,
+     "important": false
     },
     {
      "joueur": "De'Anthony Melton",
      "equipe": "Golden State Warriors",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks."
+     "detail": "Melton (knee) has been ruled out for Tuesday's game against the Mavericks.",
+     "moy": [
+      10.1,
+      4.0,
+      3.3,
+      23.6
+     ],
+     "manques": 4,
+     "important": false
     },
     {
      "joueur": "Draymond Green",
      "equipe": "Golden State Warriors",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks."
+     "detail": "Green (left abdominal injury management) is out for Tuesday's game against the Mavericks.",
+     "moy": [
+      4.2,
+      4.7,
+      5.8,
+      26.2
+     ],
+     "manques": 3,
+     "important": false
     },
     {
      "joueur": "Jimmy Butler III",
@@ -42594,7 +43618,15 @@
      "equipe": "Golden State Warriors",
      "statut": "out",
      "source": "ESPN",
-     "detail": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com."
+     "detail": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
+     "moy": [
+      27.4,
+      3.5,
+      4.1,
+      28.9
+     ],
+     "manques": 1,
+     "important": true
     },
     {
      "joueur": "Bradley Beal",
@@ -42608,7 +43640,15 @@
      "equipe": "LA Clippers",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
+     "detail": "Jackson (illness) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
+     "moy": [
+      6.8,
+      4.0,
+      1.2,
+      14.4
+     ],
+     "manques": 1,
+     "important": false
     },
     {
      "joueur": "Jordan Miller",
@@ -42622,7 +43662,15 @@
      "equipe": "LA Clippers",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports."
+     "detail": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
+     "moy": [
+      10.9,
+      3.1,
+      2.1,
+      20.8
+     ],
+     "manques": 0,
+     "important": false
     }
    ],
    "score_m20": [
@@ -42632,7 +43680,7 @@
    "releve": {
     "home_win": 0.339
    },
-   "handicap": "GS -5.5",
+   "handicap": "GS -4.5",
    "pm": [
     {
      "sens": "plus de",
@@ -47461,22 +48509,54 @@
     {
      "equipe": "Adelaide 36ers",
      "joueur": "Flynn Cameron",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      8.6,
+      3.8,
+      3.9,
+      26.4
+     ],
+     "manques": 0,
+     "important": true
     },
     {
      "equipe": "Adelaide 36ers",
      "joueur": "Matt Kenyon",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      3.3,
+      2.8,
+      1.1,
+      14.1
+     ],
+     "manques": 4,
+     "important": false
     },
     {
      "equipe": "Adelaide 36ers",
      "joueur": "Keanu Rasmussen",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      4.3,
+      1.2,
+      1.4,
+      14.2
+     ],
+     "manques": 0,
+     "important": false
     },
     {
      "equipe": "Perth Wildcats",
      "joueur": "Jo Lual-Acuil Jr",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      16.6,
+      7.0,
+      1.1,
+      26.5
+     ],
+     "manques": 14,
+     "important": true
     },
     {
      "equipe": "Perth Wildcats",
@@ -47486,12 +48566,28 @@
     {
      "equipe": "Perth Wildcats",
      "joueur": "Jimmy Whitt",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      5.2,
+      2.0,
+      0.5,
+      18.0
+     ],
+     "manques": 11,
+     "important": false
     },
     {
      "equipe": "Perth Wildcats",
      "joueur": "Dylan Windler",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      15.4,
+      7.5,
+      3.0,
+      31.8
+     ],
+     "manques": 0,
+     "important": true
     }
    ]
   },
@@ -53259,22 +54355,54 @@
     {
      "equipe": "Illawarra Hawks",
      "joueur": "Makur Maker",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      17.1,
+      7.3,
+      1.5,
+      25.3
+     ],
+     "manques": 0,
+     "important": true
     },
     {
      "equipe": "Illawarra Hawks",
      "joueur": "Mason Peatling",
-     "statut": "Out for the season"
+     "statut": "Out for the season",
+     "moy": [
+      4.9,
+      4.8,
+      1.8,
+      16.4
+     ],
+     "manques": 17,
+     "important": false
     },
     {
      "equipe": "Sydney Kings",
      "joueur": "Matthew Dellavedova",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      7.0,
+      2.5,
+      4.7,
+      21.7
+     ],
+     "manques": 4,
+     "important": false
     },
     {
      "equipe": "Sydney Kings",
      "joueur": "Will Johnston",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      6.5,
+      1.9,
+      1.7,
+      15.2
+     ],
+     "manques": 0,
+     "important": false
     },
     {
      "equipe": "Sydney Kings",
@@ -53284,7 +54412,15 @@
     {
      "equipe": "Sydney Kings",
      "joueur": "Makuach Maluach",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      12.2,
+      3.4,
+      1.1,
+      22.0
+     ],
+     "manques": 4,
+     "important": true
     }
    ]
   },
@@ -58197,17 +59333,41 @@
     {
      "equipe": "Tasmania JackJumpers",
      "joueur": "Majok Deng",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      10.1,
+      4.4,
+      1.1,
+      23.7
+     ],
+     "manques": 16,
+     "important": false
     },
     {
      "equipe": "Tasmania JackJumpers",
      "joueur": "Bryce Hamilton",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      18.2,
+      4.5,
+      3.2,
+      32.3
+     ],
+     "manques": 24,
+     "important": true
     },
     {
      "equipe": "Tasmania JackJumpers",
      "joueur": "David Johnson",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      16.6,
+      4.0,
+      2.4,
+      25.4
+     ],
+     "manques": 0,
+     "important": true
     }
    ]
   },
@@ -64719,17 +65879,41 @@
     {
      "equipe": "SIG Strasbourg",
      "joueur": "Abdoulaye N'doye",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      7.3,
+      3.9,
+      4.4,
+      26.8
+     ],
+     "manques": 5,
+     "important": false
     },
     {
      "equipe": "SIG Strasbourg",
      "joueur": "Sam Alajiki",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      4.3,
+      3.9,
+      0.8,
+      21.1
+     ],
+     "manques": 1,
+     "important": false
     },
     {
      "equipe": "SIG Strasbourg",
      "joueur": "William Pfister",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      2.6,
+      4.5,
+      1.2,
+      17.2
+     ],
+     "manques": 9,
+     "important": false
     }
    ]
   },
@@ -72168,27 +73352,67 @@
     {
      "equipe": "Paris Basketball",
      "joueur": "Alize Johnson",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      3.2,
+      3.8,
+      1.5,
+      16.2
+     ],
+     "manques": 1,
+     "important": false
     },
     {
      "equipe": "Paris Basketball",
      "joueur": "Jared Rhoden",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      10.6,
+      3.3,
+      2.1,
+      19.4
+     ],
+     "manques": 1,
+     "important": false
     },
     {
      "equipe": "Paris Basketball",
      "joueur": "T.J. Warren",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      12.8,
+      4.0,
+      0.5,
+      17.2
+     ],
+     "manques": 5,
+     "important": false
     },
     {
      "equipe": "Paris Basketball",
      "joueur": "Tyson Etienne",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      13.6,
+      1.1,
+      1.6,
+      22.1
+     ],
+     "manques": 3,
+     "important": true
     },
     {
      "equipe": "Saint-Quentin Basketball",
      "joueur": "Axel Toupane",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      10.8,
+      3.4,
+      1.8,
+      24.6
+     ],
+     "manques": 1,
+     "important": true
     }
    ]
   },
@@ -78907,7 +80131,15 @@
     {
      "equipe": "Chorale Roanne Basket",
      "joueur": "Filip Stanic",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      1.0,
+      2.3,
+      0.3,
+      15.0
+     ],
+     "manques": 7,
+     "important": false
     }
    ]
   },
@@ -86314,22 +87546,54 @@
     {
      "equipe": "Jeanne d'Arc Dijon Basket",
      "joueur": "David Holston",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      10.6,
+      1.3,
+      5.2,
+      21.0
+     ],
+     "manques": 1,
+     "important": true
     },
     {
      "equipe": "Jeanne d'Arc Dijon Basket",
      "joueur": "Justin Bibbins",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      12.9,
+      2.5,
+      6.2,
+      24.0
+     ],
+     "manques": 1,
+     "important": true
     },
     {
      "equipe": "LDLC ASVEL",
      "joueur": "Mathis Dossou-Yovo",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      16.2,
+      7.4,
+      0.8,
+      23.9
+     ],
+     "manques": 1,
+     "important": true
     },
     {
      "equipe": "LDLC ASVEL",
      "joueur": "Tremont Waters",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      12.4,
+      1.1,
+      5.2,
+      21.2
+     ],
+     "manques": 1,
+     "important": true
     }
    ]
   },
@@ -91616,22 +92880,54 @@
     {
      "equipe": "Illawarra Hawks",
      "joueur": "Makur Maker",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      17.1,
+      7.3,
+      1.5,
+      25.3
+     ],
+     "manques": 0,
+     "important": true
     },
     {
      "equipe": "Illawarra Hawks",
      "joueur": "Mason Peatling",
-     "statut": "Out for the season"
+     "statut": "Out for the season",
+     "moy": [
+      4.9,
+      4.8,
+      1.8,
+      16.4
+     ],
+     "manques": 17,
+     "important": false
     },
     {
      "equipe": "New Zealand Breakers",
      "joueur": "Parker Jackson-Cartwright",
-     "statut": "Out for the season"
+     "statut": "Out for the season",
+     "moy": [
+      19.8,
+      4.0,
+      7.6,
+      31.5
+     ],
+     "manques": 6,
+     "important": true
     },
     {
      "equipe": "New Zealand Breakers",
      "joueur": "Kouat Noi",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      5.7,
+      1.9,
+      0.2,
+      11.0
+     ],
+     "manques": 1,
+     "important": false
     }
    ]
   },
@@ -97525,22 +98821,54 @@
     {
      "equipe": "Brisbane Bullets",
      "joueur": "Jacob Holt",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      10.8,
+      4.9,
+      0.9,
+      18.8
+     ],
+     "manques": 1,
+     "important": false
     },
     {
      "equipe": "Cairns Taipans",
      "joueur": "Walter Brown",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      1.4,
+      1.0,
+      0.2,
+      6.0
+     ],
+     "manques": 11,
+     "important": false
     },
     {
      "equipe": "Cairns Taipans",
      "joueur": "Jaylin Galloway",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      11.3,
+      3.4,
+      1.9,
+      22.8
+     ],
+     "manques": 8,
+     "important": true
     },
     {
      "equipe": "Cairns Taipans",
      "joueur": "Luke Paul",
-     "statut": "Out"
+     "statut": "Out",
+     "moy": [
+      4.6,
+      2.6,
+      2.6,
+      14.0
+     ],
+     "manques": 0,
+     "important": false
     }
    ]
   },
@@ -103136,17 +104464,41 @@
     {
      "equipe": "Boulazac Dordogne",
      "joueur": "Aaron Estrada",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      11.2,
+      3.2,
+      2.1,
+      22.5
+     ],
+     "manques": 2,
+     "important": true
     },
     {
      "equipe": "Boulazac Dordogne",
      "joueur": "Patrick Beverley",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      11.8,
+      4.0,
+      6.0,
+      26.5
+     ],
+     "manques": 2,
+     "important": true
     },
     {
      "equipe": "Boulazac Dordogne",
      "joueur": "Shannon Bogues",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      9.3,
+      1.3,
+      2.3,
+      18.5
+     ],
+     "manques": 4,
+     "important": false
     }
    ]
   },
@@ -109532,7 +110884,15 @@
     {
      "equipe": "BCM Gravelines-Dunkerque",
      "joueur": "RJ Nembhard Jr.",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      8.0,
+      2.3,
+      2.7,
+      23.0
+     ],
+     "manques": 8,
+     "important": false
     }
    ]
   },
@@ -115994,22 +117354,54 @@
     {
      "equipe": "JL Bourg",
      "joueur": "Antony Labanca",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      5.7,
+      1.1,
+      1.2,
+      18.4
+     ],
+     "manques": 9,
+     "important": false
     },
     {
      "equipe": "JL Bourg",
      "joueur": "Tyger Campbell",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      9.0,
+      1.8,
+      7.2,
+      23.8
+     ],
+     "manques": 5,
+     "important": true
     },
     {
      "equipe": "JL Bourg",
      "joueur": "Tyrese Samuel",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      7.6,
+      5.2,
+      0.8,
+      17.4
+     ],
+     "manques": 4,
+     "important": false
     },
     {
      "equipe": "Limoges CSP",
      "joueur": "Chris-Ebou Ndow",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      6.0,
+      3.8,
+      0.2,
+      17.8
+     ],
+     "manques": 2,
+     "important": false
     }
    ]
   },
@@ -123079,17 +124471,41 @@
     {
      "equipe": "Cholet Basket",
      "joueur": "Jarrod West",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      4.0,
+      1.2,
+      6.2,
+      21.5
+     ],
+     "manques": 9,
+     "important": false
     },
     {
      "equipe": "Cholet Basket",
      "joueur": "Johnathan Williams",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      2.5,
+      3.0,
+      1.5,
+      17.5
+     ],
+     "manques": 6,
+     "important": false
     },
     {
      "equipe": "Le Mans Sarthe Basket",
      "joueur": "Wilfried Yeguete",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      4.0,
+      5.0,
+      2.4,
+      18.9
+     ],
+     "manques": 8,
+     "important": false
     }
    ]
   },
@@ -130121,12 +131537,28 @@
     {
      "equipe": "LDLC ASVEL",
      "joueur": "Mathis Dossou-Yovo",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      16.2,
+      7.4,
+      0.8,
+      23.9
+     ],
+     "manques": 1,
+     "important": true
     },
     {
      "equipe": "LDLC ASVEL",
      "joueur": "Tremont Waters",
-     "statut": "Absent au dernier match"
+     "statut": "Absent au dernier match",
+     "moy": [
+      12.4,
+      1.1,
+      5.2,
+      21.2
+     ],
+     "manques": 1,
+     "important": true
     }
    ]
   }
