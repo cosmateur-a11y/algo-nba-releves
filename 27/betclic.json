@@ -1,9 +1,9 @@
 {
  "date": "2026-12-23",
- "lu_utc": "2026-12-23T13:08Z",
- "lu_paris": "23/12 14h08",
+ "lu_utc": "2026-12-23T15:27Z",
+ "lu_paris": "23/12 16h27",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 23/12 08:00 AM ET + ESPN",
+ "espn": "rapport NBA 23/12 10:15 AM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -4576,7 +4576,26 @@
      "manques": 0,
      "important": true
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Adelaide 36ers": "Bryce Cotton",
+     "Tasmania JackJumpers": "Taran Armstrong"
+    },
+    "min5": {
+     "Keanu Rasmussen": 2.4,
+     "Isaac White": 5.4,
+     "Flynn Cameron": -2.4,
+     "Zylan Cheatham": -3.0,
+     "Jacob Rigoni": -6.7,
+     "Nick Marshall": -5.4,
+     "David Johnson": -4.4,
+     "Ben Ayre": -5.2,
+     "Kody Stattmann": 6.5,
+     "Dakota Mathias": 2.3,
+     "Ben Gold": -3.4
+    }
+   }
   },
   {
    "ligue": "NBL",
@@ -10046,7 +10065,32 @@
      "manques": 1,
      "important": false
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Brisbane Bullets": "Nate Hinton",
+     "New Zealand Breakers": "Sam Mennenga"
+    },
+    "min5": {
+     "Taine Murray": -5.6,
+     "Sam McDaniel": -2.5,
+     "Lat Mayen": 1.9,
+     "Jacob Holt": -5.6,
+     "Archie Woodhill": 2.5,
+     "Arnas Velicka": -1.8,
+     "Max Mackinnon": -2.8,
+     "Harry Rouhliadeff": -1.8,
+     "Jaylin Williams": -2.8,
+     "Reuben Te Rangi": -2.9,
+     "Izayah Le'Afa": -5.9,
+     "Carlin Davison": 7.9,
+     "Kouat Noi": 4.8,
+     "Dejan Vasiljevic": -2.7,
+     "Mojave King": 1.8,
+     "Skylar Mays": 3.1,
+     "Charles Bediako": 3.5
+    }
+   }
   },
   {
    "ligue": "NBL",
@@ -15769,7 +15813,26 @@
      "joueur": "Sean Macdonald",
      "statut": "Out for the season"
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Cairns Taipans": "Jack McVeigh",
+     "Melbourne United": "Cole Anthony"
+    },
+    "min5": {
+     "Malique Lewis": -2.9,
+     "Shaun Bruce": 5.1,
+     "Keanu Pinder": 1.7,
+     "Luke Paul": 2.2,
+     "Fabijan Krslovic": -3.8,
+     "Shea Ili": 4.5,
+     "Kyle Bowen": 2.6,
+     "Tom Wilson": 3.4,
+     "Malith Machar": 4.0,
+     "Jensen Bradtke": -2.1,
+     "Austin Shelley": -1.5
+    }
+   }
   },
   {
    "ligue": "LNB",
@@ -22323,7 +22386,27 @@
      "manques": 2,
      "important": false
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "BCM Gravelines-Dunkerque": "Aubrey Dawkins",
+     "Limoges CSP": "DJ Horne"
+    },
+    "min5": {
+     "Soren Bracq": -1.7,
+     "Louka Letailleur": -2.4,
+     "Neal Quinn": -3.8,
+     "Jacob Gilyard": -2.1,
+     "Aubrey Dawkins": -2.1,
+     "Jaren Lewis": -1.8,
+     "Mikael Hopkins": -4.3,
+     "Hugo Invernizzi": -7.2,
+     "Gavin Ware": -2.1,
+     "Nicolas Lang": -4.2,
+     "Louis Labeyrie": 2.0,
+     "Andrew Albicy": -1.5
+    }
+   }
   },
   {
    "ligue": "LNB",
@@ -29137,7 +29220,20 @@
      "manques": 1,
      "important": true
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Chorale Roanne Basket": "Darius Johnson",
+     "Jeanne d'Arc Dijon Basket": "Shevon Thompson"
+    },
+    "min5": {
+     "Aaron Levarity": -2.1,
+     "Dylan Affo Mama": 2.1,
+     "Harvey Gauthier": 2.0,
+     "David Holston": -2.0,
+     "Tom Audry": 1.5
+    }
+   }
   },
   {
    "match": "DET@ATL",
@@ -29405,7 +29501,7 @@
    "releve": {
     "home_win": 0.439
    },
-   "handicap": "ATL -1.5",
+   "handicap": "ATL -2.5",
    "pm": [
     {
      "sens": "moins de",
@@ -29669,7 +29765,32 @@
      ],
      "cinq": "probable"
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Atlanta Hawks": "Nickeil Alexander-Walker"
+    },
+    "min5": {
+     "John Collins": 1.5,
+     "Jalen Duren": -6.3,
+     "Paul Reed": -4.3,
+     "Javonte Green": -8.2,
+     "Kevin Huerter": -3.8,
+     "Isaiah Joe": 6.6,
+     "Tolu Smith": 12.0,
+     "Ebuka Okorie": 4.0,
+     "Elijah Harkless": -9.2,
+     "Onyeka Okongwu": -2.6,
+     "Jalen Johnson": -3.1,
+     "Dyson Daniels": -1.9,
+     "Aaron Wiggins": 2.2,
+     "Kingston Flemings": 8.1,
+     "Dorian Finney-Smith": -6.0,
+     "Corey Kispert": 6.4,
+     "Zuby Ejiofor": 4.1,
+     "Jalen Wilson": 3.8
+    }
+   }
   },
   {
    "match": "CHA@ORL",
@@ -30426,7 +30547,32 @@
      ],
      "cinq": "probable"
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Charlotte Hornets": "Coby White",
+     "Orlando Magic": "Franz Wagner"
+    },
+    "min5": {
+     "Moussa Diabate": -4.8,
+     "Dennis Schroder": -5.3,
+     "Sion James": -12.1,
+     "Ryan Kalkbrenner": 3.1,
+     "Grayson Allen": 4.4,
+     "Tidjane Salaun": 2.0,
+     "Coby White": 4.2,
+     "Franz Wagner": -2.7,
+     "Wendell Carter Jr.": -3.2,
+     "Desmond Bane": -2.1,
+     "Jamal Cain": -8.0,
+     "Nikola Vucevic": 7.1,
+     "Goga Bitadze": 7.6,
+     "Jase Richardson": -8.5,
+     "Alex Morales": -4.5,
+     "Anthony Black": -1.8,
+     "Kevin Porter Jr.": -5.6
+    }
+   }
   },
   {
    "match": "CLE@WAS",
@@ -31646,7 +31792,28 @@
       "vert"
      ]
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Cleveland Cavaliers": "Donovan Mitchell",
+     "Washington Wizards": "Anthony Davis"
+    },
+    "min5": {
+     "Evan Mobley": 1.7,
+     "Mario Hezonja": -6.0,
+     "Sam Merrill": 4.6,
+     "Jaylon Tyson": -1.6,
+     "Craig Porter Jr.": 4.8,
+     "Tyrese Proctor": -8.1,
+     "Meleek Thomas": -3.0,
+     "Norchad Omier": 1.7,
+     "Bilal Coulibaly": -2.6,
+     "Khris Middleton": -3.6,
+     "Bub Carrington": -2.3,
+     "Tre Johnson": -3.5,
+     "Will Riley": 9.0
+    }
+   }
   },
   {
    "match": "POR@BOS",
@@ -32246,8 +32413,38 @@
    "releve": {
     "home_win": 0.66
    },
-   "handicap": "BOS -9.5",
-   "pm": []
+   "handicap": "BOS -10.5",
+   "pm": [],
+   "aide": {
+    "star": {
+     "Portland Trail Blazers": "Deni Avdija",
+     "Boston Celtics": "Jayson Tatum"
+    },
+    "min5": {
+     "Toumani Camara": 1.8,
+     "Deni Avdija": 2.5,
+     "Ja Morant": 3.4,
+     "Micah Potter": -3.0,
+     "Jrue Holiday": 1.7,
+     "Jayson Kent": 11.4,
+     "Sidy Cissoko": -3.4,
+     "John Tonje": -3.1,
+     "Branden Carlson": -2.8,
+     "Chris Youngblood": -1.8,
+     "Jayson Tatum": 1.8,
+     "Mitchell Robinson": 4.4,
+     "Derrick White": 2.7,
+     "Jordan Walsh": 3.3,
+     "Sam Hauser": 3.7,
+     "Luka Garza": 2.0,
+     "Payton Pritchard": 2.4,
+     "Baylor Scheierman": 6.7,
+     "Hugo Gonzalez": 3.4,
+     "Chris Cenac Jr.": 2.4,
+     "Ron Harper Jr.": 3.6,
+     "Devin Carter": -9.2
+    }
+   }
   },
   {
    "match": "SAS@BKN",
@@ -32969,7 +33166,33 @@
      ],
      "cinq": "probable"
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "San Antonio Spurs": "Victor Wembanyama",
+     "Brooklyn Nets": "Julius Randle"
+    },
+    "min5": {
+     "De'Aaron Fox": 1.6,
+     "Devin Vassell": 1.7,
+     "Dylan Harper": 2.3,
+     "Keldon Johnson": -4.2,
+     "Julian Champagnie": 2.5,
+     "David Jones Garcia": -1.8,
+     "Carter Bryant": 6.8,
+     "Tarris Reed Jr.": 3.7,
+     "Tobias Harris": -9.1,
+     "Day'Ron Sharpe": 1.5,
+     "Egor Demin": 1.9,
+     "Chaney Johnson": -9.9,
+     "Moritz Wagner": -5.5,
+     "Mikel Brown Jr.": 4.1,
+     "Jordan Poole": -2.5,
+     "Josh Minott": -8.2,
+     "Danny Wolf": -2.3,
+     "Grant Nelson": 2.4
+    }
+   }
   },
   {
    "match": "CHI@MIA",
@@ -34061,7 +34284,34 @@
       "rouge"
      ]
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Chicago Bulls": "Norman Powell",
+     "Miami Heat": "Giannis Antetokounmpo"
+    },
+    "min5": {
+     "Matas Buzelis": -3.2,
+     "Zach Collins": -4.0,
+     "Leonard Miller": -5.3,
+     "Buddy Hield": -5.1,
+     "Tre Jones": -2.4,
+     "Dailyn Swain": 2.3,
+     "Patrick Williams": 2.8,
+     "Nic Claxton": 1.6,
+     "Drew Peterson": -3.0,
+     "Andrew Wiggins": -4.2,
+     "Bam Adebayo": 2.0,
+     "Myron Gardner": 1.9,
+     "Nikola Jovic": 4.1,
+     "Nick Richards": -9.5,
+     "Tim Hardaway Jr.": -3.0,
+     "Pelle Larsson": 1.9,
+     "Ryan Conwell": -2.2,
+     "Dru Smith": 5.7,
+     "Keshad Johnson": 5.0
+    }
+   }
   },
   {
    "match": "UTA@NYK",
@@ -34977,7 +35227,7 @@
    "releve": {
     "home_win": 0.621
    },
-   "handicap": "NY -7.5",
+   "handicap": "NY -6.5",
    "pm": [
     {
      "sens": "moins de",
@@ -35144,7 +35394,32 @@
       "rouge"
      ]
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Utah Jazz": "Keyonte George",
+     "New York Knicks": "Jalen Brunson"
+    },
+    "min5": {
+     "Jaren Jackson Jr.": -10.5,
+     "Jaxson Hayes": -2.2,
+     "Keyonte George": -2.5,
+     "Darryn Peterson": -1.8,
+     "Josh Okogie": -3.6,
+     "Ace Bailey": -1.7,
+     "Mo Bamba": -8.5,
+     "Jusuf Nurkic": -1.7,
+     "OG Anunoby": -1.9,
+     "Mikal Bridges": 4.8,
+     "Landry Shamet": 1.9,
+     "Miles McBride": 2.4,
+     "James Wiseman": 2.0,
+     "Tyler Kolek": 2.4,
+     "Pacome Dadiet": -2.5,
+     "Mohamed Diawara": 3.8,
+     "Dalton Knecht": 3.2
+    }
+   }
   },
   {
    "match": "HOU@PHI",
@@ -35878,7 +36153,7 @@
    "releve": {
     "home_win": 0.359
    },
-   "handicap": "HOU -6.5",
+   "handicap": "HOU -5.5",
    "pm": [
     {
      "sens": "plus de",
@@ -36447,7 +36722,29 @@
      ],
      "cinq": "probable"
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Houston Rockets": "Alperen Sengun",
+     "Philadelphia 76ers": "Tyrese Maxey"
+    },
+    "min5": {
+     "Jabari Smith Jr.": -2.8,
+     "Tari Eason": 2.9,
+     "Isaiah Crawford": -1.6,
+     "Clint Capela": -2.1,
+     "Steven Adams": -5.5,
+     "Oscar Tshiebwe": -4.7,
+     "Jaylen Brown": -5.7,
+     "Jabari Walker": -6.6,
+     "Adem Bona": -1.8,
+     "Justin Edwards": 5.3,
+     "Caleb Love": -7.2,
+     "Rayan Rupert": -10.4,
+     "Tacko Fall": 1.9,
+     "Dominick Barlow": 1.8
+    }
+   }
   },
   {
    "match": "TOR@MEM",
@@ -36506,7 +36803,7 @@
      "ev": null,
      "moyenne": 6.9,
      "minutes": 20.9,
-     "correction": "rebonds corrigés des absents adverses (Jakob Poeltl, Scottie Barnes) : x0.958",
+     "correction": "rebonds corrigés des absents adverses (Scottie Barnes) : x0.960",
      "poste": "C",
      "rang_poste": 20,
      "postes_ok": false,
@@ -36527,7 +36824,7 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 78.5,
+      "chance": 78.6,
       "cote_mini": 1.27,
       "tout_vert": false
      },
@@ -36961,21 +37258,6 @@
      "important": false
     },
     {
-     "joueur": "Jakob Poeltl",
-     "equipe": "Toronto Raptors",
-     "statut": "out",
-     "source": "ESPN",
-     "detail": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
-     "moy": [
-      12.1,
-      7.6,
-      1.9,
-      27.3
-     ],
-     "manques": 2,
-     "important": false
-    },
-    {
      "joueur": "Kawhi Leonard",
      "equipe": "Toronto Raptors",
      "statut": "out",
@@ -37019,6 +37301,25 @@
      ],
      "manques": 8,
      "important": false
+    },
+    {
+     "joueur": "Jakob Poeltl",
+     "equipe": "Toronto Raptors",
+     "statut": "incertain",
+     "source": "ESPN",
+     "detail": "Poeltl (oblique) has been ruled out for Tuesday's game against the Wizards, Blake Murphy of Sportsnet.ca reports.",
+     "moy": [
+      12.1,
+      7.6,
+      1.9,
+      27.3
+     ],
+     "manques": 2,
+     "important": false,
+     "change": {
+      "avant": "out",
+      "quand": "2026-12-23T15:27Z"
+     }
     }
    ],
    "score_m20": [
@@ -37620,7 +37921,34 @@
      ],
      "cinq": "probable"
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Toronto Raptors": "Scottie Barnes",
+     "Memphis Grizzlies": "Ty Jerome"
+    },
+    "min5": {
+     "Kyle Anderson": -2.2,
+     "Trayce Jackson-Davis": 2.2,
+     "Allen Graves": 2.2,
+     "Jamal Shead": 1.8,
+     "Jaden Bradley": 1.5,
+     "Malachi Smith": -8.0,
+     "Cedric Coward": 1.7,
+     "Cameron Boozer": -3.5,
+     "Jaylen Wells": -3.0,
+     "Zach Edey": 1.6,
+     "Ty Jerome": -1.7,
+     "Quinten Post": -3.3,
+     "Scotty Pippen Jr.": -3.4,
+     "Cam Spencer": 3.2,
+     "Kris Murray": 5.2,
+     "Taylor Hendricks": -6.3,
+     "Olivier-Maxence Prosper": -4.1,
+     "Jahmai Mashack": -3.1,
+     "Javon Small": -1.9
+    }
+   }
   },
   {
    "match": "MIN@MIL",
@@ -38680,7 +39008,7 @@
    "releve": {
     "home_win": 0.277
    },
-   "handicap": "MIN -10.5",
+   "handicap": "MIN -9.5",
    "pm": [
     {
      "sens": "moins de",
@@ -39182,7 +39510,35 @@
       "vert"
      ]
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Minnesota Timberwolves": "LaMelo Ball",
+     "Milwaukee Bucks": "Tyler Herro"
+    },
+    "min5": {
+     "Rudy Gobert": 2.6,
+     "LaMelo Ball": 2.6,
+     "Cody Williams": -9.2,
+     "Joan Beringer": 2.8,
+     "Ayo Dosunmu": 1.5,
+     "Terrence Shannon Jr.": 3.5,
+     "Bones Hyland": 5.8,
+     "Zyon Pullin": 5.3,
+     "Ryan Rollins": 3.1,
+     "Ousmane Dieng": 4.9,
+     "Jericho Sims": -3.0,
+     "Kel'el Ware": 4.4,
+     "AJ Green": 6.5,
+     "Brayden Burries": 4.8,
+     "Kasparas Jakucionis": -5.2,
+     "Nate Ament": 2.6,
+     "Gary Trent Jr.": 4.2,
+     "Pete Nance": 2.0,
+     "Cormac Ryan": -6.8,
+     "Kam Jones": -2.8
+    }
+   }
   },
   {
    "match": "OKC@NOP",
@@ -40078,9 +40434,16 @@
      "important": true
     },
     {
-     "joueur": "Jaylin Williams",
+     "joueur": "Thomas Sorber",
      "equipe": "Oklahoma City Thunder",
      "statut": "out",
+     "source": "ESPN",
+     "detail": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expe"
+    },
+    {
+     "joueur": "Jaylin Williams",
+     "equipe": "Oklahoma City Thunder",
+     "statut": "incertain",
      "source": "ESPN",
      "detail": "Williams (back) is out for Tuesday's game against the Pistons.",
      "moy": [
@@ -40090,14 +40453,11 @@
       17.5
      ],
      "manques": 2,
-     "important": false
-    },
-    {
-     "joueur": "Thomas Sorber",
-     "equipe": "Oklahoma City Thunder",
-     "statut": "out",
-     "source": "ESPN",
-     "detail": "Sorber underwent an arthroscopic knee procedure Tuesday to address inflammation at the patellofemoral joint in his right knee, and he's expe"
+     "important": false,
+     "change": {
+      "avant": "out",
+      "quand": "2026-12-23T15:27Z"
+     }
     }
    ],
    "score_m20": [
@@ -40204,7 +40564,36 @@
       "orange"
      ]
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Oklahoma City Thunder": "Shai Gilgeous-Alexander",
+     "New Orleans Pelicans": "Zion Williamson"
+    },
+    "min5": {
+     "Isaiah Hartenstein": 2.7,
+     "Jaylin Williams": -1.9,
+     "Brooks Barnhizer": -4.8,
+     "Aday Mara": 3.1,
+     "Alex Caruso": 3.2,
+     "Kenrich Williams": 2.4,
+     "Bennett Stirtz": 3.5,
+     "Nique Clifford": 1.5,
+     "Josh Dix": -5.0,
+     "Micah Peavy": -5.7,
+     "Nikola Topic": 5.2,
+     "Michael Porter Jr.": -2.3,
+     "Yves Missi": -1.9,
+     "Herbert Jones": -6.4,
+     "Saddiq Bey": -7.1,
+     "Derik Queen": -1.8,
+     "Bennedict Mathurin": -6.9,
+     "Jalen Green": 3.9,
+     "Karlo Matkovic": -6.0,
+     "DeAndre Jordan": -1.7,
+     "Terance Mann": -7.8
+    }
+   }
   },
   {
    "match": "IND@PHX",
@@ -41039,8 +41428,34 @@
    "releve": {
     "home_win": 0.485
    },
-   "handicap": "PHX -2.5",
-   "pm": []
+   "handicap": "PHX -3.5",
+   "pm": [],
+   "aide": {
+    "star": {
+     "Indiana Pacers": "Pascal Siakam",
+     "Phoenix Suns": "Devin Booker"
+    },
+    "min5": {
+     "Andrew Nembhard": 1.9,
+     "Tyrese Haliburton": -3.4,
+     "Jarace Walker": -7.1,
+     "Quenton Jackson": -3.1,
+     "Jalen Slawson": 2.9,
+     "Jay Huff": -3.6,
+     "Kobe Brown": -14.4,
+     "Braden Smith": -2.0,
+     "Blake Wesley": 2.2,
+     "Johnny Furphy": -2.3,
+     "Dejounte Murray": -1.8,
+     "Miles Bridges": 4.6,
+     "Khaman Maluach": 3.7,
+     "Ryan Dunn": 4.4,
+     "Duop Reath": -3.5,
+     "Collin Gillespie": 3.8,
+     "Jamaree Bouyea": 8.4,
+     "Pat Spencer": -11.2
+    }
+   }
   },
   {
    "match": "DEN@LAL",
@@ -41635,7 +42050,36 @@
      ],
      "cinq": "probable"
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Denver Nuggets": "Jamal Murray",
+     "Los Angeles Lakers": "Luka Doncic"
+    },
+    "min5": {
+     "Derrick Jones Jr.": -3.5,
+     "Rui Hachimura": -2.0,
+     "Kris Dunn": -4.9,
+     "Cameron Johnson": -2.9,
+     "Nikola Jokic": -2.5,
+     "Christian Braun": -2.2,
+     "Marvin Bagley III": 2.8,
+     "Bryce Hopkins": -2.4,
+     "Trevon Brazile": 5.2,
+     "Tyus Jones": -2.7,
+     "Ryan Nembhard": -5.4,
+     "Cam Whitmore": -3.8,
+     "Zeke Nnaji": -4.3,
+     "Spencer Jones": -2.6,
+     "Julian Strawther": -1.6,
+     "Matisse Thybulle": -1.7,
+     "Sandro Mamukelashvili": -3.3,
+     "Jake LaRavia": 4.1,
+     "Quentin Grimes": 1.9,
+     "Cameron Carr": 2.9,
+     "Adou Thiero": 2.6
+    }
+   }
   },
   {
    "match": "DAL@SAC",
@@ -42647,7 +43091,7 @@
    "releve": {
     "home_win": 0.247
    },
-   "handicap": "DAL -5.5",
+   "handicap": "DAL -7.5",
    "pm": [
     {
      "sens": "plus de",
@@ -42815,7 +43259,33 @@
      ],
      "cinq": "probable"
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Dallas Mavericks": "Cooper Flagg",
+     "Sacramento Kings": "Darius Acuff Jr."
+    },
+    "min5": {
+     "Daniel Gafford": 3.2,
+     "Cooper Flagg": 2.5,
+     "Morez Johnson Jr.": 4.8,
+     "Zaccharie Risacher": 4.2,
+     "Marcus Sasser": -9.2,
+     "Jett Howard": -4.4,
+     "Caleb Martin": 4.7,
+     "Santi Aldama": 5.6,
+     "Domantas Sabonis": -2.4,
+     "De'Andre Hunter": -2.1,
+     "Zach LaVine": -3.6,
+     "Darius Acuff Jr.": -1.9,
+     "Precious Achiuwa": 5.0,
+     "Daeqwon Plowden": -3.5,
+     "Malik Monk": -3.3,
+     "Leaky Black": -3.3,
+     "Dylan Cardwell": -6.6,
+     "Maxime Raynaud": -8.1
+    }
+   }
   },
   {
    "match": "GSW@LAC",
@@ -43141,6 +43611,45 @@
      "cinq": "probable"
     },
     {
+     "joueur": "Aaron Gordon",
+     "equipe": "LA Clippers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 87.5,
+     "cote_mini": 1.14,
+     "ev": null,
+     "moyenne": 6.06,
+     "minutes": 23.0,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 25,
+     "postes_ok": false,
+     "defense": [
+      4,
+      25,
+      7
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "forme5": 5.8,
+     "moy20": 4.7,
+     "min20": 27.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 58.8,
+      "cote_mini": 1.7,
+      "tout_vert": false
+     }
+    },
+    {
      "joueur": "Brandon Ingram",
      "equipe": "LA Clippers",
      "stat": "pts",
@@ -43220,19 +43729,19 @@
      "cinq": "probable"
     },
     {
-     "joueur": "Aaron Gordon",
+     "joueur": "Brandon Ingram",
      "equipe": "LA Clippers",
      "stat": "rebonds",
      "sens": "plus de",
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 85.0,
-     "cote_mini": 1.18,
+     "chance": 83.3,
+     "cote_mini": 1.2,
      "ev": null,
-     "moyenne": 6.06,
-     "minutes": 23.0,
-     "correction": "rebonds corrigés des absents adverses (De'Anthony Melton, Draymond Green, Stephen Curry) : x0.945",
+     "moyenne": 4.61,
+     "minutes": 29.8,
+     "correction": "",
      "poste": "F",
      "rang_poste": 25,
      "postes_ok": false,
@@ -43246,17 +43755,18 @@
       "vert",
       "rouge"
      ],
-     "forme5": 5.8,
+     "forme5": 4.0,
      "moy20": 4.7,
-     "min20": 27.4,
+     "min20": 30.1,
      "plus_bas_propose": true,
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 54.8,
-      "cote_mini": 1.82,
+      "chance": 48.4,
+      "cote_mini": 2.07,
       "tout_vert": false
-     }
+     },
+     "cinq": "probable"
     },
     {
      "joueur": "Brandin Podziemski",
@@ -43294,46 +43804,6 @@
       "cote": null,
       "chance": 51.0,
       "cote_mini": 1.96,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Brandon Ingram",
-     "equipe": "LA Clippers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 80.2,
-     "cote_mini": 1.25,
-     "ev": null,
-     "moyenne": 4.61,
-     "minutes": 29.8,
-     "correction": "rebonds corrigés des absents adverses (De'Anthony Melton, Draymond Green, Stephen Curry) : x0.945",
-     "poste": "F",
-     "rang_poste": 25,
-     "postes_ok": false,
-     "defense": [
-      4,
-      25,
-      7
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "rouge"
-     ],
-     "forme5": 4.0,
-     "moy20": 4.7,
-     "min20": 30.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 44.1,
-      "cote_mini": 2.27,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -43548,21 +44018,6 @@
    ],
    "absents": [
     {
-     "joueur": "Al Horford",
-     "equipe": "Golden State Warriors",
-     "statut": "out",
-     "source": "ESPN",
-     "detail": "Horford (back) is out for Tuesday's game against the Mavericks.",
-     "moy": [
-      4.2,
-      3.7,
-      2.2,
-      16.1
-     ],
-     "manques": 1,
-     "important": false
-    },
-    {
      "joueur": "De'Anthony Melton",
      "equipe": "Golden State Warriors",
      "statut": "out",
@@ -43614,9 +44069,28 @@
      "detail": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming"
     },
     {
+     "joueur": "Al Horford",
+     "equipe": "Golden State Warriors",
+     "statut": "incertain",
+     "source": "ESPN",
+     "detail": "Horford (back) is out for Tuesday's game against the Mavericks.",
+     "moy": [
+      4.2,
+      3.7,
+      2.2,
+      16.1
+     ],
+     "manques": 1,
+     "important": false,
+     "change": {
+      "avant": "out",
+      "quand": "2026-12-23T15:27Z"
+     }
+    },
+    {
      "joueur": "Stephen Curry",
      "equipe": "Golden State Warriors",
-     "statut": "out",
+     "statut": "incertain",
      "source": "ESPN",
      "detail": "Curry (elbow) is out for Tuesday's game against the Mavericks, per Brett Siegel of ClutchPoints.com.",
      "moy": [
@@ -43626,7 +44100,11 @@
       28.9
      ],
      "manques": 1,
-     "important": true
+     "important": true,
+     "change": {
+      "avant": "out",
+      "quand": "2026-12-23T15:27Z"
+     }
     },
     {
      "joueur": "Bradley Beal",
@@ -43680,7 +44158,7 @@
    "releve": {
     "home_win": 0.339
    },
-   "handicap": "GS -4.5",
+   "handicap": "GS -5.5",
    "pm": [
     {
      "sens": "plus de",
@@ -43802,7 +44280,29 @@
      ],
      "cinq": "probable"
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Golden State Warriors": "Stephen Curry",
+     "LA Clippers": "Darius Garland"
+    },
+    "min5": {
+     "Gui Santos": 4.1,
+     "Stephen Curry": 2.1,
+     "Georges Niang": -1.8,
+     "Graham Ike": -2.5,
+     "Malevy Leons": -3.8,
+     "Gary Payton II": 2.2,
+     "LJ Cryer": -3.6,
+     "Charles Bassey": 2.3,
+     "Isaiah Jackson": -1.6,
+     "Baba Miller": 9.9,
+     "Kobe Sanders": 5.3,
+     "Keaton Wagler": 4.4,
+     "Aaron Gordon": -2.4,
+     "Brandon Ingram": -4.1
+    }
+   }
   },
   {
    "ligue": "NBL",
@@ -48589,7 +49089,26 @@
      "manques": 0,
      "important": true
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Perth Wildcats": "Kristian Doolittle",
+     "Adelaide 36ers": "Bryce Cotton"
+    },
+    "min5": {
+     "Alex Higgins-Titsha": -3.8,
+     "Elijah Pepper": -4.1,
+     "Dylan Windler": 2.6,
+     "Jaron Rillie": 3.2,
+     "Cameron Huefner": 7.9,
+     "Anthony Dell'Orso": -6.8,
+     "Keanu Rasmussen": 2.4,
+     "Isaac White": 5.4,
+     "Flynn Cameron": -2.4,
+     "Zylan Cheatham": -3.0,
+     "Jacob Rigoni": -6.7
+    }
+   }
   },
   {
    "ligue": "NBL",
@@ -54422,7 +54941,27 @@
      "manques": 4,
      "important": true
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Illawarra Hawks": "Makur Maker",
+     "Sydney Kings": "Kendric Davis"
+    },
+    "min5": {
+     "Milton Doyle": 3.2,
+     "Todd Blanchfield": -8.1,
+     "Daniel Grida": 2.8,
+     "William Hickey": 2.2,
+     "Sam Froling": -4.4,
+     "Kelan Martin": 2.0,
+     "Makur Maker": 4.5,
+     "Mawot Mag": -1.5,
+     "Tyler Robertson": 5.4,
+     "Will Johnston": 3.2,
+     "Harry Wessels": -3.4,
+     "Jayden Stone": 4.6
+    }
+   }
   },
   {
    "ligue": "NBL",
@@ -59369,7 +59908,32 @@
      "manques": 0,
      "important": true
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "South East Melbourne Phoenix": "Nathan Sobey",
+     "Tasmania JackJumpers": "Taran Armstrong"
+    },
+    "min5": {
+     "Tanner Krebs": 4.1,
+     "Dash Daniels": 1.8,
+     "Patrick Ryan": 3.0,
+     "Daniel Foster": 1.8,
+     "Jordan Hunter": -4.7,
+     "Nathan Sobey": 2.6,
+     "Hunter Goodrick": 2.0,
+     "Akech Aliir": -1.7,
+     "Yannis Morin": 2.2,
+     "Sam Davidson": 1.6,
+     "D'Shawn Schwartz": 2.8,
+     "Nick Marshall": -5.4,
+     "David Johnson": -4.4,
+     "Ben Ayre": -5.2,
+     "Kody Stattmann": 6.5,
+     "Dakota Mathias": 2.3,
+     "Ben Gold": -3.4
+    }
+   }
   },
   {
    "ligue": "LNB",
@@ -65915,7 +66479,26 @@
      "manques": 9,
      "important": false
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "SLUC Nancy Basket": "Stephane Gombauld",
+     "SIG Strasbourg": "Jaylen Hands"
+    },
+    "min5": {
+     "Kevin Marsillon Noleo": 1.9,
+     "Isaiah Cozart": -2.4,
+     "Carlos Marshall": 2.2,
+     "Marcus Hammond": -2.2,
+     "Brice Dieudonne Eyaga Bidias": -5.8,
+     "Neftali Difuidi": 2.3,
+     "Ben Gregg": 5.8,
+     "Bruno Cingala-Mata": -2.3,
+     "Maxence Lemoine": 6.2,
+     "Sam Alajiki": -3.3,
+     "Tymu Chenery": -1.8
+    }
+   }
   },
   {
    "ligue": "LNB",
@@ -73414,7 +73997,23 @@
      "manques": 1,
      "important": true
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Saint-Quentin Basketball": "Karvel Anderson",
+     "Paris Basketball": "Nadir Hifi"
+    },
+    "min5": {
+     "Jean-Philippe Dally": -1.8,
+     "Karvel Anderson": 3.5,
+     "Taevion Kinsey": 3.7,
+     "Joel Ayayi": 2.2,
+     "Nadir Hifi": -2.9,
+     "Jeremy Morgan": 3.0,
+     "Frank Ntilikina": -1.9,
+     "Joao Marcello Cardoso Pereira": 1.8
+    }
+   }
   },
   {
    "ligue": "LNB",
@@ -80141,7 +80740,24 @@
      "manques": 7,
      "important": false
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Élan Sportif Chalonnais": "Jeremiah Hill",
+     "Chorale Roanne Basket": "Darius Johnson"
+    },
+    "min5": {
+     "Jacob Grandison": 1.9,
+     "Jeremiah Hill": -1.7,
+     "Yanis Tonnellier": 1.9,
+     "Damian Dunn": -2.8,
+     "Aher Simon Uguak": -2.7,
+     "Noa Kouakou-Heugue": 2.4,
+     "Aaron Levarity": -2.1,
+     "Dylan Affo Mama": 2.1,
+     "Harvey Gauthier": 2.0
+    }
+   }
   },
   {
    "ligue": "LNB",
@@ -87595,7 +88211,23 @@
      "manques": 1,
      "important": true
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Jeanne d'Arc Dijon Basket": "Shevon Thompson",
+     "LDLC ASVEL": "Mathis Dossou-Yovo"
+    },
+    "min5": {
+     "David Holston": -2.0,
+     "Tom Audry": 1.5,
+     "Marc-Owen Fodzo Dada": 4.0,
+     "Bodian Massa": -2.0,
+     "Edwin Jackson": -3.2,
+     "David Lighty": -9.2,
+     "Mathis Dossou-Yovo": -3.1,
+     "Patty Mills": 1.9
+    }
+   }
   },
   {
    "ligue": "NBL",
@@ -92929,7 +93561,30 @@
      "manques": 1,
      "important": false
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "New Zealand Breakers": "Sam Mennenga",
+     "Illawarra Hawks": "Makur Maker"
+    },
+    "min5": {
+     "Reuben Te Rangi": -2.9,
+     "Izayah Le'Afa": -5.9,
+     "Carlin Davison": 7.9,
+     "Kouat Noi": 4.8,
+     "Dejan Vasiljevic": -2.7,
+     "Mojave King": 1.8,
+     "Skylar Mays": 3.1,
+     "Charles Bediako": 3.5,
+     "Milton Doyle": 3.2,
+     "Todd Blanchfield": -8.1,
+     "Daniel Grida": 2.8,
+     "William Hickey": 2.2,
+     "Sam Froling": -4.4,
+     "Kelan Martin": 2.0,
+     "Makur Maker": 4.5
+    }
+   }
   },
   {
    "ligue": "NBL",
@@ -98870,7 +99525,28 @@
      "manques": 0,
      "important": false
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Cairns Taipans": "Jack McVeigh",
+     "Brisbane Bullets": "Nate Hinton"
+    },
+    "min5": {
+     "Malique Lewis": -2.9,
+     "Shaun Bruce": 5.1,
+     "Keanu Pinder": 1.7,
+     "Luke Paul": 2.2,
+     "Taine Murray": -5.6,
+     "Sam McDaniel": -2.5,
+     "Lat Mayen": 1.9,
+     "Jacob Holt": -5.6,
+     "Archie Woodhill": 2.5,
+     "Arnas Velicka": -1.8,
+     "Max Mackinnon": -2.8,
+     "Harry Rouhliadeff": -1.8,
+     "Jaylin Williams": -2.8
+    }
+   }
   },
   {
    "ligue": "LNB",
@@ -104500,7 +105176,23 @@
      "manques": 4,
      "important": false
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Nanterre 92": "Xavier Castaneda",
+     "Boulazac Dordogne": "Josh Uduje"
+    },
+    "min5": {
+     "Donta Scott": 4.3,
+     "Devin McGlockton": -3.5,
+     "J'wan Roberts": 2.1,
+     "Thomas Ville": 2.8,
+     "Cyrille Eliezer-Vanerot": -2.2,
+     "Obinna Anochili-Killen": 1.7,
+     "Aaron Estrada": -5.9,
+     "Josh Uduje": 2.3
+    }
+   }
   },
   {
    "ligue": "LNB",
@@ -110894,7 +111586,26 @@
      "manques": 8,
      "important": false
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "ÉB Pau-Lacq-Orthez": "Gregor Hrovat",
+     "BCM Gravelines-Dunkerque": "Aubrey Dawkins"
+    },
+    "min5": {
+     "Gregor Hrovat": -2.6,
+     "Jayvon Maughmer": -4.6,
+     "Fabio Mian": -1.9,
+     "Gide Noel": 3.0,
+     "Soren Bracq": -1.7,
+     "Louka Letailleur": -2.4,
+     "Neal Quinn": -3.8,
+     "Jacob Gilyard": -2.1,
+     "Aubrey Dawkins": -2.1,
+     "Jaren Lewis": -1.8,
+     "Mikael Hopkins": -4.3
+    }
+   }
   },
   {
    "ligue": "LNB",
@@ -117403,7 +118114,25 @@
      "manques": 2,
      "important": false
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Limoges CSP": "DJ Horne"
+    },
+    "min5": {
+     "Hugo Invernizzi": -7.2,
+     "Gavin Ware": -2.1,
+     "Nicolas Lang": -4.2,
+     "Louis Labeyrie": 2.0,
+     "Andrew Albicy": -1.5,
+     "Assemian Moulare": 3.5,
+     "Lionel Gaudoux": 3.4,
+     "Hugo Robineau": -2.1,
+     "Nathan Soliman": 1.6,
+     "Keith Jordan": -5.6,
+     "Adrian Nelson": -3.7
+    }
+   }
   },
   {
    "ligue": "LNB",
@@ -124507,7 +125236,24 @@
      "manques": 8,
      "important": false
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "Le Mans Sarthe Basket": "Carlos Stewart"
+    },
+    "min5": {
+     "Tony Snell": -1.8,
+     "Digue Diawara": 2.1,
+     "Aaron Towo-Nansi": 6.4,
+     "Malcolm Cazalon": -2.6,
+     "Ugo Doumbia": 6.2,
+     "Melvin Ajinca": -3.3,
+     "Bastien Grasshoff": -3.9,
+     "Swann Penda": 3.5,
+     "Leopold Delaunay": -1.7,
+     "Nathan Kuta": 1.7
+    }
+   }
   },
   {
    "ligue": "LNB",
@@ -131560,7 +132306,27 @@
      "manques": 1,
      "important": true
     }
-   ]
+   ],
+   "aide": {
+    "star": {
+     "LDLC ASVEL": "Mathis Dossou-Yovo",
+     "Élan Sportif Chalonnais": "Jeremiah Hill"
+    },
+    "min5": {
+     "Marc-Owen Fodzo Dada": 4.0,
+     "Bodian Massa": -2.0,
+     "Edwin Jackson": -3.2,
+     "David Lighty": -9.2,
+     "Mathis Dossou-Yovo": -3.1,
+     "Patty Mills": 1.9,
+     "Jacob Grandison": 1.9,
+     "Jeremiah Hill": -1.7,
+     "Yanis Tonnellier": 1.9,
+     "Damian Dunn": -2.8,
+     "Aher Simon Uguak": -2.7,
+     "Noa Kouakou-Heugue": 2.4
+    }
+   }
   }
  ]
 }
