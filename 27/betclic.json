@@ -1,9 +1,9 @@
 {
  "date": "2026-12-23",
- "lu_utc": "2026-12-24T00:47Z",
- "lu_paris": "24/12 01h47",
+ "lu_utc": "2026-12-24T01:43Z",
+ "lu_paris": "24/12 02h43",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 23/12 07:45 PM ET + ESPN",
+ "espn": "rapport NBA 23/12 08:30 PM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -30516,46 +30516,6 @@
      "cinq": "probable"
     },
     {
-     "joueur": "Coby White",
-     "equipe": "Charlotte Hornets",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 90.9,
-     "cote_mini": 1.1,
-     "ev": null,
-     "moyenne": 2.6,
-     "minutes": 30.8,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 20,
-     "postes_ok": false,
-     "defense": [
-      20,
-      22,
-      8
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "rouge"
-     ],
-     "forme5": 2.8,
-     "moy20": 2.55,
-     "min20": 26.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 73.0,
-      "cote_mini": 1.37,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
      "joueur": "Desmond Bane",
      "equipe": "Orlando Magic",
      "stat": "trois-points",
@@ -30637,46 +30597,6 @@
     {
      "joueur": "Jalen Suggs",
      "equipe": "Orlando Magic",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 83.0,
-     "cote_mini": 1.2,
-     "ev": null,
-     "moyenne": 5.93,
-     "minutes": 28.1,
-     "correction": "rebonds corrigés des absents adverses (Moussa Diabate) : x1.011",
-     "poste": "G",
-     "rang_poste": 18,
-     "postes_ok": false,
-     "defense": [
-      18,
-      7,
-      2
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 6.2,
-     "moy20": 5.5,
-     "min20": 28.6,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 53.1,
-      "cote_mini": 1.88,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Jalen Suggs",
-     "equipe": "Orlando Magic",
      "stat": "trois-points",
      "sens": "plus de",
      "bookmaker": "Winamax",
@@ -30715,6 +30635,46 @@
      "cinq": "probable"
     },
     {
+     "joueur": "Jalen Suggs",
+     "equipe": "Orlando Magic",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 81.2,
+     "cote_mini": 1.23,
+     "ev": null,
+     "moyenne": 5.93,
+     "minutes": 28.1,
+     "correction": "rebonds corrigés des absents adverses (Coby White, Moussa Diabate) : x0.967",
+     "poste": "G",
+     "rang_poste": 18,
+     "postes_ok": false,
+     "defense": [
+      18,
+      7,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 6.2,
+     "moy20": 5.5,
+     "min20": 28.6,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 49.8,
+      "cote_mini": 2.01,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
      "joueur": "Anthony Black",
      "equipe": "Orlando Magic",
      "stat": "rebonds",
@@ -30722,12 +30682,12 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 77.8,
-     "cote_mini": 1.28,
+     "chance": 75.8,
+     "cote_mini": 1.32,
      "ev": null,
      "moyenne": 5.03,
      "minutes": 28.5,
-     "correction": "rebonds corrigés des absents adverses (Moussa Diabate) : x1.011",
+     "correction": "rebonds corrigés des absents adverses (Coby White, Moussa Diabate) : x0.967",
      "poste": "G",
      "rang_poste": 18,
      "postes_ok": false,
@@ -30748,8 +30708,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 44.5,
-      "cote_mini": 2.25,
+      "chance": 41.5,
+      "cote_mini": 2.41,
       "tout_vert": false
      }
     }
@@ -30783,7 +30743,34 @@
     "Grayson Allen : Day-To-Day (ESPN)",
     "Grayson Allen : Day-To-Day (ESPN)",
     "Grayson Allen : Day-To-Day (ESPN)",
-    "Grayson Allen : Day-To-Day (ESPN)"
+    "Grayson Allen : Day-To-Day (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)",
+    "Coby White : Out (ESPN)"
    ],
    "tipoff_utc": "2026-12-24T00:00:00Z",
    "equipes": [
@@ -30791,6 +30778,25 @@
     "Orlando Magic"
    ],
    "absents": [
+    {
+     "joueur": "Coby White",
+     "equipe": "Charlotte Hornets",
+     "statut": "out",
+     "source": "ESPN",
+     "detail": "White won't return to Wednesday's game against the Magic due to a left groin injury.",
+     "moy": [
+      18.6,
+      2.5,
+      4.3,
+      26.1
+     ],
+     "manques": 0,
+     "important": true,
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-24T01:43Z"
+     }
+    },
     {
      "joueur": "Kon Knueppel",
      "equipe": "Charlotte Hornets",
@@ -30826,7 +30832,7 @@
      "equipe": "Charlotte Hornets",
      "statut": "incertain",
      "source": "ESPN",
-     "detail": "Allen (undisclosed) exited to the locker room in the first quarter of Wednesday's game against the Magic, Jason Beede of the Orlando Sentine",
+     "detail": "Allen (undisclosed) started the second quarter of Wednesday's game against the Magic, per the broadcast.",
      "moy": [
       14.2,
       3.4,
@@ -37244,7 +37250,6 @@
    "releve": {
     "home_win": 0.598
    },
-   "handicap": "MEM -6.5",
    "pm": [
     {
      "sens": "moins de",
@@ -39003,7 +39008,6 @@
    "releve": {
     "home_win": 0.295
    },
-   "handicap": "MIN -11.5",
    "pm": [
     {
      "sens": "moins de",
@@ -40451,7 +40455,6 @@
    "releve": {
     "home_win": 0.254
    },
-   "handicap": "OKC -2.5",
    "pm": [
     {
      "sens": "plus de",
@@ -40591,10 +40594,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 96.1,
-     "cote_mini": 1.04,
+     "chance": 97.3,
+     "cote_mini": 1.03,
      "ev": null,
-     "moyenne": 13.51,
+     "moyenne": 14.42,
      "minutes": 24.5,
      "correction": "",
      "poste": "G",
@@ -40617,11 +40620,51 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 80.0,
-      "cote_mini": 1.25,
+      "chance": 83.5,
+      "cote_mini": 1.2,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
+    },
+    {
+     "joueur": "Miles Bridges",
+     "equipe": "Phoenix Suns",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 95.4,
+     "cote_mini": 1.05,
+     "ev": null,
+     "moyenne": 7.04,
+     "minutes": 30.9,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 22,
+     "postes_ok": false,
+     "defense": [
+      20,
+      22,
+      19
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "forme5": 5.6,
+     "moy20": 6.1,
+     "min20": 29.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 80.5,
+      "cote_mini": 1.24,
+      "tout_vert": false
+     },
+     "cinq": "confirme"
     },
     {
      "joueur": "Khaman Maluach",
@@ -40631,10 +40674,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 94.4,
-     "cote_mini": 1.06,
+     "chance": 95.0,
+     "cote_mini": 1.05,
      "ev": null,
-     "moyenne": 7.28,
+     "moyenne": 7.53,
      "minutes": 23.2,
      "correction": "",
      "poste": "C",
@@ -40657,11 +40700,11 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 79.6,
-      "cote_mini": 1.26,
+      "chance": 81.7,
+      "cote_mini": 1.22,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Aaron Nesmith",
@@ -40671,10 +40714,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 93.9,
+     "chance": 94.0,
      "cote_mini": 1.06,
      "ev": null,
-     "moyenne": 14.92,
+     "moyenne": 14.94,
      "minutes": 31.8,
      "correction": "",
      "poste": "G",
@@ -40697,11 +40740,11 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 76.4,
-      "cote_mini": 1.31,
+      "chance": 76.7,
+      "cote_mini": 1.3,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Andrew Nembhard",
@@ -40711,8 +40754,8 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 93.8,
-     "cote_mini": 1.07,
+     "chance": 93.9,
+     "cote_mini": 1.06,
      "ev": null,
      "moyenne": 12.98,
      "minutes": 32.9,
@@ -40737,11 +40780,90 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 73.8,
+      "chance": 73.7,
       "cote_mini": 1.36,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
+    },
+    {
+     "joueur": "Ivica Zubac",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 93.0,
+     "cote_mini": 1.08,
+     "ev": null,
+     "moyenne": 12.56,
+     "minutes": 28.1,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 26,
+     "postes_ok": false,
+     "defense": [
+      26,
+      2,
+      26
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 15.0,
+     "moy20": 12.8,
+     "min20": 26.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 68.7,
+      "cote_mini": 1.46,
+      "tout_vert": false
+     },
+     "cinq": "confirme"
+    },
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 90.8,
+     "cote_mini": 1.1,
+     "ev": null,
+     "moyenne": 13.29,
+     "minutes": 29.7,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 26,
+     "postes_ok": false,
+     "defense": [
+      26,
+      2,
+      26
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 14.6,
+     "moy20": 14.6,
+     "min20": 27.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 69.2,
+      "cote_mini": 1.45,
+      "tout_vert": false
+     }
     },
     {
      "joueur": "Devin Booker",
@@ -40751,10 +40873,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 88.0,
-     "cote_mini": 1.14,
+     "chance": 89.2,
+     "cote_mini": 1.12,
      "ev": null,
-     "moyenne": 4.67,
+     "moyenne": 4.88,
      "minutes": 36.2,
      "correction": "",
      "poste": "G",
@@ -40777,51 +40899,11 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 61.0,
-      "cote_mini": 1.64,
+      "chance": 64.1,
+      "cote_mini": 1.56,
       "tout_vert": false
      },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Devin Booker",
-     "equipe": "Phoenix Suns",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 87.0,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 2.47,
-     "minutes": 36.2,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 27,
-     "postes_ok": false,
-     "defense": [
-      27,
-      14,
-      14
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ],
-     "forme5": 3.2,
-     "moy20": 2.25,
-     "min20": 35.6,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 62.5,
-      "cote_mini": 1.6,
-      "tout_vert": false
-     },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Devin Booker",
@@ -40831,10 +40913,10 @@
      "bookmaker": "Winamax",
      "ligne": 19.5,
      "cote": null,
-     "chance": 86.0,
-     "cote_mini": 1.16,
+     "chance": 87.1,
+     "cote_mini": 1.15,
      "ev": null,
-     "moyenne": 30.33,
+     "moyenne": 30.13,
      "minutes": 36.2,
      "correction": "",
      "poste": "G",
@@ -40857,11 +40939,91 @@
      "monter": {
       "ligne": 24.5,
       "cote": null,
-      "chance": 68.6,
-      "cote_mini": 1.46,
+      "chance": 69.9,
+      "cote_mini": 1.43,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
+    },
+    {
+     "joueur": "Devin Booker",
+     "equipe": "Phoenix Suns",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 87.0,
+     "cote_mini": 1.15,
+     "ev": null,
+     "moyenne": 2.49,
+     "minutes": 36.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 27,
+     "postes_ok": false,
+     "defense": [
+      27,
+      14,
+      14
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "forme5": 3.2,
+     "moy20": 2.25,
+     "min20": 35.6,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 61.9,
+      "cote_mini": 1.62,
+      "tout_vert": false
+     },
+     "cinq": "confirme"
+    },
+    {
+     "joueur": "Ivica Zubac",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 6.5,
+     "cote": null,
+     "chance": 85.1,
+     "cote_mini": 1.18,
+     "ev": null,
+     "moyenne": 10.71,
+     "minutes": 28.1,
+     "correction": "rebonds corrigés des absents adverses (Collin Gillespie, Dillon Brooks) : x0.953",
+     "poste": "C",
+     "rang_poste": 25,
+     "postes_ok": false,
+     "defense": [
+      21,
+      4,
+      25
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 11.2,
+     "moy20": 10.75,
+     "min20": 26.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 54.2,
+      "cote_mini": 1.85,
+      "tout_vert": false
+     },
+     "cinq": "confirme"
     },
     {
      "joueur": "Dejounte Murray",
@@ -40871,10 +41033,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 82.8,
-     "cote_mini": 1.21,
+     "chance": 85.0,
+     "cote_mini": 1.18,
      "ev": null,
-     "moyenne": 4.26,
+     "moyenne": 4.55,
      "minutes": 24.5,
      "correction": "",
      "poste": "G",
@@ -40897,11 +41059,51 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 52.5,
-      "cote_mini": 1.9,
+      "chance": 57.1,
+      "cote_mini": 1.75,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
+    },
+    {
+     "joueur": "Dejounte Murray",
+     "equipe": "Phoenix Suns",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 85.0,
+     "cote_mini": 1.18,
+     "ev": null,
+     "moyenne": 3.9,
+     "minutes": 24.5,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 17,
+     "postes_ok": false,
+     "defense": [
+      17,
+      18,
+      8
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 3.0,
+     "moy20": 4.4,
+     "min20": 28.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 56.6,
+      "cote_mini": 1.77,
+      "tout_vert": false
+     },
+     "cinq": "confirme"
     },
     {
      "joueur": "Oso Ighodaro",
@@ -40911,10 +41113,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 82.6,
-     "cote_mini": 1.21,
+     "chance": 84.0,
+     "cote_mini": 1.19,
      "ev": null,
-     "moyenne": 4.92,
+     "moyenne": 5.14,
      "minutes": 20.8,
      "correction": "",
      "poste": "F",
@@ -40937,8 +41139,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 54.6,
-      "cote_mini": 1.83,
+      "chance": 57.9,
+      "cote_mini": 1.73,
       "tout_vert": false
      }
     },
@@ -40950,8 +41152,8 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 82.2,
-     "cote_mini": 1.22,
+     "chance": 82.6,
+     "cote_mini": 1.21,
      "ev": null,
      "moyenne": 2.2,
      "minutes": 31.8,
@@ -40976,51 +41178,11 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 57.4,
-      "cote_mini": 1.74,
+      "chance": 58.4,
+      "cote_mini": 1.71,
       "tout_vert": false
      },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Dejounte Murray",
-     "equipe": "Phoenix Suns",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 81.9,
-     "cote_mini": 1.22,
-     "ev": null,
-     "moyenne": 3.61,
-     "minutes": 24.5,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 17,
-     "postes_ok": false,
-     "defense": [
-      17,
-      18,
-      8
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "rouge"
-     ],
-     "forme5": 3.0,
-     "moy20": 4.4,
-     "min20": 28.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 50.3,
-      "cote_mini": 1.99,
-      "tout_vert": false
-     },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Andrew Nembhard",
@@ -41033,7 +41195,7 @@
      "chance": 81.7,
      "cote_mini": 1.22,
      "ev": null,
-     "moyenne": 1.9,
+     "moyenne": 1.91,
      "minutes": 32.9,
      "correction": "",
      "poste": "G",
@@ -41056,126 +41218,171 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 54.0,
-      "cote_mini": 1.85,
+      "chance": 53.9,
+      "cote_mini": 1.86,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
+    },
+    {
+     "joueur": "Jordan Goodwin",
+     "equipe": "Phoenix Suns",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 80.4,
+     "cote_mini": 1.24,
+     "ev": null,
+     "moyenne": 1.76,
+     "minutes": 22.1,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 27,
+     "postes_ok": false,
+     "defense": [
+      27,
+      14,
+      14
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "forme5": 1.6,
+     "moy20": 1.65,
+     "min20": 21.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 55.0,
+      "cote_mini": 1.82,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Jordan Goodwin",
+     "equipe": "Phoenix Suns",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 80.2,
+     "cote_mini": 1.25,
+     "ev": null,
+     "moyenne": 4.96,
+     "minutes": 22.1,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 20,
+     "postes_ok": false,
+     "defense": [
+      20,
+      22,
+      19
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "forme5": 4.4,
+     "moy20": 4.75,
+     "min20": 21.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 51.9,
+      "cote_mini": 1.93,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Jordan Goodwin",
+     "equipe": "Phoenix Suns",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 77.5,
+     "cote_mini": 1.29,
+     "ev": null,
+     "moyenne": 8.53,
+     "minutes": 22.1,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 23,
+     "postes_ok": false,
+     "defense": [
+      23,
+      13,
+      17
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "forme5": 6.6,
+     "moy20": 7.8,
+     "min20": 21.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 40.2,
+      "cote_mini": 2.49,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 76.8,
+     "cote_mini": 1.3,
+     "ev": null,
+     "moyenne": 1.74,
+     "minutes": 29.7,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 24,
+     "postes_ok": false,
+     "defense": [
+      24,
+      7,
+      25
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 2.4,
+     "moy20": 1.85,
+     "min20": 27.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 46.9,
+      "cote_mini": 2.13,
+      "tout_vert": false
+     }
     }
    ],
    "toutes": [],
-   "ecartees": [
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Kelly Oubre Jr. : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Ivica Zubac : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Miles Bridges : Day-To-Day (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)",
-    "Collin Gillespie : Out (ESPN)"
-   ],
+   "ecartees": [],
    "tipoff_utc": "2026-12-24T02:00:00Z",
    "equipes": [
     "Indiana Pacers",
@@ -41196,6 +41403,25 @@
      ],
      "manques": 28,
      "important": false
+    },
+    {
+     "joueur": "Braden Smith",
+     "equipe": "Indiana Pacers",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
+     "moy": [
+      4.2,
+      1.6,
+      3.2,
+      15.2
+     ],
+     "manques": 2,
+     "important": false,
+     "change": {
+      "avant": "incertain",
+      "quand": "2026-12-24T01:43Z"
+     }
     },
     {
      "joueur": "Quenton Jackson",
@@ -41226,85 +41452,6 @@
      ],
      "manques": 3,
      "important": true
-    },
-    {
-     "joueur": "Braden Smith",
-     "equipe": "Indiana Pacers",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Smith (illness) is listed as questionable for Wednesday's game against the Suns.",
-     "moy": [
-      4.2,
-      1.6,
-      3.2,
-      15.2
-     ],
-     "manques": 2,
-     "important": false
-    },
-    {
-     "joueur": "Ivica Zubac",
-     "equipe": "Indiana Pacers",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Zubac is questionable to face the Suns on Wednesday due to left ankle soreness.",
-     "moy": [
-      12.8,
-      10.8,
-      1.9,
-      26.9
-     ],
-     "manques": 0,
-     "important": true
-    },
-    {
-     "joueur": "Johnny Furphy",
-     "equipe": "Indiana Pacers",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Furphy (knee) is listed as questionable for Wednesday's game against the Suns.",
-     "moy": [
-      5.2,
-      5.7,
-      1.8,
-      20.7
-     ],
-     "manques": 0,
-     "important": false
-    },
-    {
-     "joueur": "Kelly Oubre Jr.",
-     "equipe": "Indiana Pacers",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Oubre (illness) is questionable for Wednesday's game against the Suns.",
-     "moy": [
-      14.6,
-      3.8,
-      0.8,
-      27.4
-     ],
-     "manques": 0,
-     "important": true,
-     "change": {
-      "avant": "présent",
-      "quand": "2026-12-23T21:06Z"
-     }
-    },
-    {
-     "joueur": "T.J. McConnell",
-     "equipe": "Indiana Pacers",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "McConnell (hamstring) is listed as questionable for Wednesday's game in Phoenix.",
-     "moy": [
-      8.3,
-      2.0,
-      4.8,
-      15.3
-     ],
-     "manques": 1,
-     "important": false
     },
     {
      "joueur": "Collin Gillespie",
@@ -41341,6 +41488,25 @@
      "important": true
     },
     {
+     "joueur": "Drew Timme",
+     "equipe": "Phoenix Suns",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "",
+     "moy": [
+      3.4,
+      1.4,
+      0.8,
+      9.6
+     ],
+     "manques": 4,
+     "important": false,
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-24T01:43Z"
+     }
+    },
+    {
      "joueur": "Koa Peat",
      "equipe": "Phoenix Suns",
      "statut": "out",
@@ -41361,31 +41527,16 @@
      "statut": "out",
      "source": "ESPN + rapport NBA",
      "detail": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of"
-    },
-    {
-     "joueur": "Miles Bridges",
-     "equipe": "Phoenix Suns",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Bridges (foot/ankle) is listed as questionable for Wednesday's game versus Indiana.",
-     "moy": [
-      15.2,
-      6.1,
-      2.6,
-      29.0
-     ],
-     "manques": 0,
-     "important": true
     }
    ],
    "score_m20": [
-    112.4,
+    112.5,
     114.4
    ],
    "releve": {
-    "home_win": 0.485
+    "home_win": 0.498
    },
-   "handicap": "PHX -1.5",
+   "handicap": "PHX -2.5",
    "pm": [],
    "aide": {
     "star": {
@@ -41412,7 +41563,42 @@
      "Jamaree Bouyea": 8.4,
      "Pat Spencer": -11.2
     }
-   }
+   },
+   "retours": [
+    {
+     "joueur": "Ivica Zubac",
+     "equipe": "Indiana Pacers",
+     "moy": [
+      12.8,
+      10.8,
+      1.9,
+      26.9
+     ],
+     "quand": "2026-12-24T01:43Z"
+    },
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "moy": [
+      14.6,
+      3.8,
+      0.8,
+      27.4
+     ],
+     "quand": "2026-12-24T01:43Z"
+    },
+    {
+     "joueur": "Miles Bridges",
+     "equipe": "Phoenix Suns",
+     "moy": [
+      15.2,
+      6.1,
+      2.6,
+      29.0
+     ],
+     "quand": "2026-12-24T01:43Z"
+    }
+   ]
   },
   {
    "match": "DAL@SAC",
@@ -42465,7 +42651,7 @@
      "equipe": "Sacramento Kings",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Murray (ankle) has been ruled out for Wednesday's game against the Mavericks.",
+     "detail": "Murray will miss at least one more week as he continues to recover from a left ankle injury, Sean Cunningham of Fox 40 Sacramento reports.",
      "moy": [
       10.6,
       4.3,
@@ -43215,21 +43401,6 @@
       4.0,
       0.3,
       16.8
-     ],
-     "manques": 2,
-     "important": false
-    },
-    {
-     "joueur": "Adou Thiero",
-     "equipe": "Los Angeles Lakers",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Thiero (face) is questionable for Wednesday's game versus the Nuggets.",
-     "moy": [
-      2.4,
-      1.6,
-      0.6,
-      7.6
      ],
      "manques": 2,
      "important": false
