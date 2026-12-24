@@ -1,9 +1,9 @@
 {
  "date": "2026-12-23",
- "lu_utc": "2026-12-24T01:43Z",
- "lu_paris": "24/12 02h43",
+ "lu_utc": "2026-12-24T03:21Z",
+ "lu_paris": "24/12 04h21",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 23/12 08:30 PM ET + ESPN",
+ "espn": "rapport NBA 23/12 10:15 PM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -30597,6 +30597,46 @@
     {
      "joueur": "Jalen Suggs",
      "equipe": "Orlando Magic",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 83.0,
+     "cote_mini": 1.2,
+     "ev": null,
+     "moyenne": 5.93,
+     "minutes": 28.1,
+     "correction": "rebonds corrigés des absents adverses (Moussa Diabate) : x1.011",
+     "poste": "G",
+     "rang_poste": 18,
+     "postes_ok": false,
+     "defense": [
+      18,
+      7,
+      2
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 6.2,
+     "moy20": 5.5,
+     "min20": 28.6,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 53.1,
+      "cote_mini": 1.88,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Jalen Suggs",
+     "equipe": "Orlando Magic",
      "stat": "trois-points",
      "sens": "plus de",
      "bookmaker": "Winamax",
@@ -30635,46 +30675,6 @@
      "cinq": "probable"
     },
     {
-     "joueur": "Jalen Suggs",
-     "equipe": "Orlando Magic",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 81.2,
-     "cote_mini": 1.23,
-     "ev": null,
-     "moyenne": 5.93,
-     "minutes": 28.1,
-     "correction": "rebonds corrigés des absents adverses (Coby White, Moussa Diabate) : x0.967",
-     "poste": "G",
-     "rang_poste": 18,
-     "postes_ok": false,
-     "defense": [
-      18,
-      7,
-      2
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "forme5": 6.2,
-     "moy20": 5.5,
-     "min20": 28.6,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 49.8,
-      "cote_mini": 2.01,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
      "joueur": "Anthony Black",
      "equipe": "Orlando Magic",
      "stat": "rebonds",
@@ -30682,12 +30682,12 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 75.8,
-     "cote_mini": 1.32,
+     "chance": 77.8,
+     "cote_mini": 1.28,
      "ev": null,
      "moyenne": 5.03,
      "minutes": 28.5,
-     "correction": "rebonds corrigés des absents adverses (Coby White, Moussa Diabate) : x0.967",
+     "correction": "rebonds corrigés des absents adverses (Moussa Diabate) : x1.011",
      "poste": "G",
      "rang_poste": 18,
      "postes_ok": false,
@@ -30708,8 +30708,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 41.5,
-      "cote_mini": 2.41,
+      "chance": 44.5,
+      "cote_mini": 2.25,
       "tout_vert": false
      }
     }
@@ -30744,33 +30744,33 @@
     "Grayson Allen : Day-To-Day (ESPN)",
     "Grayson Allen : Day-To-Day (ESPN)",
     "Grayson Allen : Day-To-Day (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)",
-    "Coby White : Out (ESPN)"
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)",
+    "Coby White : Day-To-Day (ESPN)"
    ],
    "tipoff_utc": "2026-12-24T00:00:00Z",
    "equipes": [
@@ -30778,25 +30778,6 @@
     "Orlando Magic"
    ],
    "absents": [
-    {
-     "joueur": "Coby White",
-     "equipe": "Charlotte Hornets",
-     "statut": "out",
-     "source": "ESPN",
-     "detail": "White won't return to Wednesday's game against the Magic due to a left groin injury.",
-     "moy": [
-      18.6,
-      2.5,
-      4.3,
-      26.1
-     ],
-     "manques": 0,
-     "important": true,
-     "change": {
-      "avant": "présent",
-      "quand": "2026-12-24T01:43Z"
-     }
-    },
     {
      "joueur": "Kon Knueppel",
      "equipe": "Charlotte Hornets",
@@ -30828,11 +30809,30 @@
      "important": true
     },
     {
+     "joueur": "Coby White",
+     "equipe": "Charlotte Hornets",
+     "statut": "incertain",
+     "source": "ESPN",
+     "detail": "White won't return to Wednesday's game against the Magic due to a left groin injury.",
+     "moy": [
+      18.6,
+      2.5,
+      4.3,
+      26.1
+     ],
+     "manques": 0,
+     "important": true,
+     "change": {
+      "avant": "out",
+      "quand": "2026-12-24T03:21Z"
+     }
+    },
+    {
      "joueur": "Grayson Allen",
      "equipe": "Charlotte Hornets",
      "statut": "incertain",
      "source": "ESPN",
-     "detail": "Allen (undisclosed) started the second quarter of Wednesday's game against the Magic, per the broadcast.",
+     "detail": "Allen won't return to Wednesday's game against the Magic due to a right knee injury. He'll finish with zero points (0-4 FG, 0-1 3Pt), one re",
      "moy": [
       14.2,
       3.4,
@@ -41536,7 +41536,6 @@
    "releve": {
     "home_win": 0.498
    },
-   "handicap": "PHX -2.5",
    "pm": [],
    "aide": {
     "star": {
@@ -42484,34 +42483,34 @@
    ],
    "toutes": [],
    "ecartees": [
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)",
-    "Naji Marshall : Day-To-Day (ESPN)"
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)",
+    "Naji Marshall : Out (ESPN)"
    ],
    "tipoff_utc": "2026-12-24T03:00:00Z",
    "equipes": [
@@ -42557,6 +42556,25 @@
      "important": true
     },
     {
+     "joueur": "Naji Marshall",
+     "equipe": "Dallas Mavericks",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Marshall (shoulder) has been ruled out for Wednesday's game against the Kings.",
+     "moy": [
+      9.3,
+      2.2,
+      2.2,
+      21.6
+     ],
+     "manques": 0,
+     "important": false,
+     "change": {
+      "avant": "incertain",
+      "quand": "2026-12-24T03:21Z"
+     }
+    },
+    {
      "joueur": "P.J. Washington",
      "equipe": "Dallas Mavericks",
      "statut": "out",
@@ -42570,6 +42588,17 @@
      ],
      "manques": 4,
      "important": false
+    },
+    {
+     "joueur": "Tarik Biberovic",
+     "equipe": "Dallas Mavericks",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Biberovic (heel) has been ruled out for Wednesday's game against the Kings.",
+     "change": {
+      "avant": "incertain",
+      "quand": "2026-12-24T03:21Z"
+     }
     },
     {
      "joueur": "Tobi Lawal",
@@ -42588,36 +42617,6 @@
      "change": {
       "avant": "présent",
       "quand": "2026-12-23T21:06Z"
-     }
-    },
-    {
-     "joueur": "Naji Marshall",
-     "equipe": "Dallas Mavericks",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Marshall (right shoulder stinger) is questionable for Wednesday's game against the Kings.",
-     "moy": [
-      9.3,
-      2.2,
-      2.2,
-      21.6
-     ],
-     "manques": 0,
-     "important": false,
-     "change": {
-      "avant": "présent",
-      "quand": "2026-12-23T21:06Z"
-     }
-    },
-    {
-     "joueur": "Tarik Biberovic",
-     "equipe": "Dallas Mavericks",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Biberovic (heel) is listed as questionable for Wednesday's game against the Kings.",
-     "change": {
-      "avant": "out",
-      "quand": "2026-12-23T23:07Z"
      }
     },
     {
@@ -42699,7 +42698,6 @@
    "releve": {
     "home_win": 0.222
    },
-   "handicap": "DAL -7.5",
    "pm": [
     {
      "sens": "plus de",
@@ -43413,7 +43411,6 @@
    "releve": {
     "home_win": 0.586
    },
-   "handicap": "LAL -3.5",
    "pm": [
     {
      "sens": "plus de",
@@ -43536,7 +43533,7 @@
       "cote_mini": 1.19,
       "tout_vert": true
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Yaxel Lendeborg",
@@ -43576,7 +43573,7 @@
       "cote_mini": 1.23,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Brandin Podziemski",
@@ -43616,7 +43613,46 @@
       "cote_mini": 1.33,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
+    },
+    {
+     "joueur": "Stephen Curry",
+     "equipe": "Golden State Warriors",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 1.5,
+     "cote": null,
+     "chance": 90.5,
+     "cote_mini": 1.1,
+     "ev": null,
+     "moyenne": 3.84,
+     "minutes": 27.7,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 15,
+     "postes_ok": false,
+     "defense": [
+      15,
+      20,
+      4
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 5.0,
+     "moy20": 4.65,
+     "min20": 28.9,
+     "monter": {
+      "ligne": 2.5,
+      "cote": null,
+      "chance": 78.2,
+      "cote_mini": 1.28,
+      "tout_vert": false
+     },
+     "cinq": "confirme"
     },
     {
      "joueur": "Yaxel Lendeborg",
@@ -43656,7 +43692,7 @@
       "cote_mini": 1.36,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Aaron Gordon",
@@ -43695,7 +43731,87 @@
       "chance": 64.5,
       "cote_mini": 1.55,
       "tout_vert": false
+     },
+     "cinq": "confirme"
+    },
+    {
+     "joueur": "Charles Bassey",
+     "equipe": "Golden State Warriors",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 89.2,
+     "cote_mini": 1.12,
+     "ev": null,
+     "moyenne": 10.55,
+     "minutes": 22.5,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 15,
+     "postes_ok": false,
+     "defense": [
+      16,
+      26,
+      15
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "forme5": 8.6,
+     "moy20": 10.5,
+     "min20": 21.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 63.7,
+      "cote_mini": 1.57,
+      "tout_vert": false
      }
+    },
+    {
+     "joueur": "Stephen Curry",
+     "equipe": "Golden State Warriors",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 14.5,
+     "cote": null,
+     "chance": 88.5,
+     "cote_mini": 1.13,
+     "ev": null,
+     "moyenne": 24.46,
+     "minutes": 27.7,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 16,
+     "postes_ok": false,
+     "defense": [
+      16,
+      26,
+      15
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "forme5": 27.4,
+     "moy20": 27.45,
+     "min20": 28.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 19.5,
+      "cote": null,
+      "chance": 74.9,
+      "cote_mini": 1.34,
+      "tout_vert": false
+     },
+     "cinq": "confirme"
     },
     {
      "joueur": "Aaron Gordon",
@@ -43705,12 +43821,12 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 88.8,
+     "chance": 88.4,
      "cote_mini": 1.13,
      "ev": null,
      "moyenne": 6.17,
      "minutes": 23.0,
-     "correction": "",
+     "correction": "rebonds corrigés des absents adverses (De'Anthony Melton) : x0.992",
      "poste": "F",
      "rang_poste": 25,
      "postes_ok": false,
@@ -43731,10 +43847,11 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 60.0,
-      "cote_mini": 1.67,
+      "chance": 59.4,
+      "cote_mini": 1.68,
       "tout_vert": false
-     }
+     },
+     "cinq": "confirme"
     },
     {
      "joueur": "Brandin Podziemski",
@@ -43774,7 +43891,7 @@
       "cote_mini": 1.47,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Brandon Ingram",
@@ -43813,7 +43930,7 @@
       "cote_mini": 1.49,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Gui Santos",
@@ -43853,7 +43970,7 @@
       "cote_mini": 1.79,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Brandon Ingram",
@@ -43863,12 +43980,12 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 84.6,
-     "cote_mini": 1.18,
+     "chance": 84.1,
+     "cote_mini": 1.19,
      "ev": null,
      "moyenne": 4.75,
      "minutes": 29.8,
-     "correction": "",
+     "correction": "rebonds corrigés des absents adverses (De'Anthony Melton) : x0.992",
      "poste": "F",
      "rang_poste": 25,
      "postes_ok": false,
@@ -43889,11 +44006,51 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 49.1,
-      "cote_mini": 2.04,
+      "chance": 48.5,
+      "cote_mini": 2.06,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
+    },
+    {
+     "joueur": "Stephen Curry",
+     "equipe": "Golden State Warriors",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 83.7,
+     "cote_mini": 1.19,
+     "ev": null,
+     "moyenne": 4.4,
+     "minutes": 27.7,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 19,
+     "postes_ok": true,
+     "defense": [
+      19,
+      21,
+      24
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "forme5": 4.8,
+     "moy20": 4.1,
+     "min20": 28.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 54.9,
+      "cote_mini": 1.82,
+      "tout_vert": false
+     },
+     "cinq": "confirme"
     },
     {
      "joueur": "Yaxel Lendeborg",
@@ -43933,7 +44090,7 @@
       "cote_mini": 1.93,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Brook Lopez",
@@ -43972,8 +44129,7 @@
       "chance": 53.4,
       "cote_mini": 1.87,
       "tout_vert": false
-     },
-     "cinq": "probable"
+     }
     },
     {
      "joueur": "Brandon Ingram",
@@ -44013,7 +44169,7 @@
       "cote_mini": 2.0,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Brandin Podziemski",
@@ -44053,7 +44209,7 @@
       "cote_mini": 2.13,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Yaxel Lendeborg",
@@ -44093,7 +44249,7 @@
       "cote_mini": 1.99,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Brandon Ingram",
@@ -44133,66 +44289,11 @@
       "cote_mini": 2.28,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     }
    ],
    "toutes": [],
-   "ecartees": [
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Stephen Curry : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)",
-    "Charles Bassey : Day-To-Day (ESPN)"
-   ],
+   "ecartees": [],
    "tipoff_utc": "2026-12-24T03:30:00Z",
    "equipes": [
     "Golden State Warriors",
@@ -44236,63 +44337,6 @@
      "detail": "Moody (knee) participated in parts of Wednesday's practice and will continue to increase his on-court workload during practice in the coming"
     },
     {
-     "joueur": "Charles Bassey",
-     "equipe": "Golden State Warriors",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Bassey (illness) is probable for Wednesday's game against the Clippers.",
-     "moy": [
-      10.5,
-      7.5,
-      1.4,
-      21.1
-     ],
-     "manques": 0,
-     "important": false,
-     "change": {
-      "avant": "présent",
-      "quand": "2026-12-23T21:06Z"
-     }
-    },
-    {
-     "joueur": "Draymond Green",
-     "equipe": "Golden State Warriors",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Green (left abdominal injury management) is questionable for Wednesday's game against the Clippers",
-     "moy": [
-      4.2,
-      4.7,
-      5.8,
-      26.2
-     ],
-     "manques": 3,
-     "important": false,
-     "change": {
-      "avant": "out",
-      "quand": "2026-12-23T21:06Z"
-     }
-    },
-    {
-     "joueur": "Stephen Curry",
-     "equipe": "Golden State Warriors",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Curry (right elbow injury management) is questionable for Wednesday's game against the Clippers.",
-     "moy": [
-      27.4,
-      3.5,
-      4.1,
-      28.9
-     ],
-     "manques": 1,
-     "important": true,
-     "change": {
-      "avant": "out",
-      "quand": "2026-12-23T15:27Z"
-     }
-    },
-    {
      "joueur": "Bradley Beal",
      "equipe": "LA Clippers",
      "statut": "out",
@@ -44326,7 +44370,7 @@
      "equipe": "LA Clippers",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Wagler (groin) has been ruled out for Wednesday's game against the Warriors, NBA writer Justin Russo reports.",
+     "detail": "Head coach Tyronn Lue said that Wagler is day-to-day due to groin soreness, Tomer Azarly of ClutchPoints.com reports.",
      "moy": [
       10.9,
       3.1,
@@ -44344,7 +44388,7 @@
    "releve": {
     "home_win": 0.31
    },
-   "handicap": "GS -4.5",
+   "handicap": "GS -5.5",
    "pm": [
     {
      "sens": "plus de",
@@ -44368,7 +44412,31 @@
       "vert",
       "vert"
      ],
-     "cinq": "probable"
+     "cinq": "confirme"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 4.5,
+     "chance_moy": 54.9,
+     "ligne70": 2.5,
+     "chance70": 83.7,
+     "joueur": "Stephen Curry",
+     "equipe": "Golden State Warriors",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 4.4,
+     "minutes": 27.7,
+     "defense": [
+      19,
+      21,
+      24
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "cinq": "confirme"
     },
     {
      "sens": "plus de",
@@ -44392,7 +44460,7 @@
       "vert",
       "vert"
      ],
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "sens": "plus de",
@@ -44416,7 +44484,7 @@
       "vert",
       "orange"
      ],
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "sens": "plus de",
@@ -44440,7 +44508,7 @@
       "vert",
       "orange"
      ],
-     "cinq": "probable"
+     "cinq": "confirme"
     }
    ],
    "aide": {
@@ -44464,7 +44532,20 @@
      "Aaron Gordon": -2.4,
      "Brandon Ingram": -4.1
     }
-   }
+   },
+   "retours": [
+    {
+     "joueur": "Stephen Curry",
+     "equipe": "Golden State Warriors",
+     "moy": [
+      27.4,
+      3.5,
+      4.1,
+      28.9
+     ],
+     "quand": "2026-12-24T03:21Z"
+    }
+   ]
   },
   {
    "ligue": "NBL",
