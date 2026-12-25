@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T10:56Z",
+ "maj": "2026-12-25T11:26Z",
  "jours": {
   "2026-12-25": [
    {
@@ -49,6 +49,50 @@
     "cote_mini": 1.22
    },
    {
+    "match": "SAS@NYK",
+    "equipes": [
+     "San Antonio Spurs",
+     "New York Knicks"
+    ],
+    "tipoff_utc": "2026-12-25T17:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Tobias Harris",
+    "equipe": "San Antonio Spurs",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.72,
+    "chance": 65.0,
+    "texte": "plus de 4,5 rebonds",
+    "reel": [
+     17,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      17,
+      20
+     ]
+    ],
+    "nouveau": 5,
+    "gain": 11.8,
+    "cote_mini": 1.54
+   },
+   {
     "match": "DEN@GSW",
     "equipes": [
      "Denver Nuggets",
@@ -92,6 +136,49 @@
     ],
     "gain": 11.6,
     "cote_mini": 1.49
+   },
+   {
+    "match": "SAS@NYK",
+    "equipes": [
+     "San Antonio Spurs",
+     "New York Knicks"
+    ],
+    "tipoff_utc": "2026-12-25T17:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Karl-Anthony Towns",
+    "equipe": "New York Knicks",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 19.5,
+    "cote": 1.84,
+    "chance": 60.3,
+    "texte": "plus de 19,5 points",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "gain": 11.0,
+    "cote_mini": 1.66
    },
    {
     "match": "SAS@NYK",
