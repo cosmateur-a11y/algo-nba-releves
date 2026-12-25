@@ -1,7 +1,50 @@
 {
- "maj": "2026-12-25T10:10Z",
+ "maj": "2026-12-25T10:20Z",
  "jours": {
   "2026-12-25": [
+   {
+    "match": "SAS@NYK",
+    "equipes": [
+     "San Antonio Spurs",
+     "New York Knicks"
+    ],
+    "tipoff_utc": "2026-12-25T17:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Karl-Anthony Towns",
+    "equipe": "New York Knicks",
+    "stat": "tp",
+    "cat": 3,
+    "sens": "plus",
+    "ligne": 1.5,
+    "cote": 2.1,
+    "chance": 54.6,
+    "texte": "plus de 1,5 tirs à 3 pts",
+    "reel": [
+     12,
+     20
+    ],
+    "dix": [
+     5,
+     10
+    ],
+    "forme": [
+     [
+      2,
+      5
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      12,
+      20
+     ]
+    ],
+    "gain": 14.7,
+    "cote_mini": 1.84
+   },
    {
     "match": "DEN@GSW",
     "equipes": [
@@ -47,6 +90,94 @@
     "nouveau": 3,
     "gain": 13.4,
     "cote_mini": 1.22
+   },
+   {
+    "match": "DEN@GSW",
+    "equipes": [
+     "Denver Nuggets",
+     "Golden State Warriors"
+    ],
+    "tipoff_utc": "2026-12-26T03:30:00Z",
+    "doutes": [
+     "Stephen Curry"
+    ],
+    "type": "joueur",
+    "cible": "Brandin Podziemski",
+    "equipe": "Golden State Warriors",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 14.5,
+    "cote": 1.66,
+    "chance": 67.2,
+    "texte": "plus de 14,5 points",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "gain": 11.6,
+    "cote_mini": 1.49
+   },
+   {
+    "match": "SAS@NYK",
+    "equipes": [
+     "San Antonio Spurs",
+     "New York Knicks"
+    ],
+    "tipoff_utc": "2026-12-25T17:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Stephon Castle",
+    "equipe": "San Antonio Spurs",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 14.5,
+    "cote": 1.56,
+    "chance": 67.9,
+    "texte": "plus de 14,5 points",
+    "reel": [
+     17,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      17,
+      20
+     ]
+    ],
+    "gain": 5.9,
+    "cote_mini": 1.48
    },
    {
     "match": "SAS@NYK",
