@@ -39856,9 +39856,11 @@
       "cote": null,
       "chance": 82.7,
       "cote_mini": 1.21,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.12
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.02
     },
     {
      "joueur": "Julian Champagnie",
@@ -39896,9 +39898,11 @@
       "cote": null,
       "chance": 73.9,
       "cote_mini": 1.35,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.19
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.04
     },
     {
      "joueur": "OG Anunoby",
@@ -39936,9 +39940,11 @@
       "cote": null,
       "chance": 64.6,
       "cote_mini": 1.55,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.42
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.08
     },
     {
      "joueur": "Stephon Castle",
@@ -39976,9 +39982,11 @@
       "cote": null,
       "chance": 66.9,
       "cote_mini": 1.49,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.36
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.07
     },
     {
      "joueur": "Victor Wembanyama",
@@ -40016,9 +40024,11 @@
       "cote": null,
       "chance": 73.0,
       "cote_mini": 1.37,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.26
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.12
     },
     {
      "joueur": "Victor Wembanyama",
@@ -40056,9 +40066,11 @@
       "cote": null,
       "chance": 63.1,
       "cote_mini": 1.58,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.32
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.06
     },
     {
      "joueur": "Julian Champagnie",
@@ -40096,9 +40108,11 @@
       "cote": null,
       "chance": 51.4,
       "cote_mini": 1.95,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.44
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.05
     },
     {
      "joueur": "Devin Vassell",
@@ -40136,9 +40150,11 @@
       "cote": null,
       "chance": 55.8,
       "cote_mini": 1.79,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.39
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.08
     },
     {
      "joueur": "Karl-Anthony Towns",
@@ -40176,9 +40192,11 @@
       "cote": null,
       "chance": 54.4,
       "cote_mini": 1.84,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.66
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.13
     }
    ],
    "toutes": [],
@@ -40316,70 +40334,80 @@
      "equipe": "San Antonio Spurs",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 91.5
+     "chance": 91.5,
+     "cw": 1.04
     },
     {
      "joueur": "Dylan Harper",
      "equipe": "San Antonio Spurs",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 91.3
+     "chance": 91.3,
+     "cw": 1.07
     },
     {
      "joueur": "Stephon Castle",
      "equipe": "San Antonio Spurs",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 89.9
+     "chance": 89.9,
+     "cw": 1.12
     },
     {
      "joueur": "Devin Vassell",
      "equipe": "San Antonio Spurs",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.0
+     "chance": 89.0,
+     "cw": 1.05
     },
     {
      "joueur": "Jalen Brunson",
      "equipe": "New York Knicks",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 88.9
+     "chance": 88.9,
+     "cw": 1.05
     },
     {
      "joueur": "OG Anunoby",
      "equipe": "New York Knicks",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 88.3
+     "chance": 88.3,
+     "cw": 1.08
     },
     {
      "joueur": "Stephon Castle",
      "equipe": "San Antonio Spurs",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 88.1
+     "chance": 88.1,
+     "cw": 1.07
     },
     {
      "joueur": "OG Anunoby",
      "equipe": "New York Knicks",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 88.0
+     "chance": 88.0,
+     "cw": 1.07
     },
     {
      "joueur": "Victor Wembanyama",
      "equipe": "San Antonio Spurs",
      "stat": "pts",
      "ligne": 19.5,
-     "chance": 87.7
+     "chance": 87.7,
+     "cw": 1.12
     },
     {
      "joueur": "Josh Hart",
      "equipe": "New York Knicks",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 86.9
+     "chance": 86.9,
+     "cw": 1.12
     }
    ],
    "fun2": [
@@ -40388,259 +40416,296 @@
      "equipe": "San Antonio Spurs",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.0
+     "chance": 89.0,
+     "cw": 1.05
     },
     {
      "joueur": "Devin Vassell",
      "equipe": "San Antonio Spurs",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 82.8
+     "chance": 82.8,
+     "cw": 1.08
     },
     {
      "joueur": "Julian Champagnie",
      "equipe": "San Antonio Spurs",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 83.8
+     "chance": 83.8,
+     "cw": 1.05
     },
     {
      "joueur": "Julian Champagnie",
      "equipe": "San Antonio Spurs",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 83.0
+     "chance": 83.0,
+     "cw": 1.08
     },
     {
      "joueur": "Julian Champagnie",
      "equipe": "San Antonio Spurs",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 91.5
+     "chance": 91.5,
+     "cw": 1.04
     },
     {
      "joueur": "Stephon Castle",
      "equipe": "San Antonio Spurs",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 89.9
+     "chance": 89.9,
+     "cw": 1.12
     },
     {
      "joueur": "Stephon Castle",
      "equipe": "San Antonio Spurs",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 79.1
+     "chance": 79.1,
+     "cw": 1.09
     },
     {
      "joueur": "Stephon Castle",
      "equipe": "San Antonio Spurs",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 95.4
+     "chance": 95.4,
+     "cw": 1.02
     },
     {
      "joueur": "Stephon Castle",
      "equipe": "San Antonio Spurs",
      "stat": "passes",
      "ligne": 4.5,
-     "chance": 82.5
+     "chance": 82.5,
+     "cw": 1.12
     },
     {
      "joueur": "Stephon Castle",
      "equipe": "San Antonio Spurs",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 88.1
+     "chance": 88.1,
+     "cw": 1.07
     },
     {
      "joueur": "Dylan Harper",
      "equipe": "San Antonio Spurs",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 91.3
+     "chance": 91.3,
+     "cw": 1.07
     },
     {
      "joueur": "Dylan Harper",
      "equipe": "San Antonio Spurs",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 84.9
+     "chance": 84.9,
+     "cw": 1.08
     },
     {
      "joueur": "Dylan Harper",
      "equipe": "San Antonio Spurs",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 80.4
+     "chance": 80.4,
+     "cw": 1.09
     },
     {
      "joueur": "Victor Wembanyama",
      "equipe": "San Antonio Spurs",
      "stat": "pts",
      "ligne": 19.5,
-     "chance": 87.7
+     "chance": 87.7,
+     "cw": 1.12
     },
     {
      "joueur": "Victor Wembanyama",
      "equipe": "San Antonio Spurs",
      "stat": "rebonds",
      "ligne": 6.5,
-     "chance": 92.7
+     "chance": 92.7,
+     "cw": 1.05
     },
     {
      "joueur": "Victor Wembanyama",
      "equipe": "San Antonio Spurs",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 86.4
+     "chance": 86.4,
+     "cw": 1.06
     },
     {
      "joueur": "Tobias Harris",
      "equipe": "San Antonio Spurs",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 84.5
+     "chance": 84.5,
+     "cw": 1.14
     },
     {
      "joueur": "Josh Hart",
      "equipe": "New York Knicks",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 82.0
+     "chance": 82.0,
+     "cw": 1.09
     },
     {
      "joueur": "Josh Hart",
      "equipe": "New York Knicks",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 95.5
+     "chance": 95.5,
+     "cw": 1.02
     },
     {
      "joueur": "Josh Hart",
      "equipe": "New York Knicks",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 82.7
+     "chance": 82.7,
+     "cw": 1.12
     },
     {
      "joueur": "Josh Hart",
      "equipe": "New York Knicks",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 86.9
+     "chance": 86.9,
+     "cw": 1.12
     },
     {
      "joueur": "Josh Hart",
      "equipe": "New York Knicks",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 81.0
+     "chance": 81.0,
+     "cw": 1.14
     },
     {
      "joueur": "Karl-Anthony Towns",
      "equipe": "New York Knicks",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 95.0
+     "chance": 95.0,
+     "cw": 1.06
     },
     {
      "joueur": "Karl-Anthony Towns",
      "equipe": "New York Knicks",
      "stat": "pts",
      "ligne": 14.5,
-     "chance": 83.4
+     "chance": 83.4,
+     "cw": 1.23
     },
     {
      "joueur": "Karl-Anthony Towns",
      "equipe": "New York Knicks",
      "stat": "rebonds",
      "ligne": 6.5,
-     "chance": 97.1
+     "chance": 97.1,
+     "cw": 1.03
     },
     {
      "joueur": "Karl-Anthony Towns",
      "equipe": "New York Knicks",
      "stat": "rebonds",
      "ligne": 9.5,
-     "chance": 83.7
+     "chance": 83.7,
+     "cw": 1.16
     },
     {
      "joueur": "Karl-Anthony Towns",
      "equipe": "New York Knicks",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 77.7
+     "chance": 77.7,
+     "cw": 1.25
     },
     {
      "joueur": "Karl-Anthony Towns",
      "equipe": "New York Knicks",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 81.6
+     "chance": 81.6,
+     "cw": 1.13
     },
     {
      "joueur": "Mikal Bridges",
      "equipe": "New York Knicks",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 76.5
+     "chance": 76.5,
+     "cw": 1.19
     },
     {
      "joueur": "Mikal Bridges",
      "equipe": "New York Knicks",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 86.2
+     "chance": 86.2,
+     "cw": 1.08
     },
     {
      "joueur": "Jalen Brunson",
      "equipe": "New York Knicks",
      "stat": "pts",
      "ligne": 14.5,
-     "chance": 92.2
+     "chance": 92.2,
+     "cw": 1.08
     },
     {
      "joueur": "Jalen Brunson",
      "equipe": "New York Knicks",
      "stat": "pts",
      "ligne": 19.5,
-     "chance": 77.9
+     "chance": 77.9,
+     "cw": 1.22
     },
     {
      "joueur": "Jalen Brunson",
      "equipe": "New York Knicks",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 92.6
+     "chance": 92.6,
+     "cw": 1.05
     },
     {
      "joueur": "Jalen Brunson",
      "equipe": "New York Knicks",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 88.9
+     "chance": 88.9,
+     "cw": 1.05
     },
     {
      "joueur": "OG Anunoby",
      "equipe": "New York Knicks",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 85.1
+     "chance": 85.1,
+     "cw": 1.13
     },
     {
      "joueur": "OG Anunoby",
      "equipe": "New York Knicks",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 88.3
+     "chance": 88.3,
+     "cw": 1.08
     },
     {
      "joueur": "OG Anunoby",
      "equipe": "New York Knicks",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 88.0
+     "chance": 88.0,
+     "cw": 1.07
     }
    ],
    "pm": [
@@ -41195,9 +41260,11 @@
       "cote": null,
       "chance": 78.8,
       "cote_mini": 1.27,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.14
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.02
     },
     {
      "joueur": "Giannis Antetokounmpo",
@@ -41235,9 +41302,11 @@
       "cote": null,
       "chance": 80.0,
       "cote_mini": 1.25,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.19
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.07
     },
     {
      "joueur": "Giannis Antetokounmpo",
@@ -41275,9 +41344,11 @@
       "cote": null,
       "chance": 72.7,
       "cote_mini": 1.38,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.19
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.04
     },
     {
      "joueur": "Derrick White",
@@ -41315,9 +41386,11 @@
       "cote": null,
       "chance": 64.7,
       "cote_mini": 1.55,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.22
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.05
     },
     {
      "joueur": "Derrick White",
@@ -41355,9 +41428,11 @@
       "cote": null,
       "chance": 55.0,
       "cote_mini": 1.82,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.42
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.08
     },
     {
      "joueur": "Giannis Antetokounmpo",
@@ -41395,9 +41470,11 @@
       "cote": null,
       "chance": 55.0,
       "cote_mini": 1.82,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.5
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.1
     },
     {
      "joueur": "Payton Pritchard",
@@ -41435,8 +41512,10 @@
       "cote": null,
       "chance": 52.7,
       "cote_mini": 1.9,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.2
+     },
+     "cw": 1.04
     },
     {
      "joueur": "Derrick White",
@@ -41474,9 +41553,11 @@
       "cote": null,
       "chance": 44.3,
       "cote_mini": 2.26,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.49
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.13
     }
    ],
    "toutes": [],
@@ -41517,161 +41598,184 @@
      "equipe": "Miami Heat",
      "stat": "pts",
      "ligne": 14.5,
-     "chance": 92.7
+     "chance": 92.7,
+     "cw": 1.07
     },
     {
      "joueur": "Giannis Antetokounmpo",
      "equipe": "Miami Heat",
      "stat": "pts",
      "ligne": 19.5,
-     "chance": 80.0
+     "chance": 80.0,
+     "cw": 1.19
     },
     {
      "joueur": "Giannis Antetokounmpo",
      "equipe": "Miami Heat",
      "stat": "rebonds",
      "ligne": 6.5,
-     "chance": 91.9
+     "chance": 91.9,
+     "cw": 1.04
     },
     {
      "joueur": "Giannis Antetokounmpo",
      "equipe": "Miami Heat",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 83.7
+     "chance": 83.7,
+     "cw": 1.1
     },
     {
      "joueur": "Bam Adebayo",
      "equipe": "Miami Heat",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 88.6
+     "chance": 88.6,
+     "cw": 1.07
     },
     {
      "joueur": "Bam Adebayo",
      "equipe": "Miami Heat",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 89.2
+     "chance": 89.2,
+     "cw": 1.04
     },
     {
      "joueur": "Davion Mitchell",
      "equipe": "Miami Heat",
      "stat": "passes",
      "ligne": 4.5,
-     "chance": 87.9
+     "chance": 87.9,
+     "cw": 1.09
     },
     {
      "joueur": "Davion Mitchell",
      "equipe": "Miami Heat",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 78.9
+     "chance": 78.9,
+     "cw": 1.1
     },
     {
      "joueur": "Pelle Larsson",
      "equipe": "Miami Heat",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 82.7
+     "chance": 82.7,
+     "cw": 1.05
     },
     {
      "joueur": "Klay Thompson",
      "equipe": "Miami Heat",
      "stat": "trois-points",
      "ligne": 1.5,
-     "chance": 82.4
+     "chance": 82.4,
+     "cw": 1.09
     },
     {
      "joueur": "Derrick White",
      "equipe": "Boston Celtics",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 76.6
+     "chance": 76.6,
+     "cw": 1.13
     },
     {
      "joueur": "Derrick White",
      "equipe": "Boston Celtics",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 85.5
+     "chance": 85.5,
+     "cw": 1.08
     },
     {
      "joueur": "Derrick White",
      "equipe": "Boston Celtics",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 86.6
+     "chance": 86.6,
+     "cw": 1.05
     },
     {
      "joueur": "Jayson Tatum",
      "equipe": "Boston Celtics",
      "stat": "pts",
      "ligne": 19.5,
-     "chance": 84.1
+     "chance": 84.1,
+     "cw": 1.16
     },
     {
      "joueur": "Jayson Tatum",
      "equipe": "Boston Celtics",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 88.6
+     "chance": 88.6,
+     "cw": 1.07
     },
     {
      "joueur": "Jayson Tatum",
      "equipe": "Boston Celtics",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 93.7
+     "chance": 93.7,
+     "cw": 1.02
     },
     {
      "joueur": "Jayson Tatum",
      "equipe": "Boston Celtics",
      "stat": "passes",
      "ligne": 4.5,
-     "chance": 78.8
+     "chance": 78.8,
+     "cw": 1.14
     },
     {
      "joueur": "Jayson Tatum",
      "equipe": "Boston Celtics",
      "stat": "trois-points",
      "ligne": 1.5,
-     "chance": 78.7
+     "chance": 78.7,
+     "cw": 1.12
     },
     {
      "joueur": "Payton Pritchard",
      "equipe": "Boston Celtics",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 80.7
+     "chance": 80.7,
+     "cw": 1.04
     },
     {
      "joueur": "Paul George",
      "equipe": "Boston Celtics",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 88.5
+     "chance": 88.5,
+     "cw": 1.06
     },
     {
      "joueur": "Paul George",
      "equipe": "Boston Celtics",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 81.9
+     "chance": 81.9,
+     "cw": 1.09
     },
     {
      "joueur": "Paul George",
      "equipe": "Boston Celtics",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 92.7
+     "chance": 92.7,
+     "cw": 1.02
     },
     {
      "joueur": "Paul George",
      "equipe": "Boston Celtics",
      "stat": "trois-points",
      "ligne": 1.5,
-     "chance": 77.5
+     "chance": 77.5,
+     "cw": 1.12
     },
     {
      "joueur": "Mitchell Robinson",
@@ -41685,14 +41789,16 @@
      "equipe": "Boston Celtics",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 82.5
+     "chance": 82.5,
+     "cw": 1.05
     },
     {
      "joueur": "Neemias Queta",
      "equipe": "Boston Celtics",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 82.9
+     "chance": 82.9,
+     "cw": 1.11
     }
    ],
    "fun": [
@@ -41701,7 +41807,8 @@
      "equipe": "Miami Heat",
      "stat": "rebonds",
      "ligne": 6.5,
-     "chance": 91.9
+     "chance": 91.9,
+     "cw": 1.04
     },
     {
      "joueur": "Mitchell Robinson",
@@ -41715,56 +41822,64 @@
      "equipe": "Miami Heat",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 89.2
+     "chance": 89.2,
+     "cw": 1.04
     },
     {
      "joueur": "Jayson Tatum",
      "equipe": "Boston Celtics",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 88.6
+     "chance": 88.6,
+     "cw": 1.07
     },
     {
      "joueur": "Bam Adebayo",
      "equipe": "Miami Heat",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 88.6
+     "chance": 88.6,
+     "cw": 1.07
     },
     {
      "joueur": "Paul George",
      "equipe": "Boston Celtics",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 88.5
+     "chance": 88.5,
+     "cw": 1.06
     },
     {
      "joueur": "Davion Mitchell",
      "equipe": "Miami Heat",
      "stat": "passes",
      "ligne": 4.5,
-     "chance": 87.9
+     "chance": 87.9,
+     "cw": 1.09
     },
     {
      "joueur": "Derrick White",
      "equipe": "Boston Celtics",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 86.6
+     "chance": 86.6,
+     "cw": 1.05
     },
     {
      "joueur": "Derrick White",
      "equipe": "Boston Celtics",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 85.5
+     "chance": 85.5,
+     "cw": 1.08
     },
     {
      "joueur": "Jayson Tatum",
      "equipe": "Boston Celtics",
      "stat": "pts",
      "ligne": 19.5,
-     "chance": 84.1
+     "chance": 84.1,
+     "cw": 1.16
     }
    ],
    "pm": [],
@@ -42094,9 +42209,11 @@
       "cote": null,
       "chance": 64.5,
       "cote_mini": 1.55,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.22
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.08
     },
     {
      "joueur": "VJ Edgecombe",
@@ -42214,9 +42331,11 @@
       "cote": null,
       "chance": 56.0,
       "cote_mini": 1.79,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.29
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.05
     },
     {
      "joueur": "Tyrese Maxey",
@@ -42254,9 +42373,11 @@
       "cote": null,
       "chance": 54.5,
       "cote_mini": 1.83,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.55
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.11
     },
     {
      "joueur": "Tyrese Maxey",
@@ -42294,9 +42415,11 @@
       "cote": null,
       "chance": 56.2,
       "cote_mini": 1.78,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.25
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.05
     },
     {
      "joueur": "VJ Edgecombe",
@@ -42374,9 +42497,11 @@
       "cote": null,
       "chance": 55.2,
       "cote_mini": 1.81,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.34
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.13
     },
     {
      "joueur": "VJ Edgecombe",
@@ -42494,9 +42619,11 @@
       "cote": null,
       "chance": 45.2,
       "cote_mini": 2.21,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.71
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.14
     }
    ],
    "toutes": [],
@@ -42624,42 +42751,48 @@
      "equipe": "Philadelphia 76ers",
      "stat": "pts",
      "ligne": 14.5,
-     "chance": 77.4
+     "chance": 77.4,
+     "cw": 1.13
     },
     {
      "joueur": "Jaylen Brown",
      "equipe": "Philadelphia 76ers",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 84.2
+     "chance": 84.2,
+     "cw": 1.05
     },
     {
      "joueur": "Jaylen Brown",
      "equipe": "Philadelphia 76ers",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 75.0
+     "chance": 75.0,
+     "cw": 1.14
     },
     {
      "joueur": "Tyrese Maxey",
      "equipe": "Philadelphia 76ers",
      "stat": "pts",
      "ligne": 14.5,
-     "chance": 87.7
+     "chance": 87.7,
+     "cw": 1.08
     },
     {
      "joueur": "Tyrese Maxey",
      "equipe": "Philadelphia 76ers",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 83.2
+     "chance": 83.2,
+     "cw": 1.11
     },
     {
      "joueur": "Tyrese Maxey",
      "equipe": "Philadelphia 76ers",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 81.5
+     "chance": 81.5,
+     "cw": 1.05
     },
     {
      "joueur": "VJ Edgecombe",
@@ -42766,7 +42899,8 @@
      "equipe": "Philadelphia 76ers",
      "stat": "pts",
      "ligne": 14.5,
-     "chance": 87.7
+     "chance": 87.7,
+     "cw": 1.08
     },
     {
      "joueur": "VJ Edgecombe",
@@ -42787,14 +42921,16 @@
      "equipe": "Philadelphia 76ers",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 84.2
+     "chance": 84.2,
+     "cw": 1.05
     },
     {
      "joueur": "Tyrese Maxey",
      "equipe": "Philadelphia 76ers",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 83.2
+     "chance": 83.2,
+     "cw": 1.11
     },
     {
      "joueur": "VJ Edgecombe",
@@ -43097,9 +43233,11 @@
       "cote": null,
       "chance": 77.1,
       "cote_mini": 1.3,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.21
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.1
     },
     {
      "joueur": "Jaden McDaniels",
@@ -43137,9 +43275,11 @@
       "cote": null,
       "chance": 73.6,
       "cote_mini": 1.36,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.21
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.04
     },
     {
      "joueur": "Isaiah Hartenstein",
@@ -43177,9 +43317,11 @@
       "cote": null,
       "chance": 68.5,
       "cote_mini": 1.46,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.27
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.06
     },
     {
      "joueur": "Kenrich Williams",
@@ -43217,9 +43359,11 @@
       "cote": null,
       "chance": 60.3,
       "cote_mini": 1.66,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.59
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.07
     },
     {
      "joueur": "Rudy Gobert",
@@ -43257,9 +43401,11 @@
       "cote": null,
       "chance": 55.4,
       "cote_mini": 1.81,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.45
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.05
     },
     {
      "joueur": "Jonathan Kuminga",
@@ -43297,9 +43443,11 @@
       "cote": null,
       "chance": 63.1,
       "cote_mini": 1.58,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.24
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.04
     },
     {
      "joueur": "Rudy Gobert",
@@ -43337,9 +43485,11 @@
       "cote": null,
       "chance": 55.4,
       "cote_mini": 1.81,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.29
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.06
     },
     {
      "joueur": "Jared McCain",
@@ -43377,9 +43527,11 @@
       "cote": null,
       "chance": 66.9,
       "cote_mini": 1.49,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.44
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.12
     },
     {
      "joueur": "Aday Mara",
@@ -43417,8 +43569,10 @@
       "cote": null,
       "chance": 70.2,
       "cote_mini": 1.42,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.2
+     },
+     "cw": 1.05
     },
     {
      "joueur": "Bennett Stirtz",
@@ -43456,9 +43610,11 @@
       "cote": null,
       "chance": 54.7,
       "cote_mini": 1.83,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.61
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.07
     },
     {
      "joueur": "LaMelo Ball",
@@ -43496,9 +43652,11 @@
       "cote": null,
       "chance": 66.3,
       "cote_mini": 1.51,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.17
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.06
     },
     {
      "joueur": "Ayo Dosunmu",
@@ -43536,9 +43694,11 @@
       "cote": null,
       "chance": 58.0,
       "cote_mini": 1.72,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.35
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.07
     },
     {
      "joueur": "Jaden McDaniels",
@@ -43576,9 +43736,11 @@
       "cote": null,
       "chance": 57.2,
       "cote_mini": 1.75,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.35
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.09
     },
     {
      "joueur": "Bones Hyland",
@@ -43655,9 +43817,11 @@
       "cote": null,
       "chance": 50.9,
       "cote_mini": 1.96,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.5
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.1
     },
     {
      "joueur": "Jonathan Kuminga",
@@ -43695,9 +43859,11 @@
       "cote": null,
       "chance": 56.2,
       "cote_mini": 1.78,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.53
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.14
     },
     {
      "joueur": "Shai Gilgeous-Alexander",
@@ -43735,9 +43901,11 @@
       "cote": null,
       "chance": 43.3,
       "cote_mini": 2.31,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.84
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.17
     },
     {
      "joueur": "Jonathan Kuminga",
@@ -43775,9 +43943,11 @@
       "cote": null,
       "chance": 48.2,
       "cote_mini": 2.07,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.57
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.11
     }
    ],
    "toutes": [],
@@ -43974,70 +44144,80 @@
      "equipe": "Minnesota Timberwolves",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 91.8
+     "chance": 91.8,
+     "cw": 1.04
     },
     {
      "joueur": "Isaiah Hartenstein",
      "equipe": "Oklahoma City Thunder",
      "stat": "rebonds",
      "ligne": 6.5,
-     "chance": 91.4
+     "chance": 91.4,
+     "cw": 1.06
     },
     {
      "joueur": "Jared McCain",
      "equipe": "Oklahoma City Thunder",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 90.2
+     "chance": 90.2,
+     "cw": 1.05
     },
     {
      "joueur": "Kenrich Williams",
      "equipe": "Oklahoma City Thunder",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.2
+     "chance": 89.2,
+     "cw": 1.07
     },
     {
      "joueur": "Rudy Gobert",
      "equipe": "Minnesota Timberwolves",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.1
+     "chance": 89.1,
+     "cw": 1.05
     },
     {
      "joueur": "Shai Gilgeous-Alexander",
      "equipe": "Oklahoma City Thunder",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 88.8
+     "chance": 88.8,
+     "cw": 1.08
     },
     {
      "joueur": "Jonathan Kuminga",
      "equipe": "Minnesota Timberwolves",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 88.4
+     "chance": 88.4,
+     "cw": 1.04
     },
     {
      "joueur": "Rudy Gobert",
      "equipe": "Minnesota Timberwolves",
      "stat": "rebonds",
      "ligne": 6.5,
-     "chance": 87.8
+     "chance": 87.8,
+     "cw": 1.06
     },
     {
      "joueur": "Jared McCain",
      "equipe": "Oklahoma City Thunder",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 87.7
+     "chance": 87.7,
+     "cw": 1.12
     },
     {
      "joueur": "Aday Mara",
      "equipe": "Oklahoma City Thunder",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 86.8
+     "chance": 86.8,
+     "cw": 1.05
     }
    ],
    "fun2": [
@@ -44046,210 +44226,240 @@
      "equipe": "Oklahoma City Thunder",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.2
+     "chance": 89.2,
+     "cw": 1.07
     },
     {
      "joueur": "Kenrich Williams",
      "equipe": "Oklahoma City Thunder",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 79.7
+     "chance": 79.7,
+     "cw": 1.1
     },
     {
      "joueur": "Kenrich Williams",
      "equipe": "Oklahoma City Thunder",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 78.7
+     "chance": 78.7,
+     "cw": 1.14
     },
     {
      "joueur": "Isaiah Hartenstein",
      "equipe": "Oklahoma City Thunder",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 83.3
+     "chance": 83.3,
+     "cw": 1.06
     },
     {
      "joueur": "Isaiah Hartenstein",
      "equipe": "Oklahoma City Thunder",
      "stat": "rebonds",
      "ligne": 6.5,
-     "chance": 91.4
+     "chance": 91.4,
+     "cw": 1.06
     },
     {
      "joueur": "Shai Gilgeous-Alexander",
      "equipe": "Oklahoma City Thunder",
      "stat": "pts",
      "ligne": 19.5,
-     "chance": 92.7
+     "chance": 92.7,
+     "cw": 1.1
     },
     {
      "joueur": "Shai Gilgeous-Alexander",
      "equipe": "Oklahoma City Thunder",
      "stat": "pts",
      "ligne": 24.5,
-     "chance": 77.1
+     "chance": 77.1,
+     "cw": 1.21
     },
     {
      "joueur": "Shai Gilgeous-Alexander",
      "equipe": "Oklahoma City Thunder",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 77.5
+     "chance": 77.5,
+     "cw": 1.17
     },
     {
      "joueur": "Shai Gilgeous-Alexander",
      "equipe": "Oklahoma City Thunder",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 88.8
+     "chance": 88.8,
+     "cw": 1.08
     },
     {
      "joueur": "Shai Gilgeous-Alexander",
      "equipe": "Oklahoma City Thunder",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 81.6
+     "chance": 81.6,
+     "cw": 1.08
     },
     {
      "joueur": "Jared McCain",
      "equipe": "Oklahoma City Thunder",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 87.7
+     "chance": 87.7,
+     "cw": 1.12
     },
     {
      "joueur": "Jared McCain",
      "equipe": "Oklahoma City Thunder",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 90.2
+     "chance": 90.2,
+     "cw": 1.05
     },
     {
      "joueur": "Aday Mara",
      "equipe": "Oklahoma City Thunder",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 95.6
+     "chance": 95.6,
+     "cw": 1.02
     },
     {
      "joueur": "Aday Mara",
      "equipe": "Oklahoma City Thunder",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 79.5
+     "chance": 79.5,
+     "cw": 1.2
     },
     {
      "joueur": "Aday Mara",
      "equipe": "Oklahoma City Thunder",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 86.8
+     "chance": 86.8,
+     "cw": 1.05
     },
     {
      "joueur": "Bennett Stirtz",
      "equipe": "Oklahoma City Thunder",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 85.0
+     "chance": 85.0,
+     "cw": 1.07
     },
     {
      "joueur": "Bennett Stirtz",
      "equipe": "Oklahoma City Thunder",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 84.6
+     "chance": 84.6,
+     "cw": 1.08
     },
     {
      "joueur": "Rudy Gobert",
      "equipe": "Minnesota Timberwolves",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.1
+     "chance": 89.1,
+     "cw": 1.05
     },
     {
      "joueur": "Rudy Gobert",
      "equipe": "Minnesota Timberwolves",
      "stat": "rebonds",
      "ligne": 6.5,
-     "chance": 87.8
+     "chance": 87.8,
+     "cw": 1.06
     },
     {
      "joueur": "Ayo Dosunmu",
      "equipe": "Minnesota Timberwolves",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 85.2
+     "chance": 85.2,
+     "cw": 1.08
     },
     {
      "joueur": "Ayo Dosunmu",
      "equipe": "Minnesota Timberwolves",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 83.3
+     "chance": 83.3,
+     "cw": 1.07
     },
     {
      "joueur": "Jaden McDaniels",
      "equipe": "Minnesota Timberwolves",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 82.3
+     "chance": 82.3,
+     "cw": 1.09
     },
     {
      "joueur": "Jaden McDaniels",
      "equipe": "Minnesota Timberwolves",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 91.8
+     "chance": 91.8,
+     "cw": 1.04
     },
     {
      "joueur": "LaMelo Ball",
      "equipe": "Minnesota Timberwolves",
      "stat": "pts",
      "ligne": 14.5,
-     "chance": 75.4
+     "chance": 75.4,
+     "cw": 1.13
     },
     {
      "joueur": "LaMelo Ball",
      "equipe": "Minnesota Timberwolves",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 79.7
+     "chance": 79.7,
+     "cw": 1.09
     },
     {
      "joueur": "LaMelo Ball",
      "equipe": "Minnesota Timberwolves",
      "stat": "passes",
      "ligne": 4.5,
-     "chance": 77.6
+     "chance": 77.6,
+     "cw": 1.13
     },
     {
      "joueur": "LaMelo Ball",
      "equipe": "Minnesota Timberwolves",
      "stat": "trois-points",
      "ligne": 1.5,
-     "chance": 84.4
+     "chance": 84.4,
+     "cw": 1.06
     },
     {
      "joueur": "Jonathan Kuminga",
      "equipe": "Minnesota Timberwolves",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 79.0
+     "chance": 79.0,
+     "cw": 1.14
     },
     {
      "joueur": "Jonathan Kuminga",
      "equipe": "Minnesota Timberwolves",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 88.4
+     "chance": 88.4,
+     "cw": 1.04
     },
     {
      "joueur": "Jonathan Kuminga",
      "equipe": "Minnesota Timberwolves",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 76.7
+     "chance": 76.7,
+     "cw": 1.11
     },
     {
      "joueur": "Bones Hyland",
