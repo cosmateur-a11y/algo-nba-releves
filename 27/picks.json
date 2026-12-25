@@ -1,53 +1,7 @@
 {
- "maj": "2026-12-25T15:01Z",
+ "maj": "2026-12-25T18:31Z",
  "jours": {
   "2026-12-25": [
-   {
-    "match": "DEN@GSW",
-    "equipes": [
-     "Denver Nuggets",
-     "Golden State Warriors"
-    ],
-    "tipoff_utc": "2026-12-26T03:30:00Z",
-    "doutes": [
-     "Stephen Curry"
-    ],
-    "type": "joueur",
-    "cible": "Derrick Jones Jr.",
-    "equipe": "Denver Nuggets",
-    "stat": "reb",
-    "cat": 1,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.38,
-    "chance": 82.2,
-    "texte": "plus de 2,5 rebonds",
-    "reel": [
-     17,
-     20
-    ],
-    "dix": [
-     10,
-     10
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      10,
-      10
-     ],
-     [
-      17,
-      20
-     ]
-    ],
-    "nouveau": 3,
-    "gain": 13.4,
-    "cote_mini": 1.22
-   },
    {
     "match": "SAS@NYK",
     "equipes": [
@@ -93,51 +47,6 @@
     "cote_mini": 1.54
    },
    {
-    "match": "DEN@GSW",
-    "equipes": [
-     "Denver Nuggets",
-     "Golden State Warriors"
-    ],
-    "tipoff_utc": "2026-12-26T03:30:00Z",
-    "doutes": [
-     "Stephen Curry"
-    ],
-    "type": "joueur",
-    "cible": "Brandin Podziemski",
-    "equipe": "Golden State Warriors",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 14.5,
-    "cote": 1.66,
-    "chance": 67.2,
-    "texte": "plus de 14,5 points",
-    "reel": [
-     14,
-     20
-    ],
-    "dix": [
-     7,
-     10
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      7,
-      10
-     ],
-     [
-      14,
-      20
-     ]
-    ],
-    "gain": 11.6,
-    "cote_mini": 1.49
-   },
-   {
     "match": "SAS@NYK",
     "equipes": [
      "San Antonio Spurs",
@@ -179,51 +88,6 @@
     ],
     "gain": 11.0,
     "cote_mini": 1.66
-   },
-   {
-    "match": "DEN@GSW",
-    "equipes": [
-     "Denver Nuggets",
-     "Golden State Warriors"
-    ],
-    "tipoff_utc": "2026-12-26T03:30:00Z",
-    "doutes": [
-     "Stephen Curry"
-    ],
-    "type": "joueur",
-    "cible": "Brandin Podziemski",
-    "equipe": "Golden State Warriors",
-    "stat": "tp",
-    "cat": 3,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.94,
-    "chance": 55.4,
-    "texte": "plus de 2,5 tirs à 3 pts",
-    "reel": [
-     14,
-     20
-    ],
-    "dix": [
-     7,
-     10
-    ],
-    "forme": [
-     [
-      3,
-      5
-     ],
-     [
-      7,
-      10
-     ],
-     [
-      14,
-      20
-     ]
-    ],
-    "gain": 7.5,
-    "cote_mini": 1.81
    },
    {
     "match": "SAS@NYK",
@@ -310,6 +174,142 @@
     ],
     "gain": 2.4,
     "cote_mini": 1.29
+   },
+   {
+    "match": "DEN@GSW",
+    "equipes": [
+     "Denver Nuggets",
+     "Golden State Warriors"
+    ],
+    "tipoff_utc": "2026-12-26T03:30:00Z",
+    "doutes": [
+     "Stephen Curry"
+    ],
+    "type": "joueur",
+    "cible": "Derrick Jones Jr.",
+    "equipe": "Denver Nuggets",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.38,
+    "chance": 82.2,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     17,
+     20
+    ],
+    "dix": [
+     10,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      17,
+      20
+     ]
+    ],
+    "nouveau": 3,
+    "gain": 13.4,
+    "cote_mini": 1.22
+   },
+   {
+    "match": "DEN@GSW",
+    "equipes": [
+     "Denver Nuggets",
+     "Golden State Warriors"
+    ],
+    "tipoff_utc": "2026-12-26T03:30:00Z",
+    "doutes": [
+     "Stephen Curry"
+    ],
+    "type": "joueur",
+    "cible": "Brandin Podziemski",
+    "equipe": "Golden State Warriors",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 14.5,
+    "cote": 1.66,
+    "chance": 67.2,
+    "texte": "plus de 14,5 points",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "gain": 11.6,
+    "cote_mini": 1.49
+   },
+   {
+    "match": "DEN@GSW",
+    "equipes": [
+     "Denver Nuggets",
+     "Golden State Warriors"
+    ],
+    "tipoff_utc": "2026-12-26T03:30:00Z",
+    "doutes": [
+     "Stephen Curry"
+    ],
+    "type": "joueur",
+    "cible": "Brandin Podziemski",
+    "equipe": "Golden State Warriors",
+    "stat": "tp",
+    "cat": 3,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.94,
+    "chance": 55.4,
+    "texte": "plus de 2,5 tirs à 3 pts",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "gain": 7.5,
+    "cote_mini": 1.81
    }
   ]
  },
