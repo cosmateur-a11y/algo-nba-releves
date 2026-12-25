@@ -1957,7 +1957,9 @@
       "cote": null,
       "chance": 83.2,
       "cote_mini": 1.2,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.12,
+      "vraie": true
      }
     },
     {
@@ -1994,7 +1996,9 @@
       "cote": null,
       "chance": 76.8,
       "cote_mini": 1.3,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.1,
+      "vraie": true
      }
     },
     {
@@ -3993,14 +3997,18 @@
      "equipe": "Bahçeşehir Koleji",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 81.6
+     "chance": 81.6,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Aleksa Avramovic",
      "equipe": "Bahçeşehir Koleji",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 82.4
+     "chance": 82.4,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Aleksa Avramovic",
@@ -4014,14 +4022,18 @@
      "equipe": "Bahçeşehir Koleji",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 81.6
+     "chance": 81.6,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Malachi Flynn",
      "equipe": "Bahçeşehir Koleji",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 76.8
+     "chance": 76.8,
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Malachi Flynn",
@@ -4035,7 +4047,9 @@
      "equipe": "Bahçeşehir Koleji",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 83.2
+     "chance": 83.2,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Trevion Williams",
