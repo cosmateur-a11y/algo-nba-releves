@@ -1,5 +1,5 @@
 {
- "calcule_utc": "2026-12-25T13:31Z",
+ "calcule_utc": "2026-12-25T13:48Z",
  "semaine": "2026-12-21",
  "matchs": [
   {
@@ -5231,7 +5231,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:45Z"
+    "published": "2026-12-25T13:48:00Z"
    },
    "absents": [
     {
@@ -5253,6 +5253,92 @@
      "equipe": "KK Bosna",
      "joueur": "Gary Browne",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "DeAndre Gholston",
+     "equipe": "KK Bosna",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.5
+    },
+    {
+     "joueur": "Nikola Popovic",
+     "equipe": "KK Bosna",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 77.8
+    },
+    {
+     "joueur": "Shawn Pies",
+     "equipe": "KK Bosna",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 88.2
+    },
+    {
+     "joueur": "Edin Atic",
+     "equipe": "KK Bosna",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 77.5
+    },
+    {
+     "joueur": "Reggie Perry",
+     "equipe": "KK Bosna",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 86.8
+    },
+    {
+     "joueur": "Reggie Perry",
+     "equipe": "KK Bosna",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 82.4
+    },
+    {
+     "joueur": "Filip Petrusev",
+     "equipe": "BC Dubai",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 89.4
+    },
+    {
+     "joueur": "Filip Petrusev",
+     "equipe": "BC Dubai",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 82.4
+    },
+    {
+     "joueur": "Marcelinho Huertas",
+     "equipe": "BC Dubai",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 80.6
+    },
+    {
+     "joueur": "Elie Okobo",
+     "equipe": "BC Dubai",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.7
+    },
+    {
+     "joueur": "Mfiondu Kabengele",
+     "equipe": "BC Dubai",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 86.0
+    },
+    {
+     "joueur": "Mfiondu Kabengele",
+     "equipe": "BC Dubai",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 85.7
     }
    ]
   },
@@ -10713,7 +10799,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:45Z"
+    "published": "2026-12-25T13:48:00Z"
    },
    "absents": [
     {
@@ -10745,6 +10831,78 @@
      "equipe": "KK Partizan",
      "joueur": "Bandja Sy",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Antonio Reeves",
+     "equipe": "KK Partizan",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 83.5
+    },
+    {
+     "joueur": "Alessandro Pajola",
+     "equipe": "KK Partizan",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 76.9
+    },
+    {
+     "joueur": "Ethan Thompson",
+     "equipe": "KK Partizan",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.6
+    },
+    {
+     "joueur": "Kristian Kullamae",
+     "equipe": "Cluj Napoca",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 78.4
+    },
+    {
+     "joueur": "Jalyn McCreary",
+     "equipe": "Cluj Napoca",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 86.9
+    },
+    {
+     "joueur": "Ilimane Diop",
+     "equipe": "Cluj Napoca",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 82.0
+    },
+    {
+     "joueur": "Leland Walker",
+     "equipe": "Cluj Napoca",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.4
+    },
+    {
+     "joueur": "Uros Plavsic",
+     "equipe": "Cluj Napoca",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 81.0
+    },
+    {
+     "joueur": "Javonte Smart",
+     "equipe": "Cluj Napoca",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 79.4
+    },
+    {
+     "joueur": "Javonte Smart",
+     "equipe": "Cluj Napoca",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 89.2
     }
    ]
   },
@@ -15996,9 +16154,88 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:45Z"
+    "published": "2026-12-25T13:48:00Z"
    },
-   "absents": []
+   "absents": [],
+   "fun2": [
+    {
+     "joueur": "Nikola Gasic",
+     "equipe": "FMP Belgrade",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 86.2
+    },
+    {
+     "joueur": "Jamiya Neal",
+     "equipe": "FMP Belgrade",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 85.2
+    },
+    {
+     "joueur": "Filip Rebrača",
+     "equipe": "FMP Belgrade",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 85.8
+    },
+    {
+     "joueur": "Oleksandr Kovliar",
+     "equipe": "KK Budućnost",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 77.0
+    },
+    {
+     "joueur": "Yogi Ferrell",
+     "equipe": "KK Budućnost",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 81.0
+    },
+    {
+     "joueur": "Axel Bouteille",
+     "equipe": "KK Budućnost",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 80.8
+    },
+    {
+     "joueur": "Fletcher Magee",
+     "equipe": "KK Budućnost",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 78.1
+    },
+    {
+     "joueur": "Juwan Morgan",
+     "equipe": "KK Budućnost",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 77.7
+    },
+    {
+     "joueur": "Juwan Morgan",
+     "equipe": "KK Budućnost",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 80.3
+    },
+    {
+     "joueur": "Justin Smith",
+     "equipe": "KK Budućnost",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 81.4
+    },
+    {
+     "joueur": "Justin Smith",
+     "equipe": "KK Budućnost",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 76.9
+    }
+   ]
   },
   {
    "ligue": "ABA",
@@ -21010,7 +21247,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:45Z"
+    "published": "2026-12-25T13:48:00Z"
    },
    "absents": [
     {
@@ -21027,6 +21264,99 @@
      "equipe": "KK Krka Novo Mesto",
      "joueur": "Jaka Klobučar",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Tre Mitchell",
+     "equipe": "KK Cibona Zagreb",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 81.9
+    },
+    {
+     "joueur": "Tre Mitchell",
+     "equipe": "KK Cibona Zagreb",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 75.1
+    },
+    {
+     "joueur": "Roko Badzim",
+     "equipe": "KK Cibona Zagreb",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.2
+    },
+    {
+     "joueur": "Khalif Battle",
+     "equipe": "KK Cibona Zagreb",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 91.2
+    },
+    {
+     "joueur": "Khalif Battle",
+     "equipe": "KK Cibona Zagreb",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 78.0
+    },
+    {
+     "joueur": "Rickey McGill",
+     "equipe": "KK Cibona Zagreb",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 85.1
+    },
+    {
+     "joueur": "Rickey McGill",
+     "equipe": "KK Cibona Zagreb",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 79.3
+    },
+    {
+     "joueur": "Lovro Mazalin",
+     "equipe": "KK Cibona Zagreb",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 75.6
+    },
+    {
+     "joueur": "Jan Rebec",
+     "equipe": "KK Krka Novo Mesto",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 80.4
+    },
+    {
+     "joueur": "Jan Rebec",
+     "equipe": "KK Krka Novo Mesto",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.2
+    },
+    {
+     "joueur": "Galin Smith",
+     "equipe": "KK Krka Novo Mesto",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 86.9
+    },
+    {
+     "joueur": "Diante Baldwin",
+     "equipe": "KK Krka Novo Mesto",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 75.5
+    },
+    {
+     "joueur": "Diante Baldwin",
+     "equipe": "KK Krka Novo Mesto",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 81.8
     }
    ]
   },
@@ -25588,7 +25918,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:45Z"
+    "published": "2026-12-25T13:48:00Z"
    },
    "absents": [
     {
@@ -25600,6 +25930,141 @@
      "equipe": "Ilirija",
      "joueur": "Lian Boisa",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Edo Muric",
+     "equipe": "Ilirija",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 90.4
+    },
+    {
+     "joueur": "Edo Muric",
+     "equipe": "Ilirija",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 82.5
+    },
+    {
+     "joueur": "Edo Muric",
+     "equipe": "Ilirija",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.8
+    },
+    {
+     "joueur": "Stefan Todorović",
+     "equipe": "Ilirija",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 85.9
+    },
+    {
+     "joueur": "Stefan Todorović",
+     "equipe": "Ilirija",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.0
+    },
+    {
+     "joueur": "Cameron Shelton",
+     "equipe": "Ilirija",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 87.4
+    },
+    {
+     "joueur": "Cameron Shelton",
+     "equipe": "Ilirija",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 86.4
+    },
+    {
+     "joueur": "Cameron Shelton",
+     "equipe": "Ilirija",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 81.3
+    },
+    {
+     "joueur": "Hunter Dean",
+     "equipe": "Ilirija",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 85.7
+    },
+    {
+     "joueur": "Grant Sherfield",
+     "equipe": "BC Vienna",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 82.7
+    },
+    {
+     "joueur": "Grant Sherfield",
+     "equipe": "BC Vienna",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 80.5
+    },
+    {
+     "joueur": "Aleksa Novakovic",
+     "equipe": "BC Vienna",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 83.2
+    },
+    {
+     "joueur": "Aleksa Novakovic",
+     "equipe": "BC Vienna",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 82.3
+    },
+    {
+     "joueur": "Aleksandar Langovic",
+     "equipe": "BC Vienna",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 87.3
+    },
+    {
+     "joueur": "Aleksandar Langovic",
+     "equipe": "BC Vienna",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 78.1
+    },
+    {
+     "joueur": "Nikola Jovanovic",
+     "equipe": "BC Vienna",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 80.2
+    },
+    {
+     "joueur": "Nikola Jovanovic",
+     "equipe": "BC Vienna",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 87.1
+    },
+    {
+     "joueur": "D'Mitrik Trice",
+     "equipe": "BC Vienna",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.7
+    },
+    {
+     "joueur": "D'Mitrik Trice",
+     "equipe": "BC Vienna",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.1
     }
    ]
   },
@@ -31133,7 +31598,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:45Z"
+    "published": "2026-12-25T13:48:00Z"
    },
    "absents": [
     {
@@ -31160,6 +31625,57 @@
      "equipe": "Crvena Zvezda",
      "joueur": "Jared Butler",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Chris Jones",
+     "equipe": "Crvena Zvezda",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 77.1
+    },
+    {
+     "joueur": "Quincy Ford",
+     "equipe": "BC Slovan Bratislava",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.3
+    },
+    {
+     "joueur": "Quincy Ford",
+     "equipe": "BC Slovan Bratislava",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 79.9
+    },
+    {
+     "joueur": "Tray Buchanan",
+     "equipe": "BC Slovan Bratislava",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 85.8
+    },
+    {
+     "joueur": "Niko Bačvić",
+     "equipe": "BC Slovan Bratislava",
+     "stat": "passes",
+     "ligne": 4.5,
+     "chance": 82.5
+    },
+    {
+     "joueur": "Trevon Bluiett",
+     "equipe": "BC Slovan Bratislava",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 78.2
+    },
+    {
+     "joueur": "Trevon Bluiett",
+     "equipe": "BC Slovan Bratislava",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 77.5
     }
    ]
   },
@@ -36192,13 +36708,71 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:45Z"
+    "published": "2026-12-25T13:48:00Z"
    },
    "absents": [
     {
      "equipe": "Kk Spartak Subotica",
      "joueur": "Jalon Pipkins",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Ognjen Srzentić",
+     "equipe": "KK Mega Vizura",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 83.0
+    },
+    {
+     "joueur": "Igor Drobnjak",
+     "equipe": "Kk Spartak Subotica",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 81.1
+    },
+    {
+     "joueur": "Alen Omic",
+     "equipe": "Kk Spartak Subotica",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 78.6
+    },
+    {
+     "joueur": "Danilo Nikolic",
+     "equipe": "Kk Spartak Subotica",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 89.4
+    },
+    {
+     "joueur": "Danilo Nikolic",
+     "equipe": "Kk Spartak Subotica",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 84.8
+    },
+    {
+     "joueur": "Dalibor Ilic",
+     "equipe": "Kk Spartak Subotica",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.2
+    },
+    {
+     "joueur": "Dalibor Ilic",
+     "equipe": "Kk Spartak Subotica",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 86.9
+    },
+    {
+     "joueur": "Matt Coleman",
+     "equipe": "Kk Spartak Subotica",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.1
     }
    ]
   },
@@ -40758,7 +41332,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:45Z"
+    "published": "2026-12-25T13:48:00Z"
    },
    "absents": [
     {
@@ -40785,6 +41359,92 @@
      "equipe": "KK Cedevita Olimpija",
      "joueur": "Urban Kroflic",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Joshua Ola-Joseph",
+     "equipe": "HNK Siroki",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 76.0
+    },
+    {
+     "joueur": "Tayler Persons",
+     "equipe": "HNK Siroki",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 77.5
+    },
+    {
+     "joueur": "Tayler Persons",
+     "equipe": "HNK Siroki",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 75.8
+    },
+    {
+     "joueur": "Karlo Žganec",
+     "equipe": "HNK Siroki",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 83.4
+    },
+    {
+     "joueur": "Jure Zubac",
+     "equipe": "HNK Siroki",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 77.7
+    },
+    {
+     "joueur": "Matej Bosnjak",
+     "equipe": "HNK Siroki",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 91.8
+    },
+    {
+     "joueur": "Matej Bosnjak",
+     "equipe": "HNK Siroki",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 78.1
+    },
+    {
+     "joueur": "Chavaughn Lewis",
+     "equipe": "HNK Siroki",
+     "stat": "pts",
+     "ligne": 14.5,
+     "chance": 78.8
+    },
+    {
+     "joueur": "Anthony Cowan",
+     "equipe": "KK Cedevita Olimpija",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 77.4
+    },
+    {
+     "joueur": "Anthony Cowan",
+     "equipe": "KK Cedevita Olimpija",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 84.7
+    },
+    {
+     "joueur": "Anthony Cowan",
+     "equipe": "KK Cedevita Olimpija",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.3
+    },
+    {
+     "joueur": "Rihards Lomazs",
+     "equipe": "KK Cedevita Olimpija",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 88.4
     }
    ]
   },
@@ -45795,7 +46455,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:45Z"
+    "published": "2026-12-25T13:48:00Z"
    },
    "absents": [
     {
@@ -45817,6 +46477,99 @@
      "equipe": "KK Igokea",
      "joueur": "Joel Armotrading",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Jayden Pierre",
+     "equipe": "KK Igokea",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 76.9
+    },
+    {
+     "joueur": "Lazar Stefanovic",
+     "equipe": "KK Igokea",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.8
+    },
+    {
+     "joueur": "Petar Kovacevic",
+     "equipe": "KK Igokea",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 86.5
+    },
+    {
+     "joueur": "Petar Kovacevic",
+     "equipe": "KK Igokea",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 81.4
+    },
+    {
+     "joueur": "Strahinja Gavrilovic",
+     "equipe": "KK Igokea",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 76.2
+    },
+    {
+     "joueur": "Roman Penn",
+     "equipe": "KK Igokea",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 77.1
+    },
+    {
+     "joueur": "Roman Penn",
+     "equipe": "KK Igokea",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 87.2
+    },
+    {
+     "joueur": "Anthony Roy Jr",
+     "equipe": "KK Borac Cacak",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 80.0
+    },
+    {
+     "joueur": "Jovan Novak",
+     "equipe": "KK Borac Cacak",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 78.9
+    },
+    {
+     "joueur": "Jovan Novak",
+     "equipe": "KK Borac Cacak",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 80.4
+    },
+    {
+     "joueur": "Marko Radovanovic",
+     "equipe": "KK Borac Cacak",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 75.8
+    },
+    {
+     "joueur": "Ranko Simovic",
+     "equipe": "KK Borac Cacak",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.9
+    },
+    {
+     "joueur": "Ranko Simovic",
+     "equipe": "KK Borac Cacak",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 90.1
     }
    ]
   },
@@ -50759,7 +51512,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:45Z"
+    "published": "2026-12-25T13:48:00Z"
    },
    "absents": [
     {
@@ -50776,6 +51529,148 @@
      "equipe": "Studentski Centar",
      "joueur": "Eral Penn",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Vladimir Mihailovic",
+     "equipe": "Zadar",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 87.3
+    },
+    {
+     "joueur": "Vladimir Mihailovic",
+     "equipe": "Zadar",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 81.8
+    },
+    {
+     "joueur": "Ivan Vranes",
+     "equipe": "Zadar",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 78.7
+    },
+    {
+     "joueur": "Ivan Vranes",
+     "equipe": "Zadar",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 80.7
+    },
+    {
+     "joueur": "Marko Ramljak",
+     "equipe": "Zadar",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 79.6
+    },
+    {
+     "joueur": "Ross Williams",
+     "equipe": "Zadar",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.9
+    },
+    {
+     "joueur": "Ross Williams",
+     "equipe": "Zadar",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 80.0
+    },
+    {
+     "joueur": "Mark Ogden Jr.",
+     "equipe": "Zadar",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 82.4
+    },
+    {
+     "joueur": "Niko Šare",
+     "equipe": "Zadar",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 81.4
+    },
+    {
+     "joueur": "Jyare Davis",
+     "equipe": "Studentski Centar",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.6
+    },
+    {
+     "joueur": "Antonio Jordano",
+     "equipe": "Studentski Centar",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 77.3
+    },
+    {
+     "joueur": "Antonio Jordano",
+     "equipe": "Studentski Centar",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 92.8
+    },
+    {
+     "joueur": "Antonio Jordano",
+     "equipe": "Studentski Centar",
+     "stat": "trois-points",
+     "ligne": 1.5,
+     "chance": 77.5
+    },
+    {
+     "joueur": "Andre Wesson",
+     "equipe": "Studentski Centar",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.0
+    },
+    {
+     "joueur": "Andre Wesson",
+     "equipe": "Studentski Centar",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 79.2
+    },
+    {
+     "joueur": "Andre Wesson",
+     "equipe": "Studentski Centar",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.4
+    },
+    {
+     "joueur": "Dontay Caruthers",
+     "equipe": "Studentski Centar",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 76.4
+    },
+    {
+     "joueur": "Dontay Caruthers",
+     "equipe": "Studentski Centar",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 81.2
+    },
+    {
+     "joueur": "Sukhmail Mathon",
+     "equipe": "Studentski Centar",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 76.8
+    },
+    {
+     "joueur": "Sukhmail Mathon",
+     "equipe": "Studentski Centar",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 75.7
     }
    ]
   }

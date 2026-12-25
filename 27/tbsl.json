@@ -1,5 +1,5 @@
 {
- "calcule_utc": "2026-12-25T13:31Z",
+ "calcule_utc": "2026-12-25T13:48Z",
  "matchs": [
   {
    "ligue": "TBSL",
@@ -5670,7 +5670,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:56Z"
+    "published": "2026-12-25T13:48:08Z"
    },
    "absents": [
     {
@@ -5697,6 +5697,99 @@
      "equipe": "Trabzonspor",
      "joueur": "Royce Hamm Jr.",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Brandon Boston Jr.",
+     "equipe": "Trabzonspor",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 87.8
+    },
+    {
+     "joueur": "Marcus Keene",
+     "equipe": "Trabzonspor",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 76.3
+    },
+    {
+     "joueur": "Marcus Keene",
+     "equipe": "Trabzonspor",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 86.3
+    },
+    {
+     "joueur": "Tyler Cook",
+     "equipe": "Trabzonspor",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 75.5
+    },
+    {
+     "joueur": "Tyler Cook",
+     "equipe": "Trabzonspor",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 83.9
+    },
+    {
+     "joueur": "Tyler Cavanaugh",
+     "equipe": "Bahçeşehir Koleji",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 81.4
+    },
+    {
+     "joueur": "Aleksa Avramovic",
+     "equipe": "Bahçeşehir Koleji",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 80.1
+    },
+    {
+     "joueur": "Aleksa Avramovic",
+     "equipe": "Bahçeşehir Koleji",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 75.2
+    },
+    {
+     "joueur": "Damien Inglis",
+     "equipe": "Bahçeşehir Koleji",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.2
+    },
+    {
+     "joueur": "Malachi Flynn",
+     "equipe": "Bahçeşehir Koleji",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 90.4
+    },
+    {
+     "joueur": "Marcquise Reed",
+     "equipe": "Bahçeşehir Koleji",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 82.6
+    },
+    {
+     "joueur": "Trevion Williams",
+     "equipe": "Bahçeşehir Koleji",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.2
+    },
+    {
+     "joueur": "Trevion Williams",
+     "equipe": "Bahçeşehir Koleji",
+     "stat": "rebonds",
+     "ligne": 6.5,
+     "chance": 79.9
     }
    ]
   },
@@ -11335,7 +11428,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:56Z"
+    "published": "2026-12-25T13:48:08Z"
    },
    "absents": [
     {
@@ -11377,6 +11470,120 @@
      "equipe": "Fenerbahçe",
      "joueur": "Johnny Juzang",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Wade Baldwin IV",
+     "equipe": "Fenerbahçe",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.5
+    },
+    {
+     "joueur": "Shavon Shields",
+     "equipe": "Fenerbahçe",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 78.2
+    },
+    {
+     "joueur": "Shavon Shields",
+     "equipe": "Fenerbahçe",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 79.5
+    },
+    {
+     "joueur": "Talen Horton-Tucker",
+     "equipe": "Fenerbahçe",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 76.7
+    },
+    {
+     "joueur": "Brae Ivey",
+     "equipe": "Denizli Basket",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 77.4
+    },
+    {
+     "joueur": "Brae Ivey",
+     "equipe": "Denizli Basket",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 89.7
+    },
+    {
+     "joueur": "Brae Ivey",
+     "equipe": "Denizli Basket",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 81.8
+    },
+    {
+     "joueur": "John Meeks",
+     "equipe": "Denizli Basket",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 81.9
+    },
+    {
+     "joueur": "John Meeks",
+     "equipe": "Denizli Basket",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 82.2
+    },
+    {
+     "joueur": "Mahir Agva",
+     "equipe": "Denizli Basket",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 91.9
+    },
+    {
+     "joueur": "Mahir Agva",
+     "equipe": "Denizli Basket",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 76.5
+    },
+    {
+     "joueur": "Isaiah Miles",
+     "equipe": "Denizli Basket",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 85.8
+    },
+    {
+     "joueur": "Isaiah Miles",
+     "equipe": "Denizli Basket",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 83.9
+    },
+    {
+     "joueur": "Isaiah Miles",
+     "equipe": "Denizli Basket",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.5
+    },
+    {
+     "joueur": "Victor Bailey",
+     "equipe": "Denizli Basket",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 79.1
+    },
+    {
+     "joueur": "Victor Bailey",
+     "equipe": "Denizli Basket",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 75.5
     }
    ]
   },
@@ -16788,7 +16995,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:56Z"
+    "published": "2026-12-25T13:48:08Z"
    },
    "absents": [
     {
@@ -16810,6 +17017,71 @@
      "equipe": "Turk Telekom",
      "joueur": "Tony Taylor",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Dogus Ozdemiroglu",
+     "equipe": "Turk Telekom",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 90.9
+    },
+    {
+     "joueur": "Dogus Ozdemiroglu",
+     "equipe": "Turk Telekom",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 81.6
+    },
+    {
+     "joueur": "Uros Trifunovic",
+     "equipe": "Turk Telekom",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 91.1
+    },
+    {
+     "joueur": "Uros Trifunovic",
+     "equipe": "Turk Telekom",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 87.5
+    },
+    {
+     "joueur": "KJ Simpson",
+     "equipe": "Galatasaray",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 89.9
+    },
+    {
+     "joueur": "Chimezie Metu",
+     "equipe": "Galatasaray",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 90.7
+    },
+    {
+     "joueur": "Chimezie Metu",
+     "equipe": "Galatasaray",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 87.9
+    },
+    {
+     "joueur": "Sehmus Hazer",
+     "equipe": "Galatasaray",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 87.9
+    },
+    {
+     "joueur": "Oumar Ballo",
+     "equipe": "Galatasaray",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 82.2
     }
    ]
   },
@@ -22683,7 +22955,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:56Z"
+    "published": "2026-12-25T13:48:08Z"
    },
    "absents": [
     {
@@ -22710,6 +22982,106 @@
      "equipe": "Besiktas",
      "joueur": "Devon Dotson",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Johnny Davis",
+     "equipe": "Manisa Basket",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 87.3
+    },
+    {
+     "joueur": "Johnny Davis",
+     "equipe": "Manisa Basket",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 90.0
+    },
+    {
+     "joueur": "Boo Buie",
+     "equipe": "Manisa Basket",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 80.8
+    },
+    {
+     "joueur": "Boo Buie",
+     "equipe": "Manisa Basket",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 76.1
+    },
+    {
+     "joueur": "Boo Buie",
+     "equipe": "Manisa Basket",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 80.8
+    },
+    {
+     "joueur": "Oscar Cluff",
+     "equipe": "Manisa Basket",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 89.3
+    },
+    {
+     "joueur": "Oscar Cluff",
+     "equipe": "Manisa Basket",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 90.2
+    },
+    {
+     "joueur": "Filip Barna",
+     "equipe": "Manisa Basket",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 87.5
+    },
+    {
+     "joueur": "Matt Mitchell",
+     "equipe": "Manisa Basket",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.9
+    },
+    {
+     "joueur": "Conor Morgan",
+     "equipe": "Besiktas",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 77.2
+    },
+    {
+     "joueur": "DaQuan Jeffries",
+     "equipe": "Besiktas",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 76.5
+    },
+    {
+     "joueur": "Anthony Brown",
+     "equipe": "Besiktas",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.4
+    },
+    {
+     "joueur": "Anthony Brown",
+     "equipe": "Besiktas",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 77.8
+    },
+    {
+     "joueur": "Anthony Brown",
+     "equipe": "Besiktas",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 81.5
     }
    ]
   },
@@ -28441,7 +28813,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:56Z"
+    "published": "2026-12-25T13:48:08Z"
    },
    "absents": [
     {
@@ -28463,6 +28835,120 @@
      "equipe": "Anadolu Efes",
      "joueur": "Bruno Fernando",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Dario Saric",
+     "equipe": "Anadolu Efes",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 90.2
+    },
+    {
+     "joueur": "Dario Saric",
+     "equipe": "Anadolu Efes",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 83.4
+    },
+    {
+     "joueur": "Cameron Payne",
+     "equipe": "Anadolu Efes",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 84.1
+    },
+    {
+     "joueur": "Cameron Payne",
+     "equipe": "Anadolu Efes",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 83.7
+    },
+    {
+     "joueur": "Cameron Payne",
+     "equipe": "Anadolu Efes",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 86.8
+    },
+    {
+     "joueur": "Jordan Loyd",
+     "equipe": "Anadolu Efes",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 89.0
+    },
+    {
+     "joueur": "Jordan Loyd",
+     "equipe": "Anadolu Efes",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 82.5
+    },
+    {
+     "joueur": "Matthew Strazel",
+     "equipe": "Anadolu Efes",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 77.4
+    },
+    {
+     "joueur": "Jordon Crawford",
+     "equipe": "Çayırova Belediyespor",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 88.4
+    },
+    {
+     "joueur": "Jordon Crawford",
+     "equipe": "Çayırova Belediyespor",
+     "stat": "passes",
+     "ligne": 4.5,
+     "chance": 79.8
+    },
+    {
+     "joueur": "Jordon Crawford",
+     "equipe": "Çayırova Belediyespor",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 80.3
+    },
+    {
+     "joueur": "Rasheed Sulaimonn",
+     "equipe": "Çayırova Belediyespor",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 86.8
+    },
+    {
+     "joueur": "Jeremy Simmons",
+     "equipe": "Çayırova Belediyespor",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 78.1
+    },
+    {
+     "joueur": "Jeremy Simmons",
+     "equipe": "Çayırova Belediyespor",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 82.5
+    },
+    {
+     "joueur": "Fabian White Jr.",
+     "equipe": "Çayırova Belediyespor",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 78.2
+    },
+    {
+     "joueur": "Fabian White Jr.",
+     "equipe": "Çayırova Belediyespor",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 86.8
     }
    ]
   },
@@ -33631,7 +34117,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:56Z"
+    "published": "2026-12-25T13:48:08Z"
    },
    "absents": [
     {
@@ -33648,6 +34134,85 @@
      "equipe": "Tofas",
      "joueur": "Gabe Brown",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Zach Nutall",
+     "equipe": "Tofas",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 77.9
+    },
+    {
+     "joueur": "Shavar Reynolds",
+     "equipe": "Tofas",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 88.0
+    },
+    {
+     "joueur": "Yigitcan Saybir",
+     "equipe": "Tofas",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 78.9
+    },
+    {
+     "joueur": "Briante Weber",
+     "equipe": "Pinar Karsiyaka",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 91.2
+    },
+    {
+     "joueur": "Briante Weber",
+     "equipe": "Pinar Karsiyaka",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 83.9
+    },
+    {
+     "joueur": "Yavuz Gultekin",
+     "equipe": "Pinar Karsiyaka",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 77.2
+    },
+    {
+     "joueur": "Ishmael El-Amin",
+     "equipe": "Pinar Karsiyaka",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 86.8
+    },
+    {
+     "joueur": "Ishmael El-Amin",
+     "equipe": "Pinar Karsiyaka",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 89.0
+    },
+    {
+     "joueur": "Rashard Kelly",
+     "equipe": "Pinar Karsiyaka",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 93.2
+    },
+    {
+     "joueur": "Steven Enoch",
+     "equipe": "Pinar Karsiyaka",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 83.0
+    },
+    {
+     "joueur": "Steven Enoch",
+     "equipe": "Pinar Karsiyaka",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 82.9
     }
    ]
   },
@@ -39312,7 +39877,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:56Z"
+    "published": "2026-12-25T13:48:08Z"
    },
    "absents": [
     {
@@ -39324,6 +39889,134 @@
      "equipe": "Esenler Erokspor",
      "joueur": "Jordan Usher",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Kevin Yebo",
+     "equipe": "Esenler Erokspor",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.6
+    },
+    {
+     "joueur": "Mike Davis Jr",
+     "equipe": "Esenler Erokspor",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 80.6
+    },
+    {
+     "joueur": "Mike Davis Jr",
+     "equipe": "Esenler Erokspor",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 82.7
+    },
+    {
+     "joueur": "Egehan Arna",
+     "equipe": "Esenler Erokspor",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 81.0
+    },
+    {
+     "joueur": "Egehan Arna",
+     "equipe": "Esenler Erokspor",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 85.7
+    },
+    {
+     "joueur": "Dallas Moore",
+     "equipe": "Esenler Erokspor",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 87.0
+    },
+    {
+     "joueur": "Dallas Moore",
+     "equipe": "Esenler Erokspor",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.8
+    },
+    {
+     "joueur": "James Webb",
+     "equipe": "Esenler Erokspor",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 90.6
+    },
+    {
+     "joueur": "Ty Gordon",
+     "equipe": "Bordo Sportif",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 87.1
+    },
+    {
+     "joueur": "Alex Perez",
+     "equipe": "Bordo Sportif",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 81.5
+    },
+    {
+     "joueur": "Alex Perez",
+     "equipe": "Bordo Sportif",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 77.3
+    },
+    {
+     "joueur": "QJ Peterson",
+     "equipe": "Bordo Sportif",
+     "stat": "pts",
+     "ligne": 14.5,
+     "chance": 86.1
+    },
+    {
+     "joueur": "QJ Peterson",
+     "equipe": "Bordo Sportif",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 76.3
+    },
+    {
+     "joueur": "QJ Peterson",
+     "equipe": "Bordo Sportif",
+     "stat": "trois-points",
+     "ligne": 1.5,
+     "chance": 82.4
+    },
+    {
+     "joueur": "Zach Hankins",
+     "equipe": "Bordo Sportif",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 95.1
+    },
+    {
+     "joueur": "Zach Hankins",
+     "equipe": "Bordo Sportif",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 80.3
+    },
+    {
+     "joueur": "Peyton Aldridge",
+     "equipe": "Bordo Sportif",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 86.1
+    },
+    {
+     "joueur": "Peyton Aldridge",
+     "equipe": "Bordo Sportif",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 78.4
     }
    ]
   },
@@ -44540,7 +45233,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:56Z"
+    "published": "2026-12-25T13:48:08Z"
    },
    "absents": [
     {
@@ -44562,6 +45255,127 @@
      "equipe": "Petkim Spor",
      "joueur": "Keandre Cook",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Olivier Hanlan",
+     "equipe": "Petkim Spor",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.6
+    },
+    {
+     "joueur": "Yigit Onan",
+     "equipe": "Petkim Spor",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.4
+    },
+    {
+     "joueur": "Khyri Thomas",
+     "equipe": "Petkim Spor",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 80.0
+    },
+    {
+     "joueur": "Vrenz Bleijenbergh",
+     "equipe": "Petkim Spor",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 85.3
+    },
+    {
+     "joueur": "Vrenz Bleijenbergh",
+     "equipe": "Petkim Spor",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 84.1
+    },
+    {
+     "joueur": "Chris Horton",
+     "equipe": "Petkim Spor",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 85.3
+    },
+    {
+     "joueur": "Chris Horton",
+     "equipe": "Petkim Spor",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 82.0
+    },
+    {
+     "joueur": "Max Abmas",
+     "equipe": "Petkim Spor",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 89.3
+    },
+    {
+     "joueur": "Max Abmas",
+     "equipe": "Petkim Spor",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 87.6
+    },
+    {
+     "joueur": "Brandon Taylor",
+     "equipe": "Bursaspor Durmazlar",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 88.6
+    },
+    {
+     "joueur": "Brandon Taylor",
+     "equipe": "Bursaspor Durmazlar",
+     "stat": "passes",
+     "ligne": 4.5,
+     "chance": 79.0
+    },
+    {
+     "joueur": "Brandon Taylor",
+     "equipe": "Bursaspor Durmazlar",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 89.2
+    },
+    {
+     "joueur": "Martynas Sajus",
+     "equipe": "Bursaspor Durmazlar",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 76.4
+    },
+    {
+     "joueur": "Will Cummings",
+     "equipe": "Bursaspor Durmazlar",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 89.8
+    },
+    {
+     "joueur": "Will Cummings",
+     "equipe": "Bursaspor Durmazlar",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 79.1
+    },
+    {
+     "joueur": "Leyton Hammonds",
+     "equipe": "Bursaspor Durmazlar",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 80.0
+    },
+    {
+     "joueur": "Leyton Hammonds",
+     "equipe": "Bursaspor Durmazlar",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 83.0
     }
    ]
   }

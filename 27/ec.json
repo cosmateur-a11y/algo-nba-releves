@@ -1,5 +1,5 @@
 {
- "calcule_utc": "2026-12-25T13:31Z",
+ "calcule_utc": "2026-12-25T13:47Z",
  "matchs": [
   {
    "ligue": "EC",
@@ -5610,7 +5610,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:31Z"
+    "published": "2026-12-25T13:47:49Z"
    },
    "absents": [
     {
@@ -5637,6 +5637,106 @@
      "equipe": "Turk Telekom",
      "joueur": "Shaquielle McKissic",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Thomas Kennedy",
+     "equipe": "London Lions",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 87.0
+    },
+    {
+     "joueur": "Thomas Kennedy",
+     "equipe": "London Lions",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 78.0
+    },
+    {
+     "joueur": "Joel Scott",
+     "equipe": "London Lions",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 78.4
+    },
+    {
+     "joueur": "Landrius Horton",
+     "equipe": "London Lions",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 93.2
+    },
+    {
+     "joueur": "Landrius Horton",
+     "equipe": "London Lions",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 84.7
+    },
+    {
+     "joueur": "Josh O'Garro",
+     "equipe": "London Lions",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 75.2
+    },
+    {
+     "joueur": "Kris Bankston",
+     "equipe": "Turk Telekom",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 75.6
+    },
+    {
+     "joueur": "Akwasi Yeboah",
+     "equipe": "Turk Telekom",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.8
+    },
+    {
+     "joueur": "Akwasi Yeboah",
+     "equipe": "Turk Telekom",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 81.8
+    },
+    {
+     "joueur": "Dogus Ozdemiroglu",
+     "equipe": "Turk Telekom",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 92.3
+    },
+    {
+     "joueur": "Dogus Ozdemiroglu",
+     "equipe": "Turk Telekom",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 88.0
+    },
+    {
+     "joueur": "Uros Trifunovic",
+     "equipe": "Turk Telekom",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 87.9
+    },
+    {
+     "joueur": "Uros Trifunovic",
+     "equipe": "Turk Telekom",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.9
+    },
+    {
+     "joueur": "Anthony Lamb",
+     "equipe": "Turk Telekom",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 78.7
     }
    ]
   },
@@ -11272,13 +11372,162 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:31Z"
+    "published": "2026-12-25T13:47:49Z"
    },
    "absents": [
     {
      "equipe": "Dolomiti Energia Trento",
      "joueur": "Darius Brown II",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Selom Mawugbe",
+     "equipe": "Dolomiti Energia Trento",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 77.2
+    },
+    {
+     "joueur": "Jordan Bayehe",
+     "equipe": "Dolomiti Energia Trento",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 78.7
+    },
+    {
+     "joueur": "Quincy Olivari",
+     "equipe": "Dolomiti Energia Trento",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 82.2
+    },
+    {
+     "joueur": "Quincy Olivari",
+     "equipe": "Dolomiti Energia Trento",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 89.0
+    },
+    {
+     "joueur": "Isaiah Bigelow",
+     "equipe": "Dolomiti Energia Trento",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 80.7
+    },
+    {
+     "joueur": "Charlie Brown Jr.",
+     "equipe": "Dolomiti Energia Trento",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 84.3
+    },
+    {
+     "joueur": "Charlie Brown Jr.",
+     "equipe": "Dolomiti Energia Trento",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 76.9
+    },
+    {
+     "joueur": "Charlie Brown Jr.",
+     "equipe": "Dolomiti Energia Trento",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 89.4
+    },
+    {
+     "joueur": "Stefan Dordevic",
+     "equipe": "KK Budućnost",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 75.1
+    },
+    {
+     "joueur": "Stefan Dordevic",
+     "equipe": "KK Budućnost",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 76.7
+    },
+    {
+     "joueur": "Yogi Ferrell",
+     "equipe": "KK Budućnost",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 88.1
+    },
+    {
+     "joueur": "Yogi Ferrell",
+     "equipe": "KK Budućnost",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 83.7
+    },
+    {
+     "joueur": "Yogi Ferrell",
+     "equipe": "KK Budućnost",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 75.1
+    },
+    {
+     "joueur": "Axel Bouteille",
+     "equipe": "KK Budućnost",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 90.3
+    },
+    {
+     "joueur": "Axel Bouteille",
+     "equipe": "KK Budućnost",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 77.3
+    },
+    {
+     "joueur": "Juwan Morgan",
+     "equipe": "KK Budućnost",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 89.2
+    },
+    {
+     "joueur": "Juwan Morgan",
+     "equipe": "KK Budućnost",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 75.9
+    },
+    {
+     "joueur": "Nate Mason",
+     "equipe": "KK Budućnost",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.7
+    },
+    {
+     "joueur": "Nate Mason",
+     "equipe": "KK Budućnost",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 77.1
+    },
+    {
+     "joueur": "Justin Smith",
+     "equipe": "KK Budućnost",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.1
+    },
+    {
+     "joueur": "Justin Smith",
+     "equipe": "KK Budućnost",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 81.8
     }
    ]
   },
@@ -16445,7 +16694,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:31Z"
+    "published": "2026-12-25T13:47:49Z"
    },
    "absents": [
     {
@@ -16467,6 +16716,106 @@
      "equipe": "JL Bourg",
      "joueur": "Tyger Campbell",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Phlandrous Fleming Jr.",
+     "equipe": "Bv Chemnitz 99",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 86.1
+    },
+    {
+     "joueur": "Phlandrous Fleming Jr.",
+     "equipe": "Bv Chemnitz 99",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 77.2
+    },
+    {
+     "joueur": "Ben Burnham",
+     "equipe": "Bv Chemnitz 99",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 91.3
+    },
+    {
+     "joueur": "Ben Burnham",
+     "equipe": "Bv Chemnitz 99",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 92.3
+    },
+    {
+     "joueur": "Nighael Ceaser",
+     "equipe": "Bv Chemnitz 99",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 81.4
+    },
+    {
+     "joueur": "Nighael Ceaser",
+     "equipe": "Bv Chemnitz 99",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 80.2
+    },
+    {
+     "joueur": "Cobe Williams",
+     "equipe": "Bv Chemnitz 99",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 85.7
+    },
+    {
+     "joueur": "Mateo Seric",
+     "equipe": "Bv Chemnitz 99",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 78.5
+    },
+    {
+     "joueur": "Assemian Moulare",
+     "equipe": "JL Bourg",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 89.6
+    },
+    {
+     "joueur": "Tyson Walker",
+     "equipe": "JL Bourg",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 87.8
+    },
+    {
+     "joueur": "Lionel Gaudoux",
+     "equipe": "JL Bourg",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 91.8
+    },
+    {
+     "joueur": "Lionel Gaudoux",
+     "equipe": "JL Bourg",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 89.5
+    },
+    {
+     "joueur": "Adrian Nelson",
+     "equipe": "JL Bourg",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 79.0
+    },
+    {
+     "joueur": "Trey Woodbury",
+     "equipe": "JL Bourg",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.4
     }
    ]
   },
@@ -21715,13 +22064,99 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:31Z"
+    "published": "2026-12-25T13:47:49Z"
    },
    "absents": [
     {
      "equipe": "PAOK",
      "joueur": "Cedi Osman",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Tyler Cavanaugh",
+     "equipe": "Bahçeşehir Koleji",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.8
+    },
+    {
+     "joueur": "Aleksa Avramovic",
+     "equipe": "Bahçeşehir Koleji",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 77.6
+    },
+    {
+     "joueur": "Malachi Flynn",
+     "equipe": "Bahçeşehir Koleji",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 83.9
+    },
+    {
+     "joueur": "Marcquise Reed",
+     "equipe": "Bahçeşehir Koleji",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 93.9
+    },
+    {
+     "joueur": "Trevion Williams",
+     "equipe": "Bahçeşehir Koleji",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 76.2
+    },
+    {
+     "joueur": "Trevion Williams",
+     "equipe": "Bahçeşehir Koleji",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 79.3
+    },
+    {
+     "joueur": "Nick Calathes",
+     "equipe": "PAOK",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 91.0
+    },
+    {
+     "joueur": "Marcus Foster",
+     "equipe": "PAOK",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 93.1
+    },
+    {
+     "joueur": "Breein Tyree",
+     "equipe": "PAOK",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 88.4
+    },
+    {
+     "joueur": "Breein Tyree",
+     "equipe": "PAOK",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 86.9
+    },
+    {
+     "joueur": "Kyle Alexander",
+     "equipe": "PAOK",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 81.5
+    },
+    {
+     "joueur": "Kyle Alexander",
+     "equipe": "PAOK",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 85.8
     }
    ]
   },
@@ -27139,7 +27574,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:31Z"
+    "published": "2026-12-25T13:47:49Z"
    },
    "absents": [
     {
@@ -27151,6 +27586,148 @@
      "equipe": "Derthona Basket Tortona",
      "joueur": "Aljami Durham",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Prentiss Hubb",
+     "equipe": "Derthona Basket Tortona",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 87.8
+    },
+    {
+     "joueur": "Prentiss Hubb",
+     "equipe": "Derthona Basket Tortona",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 81.0
+    },
+    {
+     "joueur": "Prentiss Hubb",
+     "equipe": "Derthona Basket Tortona",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 88.8
+    },
+    {
+     "joueur": "Dante Maddox Jr.",
+     "equipe": "Derthona Basket Tortona",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.2
+    },
+    {
+     "joueur": "Dominik Olejniczak",
+     "equipe": "Derthona Basket Tortona",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 86.5
+    },
+    {
+     "joueur": "Giordano Bortolani",
+     "equipe": "Derthona Basket Tortona",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 81.9
+    },
+    {
+     "joueur": "Giordano Bortolani",
+     "equipe": "Derthona Basket Tortona",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 75.5
+    },
+    {
+     "joueur": "Paul Eboua",
+     "equipe": "Derthona Basket Tortona",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 89.3
+    },
+    {
+     "joueur": "Christian Vital",
+     "equipe": "Derthona Basket Tortona",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 83.1
+    },
+    {
+     "joueur": "Christian Vital",
+     "equipe": "Derthona Basket Tortona",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 89.1
+    },
+    {
+     "joueur": "Justin Gorham",
+     "equipe": "Derthona Basket Tortona",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.9
+    },
+    {
+     "joueur": "Johnathan Stove",
+     "equipe": "Rostock Seawolves",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.0
+    },
+    {
+     "joueur": "Artur Konontsuk",
+     "equipe": "Rostock Seawolves",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.3
+    },
+    {
+     "joueur": "Zach Copeland",
+     "equipe": "Rostock Seawolves",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 88.8
+    },
+    {
+     "joueur": "Zach Copeland",
+     "equipe": "Rostock Seawolves",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 75.1
+    },
+    {
+     "joueur": "Zach Copeland",
+     "equipe": "Rostock Seawolves",
+     "stat": "trois-points",
+     "ligne": 1.5,
+     "chance": 78.8
+    },
+    {
+     "joueur": "T.J. Crockett",
+     "equipe": "Rostock Seawolves",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 86.0
+    },
+    {
+     "joueur": "Owen Klassen",
+     "equipe": "Rostock Seawolves",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 90.5
+    },
+    {
+     "joueur": "Todd Withers",
+     "equipe": "Rostock Seawolves",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 75.7
+    },
+    {
+     "joueur": "Todd Withers",
+     "equipe": "Rostock Seawolves",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 86.9
     }
    ]
   },
@@ -33001,7 +33578,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:31Z"
+    "published": "2026-12-25T13:47:49Z"
    },
    "absents": [
     {
@@ -33018,6 +33595,99 @@
      "equipe": "Reyer Venezia",
      "joueur": "Leonardo Candi",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Wesley Van Beck",
+     "equipe": "La Laguna Tenerife",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.1
+    },
+    {
+     "joueur": "Wesley Van Beck",
+     "equipe": "La Laguna Tenerife",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 80.2
+    },
+    {
+     "joueur": "Bamba Cisse",
+     "equipe": "La Laguna Tenerife",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 85.0
+    },
+    {
+     "joueur": "Giorgi Shermadini",
+     "equipe": "La Laguna Tenerife",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 89.2
+    },
+    {
+     "joueur": "Kyle Guy",
+     "equipe": "La Laguna Tenerife",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 86.4
+    },
+    {
+     "joueur": "Kyle Guy",
+     "equipe": "La Laguna Tenerife",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.7
+    },
+    {
+     "joueur": "Jordan Parks",
+     "equipe": "Reyer Venezia",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.1
+    },
+    {
+     "joueur": "Glynn Watson",
+     "equipe": "Reyer Venezia",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 77.0
+    },
+    {
+     "joueur": "Glynn Watson",
+     "equipe": "Reyer Venezia",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 84.2
+    },
+    {
+     "joueur": "Kyle Wiltjer",
+     "equipe": "Reyer Venezia",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 77.1
+    },
+    {
+     "joueur": "Kyle Wiltjer",
+     "equipe": "Reyer Venezia",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 82.9
+    },
+    {
+     "joueur": "Amedeo Tessitori",
+     "equipe": "Reyer Venezia",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.5
+    },
+    {
+     "joueur": "Amedeo Tessitori",
+     "equipe": "Reyer Venezia",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 84.9
     }
    ]
   },
@@ -37977,7 +38647,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:31Z"
+    "published": "2026-12-25T13:47:49Z"
    },
    "absents": [
     {
@@ -37989,6 +38659,106 @@
      "equipe": "Baxi Manresa",
      "joueur": "Nick Ongenda",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Gael Bonilla",
+     "equipe": "BC Balkan Botevgrad",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 84.5
+    },
+    {
+     "joueur": "Javante McCoy",
+     "equipe": "BC Balkan Botevgrad",
+     "stat": "pts",
+     "ligne": 14.5,
+     "chance": 84.5
+    },
+    {
+     "joueur": "Javante McCoy",
+     "equipe": "BC Balkan Botevgrad",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 77.6
+    },
+    {
+     "joueur": "Konstantin Toshkov",
+     "equipe": "BC Balkan Botevgrad",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 78.1
+    },
+    {
+     "joueur": "Aleksandar Stoimenov",
+     "equipe": "BC Balkan Botevgrad",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.2
+    },
+    {
+     "joueur": "Stefan Pot",
+     "equipe": "BC Balkan Botevgrad",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 92.1
+    },
+    {
+     "joueur": "Stefan Pot",
+     "equipe": "BC Balkan Botevgrad",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 81.6
+    },
+    {
+     "joueur": "Timmy Allen",
+     "equipe": "Baxi Manresa",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 87.4
+    },
+    {
+     "joueur": "Pierre Oriola",
+     "equipe": "Baxi Manresa",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.4
+    },
+    {
+     "joueur": "Pierre Oriola",
+     "equipe": "Baxi Manresa",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 82.9
+    },
+    {
+     "joueur": "Hugo Benitez",
+     "equipe": "Baxi Manresa",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.7
+    },
+    {
+     "joueur": "Hugo Benitez",
+     "equipe": "Baxi Manresa",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 76.3
+    },
+    {
+     "joueur": "JD Notae",
+     "equipe": "Baxi Manresa",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.0
+    },
+    {
+     "joueur": "JD Notae",
+     "equipe": "Baxi Manresa",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 81.1
     }
    ]
   },
@@ -43929,7 +44699,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:31Z"
+    "published": "2026-12-25T13:47:49Z"
    },
    "absents": [
     {
@@ -43946,6 +44716,148 @@
      "equipe": "Siauliai",
      "joueur": "Kassim Nicholson",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Efton Reid",
+     "equipe": "Siauliai",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 92.9
+    },
+    {
+     "joueur": "Efton Reid",
+     "equipe": "Siauliai",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 75.1
+    },
+    {
+     "joueur": "Cedric Henderson Jr.",
+     "equipe": "Siauliai",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 89.5
+    },
+    {
+     "joueur": "Cedric Henderson Jr.",
+     "equipe": "Siauliai",
+     "stat": "trois-points",
+     "ligne": 1.5,
+     "chance": 83.5
+    },
+    {
+     "joueur": "Simas Jarumbauskas",
+     "equipe": "Siauliai",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 90.5
+    },
+    {
+     "joueur": "Simas Jarumbauskas",
+     "equipe": "Siauliai",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 82.5
+    },
+    {
+     "joueur": "Dayvion Mcknight",
+     "equipe": "Siauliai",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 92.0
+    },
+    {
+     "joueur": "Dayvion Mcknight",
+     "equipe": "Siauliai",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 76.5
+    },
+    {
+     "joueur": "Selim Fofana",
+     "equipe": "Siauliai",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 78.2
+    },
+    {
+     "joueur": "Fatts Russell",
+     "equipe": "Maxima Roma",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 75.9
+    },
+    {
+     "joueur": "Fatts Russell",
+     "equipe": "Maxima Roma",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 85.8
+    },
+    {
+     "joueur": "Xavier Moon",
+     "equipe": "Maxima Roma",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 88.3
+    },
+    {
+     "joueur": "Xavier Moon",
+     "equipe": "Maxima Roma",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 76.4
+    },
+    {
+     "joueur": "Carl Wheatle",
+     "equipe": "Maxima Roma",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 75.3
+    },
+    {
+     "joueur": "Aaron Holiday",
+     "equipe": "Maxima Roma",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 91.6
+    },
+    {
+     "joueur": "Aaron Holiday",
+     "equipe": "Maxima Roma",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 80.4
+    },
+    {
+     "joueur": "Miro Bilan",
+     "equipe": "Maxima Roma",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 94.2
+    },
+    {
+     "joueur": "Miro Bilan",
+     "equipe": "Maxima Roma",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 93.0
+    },
+    {
+     "joueur": "Miro Bilan",
+     "equipe": "Maxima Roma",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 78.4
+    },
+    {
+     "joueur": "Hunter Tyson",
+     "equipe": "Maxima Roma",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.1
     }
    ]
   },
@@ -49804,7 +50716,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:31Z"
+    "published": "2026-12-25T13:47:49Z"
    },
    "absents": [
     {
@@ -49841,6 +50753,106 @@
      "equipe": "San Pablo Burgos",
      "joueur": "Sekou Doumbouya",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Shannon Evans",
+     "equipe": "San Pablo Burgos",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.1
+    },
+    {
+     "joueur": "Shannon Evans",
+     "equipe": "San Pablo Burgos",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 87.9
+    },
+    {
+     "joueur": "Shannon Evans",
+     "equipe": "San Pablo Burgos",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 80.9
+    },
+    {
+     "joueur": "Chase Audige",
+     "equipe": "San Pablo Burgos",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 93.5
+    },
+    {
+     "joueur": "Chase Audige",
+     "equipe": "San Pablo Burgos",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 84.0
+    },
+    {
+     "joueur": "Vlatko Cancar",
+     "equipe": "San Pablo Burgos",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 80.4
+    },
+    {
+     "joueur": "Ben Shungu",
+     "equipe": "Rīgas Zelli",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 85.4
+    },
+    {
+     "joueur": "Ben Shungu",
+     "equipe": "Rīgas Zelli",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 78.2
+    },
+    {
+     "joueur": "Martynas Varnas",
+     "equipe": "Rīgas Zelli",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 87.8
+    },
+    {
+     "joueur": "Klavs Cavars",
+     "equipe": "Rīgas Zelli",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 85.8
+    },
+    {
+     "joueur": "Tyler Wahl",
+     "equipe": "Rīgas Zelli",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 85.1
+    },
+    {
+     "joueur": "Tyler Wahl",
+     "equipe": "Rīgas Zelli",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 93.0
+    },
+    {
+     "joueur": "Tony Perkins",
+     "equipe": "Rīgas Zelli",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 86.2
+    },
+    {
+     "joueur": "Tony Perkins",
+     "equipe": "Rīgas Zelli",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 81.8
     }
    ]
   },
@@ -55436,7 +56448,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:31Z"
+    "published": "2026-12-25T13:47:49Z"
    },
    "absents": [
     {
@@ -55463,6 +56475,99 @@
      "equipe": "Skyliners Frankfurt",
      "joueur": "Radii Caisin",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Till Pape",
+     "equipe": "Skyliners Frankfurt",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 83.2
+    },
+    {
+     "joueur": "Till Pape",
+     "equipe": "Skyliners Frankfurt",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 82.3
+    },
+    {
+     "joueur": "Judah Mintz",
+     "equipe": "Skyliners Frankfurt",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 89.4
+    },
+    {
+     "joueur": "Isaiah Swope",
+     "equipe": "Skyliners Frankfurt",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 88.7
+    },
+    {
+     "joueur": "Isaiah Swope",
+     "equipe": "Skyliners Frankfurt",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 82.5
+    },
+    {
+     "joueur": "Kristian Kullamae",
+     "equipe": "Cluj Napoca",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.6
+    },
+    {
+     "joueur": "Jalyn McCreary",
+     "equipe": "Cluj Napoca",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.5
+    },
+    {
+     "joueur": "Leland Walker",
+     "equipe": "Cluj Napoca",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 81.9
+    },
+    {
+     "joueur": "Malcolm Hill",
+     "equipe": "Cluj Napoca",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 83.3
+    },
+    {
+     "joueur": "Uros Plavsic",
+     "equipe": "Cluj Napoca",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 89.6
+    },
+    {
+     "joueur": "Uros Plavsic",
+     "equipe": "Cluj Napoca",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 84.8
+    },
+    {
+     "joueur": "Javonte Smart",
+     "equipe": "Cluj Napoca",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 91.7
+    },
+    {
+     "joueur": "Javonte Smart",
+     "equipe": "Cluj Napoca",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 83.9
     }
    ]
   },
@@ -61284,7 +62389,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:31Z"
+    "published": "2026-12-25T13:47:49Z"
    },
    "absents": [
     {
@@ -61306,6 +62411,113 @@
      "equipe": "Tofas",
      "joueur": "Bryce Jones",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Paul Scruggs",
+     "equipe": "Slask Wroclaw",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 78.0
+    },
+    {
+     "joueur": "Paul Scruggs",
+     "equipe": "Slask Wroclaw",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 76.8
+    },
+    {
+     "joueur": "Anthony Hickey",
+     "equipe": "Slask Wroclaw",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 88.2
+    },
+    {
+     "joueur": "Anthony Hickey",
+     "equipe": "Slask Wroclaw",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 88.8
+    },
+    {
+     "joueur": "Anthony Hickey",
+     "equipe": "Slask Wroclaw",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 76.8
+    },
+    {
+     "joueur": "Jakub Niziol",
+     "equipe": "Slask Wroclaw",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 81.9
+    },
+    {
+     "joueur": "Devin Robinson",
+     "equipe": "Slask Wroclaw",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 89.8
+    },
+    {
+     "joueur": "Devin Robinson",
+     "equipe": "Slask Wroclaw",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 92.1
+    },
+    {
+     "joueur": "Devin Robinson",
+     "equipe": "Slask Wroclaw",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 75.1
+    },
+    {
+     "joueur": "Zach Nutall",
+     "equipe": "Tofas",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 75.3
+    },
+    {
+     "joueur": "Terrell Carter",
+     "equipe": "Tofas",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 76.9
+    },
+    {
+     "joueur": "Terrell Carter",
+     "equipe": "Tofas",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 85.3
+    },
+    {
+     "joueur": "Shavar Reynolds",
+     "equipe": "Tofas",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 75.9
+    },
+    {
+     "joueur": "Shavar Reynolds",
+     "equipe": "Tofas",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 77.0
+    },
+    {
+     "joueur": "Yigitcan Saybir",
+     "equipe": "Tofas",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.1
     }
    ]
   },
@@ -66585,7 +67797,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:31Z"
+    "published": "2026-12-25T13:47:49Z"
    },
    "absents": [
     {
@@ -66612,6 +67824,92 @@
      "equipe": "KK Cedevita Olimpija",
      "joueur": "Rok Radovic",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Matt Morgan",
+     "equipe": "Aris Bsa",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 85.8
+    },
+    {
+     "joueur": "Neno Dimitrijevic",
+     "equipe": "Aris Bsa",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 81.1
+    },
+    {
+     "joueur": "Adam Mokoka",
+     "equipe": "Aris Bsa",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 86.9
+    },
+    {
+     "joueur": "E.J. Liddell",
+     "equipe": "Aris Bsa",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 81.6
+    },
+    {
+     "joueur": "E.J. Liddell",
+     "equipe": "Aris Bsa",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 81.0
+    },
+    {
+     "joueur": "Jeremiah Robinson-Earl",
+     "equipe": "Aris Bsa",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 94.5
+    },
+    {
+     "joueur": "Jeremiah Robinson-Earl",
+     "equipe": "Aris Bsa",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 81.7
+    },
+    {
+     "joueur": "Jeremiah Robinson-Earl",
+     "equipe": "Aris Bsa",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 75.9
+    },
+    {
+     "joueur": "Matthew Hurt",
+     "equipe": "KK Cedevita Olimpija",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.4
+    },
+    {
+     "joueur": "Anthony Cowan",
+     "equipe": "KK Cedevita Olimpija",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 77.1
+    },
+    {
+     "joueur": "Jordan Gainey",
+     "equipe": "KK Cedevita Olimpija",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.4
+    },
+    {
+     "joueur": "Rihards Lomazs",
+     "equipe": "KK Cedevita Olimpija",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 75.6
     }
    ]
   },
@@ -71545,7 +72843,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:31Z"
+    "published": "2026-12-25T13:47:49Z"
    },
    "absents": [
     {
@@ -71557,6 +72855,106 @@
      "equipe": "Ratiopharm Ulm",
      "joueur": "Michael Rataj",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Keondre Kennedy",
+     "equipe": "Lietkabelis",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 81.3
+    },
+    {
+     "joueur": "Keondre Kennedy",
+     "equipe": "Lietkabelis",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 83.3
+    },
+    {
+     "joueur": "Alex Schumacher",
+     "equipe": "Lietkabelis",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 77.2
+    },
+    {
+     "joueur": "Alex Schumacher",
+     "equipe": "Lietkabelis",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 81.7
+    },
+    {
+     "joueur": "Bandja Sy",
+     "equipe": "Lietkabelis",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.9
+    },
+    {
+     "joueur": "Gabrielius Maldunas",
+     "equipe": "Lietkabelis",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 85.9
+    },
+    {
+     "joueur": "Marius Valinskas",
+     "equipe": "Lietkabelis",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 76.5
+    },
+    {
+     "joueur": "Ibi Watson",
+     "equipe": "Ratiopharm Ulm",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 76.0
+    },
+    {
+     "joueur": "Ibi Watson",
+     "equipe": "Ratiopharm Ulm",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 85.1
+    },
+    {
+     "joueur": "Armel Traore",
+     "equipe": "Ratiopharm Ulm",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.7
+    },
+    {
+     "joueur": "Armel Traore",
+     "equipe": "Ratiopharm Ulm",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 88.0
+    },
+    {
+     "joueur": "Jaylen Sims",
+     "equipe": "Ratiopharm Ulm",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 76.4
+    },
+    {
+     "joueur": "Meissa Faye",
+     "equipe": "Ratiopharm Ulm",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.2
+    },
+    {
+     "joueur": "Meissa Faye",
+     "equipe": "Ratiopharm Ulm",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 78.4
     }
    ]
   },
@@ -76844,7 +78242,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:31Z"
+    "published": "2026-12-25T13:47:49Z"
    },
    "absents": [
     {
@@ -76866,6 +78264,99 @@
      "equipe": "Roma Basketball",
      "joueur": "Gerald Ayayi",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Myles Cale",
+     "equipe": "Roma Basketball",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 89.1
+    },
+    {
+     "joueur": "Erik Stevenson",
+     "equipe": "Roma Basketball",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 89.3
+    },
+    {
+     "joueur": "Corey Davis",
+     "equipe": "Roma Basketball",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 85.1
+    },
+    {
+     "joueur": "Kelly Olynyk",
+     "equipe": "Roma Basketball",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 92.8
+    },
+    {
+     "joueur": "Kelly Olynyk",
+     "equipe": "Roma Basketball",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 86.2
+    },
+    {
+     "joueur": "Nico Mannion",
+     "equipe": "Roma Basketball",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 78.7
+    },
+    {
+     "joueur": "Nico Mannion",
+     "equipe": "Roma Basketball",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 78.7
+    },
+    {
+     "joueur": "Nico Mannion",
+     "equipe": "Roma Basketball",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 82.1
+    },
+    {
+     "joueur": "DeAndre Gholston",
+     "equipe": "KK Bosna",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.6
+    },
+    {
+     "joueur": "Shawn Pies",
+     "equipe": "KK Bosna",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 89.2
+    },
+    {
+     "joueur": "Shawn Pies",
+     "equipe": "KK Bosna",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.8
+    },
+    {
+     "joueur": "Edin Atic",
+     "equipe": "KK Bosna",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 77.1
+    },
+    {
+     "joueur": "Edin Atic",
+     "equipe": "KK Bosna",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 76.6
     }
    ]
   },
@@ -82329,7 +83820,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:31Z"
+    "published": "2026-12-25T13:47:49Z"
    },
    "absents": [
     {
@@ -82351,6 +83842,141 @@
      "equipe": "Le Mans",
      "joueur": "Wilfried Yeguete",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Lucas Dufeal",
+     "equipe": "Le Mans",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 88.6
+    },
+    {
+     "joueur": "Lucas Dufeal",
+     "equipe": "Le Mans",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 80.7
+    },
+    {
+     "joueur": "Melvin Ajinca",
+     "equipe": "Le Mans",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 77.9
+    },
+    {
+     "joueur": "Carlos Stewart",
+     "equipe": "Le Mans",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 91.5
+    },
+    {
+     "joueur": "Carlos Stewart",
+     "equipe": "Le Mans",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 76.4
+    },
+    {
+     "joueur": "Moses Wood",
+     "equipe": "Le Mans",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.3
+    },
+    {
+     "joueur": "Moses Wood",
+     "equipe": "Le Mans",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 82.6
+    },
+    {
+     "joueur": "Jordan King",
+     "equipe": "Le Mans",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 86.7
+    },
+    {
+     "joueur": "Jordan King",
+     "equipe": "Le Mans",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 82.6
+    },
+    {
+     "joueur": "Leopold Delaunay",
+     "equipe": "Le Mans",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 79.9
+    },
+    {
+     "joueur": "Jaleen Smith",
+     "equipe": "Hapoel Jerusalem",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 88.8
+    },
+    {
+     "joueur": "Jaleen Smith",
+     "equipe": "Hapoel Jerusalem",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 84.2
+    },
+    {
+     "joueur": "David Roddy",
+     "equipe": "Hapoel Jerusalem",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.5
+    },
+    {
+     "joueur": "David Roddy",
+     "equipe": "Hapoel Jerusalem",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 75.6
+    },
+    {
+     "joueur": "David Roddy",
+     "equipe": "Hapoel Jerusalem",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 75.4
+    },
+    {
+     "joueur": "Shake Milton",
+     "equipe": "Hapoel Jerusalem",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 87.7
+    },
+    {
+     "joueur": "Jared Harper",
+     "equipe": "Hapoel Jerusalem",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 75.1
+    },
+    {
+     "joueur": "Jared Harper",
+     "equipe": "Hapoel Jerusalem",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 75.4
+    },
+    {
+     "joueur": "Jared Harper",
+     "equipe": "Hapoel Jerusalem",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 75.2
     }
    ]
   },
@@ -87989,7 +89615,7 @@
       ]
      }
     ],
-    "published": "2026-12-25T13:31:31Z"
+    "published": "2026-12-25T13:47:49Z"
    },
    "absents": [
     {
@@ -88006,6 +89632,162 @@
      "equipe": "Neptūnas",
      "joueur": "Kristupas Zemaitis",
      "statut": "Absent au dernier match"
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Donatas Tarolis",
+     "equipe": "Neptūnas",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 76.9
+    },
+    {
+     "joueur": "Yannick Franke",
+     "equipe": "Neptūnas",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 89.4
+    },
+    {
+     "joueur": "Yannick Franke",
+     "equipe": "Neptūnas",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 77.3
+    },
+    {
+     "joueur": "Henri Drell",
+     "equipe": "Neptūnas",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 85.6
+    },
+    {
+     "joueur": "Henri Drell",
+     "equipe": "Neptūnas",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 76.0
+    },
+    {
+     "joueur": "Henri Drell",
+     "equipe": "Neptūnas",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 76.0
+    },
+    {
+     "joueur": "Elvar Fridriksson",
+     "equipe": "Neptūnas",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 92.5
+    },
+    {
+     "joueur": "Elvar Fridriksson",
+     "equipe": "Neptūnas",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 88.9
+    },
+    {
+     "joueur": "Einaras Tubutis",
+     "equipe": "Neptūnas",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 83.8
+    },
+    {
+     "joueur": "Landry Nnoko",
+     "equipe": "Neptūnas",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.1
+    },
+    {
+     "joueur": "Landry Nnoko",
+     "equipe": "Neptūnas",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 89.7
+    },
+    {
+     "joueur": "Jeff Dowtin Jr.",
+     "equipe": "Napoli Basket",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 79.2
+    },
+    {
+     "joueur": "Jeff Dowtin Jr.",
+     "equipe": "Napoli Basket",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 76.5
+    },
+    {
+     "joueur": "Jeff Dowtin Jr.",
+     "equipe": "Napoli Basket",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 77.7
+    },
+    {
+     "joueur": "Jack White",
+     "equipe": "Napoli Basket",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 88.3
+    },
+    {
+     "joueur": "Zac Seljaas",
+     "equipe": "Napoli Basket",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 79.8
+    },
+    {
+     "joueur": "Zac Seljaas",
+     "equipe": "Napoli Basket",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 85.9
+    },
+    {
+     "joueur": "Andrej Jakimovski",
+     "equipe": "Napoli Basket",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.0
+    },
+    {
+     "joueur": "Andrej Jakimovski",
+     "equipe": "Napoli Basket",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 88.6
+    },
+    {
+     "joueur": "Marco Spissu",
+     "equipe": "Napoli Basket",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 88.9
+    },
+    {
+     "joueur": "Jahmi'us Ramsey",
+     "equipe": "Napoli Basket",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 79.6
+    },
+    {
+     "joueur": "Jahmi'us Ramsey",
+     "equipe": "Napoli Basket",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 80.2
     }
    ]
   }
