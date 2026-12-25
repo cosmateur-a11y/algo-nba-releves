@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T14:24Z",
+ "maj": "2026-12-25T14:26Z",
  "jours": {
   "2026-12-25": [
    {
@@ -312,5 +312,52 @@
     "cote_mini": 1.29
    }
   ]
+ },
+ "ligues": {
+  "ABA": {
+   "2026-12-25": [
+    {
+     "ligue": "ABA",
+     "match": "BOS@DUB",
+     "equipes": [
+      "KK Bosna",
+      "BC Dubai"
+     ],
+     "tipoff_utc": "2026-12-25T15:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Elie Okobo",
+     "equipe": "BC Dubai",
+     "stat": "reb",
+     "cat": 1,
+     "sens": "plus",
+     "ligne": 2.5,
+     "cote": 1.98,
+     "chance": 52.0,
+     "texte": "plus de 2,5 rebonds",
+     "reel": [
+      6,
+      8
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       6,
+       8
+      ],
+      [
+       6,
+       8
+      ]
+     ],
+     "minutes": 22,
+     "gain": 3.0,
+     "cote_mini": 1.93
+    }
+   ]
+  }
  }
 }
