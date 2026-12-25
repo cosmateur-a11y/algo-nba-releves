@@ -1,50 +1,7 @@
 {
- "maj": "2026-12-25T10:20Z",
+ "maj": "2026-12-25T10:23Z",
  "jours": {
   "2026-12-25": [
-   {
-    "match": "SAS@NYK",
-    "equipes": [
-     "San Antonio Spurs",
-     "New York Knicks"
-    ],
-    "tipoff_utc": "2026-12-25T17:00:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Karl-Anthony Towns",
-    "equipe": "New York Knicks",
-    "stat": "tp",
-    "cat": 3,
-    "sens": "plus",
-    "ligne": 1.5,
-    "cote": 2.1,
-    "chance": 54.6,
-    "texte": "plus de 1,5 tirs à 3 pts",
-    "reel": [
-     12,
-     20
-    ],
-    "dix": [
-     5,
-     10
-    ],
-    "forme": [
-     [
-      2,
-      5
-     ],
-     [
-      5,
-      10
-     ],
-     [
-      12,
-      20
-     ]
-    ],
-    "gain": 14.7,
-    "cote_mini": 1.84
-   },
    {
     "match": "DEN@GSW",
     "equipes": [
