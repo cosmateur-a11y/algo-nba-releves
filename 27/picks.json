@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T18:31Z",
+ "maj": "2026-12-25T21:39Z",
  "jours": {
   "2026-12-25": [
    {
@@ -193,7 +193,7 @@
     "sens": "plus",
     "ligne": 2.5,
     "cote": 1.38,
-    "chance": 82.2,
+    "chance": 87.1,
     "texte": "plus de 2,5 rebonds",
     "reel": [
      17,
@@ -218,8 +218,8 @@
      ]
     ],
     "nouveau": 3,
-    "gain": 13.4,
-    "cote_mini": 1.22
+    "gain": 20.2,
+    "cote_mini": 1.15
    },
    {
     "match": "DEN@GSW",
@@ -239,7 +239,7 @@
     "sens": "plus",
     "ligne": 14.5,
     "cote": 1.66,
-    "chance": 67.2,
+    "chance": 66.7,
     "texte": "plus de 14,5 points",
     "reel": [
      14,
@@ -263,8 +263,8 @@
       20
      ]
     ],
-    "gain": 11.6,
-    "cote_mini": 1.49
+    "gain": 10.7,
+    "cote_mini": 1.5
    },
    {
     "match": "DEN@GSW",
@@ -284,7 +284,7 @@
     "sens": "plus",
     "ligne": 2.5,
     "cote": 1.94,
-    "chance": 55.4,
+    "chance": 54.3,
     "texte": "plus de 2,5 tirs à 3 pts",
     "reel": [
      14,
@@ -308,8 +308,54 @@
       20
      ]
     ],
-    "gain": 7.5,
-    "cote_mini": 1.81
+    "gain": 5.3,
+    "cote_mini": 1.85
+   },
+   {
+    "match": "DEN@GSW",
+    "equipes": [
+     "Denver Nuggets",
+     "Golden State Warriors"
+    ],
+    "tipoff_utc": "2026-12-26T03:30:00Z",
+    "doutes": [
+     "Stephen Curry"
+    ],
+    "type": "joueur",
+    "cible": "Derrick Jones Jr.",
+    "equipe": "Denver Nuggets",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.24,
+    "chance": 84.6,
+    "texte": "plus de 4,5 points",
+    "reel": [
+     18,
+     20
+    ],
+    "dix": [
+     10,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      18,
+      20
+     ]
+    ],
+    "nouveau": 3,
+    "gain": 4.9,
+    "cote_mini": 1.19
    }
   ]
  },
