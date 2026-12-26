@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T12:29Z",
+ "maj": "2026-12-26T16:02Z",
  "jours": {
   "2026-12-25": [
    {
@@ -477,8 +477,10 @@
     "pourquoi": "Il tourne à 4,8 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 4. Il est prévu à environ 34 minutes.",
     "details": [
      "Moyenne : 5 tirs à 3 points sur ses 5 derniers matchs, 4,8 sur 10.",
+     "Tirs à 3 points tentés : 10 par match sur ses 5 derniers, 9,9 sur 10.",
      "Défense de Toronto Raptors sur les tirs à 3 points des arrières : 5e sur 30, fermée, ça ne l'aide pas."
     ],
+    "tente": true,
     "gain": 22.6,
     "cote_mini": 1.72
    },
@@ -525,8 +527,10 @@
     "pourquoi": "Il tourne à 4,8 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 34 minutes.",
     "details": [
      "Moyenne : 5 tirs à 3 points sur ses 5 derniers matchs, 4,8 sur 10.",
+     "Tirs à 3 points tentés : 10 par match sur ses 5 derniers, 9,9 sur 10.",
      "Défense de Toronto Raptors sur les tirs à 3 points des arrières : 5e sur 30, fermée, ça ne l'aide pas."
     ],
+    "tente": true,
     "gain": 4.8,
     "cote_mini": 1.39
    },
@@ -792,7 +796,16 @@
       "Défense de Bayern Munich sur les points des arrières : 2e sur 19, fermée, ça ne l'aide pas."
      ],
      "gain": 8.0,
-     "cote_mini": 1.39
+     "cote_mini": 1.39,
+     "fait": 12,
+     "joue": 20,
+     "score": [
+      93,
+      91
+     ],
+     "passe": true,
+     "bilan": "Il a fait 12 points en 20 minutes : 2 de plus qu'il n'en fallait.",
+     "relais": 1
     },
     {
      "ligue": "BBL",
@@ -838,7 +851,16 @@
       "Défense de Bayern Munich sur les tirs à 3 points des ailiers : 9e sur 19, moyenne."
      ],
      "gain": 3.4,
-     "cote_mini": 1.92
+     "cote_mini": 1.92,
+     "fait": 3,
+     "joue": 23,
+     "score": [
+      93,
+      91
+     ],
+     "passe": true,
+     "bilan": "Il a fait 3 tirs à 3 points en 23 minutes : 1 de plus qu'il n'en fallait.",
+     "relais": 1
     },
     {
      "ligue": "BBL",
@@ -1083,52 +1105,6 @@
      "tipoff_utc": "2026-12-26T17:30Z",
      "doutes": [],
      "type": "joueur",
-     "cible": "Karvel Anderson",
-     "equipe": "Saint-Quentin Basketball",
-     "stat": "tp",
-     "cat": 3,
-     "sens": "plus",
-     "ligne": 3.5,
-     "cote": 1.8,
-     "chance": 59.9,
-     "texte": "plus de 3,5 tirs à 3 pts",
-     "reel": [
-      9,
-      13
-     ],
-     "forme": [
-      [
-       4,
-       5
-      ],
-      [
-       7,
-       10
-      ],
-      [
-       9,
-       13
-      ]
-     ],
-     "minutes": 29,
-     "pourquoi": "Il tourne à 4,1 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 4. Il est prévu à environ 30 minutes.",
-     "details": [
-      "Moyenne : 3,8 tirs à 3 points sur ses 5 derniers matchs, 4,1 sur 10.",
-      "Défense de Paris Basketball sur les tirs à 3 points des arrières : 11e sur 18, moyenne."
-     ],
-     "gain": 7.8,
-     "cote_mini": 1.67
-    },
-    {
-     "ligue": "LNB",
-     "match": "SQB@PAR",
-     "equipes": [
-      "Saint-Quentin Basketball",
-      "Paris Basketball"
-     ],
-     "tipoff_utc": "2026-12-26T17:30Z",
-     "doutes": [],
-     "type": "joueur",
      "cible": "Erick Neal",
      "equipe": "Saint-Quentin Basketball",
      "stat": "reb",
@@ -1251,8 +1227,10 @@
      "pourquoi": "Il tourne à 2,7 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 20 minutes.",
      "details": [
       "Moyenne : 2,6 tirs à 3 points sur ses 5 derniers matchs, 2,7 sur 10.",
+      "Tirs à 3 points tentés : 8,6 par match sur ses 5 derniers, 7,8 sur 10.",
       "À savoir : sur ses 13 derniers matchs, il ne l'a fait que 6 fois."
      ],
+     "tente": true,
      "gain": 4.4,
      "cote_mini": 1.92
     },
