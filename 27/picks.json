@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T09:35Z",
+ "maj": "2026-12-26T11:20Z",
  "jours": {
   "2026-12-25": [
    {
@@ -432,6 +432,59 @@
     "passe": true,
     "bilan": "Il a fait 10 points en 33 minutes, 12 de plus que prévu : 5 de plus qu'il n'en fallait."
    }
+  ],
+  "2026-12-26": [
+   {
+    "match": "POR@WAS",
+    "equipes": [
+     "Portland Trail Blazers",
+     "Washington Wizards"
+    ],
+    "tipoff_utc": "2026-12-26T18:00:00Z",
+    "doutes": [
+     "Anthony Davis",
+     "Kyshawn George"
+    ],
+    "type": "joueur",
+    "cible": "Trae Young",
+    "equipe": "Washington Wizards",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 6.5,
+    "cote": 1.4,
+    "chance": 73.7,
+    "texte": "plus de 6,5 passes",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 9,2 passes par match sur ses 10 derniers, et il lui en faut 7. Il est prévu à environ 34 minutes.",
+    "details": [
+     "Moyenne : 9,6 passes sur ses 5 derniers matchs, 9,2 sur 10.",
+     "Défense de Portland Trail Blazers sur les passes des arrières : 1re sur 30, fermée, ça ne l'aide pas."
+    ],
+    "gain": 3.2,
+    "cote_mini": 1.36
+   }
   ]
  },
  "ligues": {
@@ -539,7 +592,16 @@
       "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 8 fois."
      ],
      "gain": 6.6,
-     "cote_mini": 1.62
+     "cote_mini": 1.62,
+     "fait": 4,
+     "joue": 36,
+     "score": [
+      92,
+      98
+     ],
+     "passe": true,
+     "bilan": "Il a fait 4 passes en 36 minutes : 1 de plus qu'il n'en fallait.",
+     "relais": 1
     }
    ]
   }
