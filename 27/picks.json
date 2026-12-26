@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T16:06Z",
+ "maj": "2026-12-26T16:17Z",
  "jours": {
   "2026-12-25": [
    {
@@ -906,7 +906,16 @@
       "Défense de Basketball Lowen Braunschweig sur les tirs à 3 points des ailiers : 19e sur 19, ouverte, c'est bon pour lui."
      ],
      "gain": 3.0,
-     "cote_mini": 1.75
+     "cote_mini": 1.75,
+     "fait": 1,
+     "joue": 29,
+     "score": [
+      106,
+      109
+     ],
+     "passe": false,
+     "bilan": "Il a joué 29 minutes mais n'a fait que 1 tir à 3 points : raté de peu. À sa place : Johnathan Stove a mis 4 tirs à 3 points (1 prévu).",
+     "relais": 1
     },
     {
      "ligue": "BBL",
@@ -952,7 +961,16 @@
       "Défense de Basketball Lowen Braunschweig sur les tirs à 3 points des arrières : 5e sur 19, fermée, ça ne l'aide pas."
      ],
      "gain": 2.6,
-     "cote_mini": 1.9
+     "cote_mini": 1.9,
+     "fait": 4,
+     "joue": 28,
+     "score": [
+      106,
+      109
+     ],
+     "passe": true,
+     "bilan": "Il a fait 4 tirs à 3 points en 28 minutes : 1 de plus qu'il n'en fallait.",
+     "relais": 1
     },
     {
      "ligue": "BBL",
