@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T21:03Z",
+ "maj": "2026-12-26T21:41Z",
  "jours": {
   "2026-12-25": [
    {
@@ -498,6 +498,66 @@
     "relais": 1
    },
    {
+    "match": "CHA@ATL",
+    "equipes": [
+     "Charlotte Hornets",
+     "Atlanta Hawks"
+    ],
+    "tipoff_utc": "2026-12-26T20:30:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Grant Williams",
+    "equipe": "Charlotte Hornets",
+    "stat": "tp",
+    "cat": 3,
+    "sens": "plus",
+    "ligne": 1.5,
+    "cote": 1.82,
+    "chance": 56.2,
+    "texte": "plus de 1,5 tirs à 3 pts",
+    "reel": [
+     11,
+     20
+    ],
+    "dix": [
+     6,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      11,
+      20
+     ]
+    ],
+    "pourquoi": "Sans White, un gros marqueur, il devrait prendre plus de tirs. Il est prévu à environ 20 minutes.",
+    "details": [
+     "Moyenne : 1,8 tirs à 3 points sur ses 5 derniers matchs, 1,7 sur 10. Il lui en faut 2.",
+     "Tirs à 3 points tentés : 3,6 par match sur ses 5 derniers, 4,3 sur 10.",
+     "Défense de Atlanta Hawks sur les tirs à 3 points des ailiers : 20e sur 30, moyenne."
+    ],
+    "forme3": [
+     1,
+     3
+    ],
+    "froid": 1,
+    "tente": false,
+    "chaud": "tirs",
+    "mieux": {
+     "ligne": 0.5,
+     "cote": 1.14
+    },
+    "gain": 2.3,
+    "cote_mini": 1.78
+   },
+   {
     "match": "TOR@ORL",
     "equipes": [
      "Toronto Raptors",
@@ -608,25 +668,25 @@
     "cote_mini": 1.4
    },
    {
-    "match": "CHA@ATL",
+    "match": "IND@UTA",
     "equipes": [
-     "Charlotte Hornets",
-     "Atlanta Hawks"
+     "Indiana Pacers",
+     "Utah Jazz"
     ],
-    "tipoff_utc": "2026-12-26T20:30:00Z",
+    "tipoff_utc": "2026-12-26T22:00:00Z",
     "doutes": [],
     "type": "joueur",
-    "cible": "Grant Williams",
-    "equipe": "Charlotte Hornets",
-    "stat": "tp",
-    "cat": 3,
+    "cible": "Ace Bailey",
+    "equipe": "Utah Jazz",
+    "stat": "pts",
+    "cat": 0,
     "sens": "plus",
-    "ligne": 1.5,
-    "cote": 1.82,
-    "chance": 56.2,
-    "texte": "plus de 1,5 tirs à 3 pts",
+    "ligne": 14.5,
+    "cote": 1.78,
+    "chance": 58.5,
+    "texte": "plus de 14,5 points",
     "reel": [
-     11,
+     12,
      20
     ],
     "dix": [
@@ -635,7 +695,7 @@
     ],
     "forme": [
      [
-      3,
+      4,
       5
      ],
      [
@@ -643,29 +703,22 @@
       10
      ],
      [
-      11,
+      12,
       20
      ]
     ],
-    "pourquoi": "Sans White, un gros marqueur, il devrait prendre plus de tirs. Il est prévu à environ 20 minutes.",
+    "pourquoi": "Sans Peterson, un gros marqueur, il devrait prendre plus de tirs. Il est prévu à environ 32 minutes.",
     "details": [
-     "Moyenne : 1,8 tirs à 3 points sur ses 5 derniers matchs, 1,7 sur 10. Il lui en faut 2.",
-     "Tirs à 3 points tentés : 3,6 par match sur ses 5 derniers, 4,3 sur 10.",
-     "Défense de Atlanta Hawks sur les tirs à 3 points des ailiers : 20e sur 30, moyenne."
+     "Moyenne : 19 points sur ses 5 derniers matchs, 17,9 sur 10. Il lui en faut 15.",
+     "Défense de Indiana Pacers sur les points des arrières : 23e sur 30, ouverte, c'est bon pour lui."
     ],
     "forme3": [
-     1,
+     3,
      3
     ],
-    "froid": 1,
-    "tente": false,
-    "chaud": "tirs",
-    "mieux": {
-     "ligne": 0.5,
-     "cote": 1.14
-    },
-    "gain": 2.3,
-    "cote_mini": 1.78
+    "froid": 0,
+    "gain": 4.1,
+    "cote_mini": 1.71
    }
   ]
  },
@@ -1055,7 +1108,16 @@
      ],
      "froid": 0,
      "gain": 5.2,
-     "cote_mini": 1.33
+     "cote_mini": 1.33,
+     "fait": 8,
+     "joue": 34,
+     "score": [
+      83,
+      78
+     ],
+     "passe": false,
+     "bilan": "Il a joué 34 minutes mais n'a fait que 8 points, il en fallait 10. Il a rentré 2 tirs sur 7. À sa place : Matt Lewis a marqué 26 points (14 prévus).",
+     "relais": 1
     }
    ]
   },
@@ -1426,7 +1488,16 @@
      "mieux": {
       "ligne": 9.5,
       "cote": 1.28
-     }
+     },
+     "fait": 6,
+     "joue": 21,
+     "score": [
+      77,
+      86
+     ],
+     "passe": false,
+     "bilan": "Il a joué 21 minutes, comme prévu, mais n'a fait que 6 points, il en fallait 15. Il a rentré 1 tir sur 6. À sa place : Elwin Ndjock a marqué 16 points (9 prévus).",
+     "relais": 1
     }
    ]
   }
