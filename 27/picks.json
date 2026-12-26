@@ -748,6 +748,194 @@
      "relais": 1
     }
    ]
+  },
+  "BBL": {
+   "2026-12-26": [
+    {
+     "ligue": "BBL",
+     "match": "BAY@HAG",
+     "equipes": [
+      "Bayern Munich",
+      "Phoenix Hagen"
+     ],
+     "tipoff_utc": "2026-12-26T14:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Adam Kunkel",
+     "equipe": "Phoenix Hagen",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 9.5,
+     "cote": 1.5,
+     "chance": 72.0,
+     "texte": "plus de 9,5 points",
+     "reel": [
+      8,
+      11
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "minutes": 23,
+     "pourquoi": "Il tourne à 12,4 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 24 minutes.",
+     "details": [
+      "Moyenne : 14,4 points sur ses 5 derniers matchs, 12,4 sur 10.",
+      "Défense de Bayern Munich sur les points des arrières : 2e sur 19, fermée, ça ne l'aide pas."
+     ],
+     "gain": 8.0,
+     "cote_mini": 1.39
+    },
+    {
+     "ligue": "BBL",
+     "match": "BAY@HAG",
+     "equipes": [
+      "Bayern Munich",
+      "Phoenix Hagen"
+     ],
+     "tipoff_utc": "2026-12-26T14:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Tyler Polley",
+     "equipe": "Phoenix Hagen",
+     "stat": "tp",
+     "cat": 3,
+     "sens": "plus",
+     "ligne": 1.5,
+     "cote": 1.98,
+     "chance": 52.2,
+     "texte": "plus de 1,5 tirs à 3 pts",
+     "reel": [
+      7,
+      12
+     ],
+     "forme": [
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       7,
+       12
+      ]
+     ],
+     "minutes": 23,
+     "pourquoi": "Il tourne à 1,8 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 2. Il est prévu à environ 24 minutes.",
+     "details": [
+      "Moyenne : 1,6 tirs à 3 points sur ses 5 derniers matchs, 1,8 sur 10.",
+      "Défense de Bayern Munich sur les tirs à 3 points des ailiers : 9e sur 19, moyenne."
+     ],
+     "gain": 3.4,
+     "cote_mini": 1.92
+    },
+    {
+     "ligue": "BBL",
+     "match": "BRA@ROS",
+     "equipes": [
+      "Basketball Lowen Braunschweig",
+      "Rostock Seawolves"
+     ],
+     "tipoff_utc": "2026-12-26T14:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Artur Konontsuk",
+     "equipe": "Rostock Seawolves",
+     "stat": "tp",
+     "cat": 3,
+     "sens": "plus",
+     "ligne": 1.5,
+     "cote": 1.8,
+     "chance": 57.2,
+     "texte": "plus de 1,5 tirs à 3 pts",
+     "reel": [
+      9,
+      12
+     ],
+     "forme": [
+      [
+       3,
+       5
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       9,
+       12
+      ]
+     ],
+     "minutes": 25,
+     "pourquoi": "Il tourne à 1,7 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 2. Il est prévu à environ 24 minutes.",
+     "details": [
+      "Moyenne : 1,6 tirs à 3 points sur ses 5 derniers matchs, 1,7 sur 10.",
+      "Défense de Basketball Lowen Braunschweig sur les tirs à 3 points des ailiers : 19e sur 19, ouverte, c'est bon pour lui."
+     ],
+     "gain": 3.0,
+     "cote_mini": 1.75
+    },
+    {
+     "ligue": "BBL",
+     "match": "BRA@ROS",
+     "equipes": [
+      "Basketball Lowen Braunschweig",
+      "Rostock Seawolves"
+     ],
+     "tipoff_utc": "2026-12-26T14:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "T.J. Crockett",
+     "equipe": "Rostock Seawolves",
+     "stat": "tp",
+     "cat": 3,
+     "sens": "plus",
+     "ligne": 2.5,
+     "cote": 1.94,
+     "chance": 52.9,
+     "texte": "plus de 2,5 tirs à 3 pts",
+     "reel": [
+      11,
+      20
+     ],
+     "forme": [
+      [
+       3,
+       5
+      ],
+      [
+       5,
+       10
+      ],
+      [
+       11,
+       20
+      ]
+     ],
+     "minutes": 28,
+     "pourquoi": "Il tourne à 2,5 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 26 minutes.",
+     "details": [
+      "Moyenne : 3 tirs à 3 points sur ses 5 derniers matchs, 2,5 sur 10.",
+      "Défense de Basketball Lowen Braunschweig sur les tirs à 3 points des arrières : 5e sur 19, fermée, ça ne l'aide pas."
+     ],
+     "gain": 2.6,
+     "cote_mini": 1.9
+    }
+   ]
   }
  }
 }
