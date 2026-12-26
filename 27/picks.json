@@ -934,6 +934,420 @@
      ],
      "gain": 2.6,
      "cote_mini": 1.9
+    },
+    {
+     "ligue": "BBL",
+     "match": "BON@VEC",
+     "equipes": [
+      "Telekom Baskets Bonn",
+      "SC Rasta Vechta"
+     ],
+     "tipoff_utc": "2026-12-26T19:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Armaan Franklin",
+     "equipe": "SC Rasta Vechta",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 9.5,
+     "cote": 1.39,
+     "chance": 75.7,
+     "texte": "plus de 9,5 points",
+     "reel": [
+      10,
+      12
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "minutes": 29,
+     "pourquoi": "Il tourne à 14,9 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 28 minutes.",
+     "details": [
+      "Moyenne : 14,4 points sur ses 5 derniers matchs, 14,9 sur 10.",
+      "Défense de Telekom Baskets Bonn sur les points des arrières : 11e sur 19, moyenne."
+     ],
+     "gain": 5.2,
+     "cote_mini": 1.33
+    }
+   ]
+  },
+  "LNB": {
+   "2026-12-26": [
+    {
+     "ligue": "LNB",
+     "match": "DIJ@ASV",
+     "equipes": [
+      "Jeanne d'Arc Dijon Basket",
+      "LDLC ASVEL"
+     ],
+     "tipoff_utc": "2026-12-26T19:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Hugo Besson",
+     "equipe": "LDLC ASVEL",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 9.5,
+     "cote": 1.9,
+     "chance": 67.6,
+     "texte": "plus de 9,5 points",
+     "reel": [
+      9,
+      12
+     ],
+     "forme": [
+      [
+       3,
+       5
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       9,
+       12
+      ]
+     ],
+     "minutes": 22,
+     "pourquoi": "Sans Dossou-Yovo, un gros marqueur, il devrait prendre plus de tirs. Il est prévu à environ 18 minutes.",
+     "details": [
+      "Moyenne : 8,6 points sur ses 5 derniers matchs, 10,3 sur 10. Il lui en faut 10.",
+      "Défense de Jeanne d'Arc Dijon Basket sur les points des arrières : 9e sur 18, moyenne."
+     ],
+     "gain": 28.4,
+     "cote_mini": 1.48
+    },
+    {
+     "ligue": "LNB",
+     "match": "SLU@SIG",
+     "equipes": [
+      "SLUC Nancy Basket",
+      "SIG Strasbourg"
+     ],
+     "tipoff_utc": "2026-12-26T16:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Jaylen Hands",
+     "equipe": "SIG Strasbourg",
+     "stat": "reb",
+     "cat": 1,
+     "sens": "plus",
+     "ligne": 4.5,
+     "cote": 1.86,
+     "chance": 62.0,
+     "texte": "plus de 4,5 rebonds",
+     "reel": [
+      8,
+      13
+     ],
+     "forme": [
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       8,
+       13
+      ]
+     ],
+     "minutes": 33,
+     "pourquoi": "Il tourne à 4,5 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 34 minutes.",
+     "details": [
+      "Moyenne : 4,2 rebonds sur ses 5 derniers matchs, 4,5 sur 10."
+     ],
+     "gain": 15.3,
+     "cote_mini": 1.62
+    },
+    {
+     "ligue": "LNB",
+     "match": "SQB@PAR",
+     "equipes": [
+      "Saint-Quentin Basketball",
+      "Paris Basketball"
+     ],
+     "tipoff_utc": "2026-12-26T17:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Karvel Anderson",
+     "equipe": "Saint-Quentin Basketball",
+     "stat": "tp",
+     "cat": 3,
+     "sens": "plus",
+     "ligne": 3.5,
+     "cote": 1.8,
+     "chance": 59.9,
+     "texte": "plus de 3,5 tirs à 3 pts",
+     "reel": [
+      9,
+      13
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       9,
+       13
+      ]
+     ],
+     "minutes": 29,
+     "pourquoi": "Il tourne à 4,1 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 4. Il est prévu à environ 30 minutes.",
+     "details": [
+      "Moyenne : 3,8 tirs à 3 points sur ses 5 derniers matchs, 4,1 sur 10.",
+      "Défense de Paris Basketball sur les tirs à 3 points des arrières : 11e sur 18, moyenne."
+     ],
+     "gain": 7.8,
+     "cote_mini": 1.67
+    },
+    {
+     "ligue": "LNB",
+     "match": "SQB@PAR",
+     "equipes": [
+      "Saint-Quentin Basketball",
+      "Paris Basketball"
+     ],
+     "tipoff_utc": "2026-12-26T17:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Erick Neal",
+     "equipe": "Saint-Quentin Basketball",
+     "stat": "reb",
+     "cat": 1,
+     "sens": "plus",
+     "ligne": 2.5,
+     "cote": 1.33,
+     "chance": 81.0,
+     "texte": "plus de 2,5 rebonds",
+     "reel": [
+      11,
+      13
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       13
+      ]
+     ],
+     "minutes": 30,
+     "pourquoi": "Il tourne à 3,9 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 29 minutes.",
+     "details": [
+      "Moyenne : 4 rebonds sur ses 5 derniers matchs, 3,9 sur 10."
+     ],
+     "gain": 7.7,
+     "cote_mini": 1.24
+    },
+    {
+     "ligue": "LNB",
+     "match": "CHA@ROA",
+     "equipes": [
+      "Élan Sportif Chalonnais",
+      "Chorale Roanne Basket"
+     ],
+     "tipoff_utc": "2026-12-26T17:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Darius Johnson",
+     "equipe": "Chorale Roanne Basket",
+     "stat": "pas",
+     "cat": 2,
+     "sens": "plus",
+     "ligne": 2.5,
+     "cote": 1.33,
+     "chance": 80.3,
+     "texte": "plus de 2,5 passes",
+     "reel": [
+      10,
+      13
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       10,
+       13
+      ]
+     ],
+     "minutes": 25,
+     "pourquoi": "Il tourne à 3,8 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 27 minutes.",
+     "details": [
+      "Moyenne : 3,4 passes sur ses 5 derniers matchs, 3,8 sur 10.",
+      "Défense de Élan Sportif Chalonnais sur les passes des arrières : 3e sur 18, fermée, ça ne l'aide pas."
+     ],
+     "gain": 6.8,
+     "cote_mini": 1.25
+    },
+    {
+     "ligue": "LNB",
+     "match": "CHA@ROA",
+     "equipes": [
+      "Élan Sportif Chalonnais",
+      "Chorale Roanne Basket"
+     ],
+     "tipoff_utc": "2026-12-26T17:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Derek Needham",
+     "equipe": "Chorale Roanne Basket",
+     "stat": "tp",
+     "cat": 3,
+     "sens": "plus",
+     "ligne": 2.5,
+     "cote": 2.0,
+     "chance": 52.2,
+     "texte": "plus de 2,5 tirs à 3 pts",
+     "reel": [
+      6,
+      13
+     ],
+     "forme": [
+      [
+       3,
+       5
+      ],
+      [
+       5,
+       10
+      ],
+      [
+       6,
+       13
+      ]
+     ],
+     "minutes": 22,
+     "pourquoi": "Il tourne à 2,7 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 20 minutes.",
+     "details": [
+      "Moyenne : 2,6 tirs à 3 points sur ses 5 derniers matchs, 2,7 sur 10.",
+      "À savoir : sur ses 13 derniers matchs, il ne l'a fait que 6 fois."
+     ],
+     "gain": 4.4,
+     "cote_mini": 1.92
+    },
+    {
+     "ligue": "LNB",
+     "match": "SQB@PAR",
+     "equipes": [
+      "Saint-Quentin Basketball",
+      "Paris Basketball"
+     ],
+     "tipoff_utc": "2026-12-26T17:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Erick Neal",
+     "equipe": "Saint-Quentin Basketball",
+     "stat": "pas",
+     "cat": 2,
+     "sens": "plus",
+     "ligne": 9.5,
+     "cote": 1.78,
+     "chance": 57.4,
+     "texte": "plus de 9,5 passes",
+     "reel": [
+      9,
+      13
+     ],
+     "forme": [
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       9,
+       13
+      ]
+     ],
+     "minutes": 30,
+     "pourquoi": "Il tourne à 10,1 passes par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 29 minutes.",
+     "details": [
+      "Moyenne : 9,8 passes sur ses 5 derniers matchs, 10,1 sur 10."
+     ],
+     "gain": 2.2,
+     "cote_mini": 1.75
+    },
+    {
+     "ligue": "LNB",
+     "match": "DIJ@ASV",
+     "equipes": [
+      "Jeanne d'Arc Dijon Basket",
+      "LDLC ASVEL"
+     ],
+     "tipoff_utc": "2026-12-26T19:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Justin Bibbins",
+     "equipe": "Jeanne d'Arc Dijon Basket",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 14.5,
+     "cote": 2.1,
+     "chance": 48.6,
+     "texte": "plus de 14,5 points",
+     "reel": [
+      10,
+      20
+     ],
+     "forme": [
+      [
+       3,
+       5
+      ],
+      [
+       5,
+       10
+      ],
+      [
+       10,
+       20
+      ]
+     ],
+     "minutes": 23,
+     "pourquoi": "Il tourne à 13,3 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 23 minutes.",
+     "details": [
+      "Moyenne : 13,4 points sur ses 5 derniers matchs, 13,3 sur 10."
+     ],
+     "gain": 2.1,
+     "cote_mini": 2.06
     }
    ]
   }
