@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T20:11Z",
+ "maj": "2026-12-26T21:03Z",
  "jours": {
   "2026-12-25": [
    {
@@ -486,7 +486,16 @@
     "froid": 0,
     "gain": 2.8,
     "cote_mini": 1.37,
-    "minutes": 34
+    "minutes": 34,
+    "fait": 10,
+    "joue": 34,
+    "score": [
+     123,
+     113
+    ],
+    "passe": true,
+    "bilan": "Il a fait 10 passes en 34 minutes : 3 de plus qu'il n'en fallait.",
+    "relais": 1
    },
    {
     "match": "TOR@ORL",
