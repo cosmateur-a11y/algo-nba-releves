@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T16:17Z",
+ "maj": "2026-12-26T16:21Z",
  "jours": {
   "2026-12-25": [
    {
@@ -480,6 +480,11 @@
      "Tirs à 3 points tentés : 10 par match sur ses 5 derniers, 9,9 sur 10.",
      "Défense de Toronto Raptors sur les tirs à 3 points des arrières : 5e sur 30, fermée, ça ne l'aide pas."
     ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
     "tente": true,
     "gain": 22.6,
     "cote_mini": 1.72
@@ -530,6 +535,11 @@
      "Tirs à 3 points tentés : 10 par match sur ses 5 derniers, 9,9 sur 10.",
      "Défense de Toronto Raptors sur les tirs à 3 points des arrières : 5e sur 30, fermée, ça ne l'aide pas."
     ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
     "tente": true,
     "gain": 4.8,
     "cote_mini": 1.39
@@ -582,6 +592,11 @@
      "Moyenne : 9,6 passes sur ses 5 derniers matchs, 9,2 sur 10.",
      "Défense de Portland Trail Blazers sur les passes des arrières : 1re sur 30, fermée, ça ne l'aide pas."
     ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
     "gain": 3.2,
     "cote_mini": 1.36
    },
@@ -630,6 +645,11 @@
      "Moyenne : 7 rebonds sur ses 5 derniers matchs, 8,4 sur 10.",
      "Défense de Toronto Raptors sur les rebonds des pivots : 21e sur 30, ouverte, c'est bon pour lui."
     ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
     "gain": 2.2,
     "cote_mini": 1.39
    }
@@ -1015,6 +1035,11 @@
       "Moyenne : 14,4 points sur ses 5 derniers matchs, 14,9 sur 10.",
       "Défense de Telekom Baskets Bonn sur les points des arrières : 11e sur 19, moyenne."
      ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
      "gain": 5.2,
      "cote_mini": 1.33
     }
@@ -1022,97 +1047,6 @@
   },
   "LNB": {
    "2026-12-26": [
-    {
-     "ligue": "LNB",
-     "match": "DIJ@ASV",
-     "equipes": [
-      "Jeanne d'Arc Dijon Basket",
-      "LDLC ASVEL"
-     ],
-     "tipoff_utc": "2026-12-26T19:30Z",
-     "doutes": [],
-     "type": "joueur",
-     "cible": "Hugo Besson",
-     "equipe": "LDLC ASVEL",
-     "stat": "pts",
-     "cat": 0,
-     "sens": "plus",
-     "ligne": 9.5,
-     "cote": 1.9,
-     "chance": 67.6,
-     "texte": "plus de 9,5 points",
-     "reel": [
-      9,
-      12
-     ],
-     "forme": [
-      [
-       3,
-       5
-      ],
-      [
-       8,
-       10
-      ],
-      [
-       9,
-       12
-      ]
-     ],
-     "minutes": 22,
-     "pourquoi": "Sans Dossou-Yovo, un gros marqueur, il devrait prendre plus de tirs. Il est prévu à environ 18 minutes.",
-     "details": [
-      "Moyenne : 8,6 points sur ses 5 derniers matchs, 10,3 sur 10. Il lui en faut 10.",
-      "Défense de Jeanne d'Arc Dijon Basket sur les points des arrières : 9e sur 18, moyenne."
-     ],
-     "gain": 28.4,
-     "cote_mini": 1.48
-    },
-    {
-     "ligue": "LNB",
-     "match": "SLU@SIG",
-     "equipes": [
-      "SLUC Nancy Basket",
-      "SIG Strasbourg"
-     ],
-     "tipoff_utc": "2026-12-26T16:30Z",
-     "doutes": [],
-     "type": "joueur",
-     "cible": "Jaylen Hands",
-     "equipe": "SIG Strasbourg",
-     "stat": "reb",
-     "cat": 1,
-     "sens": "plus",
-     "ligne": 4.5,
-     "cote": 1.86,
-     "chance": 62.0,
-     "texte": "plus de 4,5 rebonds",
-     "reel": [
-      8,
-      13
-     ],
-     "forme": [
-      [
-       3,
-       5
-      ],
-      [
-       6,
-       10
-      ],
-      [
-       8,
-       13
-      ]
-     ],
-     "minutes": 33,
-     "pourquoi": "Il tourne à 4,5 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 34 minutes.",
-     "details": [
-      "Moyenne : 4,2 rebonds sur ses 5 derniers matchs, 4,5 sur 10."
-     ],
-     "gain": 15.3,
-     "cote_mini": 1.62
-    },
     {
      "ligue": "LNB",
      "match": "SQB@PAR",
@@ -1157,6 +1091,11 @@
       "Tirs à 3 points tentés : 8,6 par match sur ses 5 derniers, 7,9 sur 10.",
       "Défense de Paris Basketball sur les tirs à 3 points des arrières : 11e sur 18, moyenne."
      ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
      "tente": false,
      "gain": 7.8,
      "cote_mini": 1.67,
@@ -1208,6 +1147,11 @@
      "details": [
       "Moyenne : 4 rebonds sur ses 5 derniers matchs, 3,9 sur 10."
      ],
+     "forme3": [
+      2,
+      3
+     ],
+     "froid": 0,
      "gain": 7.7,
      "cote_mini": 1.24
     },
@@ -1254,6 +1198,11 @@
       "Moyenne : 3,4 passes sur ses 5 derniers matchs, 3,8 sur 10.",
       "Défense de Élan Sportif Chalonnais sur les passes des arrières : 3e sur 18, fermée, ça ne l'aide pas."
      ],
+     "forme3": [
+      2,
+      3
+     ],
+     "froid": 0,
      "gain": 6.8,
      "cote_mini": 1.25
     },
@@ -1301,6 +1250,11 @@
       "Tirs à 3 points tentés : 8,6 par match sur ses 5 derniers, 7,8 sur 10.",
       "À savoir : sur ses 13 derniers matchs, il ne l'a fait que 6 fois."
      ],
+     "forme3": [
+      2,
+      3
+     ],
+     "froid": 0,
      "tente": true,
      "gain": 4.4,
      "cote_mini": 1.92,
@@ -1352,6 +1306,11 @@
      "details": [
       "Moyenne : 9,8 passes sur ses 5 derniers matchs, 10,1 sur 10."
      ],
+     "forme3": [
+      2,
+      3
+     ],
+     "froid": 0,
      "gain": 2.2,
      "cote_mini": 1.75
     },
@@ -1397,6 +1356,11 @@
      "details": [
       "Moyenne : 13,4 points sur ses 5 derniers matchs, 13,3 sur 10."
      ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
      "gain": 2.1,
      "cote_mini": 2.06,
      "chaud": "chance",
