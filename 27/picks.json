@@ -44,7 +44,16 @@
     ],
     "nouveau": 5,
     "gain": 11.8,
-    "cote_mini": 1.54
+    "cote_mini": 1.54,
+    "minutes": 22,
+    "fait": 8,
+    "joue": 22,
+    "score": [
+     91,
+     93
+    ],
+    "passe": true,
+    "bilan": "Il a fait 8 rebonds en 22 minutes : 3 de plus qu'il n'en fallait."
    },
    {
     "match": "SAS@NYK",
@@ -87,7 +96,16 @@
      ]
     ],
     "gain": 11.0,
-    "cote_mini": 1.66
+    "cote_mini": 1.66,
+    "minutes": 34,
+    "fait": 15,
+    "joue": 35,
+    "score": [
+     91,
+     93
+    ],
+    "passe": false,
+    "bilan": "Il a joué 35 minutes, comme prévu, mais n'a fait que 15 points, il en fallait 20."
    },
    {
     "match": "SAS@NYK",
@@ -130,7 +148,16 @@
      ]
     ],
     "gain": 5.9,
-    "cote_mini": 1.48
+    "cote_mini": 1.48,
+    "minutes": 34,
+    "fait": 4,
+    "joue": 35,
+    "score": [
+     91,
+     93
+    ],
+    "passe": false,
+    "bilan": "Il a joué 35 minutes, comme prévu, mais n'a fait que 4 points, il en fallait 15."
    },
    {
     "match": "SAS@NYK",
@@ -173,7 +200,16 @@
      ]
     ],
     "gain": 2.4,
-    "cote_mini": 1.29
+    "cote_mini": 1.29,
+    "minutes": 34,
+    "fait": 2,
+    "joue": 35,
+    "score": [
+     91,
+     93
+    ],
+    "passe": false,
+    "bilan": "Il a joué 35 minutes, comme prévu, mais n'a fait que 2 passes : raté de peu."
    },
    {
     "match": "DEN@GSW",
@@ -219,7 +255,16 @@
     ],
     "nouveau": 3,
     "gain": 20.2,
-    "cote_mini": 1.15
+    "cote_mini": 1.15,
+    "minutes": 21,
+    "fait": 8,
+    "joue": 33,
+    "score": [
+     108,
+     116
+    ],
+    "passe": true,
+    "bilan": "Il a fait 8 rebonds en 33 minutes, 12 de plus que prévu : 5 de plus qu'il n'en fallait."
    },
    {
     "match": "DEN@GSW",
@@ -264,7 +309,16 @@
      ]
     ],
     "gain": 10.7,
-    "cote_mini": 1.5
+    "cote_mini": 1.5,
+    "minutes": 34,
+    "fait": 16,
+    "joue": 34,
+    "score": [
+     108,
+     116
+    ],
+    "passe": true,
+    "bilan": "Il a fait 16 points en 34 minutes : 1 de plus qu'il n'en fallait."
    },
    {
     "match": "DEN@GSW",
@@ -309,7 +363,16 @@
      ]
     ],
     "gain": 5.3,
-    "cote_mini": 1.85
+    "cote_mini": 1.85,
+    "minutes": 34,
+    "fait": 3,
+    "joue": 34,
+    "score": [
+     108,
+     116
+    ],
+    "passe": true,
+    "bilan": "Il a fait 3 tirs à 3 points en 34 minutes : juste ce qu'il fallait."
    },
    {
     "match": "DEN@GSW",
@@ -355,7 +418,16 @@
     ],
     "nouveau": 3,
     "gain": 4.9,
-    "cote_mini": 1.19
+    "cote_mini": 1.19,
+    "minutes": 21,
+    "fait": 10,
+    "joue": 33,
+    "score": [
+     108,
+     116
+    ],
+    "passe": true,
+    "bilan": "Il a fait 10 points en 33 minutes, 12 de plus que prévu : 5 de plus qu'il n'en fallait."
    }
   ]
  },
@@ -401,7 +473,15 @@
      ],
      "minutes": 22,
      "gain": 4.3,
-     "cote_mini": 1.9
+     "cote_mini": 1.9,
+     "fait": 2,
+     "joue": 12,
+     "score": [
+      100,
+      70
+     ],
+     "passe": false,
+     "bilan": "Trop peu de temps de jeu : 12 minutes au lieu de 22 prévues, 2 rebonds. Match à sens unique (100-70)."
     }
    ]
   },
