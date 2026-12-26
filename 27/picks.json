@@ -847,6 +847,57 @@
      "tipoff_utc": "2026-12-27T04:00Z",
      "doutes": [],
      "type": "joueur",
+     "cible": "Kelan Martin",
+     "equipe": "Illawarra Hawks",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 14.5,
+     "cote": 1.86,
+     "chance": 58.3,
+     "texte": "plus de 14,5 points",
+     "reel": [
+      11,
+      20
+     ],
+     "forme": [
+      [
+       3,
+       5
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11,
+       20
+      ]
+     ],
+     "minutes": 26,
+     "pourquoi": "Il tourne à 17,9 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 27 minutes.",
+     "details": [
+      "Moyenne : 15,8 points sur ses 5 derniers matchs, 17,9 sur 10.",
+      "Défense de New Zealand Breakers sur les points des ailiers : 2e sur 10, fermée, ça ne l'aide pas."
+     ],
+     "forme3": [
+      1,
+      3
+     ],
+     "froid": 0,
+     "gain": 8.4,
+     "cote_mini": 1.72
+    },
+    {
+     "ligue": "NBL",
+     "match": "NZB@ILL",
+     "equipes": [
+      "New Zealand Breakers",
+      "Illawarra Hawks"
+     ],
+     "tipoff_utc": "2026-12-27T04:00Z",
+     "doutes": [],
+     "type": "joueur",
      "cible": "Milton Doyle",
      "equipe": "Illawarra Hawks",
      "stat": "pts",
@@ -854,7 +905,7 @@
      "sens": "plus",
      "ligne": 14.5,
      "cote": 2.1,
-     "chance": 52.8,
+     "chance": 49.7,
      "texte": "plus de 14,5 points",
      "reel": [
       9,
@@ -862,7 +913,7 @@
      ],
      "forme": [
       [
-       4,
+       3,
        5
       ],
       [
@@ -874,20 +925,20 @@
        20
       ]
      ],
-     "minutes": 29,
-     "pourquoi": "Il tourne à 13,9 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 29 minutes.",
+     "minutes": 28,
+     "pourquoi": "Il tourne à 13,8 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 27 minutes.",
      "details": [
-      "Moyenne : 16,8 points sur ses 5 derniers matchs, 13,9 sur 10.",
-      "Défense de New Zealand Breakers sur les points des arrières : 6e sur 10, moyenne.",
+      "Moyenne : 15 points sur ses 5 derniers matchs, 13,8 sur 10.",
+      "Défense de New Zealand Breakers sur les points des arrières : 7e sur 10, ouverte, c'est bon pour lui.",
       "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 9 fois."
      ],
      "forme3": [
-      2,
+      1,
       3
      ],
-     "froid": 0,
-     "gain": 10.9,
-     "cote_mini": 1.9,
+     "froid": 1,
+     "gain": 4.4,
+     "cote_mini": 2.02,
      "chaud": "chance",
      "mieux": {
       "ligne": 9.5,
