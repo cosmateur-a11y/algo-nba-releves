@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T16:02Z",
+ "maj": "2026-12-26T16:06Z",
  "jours": {
   "2026-12-25": [
    {
@@ -1105,6 +1105,59 @@
      "tipoff_utc": "2026-12-26T17:30Z",
      "doutes": [],
      "type": "joueur",
+     "cible": "Karvel Anderson",
+     "equipe": "Saint-Quentin Basketball",
+     "stat": "tp",
+     "cat": 3,
+     "sens": "plus",
+     "ligne": 3.5,
+     "cote": 1.8,
+     "chance": 59.9,
+     "texte": "plus de 3,5 tirs à 3 pts",
+     "reel": [
+      9,
+      13
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       9,
+       13
+      ]
+     ],
+     "minutes": 29,
+     "pourquoi": "Il tourne à 4,1 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 4. Il est prévu à environ 30 minutes.",
+     "details": [
+      "Moyenne : 3,8 tirs à 3 points sur ses 5 derniers matchs, 4,1 sur 10.",
+      "Tirs à 3 points tentés : 8,6 par match sur ses 5 derniers, 7,9 sur 10.",
+      "Défense de Paris Basketball sur les tirs à 3 points des arrières : 11e sur 18, moyenne."
+     ],
+     "tente": false,
+     "gain": 7.8,
+     "cote_mini": 1.67,
+     "chaud": "tirs",
+     "mieux": {
+      "ligne": 2.5,
+      "cote": 1.3
+     }
+    },
+    {
+     "ligue": "LNB",
+     "match": "SQB@PAR",
+     "equipes": [
+      "Saint-Quentin Basketball",
+      "Paris Basketball"
+     ],
+     "tipoff_utc": "2026-12-26T17:30Z",
+     "doutes": [],
+     "type": "joueur",
      "cible": "Erick Neal",
      "equipe": "Saint-Quentin Basketball",
      "stat": "reb",
@@ -1232,7 +1285,12 @@
      ],
      "tente": true,
      "gain": 4.4,
-     "cote_mini": 1.92
+     "cote_mini": 1.92,
+     "chaud": "chance",
+     "mieux": {
+      "ligne": 1.5,
+      "cote": 1.31
+     }
     },
     {
      "ligue": "LNB",
@@ -1322,7 +1380,12 @@
       "Moyenne : 13,4 points sur ses 5 derniers matchs, 13,3 sur 10."
      ],
      "gain": 2.1,
-     "cote_mini": 2.06
+     "cote_mini": 2.06,
+     "chaud": "chance",
+     "mieux": {
+      "ligne": 9.5,
+      "cote": 1.28
+     }
     }
    ]
   }
