@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T12:21Z",
+ "maj": "2026-12-26T12:29Z",
  "jours": {
   "2026-12-25": [
    {
@@ -580,6 +580,54 @@
     ],
     "gain": 3.2,
     "cote_mini": 1.36
+   },
+   {
+    "match": "TOR@ORL",
+    "equipes": [
+     "Toronto Raptors",
+     "Orlando Magic"
+    ],
+    "tipoff_utc": "2026-12-27T00:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Wendell Carter Jr.",
+    "equipe": "Orlando Magic",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 6.5,
+    "cote": 1.42,
+    "chance": 72.0,
+    "texte": "plus de 6,5 rebonds",
+    "reel": [
+     17,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      17,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 8,4 rebonds par match sur ses 10 derniers, et il lui en faut 7. Il est prévu à environ 30 minutes.",
+    "details": [
+     "Moyenne : 7 rebonds sur ses 5 derniers matchs, 8,4 sur 10.",
+     "Défense de Toronto Raptors sur les rebonds des pivots : 21e sur 30, ouverte, c'est bon pour lui."
+    ],
+    "gain": 2.2,
+    "cote_mini": 1.39
    }
   ]
  },
