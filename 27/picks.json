@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T17:41Z",
+ "maj": "2026-12-26T20:11Z",
  "jours": {
   "2026-12-25": [
    {
@@ -435,6 +435,60 @@
   ],
   "2026-12-26": [
    {
+    "match": "POR@WAS",
+    "equipes": [
+     "Portland Trail Blazers",
+     "Washington Wizards"
+    ],
+    "tipoff_utc": "2026-12-26T18:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Trae Young",
+    "equipe": "Washington Wizards",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 6.5,
+    "cote": 1.4,
+    "chance": 73.4,
+    "texte": "plus de 6,5 passes",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 9,2 passes par match sur ses 10 derniers, et il lui en faut 7. Il est prévu à environ 34 minutes.",
+    "details": [
+     "Moyenne : 9,6 passes sur ses 5 derniers matchs, 9,2 sur 10.",
+     "Défense de Portland Trail Blazers sur les passes des arrières : 1re sur 30, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "gain": 2.8,
+    "cote_mini": 1.37,
+    "minutes": 34
+   },
+   {
     "match": "TOR@ORL",
     "equipes": [
      "Toronto Raptors",
@@ -545,57 +599,64 @@
     "cote_mini": 1.4
    },
    {
-    "match": "POR@WAS",
+    "match": "CHA@ATL",
     "equipes": [
-     "Portland Trail Blazers",
-     "Washington Wizards"
+     "Charlotte Hornets",
+     "Atlanta Hawks"
     ],
-    "tipoff_utc": "2026-12-26T18:00:00Z",
+    "tipoff_utc": "2026-12-26T20:30:00Z",
     "doutes": [],
     "type": "joueur",
-    "cible": "Trae Young",
-    "equipe": "Washington Wizards",
-    "stat": "pas",
-    "cat": 2,
+    "cible": "Grant Williams",
+    "equipe": "Charlotte Hornets",
+    "stat": "tp",
+    "cat": 3,
     "sens": "plus",
-    "ligne": 6.5,
-    "cote": 1.4,
-    "chance": 73.4,
-    "texte": "plus de 6,5 passes",
+    "ligne": 1.5,
+    "cote": 1.82,
+    "chance": 56.2,
+    "texte": "plus de 1,5 tirs à 3 pts",
     "reel": [
-     15,
+     11,
      20
     ],
     "dix": [
-     7,
+     6,
      10
     ],
     "forme": [
      [
-      4,
+      3,
       5
      ],
      [
-      7,
+      6,
       10
      ],
      [
-      15,
+      11,
       20
      ]
     ],
-    "pourquoi": "Il tourne à 9,2 passes par match sur ses 10 derniers, et il lui en faut 7. Il est prévu à environ 34 minutes.",
+    "pourquoi": "Sans White, un gros marqueur, il devrait prendre plus de tirs. Il est prévu à environ 20 minutes.",
     "details": [
-     "Moyenne : 9,6 passes sur ses 5 derniers matchs, 9,2 sur 10.",
-     "Défense de Portland Trail Blazers sur les passes des arrières : 1re sur 30, fermée, ça ne l'aide pas."
+     "Moyenne : 1,8 tirs à 3 points sur ses 5 derniers matchs, 1,7 sur 10. Il lui en faut 2.",
+     "Tirs à 3 points tentés : 3,6 par match sur ses 5 derniers, 4,3 sur 10.",
+     "Défense de Atlanta Hawks sur les tirs à 3 points des ailiers : 20e sur 30, moyenne."
     ],
     "forme3": [
-     2,
+     1,
      3
     ],
-    "froid": 0,
-    "gain": 2.8,
-    "cote_mini": 1.37
+    "froid": 1,
+    "tente": false,
+    "chaud": "tirs",
+    "mieux": {
+     "ligne": 0.5,
+     "cote": 1.14
+    },
+    "gain": 2.3,
+    "cote_mini": 1.78
    }
   ]
  },
@@ -1047,7 +1108,16 @@
      "mieux": {
       "ligne": 2.5,
       "cote": 1.3
-     }
+     },
+     "fait": 3,
+     "joue": 22,
+     "score": [
+      120,
+      92
+     ],
+     "passe": false,
+     "bilan": "Trop peu de temps de jeu : 22 minutes au lieu de 29 prévues, 3 tirs à 3 points. Aucun coéquipier n'a fait nettement plus que prévu : l'équipe en a fait moins au total. Match à sens unique (120-92).",
+     "relais": 1
     },
     {
      "ligue": "LNB",
@@ -1097,7 +1167,16 @@
      ],
      "froid": 0,
      "gain": 7.7,
-     "cote_mini": 1.24
+     "cote_mini": 1.24,
+     "fait": 2,
+     "joue": 30,
+     "score": [
+      120,
+      92
+     ],
+     "passe": false,
+     "bilan": "Il a joué 30 minutes, comme prévu, mais n'a fait que 2 rebonds : raté de peu. À sa place : Taevion Kinsey a pris 6 rebonds (2 prévus). Match à sens unique (120-92).",
+     "relais": 1
     },
     {
      "ligue": "LNB",
@@ -1148,7 +1227,16 @@
      ],
      "froid": 0,
      "gain": 6.8,
-     "cote_mini": 1.25
+     "cote_mini": 1.25,
+     "fait": 3,
+     "joue": 16,
+     "score": [
+      89,
+      85
+     ],
+     "passe": true,
+     "bilan": "Il a fait 3 passes en 16 minutes : juste ce qu'il fallait.",
+     "relais": 1
     },
     {
      "ligue": "LNB",
@@ -1206,7 +1294,16 @@
      "mieux": {
       "ligne": 1.5,
       "cote": 1.31
-     }
+     },
+     "fait": 4,
+     "joue": 26,
+     "score": [
+      89,
+      85
+     ],
+     "passe": true,
+     "bilan": "Il a fait 4 tirs à 3 points en 26 minutes, 4 de plus que prévu : 1 de plus qu'il n'en fallait.",
+     "relais": 1
     },
     {
      "ligue": "LNB",
@@ -1256,7 +1353,16 @@
      ],
      "froid": 0,
      "gain": 2.2,
-     "cote_mini": 1.75
+     "cote_mini": 1.75,
+     "fait": 9,
+     "joue": 30,
+     "score": [
+      120,
+      92
+     ],
+     "passe": false,
+     "bilan": "Il a joué 30 minutes, comme prévu, mais n'a fait que 9 passes : raté de peu. Aucun coéquipier n'a fait nettement plus que prévu : l'équipe en a fait moins au total. Match à sens unique (120-92).",
+     "relais": 1
     },
     {
      "ligue": "LNB",
