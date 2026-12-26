@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T12:07Z",
+ "maj": "2026-12-26T12:10Z",
  "jours": {
   "2026-12-25": [
    {
@@ -434,6 +434,54 @@
    }
   ],
   "2026-12-26": [
+   {
+    "match": "NOP@BKN",
+    "equipes": [
+     "New Orleans Pelicans",
+     "Brooklyn Nets"
+    ],
+    "tipoff_utc": "2026-12-26T23:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Saddiq Bey",
+    "equipe": "New Orleans Pelicans",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.54,
+    "chance": 72.0,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     13,
+     20
+    ],
+    "dix": [
+     6,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      13,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 11,8 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 25 minutes.",
+    "details": [
+     "Moyenne : 13,6 points sur ses 5 derniers matchs, 11,8 sur 10.",
+     "Défense de Brooklyn Nets sur les points des arrières : 11e sur 30, moyenne."
+    ],
+    "gain": 10.9,
+    "cote_mini": 1.39
+   },
    {
     "match": "POR@WAS",
     "equipes": [
