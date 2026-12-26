@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-26T12:10Z",
+ "maj": "2026-12-26T12:12Z",
  "jours": {
   "2026-12-25": [
    {
@@ -435,6 +435,54 @@
   ],
   "2026-12-26": [
    {
+    "match": "TOR@ORL",
+    "equipes": [
+     "Toronto Raptors",
+     "Orlando Magic"
+    ],
+    "tipoff_utc": "2026-12-27T00:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Desmond Bane",
+    "equipe": "Orlando Magic",
+    "stat": "tp",
+    "cat": 3,
+    "sens": "plus",
+    "ligne": 3.5,
+    "cote": 2.1,
+    "chance": 58.4,
+    "texte": "plus de 3,5 tirs à 3 pts",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,8 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 4. Il est prévu à environ 34 minutes.",
+    "details": [
+     "Moyenne : 5 tirs à 3 points sur ses 5 derniers matchs, 4,8 sur 10.",
+     "Défense de Toronto Raptors sur les tirs à 3 points des arrières : 5e sur 30, fermée, ça ne l'aide pas."
+    ],
+    "gain": 22.6,
+    "cote_mini": 1.72
+   },
+   {
     "match": "NOP@BKN",
     "equipes": [
      "New Orleans Pelicans",
@@ -480,6 +528,54 @@
      "Défense de Brooklyn Nets sur les points des arrières : 11e sur 30, moyenne."
     ],
     "gain": 10.9,
+    "cote_mini": 1.39
+   },
+   {
+    "match": "TOR@ORL",
+    "equipes": [
+     "Toronto Raptors",
+     "Orlando Magic"
+    ],
+    "tipoff_utc": "2026-12-27T00:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Desmond Bane",
+    "equipe": "Orlando Magic",
+    "stat": "tp",
+    "cat": 3,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.45,
+    "chance": 72.3,
+    "texte": "plus de 2,5 tirs à 3 pts",
+    "reel": [
+     18,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      18,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,8 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 34 minutes.",
+    "details": [
+     "Moyenne : 5 tirs à 3 points sur ses 5 derniers matchs, 4,8 sur 10.",
+     "Défense de Toronto Raptors sur les tirs à 3 points des arrières : 5e sur 30, fermée, ça ne l'aide pas."
+    ],
+    "gain": 4.8,
     "cote_mini": 1.39
    },
    {
