@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "lu_utc": "2026-12-26T21:41Z",
- "lu_paris": "26/12 22h41",
+ "lu_utc": "2026-12-26T23:35Z",
+ "lu_paris": "27/12 00h35",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 26/12 04:30 PM ET + ESPN",
  "matchs": [
@@ -47930,9 +47930,9 @@
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 4.5,
+     "ligne": 9.5,
      "cote": null,
-     "chance": 97.0,
+     "chance": 82.7,
      "cote_mini": 1.03,
      "ev": null,
      "moyenne": 14.51,
@@ -47953,13 +47953,8 @@
       "vert",
       "orange"
      ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 82.7,
-      "cote_mini": 1.21,
-      "tout_vert": true
-     }
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Sam Mennenga",
@@ -47967,9 +47962,9 @@
      "stat": "rebonds",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 2.5,
+     "ligne": 4.5,
      "cote": null,
-     "chance": 96.8,
+     "chance": 80.8,
      "cote_mini": 1.03,
      "ev": null,
      "moyenne": 6.67,
@@ -47990,13 +47985,8 @@
       "vert",
       "orange"
      ],
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 80.8,
-      "cote_mini": 1.24,
-      "tout_vert": false
-     }
+     "cw": 1.05,
+     "vraie": true
     },
     {
      "joueur": "Milton Doyle",
@@ -48032,8 +48022,12 @@
       "cote": null,
       "chance": 77.0,
       "cote_mini": 1.3,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.29,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Tyler Harvey",
@@ -48069,8 +48063,12 @@
       "cote": null,
       "chance": 73.7,
       "cote_mini": 1.36,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.26,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Dejan Vasiljevic",
@@ -48106,8 +48104,12 @@
       "cote": null,
       "chance": 70.7,
       "cote_mini": 1.41,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.6,
+      "vraie": true
+     },
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Skylar Mays",
@@ -48143,43 +48145,6 @@
       "cote": null,
       "chance": 69.8,
       "cote_mini": 1.43,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Carlin Davison",
-     "equipe": "New Zealand Breakers",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 88.7,
-     "cote_mini": 1.13,
-     "ev": null,
-     "moyenne": 5.3,
-     "minutes": 20.2,
-     "poste": "F",
-     "rang_poste": 7,
-     "sur": 10,
-     "forme5": 10.4,
-     "moy20": 6.8,
-     "min20": 24.8,
-     "defense": [
-      8,
-      7,
-      8
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 65.9,
-      "cote_mini": 1.52,
       "tout_vert": false
      }
     },
@@ -48254,43 +48219,6 @@
       "cote": null,
       "chance": 66.8,
       "cote_mini": 1.5,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Charles Bediako",
-     "equipe": "New Zealand Breakers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 87.5,
-     "cote_mini": 1.14,
-     "ev": null,
-     "moyenne": 5.33,
-     "minutes": 21.2,
-     "poste": "C",
-     "rang_poste": 6,
-     "sur": 10,
-     "forme5": 7.2,
-     "moy20": 6.17,
-     "min20": 23.7,
-     "defense": [
-      6,
-      10,
-      6
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "orange"
-     ],
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 65.9,
-      "cote_mini": 1.52,
       "tout_vert": false
      }
     }
@@ -53281,32 +53209,22 @@
    ],
    "fun2": [
     {
-     "joueur": "Carlin Davison",
-     "equipe": "New Zealand Breakers",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 88.7
-    },
-    {
      "joueur": "Charles Bediako",
      "equipe": "New Zealand Breakers",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 79.0
-    },
-    {
-     "joueur": "Charles Bediako",
-     "equipe": "New Zealand Breakers",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 87.5
+     "chance": 79.0,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Dejan Vasiljevic",
      "equipe": "New Zealand Breakers",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 92.6
+     "chance": 92.6,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Dejan Vasiljevic",
@@ -53334,35 +53252,36 @@
      "equipe": "New Zealand Breakers",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 88.2
-    },
-    {
-     "joueur": "Sam Mennenga",
-     "equipe": "New Zealand Breakers",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 96.8
+     "chance": 88.2,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Sam Mennenga",
      "equipe": "New Zealand Breakers",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 80.8
+     "chance": 80.8,
+     "cw": 1.05,
+     "vraie": true
     },
     {
      "joueur": "Skylar Mays",
      "equipe": "New Zealand Breakers",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 82.7
+     "chance": 82.7,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Skylar Mays",
      "equipe": "New Zealand Breakers",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 82.0
+     "chance": 82.0,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Skylar Mays",
@@ -53376,7 +53295,9 @@
      "equipe": "Illawarra Hawks",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 82.0
+     "chance": 82.0,
+     "cw": 1.18,
+     "vraie": true
     },
     {
      "joueur": "Kelan Martin",
@@ -53390,28 +53311,27 @@
      "equipe": "Illawarra Hawks",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 78.3
-    },
-    {
-     "joueur": "Makur Maker",
-     "equipe": "Illawarra Hawks",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 94.5
+     "chance": 78.3,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Makur Maker",
      "equipe": "Illawarra Hawks",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 77.7
+     "chance": 77.7,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Milton Doyle",
      "equipe": "Illawarra Hawks",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 77.0
+     "chance": 77.0,
+     "cw": 1.29,
+     "vraie": true
     },
     {
      "joueur": "Milton Doyle",
@@ -53425,7 +53345,9 @@
      "equipe": "Illawarra Hawks",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 81.8
+     "chance": 81.8,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Raul Neto",
@@ -53439,7 +53361,9 @@
      "equipe": "Illawarra Hawks",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 90.9
+     "chance": 90.9,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Tyler Harvey",
@@ -53484,7 +53408,8 @@
      ],
      "quand": "2026-12-25T13:48Z"
     }
-   ]
+   ],
+   "pm": []
   },
   {
    "ligue": "NBL",
@@ -53511,9 +53436,9 @@
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 4.5,
+     "ligne": 9.5,
      "cote": null,
-     "chance": 94.3,
+     "chance": 76.9,
      "cote_mini": 1.06,
      "ev": null,
      "moyenne": 13.33,
@@ -53534,13 +53459,8 @@
       "vert",
       "rouge"
      ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 76.9,
-      "cote_mini": 1.3,
-      "tout_vert": false
-     }
+     "cw": 1.05,
+     "vraie": true
     },
     {
      "joueur": "Keanu Pinder",
@@ -53548,9 +53468,9 @@
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 4.5,
+     "ligne": 9.5,
      "cote": null,
-     "chance": 94.3,
+     "chance": 77.9,
      "cote_mini": 1.06,
      "ev": null,
      "moyenne": 12.9,
@@ -53571,87 +53491,8 @@
       "vert",
       "rouge"
      ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 77.9,
-      "cote_mini": 1.28,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Tyrell Harrison",
-     "equipe": "Brisbane Bullets",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 93.5,
-     "cote_mini": 1.07,
-     "ev": null,
-     "moyenne": 11.07,
-     "minutes": 20.7,
-     "poste": "C",
-     "rang_poste": 8,
-     "sur": 10,
-     "forme5": 19.6,
-     "moy20": 15.75,
-     "min20": 23.1,
-     "defense": [
-      5,
-      8,
-      8
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 67.8,
-      "cote_mini": 1.48,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Tyrell Harrison",
-     "equipe": "Brisbane Bullets",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 91.9,
-     "cote_mini": 1.09,
-     "ev": null,
-     "moyenne": 6.15,
-     "minutes": 20.7,
-     "poste": "C",
-     "rang_poste": 9,
-     "sur": 10,
-     "forme5": 7.4,
-     "moy20": 6.9,
-     "min20": 23.1,
-     "defense": [
-      10,
-      5,
-      9
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "vert"
-     ],
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 74.6,
-      "cote_mini": 1.34,
-      "tout_vert": false
-     }
+     "cw": 1.11,
+     "vraie": true
     },
     {
      "joueur": "Nate Hinton",
@@ -53687,8 +53528,12 @@
       "cote": null,
       "chance": 74.7,
       "cote_mini": 1.34,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.15,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Jack McVeigh",
@@ -53724,82 +53569,12 @@
       "cote": null,
       "chance": 70.7,
       "cote_mini": 1.41,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Jack McVeigh",
-     "equipe": "Cairns Taipans",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 90.1,
-     "cote_mini": 1.11,
-     "ev": null,
-     "moyenne": 17.43,
-     "minutes": 31.3,
-     "poste": "G",
-     "rang_poste": 10,
-     "sur": 10,
-     "forme5": 25.4,
-     "moy20": 21.0,
-     "min20": 31.8,
-     "defense": [
-      10,
-      9,
-      1
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "rouge"
-     ],
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 72.6,
-      "cote_mini": 1.38,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Jaylon Brown",
-     "equipe": "Cairns Taipans",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 87.5,
-     "cote_mini": 1.14,
-     "ev": null,
-     "moyenne": 2.1,
-     "minutes": 23.4,
-     "poste": "G",
-     "rang_poste": 9,
-     "sur": 10,
-     "forme5": 3.6,
-     "moy20": 2.42,
-     "min20": 26.6,
-     "defense": [
-      9,
-      9,
-      1
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "rouge"
-     ],
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 68.9,
-      "cote_mini": 1.45,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.12,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Max Mackinnon",
@@ -59706,100 +59481,101 @@
     {
      "joueur": "Jack McVeigh",
      "equipe": "Cairns Taipans",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 90.1
-    },
-    {
-     "joueur": "Jack McVeigh",
-     "equipe": "Cairns Taipans",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 90.3
+     "chance": 90.3,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Jaylon Brown",
      "equipe": "Cairns Taipans",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 76.9
-    },
-    {
-     "joueur": "Jaylon Brown",
-     "equipe": "Cairns Taipans",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 87.5
+     "chance": 76.9,
+     "cw": 1.05,
+     "vraie": true
     },
     {
      "joueur": "Jonah Bolden",
      "equipe": "Cairns Taipans",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 95.8
+     "chance": 95.8,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Jonah Bolden",
      "equipe": "Cairns Taipans",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 83.2
+     "chance": 83.2,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Jonah Bolden",
      "equipe": "Cairns Taipans",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 77.0
+     "chance": 77.0,
+     "cw": 1.06,
+     "vraie": true
     },
     {
      "joueur": "Keanu Pinder",
      "equipe": "Cairns Taipans",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 77.9
+     "chance": 77.9,
+     "cw": 1.11,
+     "vraie": true
     },
     {
      "joueur": "Keanu Pinder",
      "equipe": "Cairns Taipans",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 94.1
+     "chance": 94.1,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Keanu Pinder",
      "equipe": "Cairns Taipans",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 80.5
+     "chance": 80.5,
+     "cw": 1.14,
+     "vraie": true
     },
     {
      "joueur": "Reyne Smith",
      "equipe": "Cairns Taipans",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 80.8
+     "chance": 80.8,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Arnas Velicka",
      "equipe": "Brisbane Bullets",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 92.3
+     "chance": 92.3,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Arnas Velicka",
      "equipe": "Brisbane Bullets",
      "stat": "passes",
      "ligne": 6.5,
-     "chance": 76.1
-    },
-    {
-     "joueur": "Arnas Velicka",
-     "equipe": "Brisbane Bullets",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 90.9
+     "chance": 76.1,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Jaylin Williams",
@@ -59807,13 +59583,6 @@
      "stat": "rebonds",
      "ligne": 2.5,
      "chance": 75.4
-    },
-    {
-     "joueur": "Max Mackinnon",
-     "equipe": "Brisbane Bullets",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 92.6
     },
     {
      "joueur": "Max Mackinnon",
@@ -59827,21 +59596,27 @@
      "equipe": "Brisbane Bullets",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 80.6
+     "chance": 80.6,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Nate Hinton",
      "equipe": "Brisbane Bullets",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 91.6
+     "chance": 91.6,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Nate Hinton",
      "equipe": "Brisbane Bullets",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 91.6
+     "chance": 91.6,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Nate Hinton",
@@ -59849,20 +59624,6 @@
      "stat": "trois-points",
      "ligne": 0.5,
      "chance": 77.2
-    },
-    {
-     "joueur": "Tyrell Harrison",
-     "equipe": "Brisbane Bullets",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 93.5
-    },
-    {
-     "joueur": "Tyrell Harrison",
-     "equipe": "Brisbane Bullets",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 91.9
     }
    ],
    "aide": {
@@ -59885,7 +59646,8 @@
      "Harry Rouhliadeff": -1.8,
      "Jaylin Williams": -2.8
     }
-   }
+   },
+   "pm": []
   },
   {
    "ligue": "BBL",

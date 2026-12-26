@@ -835,6 +835,65 @@
      "bilan": "Il a fait 4 passes en 36 minutes : 1 de plus qu'il n'en fallait.",
      "relais": 1
     }
+   ],
+   "2026-12-27": [
+    {
+     "ligue": "NBL",
+     "match": "NZB@ILL",
+     "equipes": [
+      "New Zealand Breakers",
+      "Illawarra Hawks"
+     ],
+     "tipoff_utc": "2026-12-27T04:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Milton Doyle",
+     "equipe": "Illawarra Hawks",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 14.5,
+     "cote": 2.1,
+     "chance": 52.8,
+     "texte": "plus de 14,5 points",
+     "reel": [
+      9,
+      20
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       9,
+       20
+      ]
+     ],
+     "minutes": 29,
+     "pourquoi": "Il tourne à 13,9 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 29 minutes.",
+     "details": [
+      "Moyenne : 16,8 points sur ses 5 derniers matchs, 13,9 sur 10.",
+      "Défense de New Zealand Breakers sur les points des arrières : 6e sur 10, moyenne.",
+      "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 9 fois."
+     ],
+     "forme3": [
+      2,
+      3
+     ],
+     "froid": 0,
+     "gain": 10.9,
+     "cote_mini": 1.9,
+     "chaud": "chance",
+     "mieux": {
+      "ligne": 9.5,
+      "cote": 1.29
+     }
+    }
    ]
   },
   "BBL": {
