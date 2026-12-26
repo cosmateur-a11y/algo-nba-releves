@@ -407,6 +407,51 @@
   },
   "TBSL": {
    "2026-12-25": []
+  },
+  "NBL": {
+   "2026-12-26": [
+    {
+     "ligue": "NBL",
+     "match": "SEM@TAS",
+     "equipes": [
+      "South East Melbourne Phoenix",
+      "Tasmania JackJumpers"
+     ],
+     "tipoff_utc": "2026-12-26T08:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Dakota Mathias",
+     "equipe": "Tasmania JackJumpers",
+     "stat": "pas",
+     "cat": 2,
+     "sens": "plus",
+     "ligne": 2.5,
+     "cote": 1.72,
+     "chance": 62.0,
+     "texte": "plus de 2,5 passes",
+     "reel": [
+      8,
+      20
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       8,
+       20
+      ]
+     ],
+     "minutes": 36,
+     "gain": 6.6,
+     "cote_mini": 1.62
+    }
+   ]
   }
  }
 }
