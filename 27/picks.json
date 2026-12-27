@@ -1860,7 +1860,7 @@
      "sens": "plus",
      "ligne": 14.5,
      "cote": 2.0,
-     "chance": 54.4,
+     "chance": 56.4,
      "texte": "plus de 14,5 points",
      "reel": [
       9,
@@ -1891,13 +1891,8 @@
       3
      ],
      "froid": 0,
-     "gain": 8.8,
-     "cote_mini": 1.84,
-     "chaud": "chance",
-     "mieux": {
-      "ligne": 9.5,
-      "cote": 1.24
-     }
+     "gain": 12.8,
+     "cote_mini": 1.78
     },
     {
      "ligue": "ACB",
@@ -1956,6 +1951,57 @@
       "ligne": 0.5,
       "cote": 1.13
      }
+    },
+    {
+     "ligue": "ACB",
+     "match": "BIL@TEN",
+     "equipes": [
+      "Bilbao Basket",
+      "La Laguna Tenerife"
+     ],
+     "tipoff_utc": "2026-12-27T12:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Kyle Guy",
+     "equipe": "La Laguna Tenerife",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 9.5,
+     "cote": 1.24,
+     "chance": 82.4,
+     "texte": "plus de 9,5 points",
+     "reel": [
+      11,
+      12
+     ],
+     "forme": [
+      [
+       5,
+       5
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       11,
+       12
+      ]
+     ],
+     "minutes": 23,
+     "pourquoi": "Il tourne à 16,8 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 22 minutes.",
+     "details": [
+      "Moyenne : 18,8 points sur ses 5 derniers matchs, 16,8 sur 10.",
+      "Défense de Bilbao Basket sur les points des arrières : 11e sur 20, moyenne."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "gain": 2.2,
+     "cote_mini": 1.22
     }
    ]
   }
