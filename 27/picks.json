@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T18:50Z",
+ "maj": "2026-12-27T18:59Z",
  "jours": {
   "2026-12-25": [
    {
@@ -826,6 +826,64 @@
   ],
   "2026-12-27": [
    {
+    "match": "UTA@SAC",
+    "equipes": [
+     "Utah Jazz",
+     "Sacramento Kings"
+    ],
+    "tipoff_utc": "2026-12-27T23:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Zach LaVine",
+    "equipe": "Sacramento Kings",
+    "stat": "tp",
+    "cat": 3,
+    "sens": "plus",
+    "ligne": 1.5,
+    "cote": 1.34,
+    "chance": 73.3,
+    "texte": "plus de 1,5 tirs à 3 pts",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 2,7 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 2. Il est prévu à environ 32 minutes.",
+    "details": [
+     "Moyenne : 3,2 tirs à 3 points sur ses 5 derniers matchs, 2,7 sur 10.",
+     "Tirs à 3 points tentés : 6,8 par match sur ses 5 derniers, 6,2 sur 10.",
+     "Défense de Utah Jazz sur les tirs à 3 points des arrières : 17e sur 30, moyenne."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "repeche": true,
+    "tente": true,
+    "etoiles": 2,
+    "gain": -1.8,
+    "cote_mini": 1.37
+   },
+   {
     "match": "OKC@HOU",
     "equipes": [
      "Oklahoma City Thunder",
@@ -882,6 +940,232 @@
     "etoiles": 2,
     "gain": -3.1,
     "cote_mini": 1.35
+   },
+   {
+    "match": "MIL@ORL",
+    "equipes": [
+     "Milwaukee Bucks",
+     "Orlando Magic"
+    ],
+    "tipoff_utc": "2026-12-27T23:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Desmond Bane",
+    "equipe": "Orlando Magic",
+    "stat": "tp",
+    "cat": 3,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.24,
+    "chance": 78.1,
+    "texte": "plus de 2,5 tirs à 3 pts",
+    "reel": [
+     18,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      18,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,4 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 35 minutes.",
+    "details": [
+     "Moyenne : 4,2 tirs à 3 points sur ses 5 derniers matchs, 4,4 sur 10.",
+     "Tirs à 3 points tentés : 9,6 par match sur ses 5 derniers, 9,3 sur 10.",
+     "Défense de Milwaukee Bucks sur les tirs à 3 points des arrières : 29e sur 30, ouverte, c'est bon pour lui."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "tente": true,
+    "etoiles": 3,
+    "gain": -3.2,
+    "cote_mini": 1.29
+   },
+   {
+    "match": "POR@DET",
+    "equipes": [
+     "Portland Trail Blazers",
+     "Detroit Pistons"
+    ],
+    "tipoff_utc": "2026-12-28T00:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Toumani Camara",
+    "equipe": "Portland Trail Blazers",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.26,
+    "chance": 71.7,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 16,8 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 35 minutes.",
+    "details": [
+     "Moyenne : 19 points sur ses 5 derniers matchs, 16,8 sur 10.",
+     "Défense de Detroit Pistons sur les points des ailiers : 14e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -9.7,
+    "cote_mini": 1.4
+   },
+   {
+    "match": "POR@DET",
+    "equipes": [
+     "Portland Trail Blazers",
+     "Detroit Pistons"
+    ],
+    "tipoff_utc": "2026-12-28T00:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Jrue Holiday",
+    "equipe": "Portland Trail Blazers",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.28,
+    "chance": 70.4,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     18,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      18,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 13,4 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 30 minutes.",
+    "details": [
+     "Moyenne : 12,6 points sur ses 5 derniers matchs, 13,4 sur 10.",
+     "Défense de Detroit Pistons sur les points des arrières : 3e sur 30, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -9.9,
+    "cote_mini": 1.43
+   },
+   {
+    "match": "WAS@CLE",
+    "equipes": [
+     "Washington Wizards",
+     "Cleveland Cavaliers"
+    ],
+    "tipoff_utc": "2026-12-27T23:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Anthony Davis",
+    "equipe": "Washington Wizards",
+    "stat": "ctr",
+    "cat": 9,
+    "sens": "plus",
+    "ligne": 0.5,
+    "cote": 1.21,
+    "chance": 73,
+    "texte": "plus de 0,5 contres",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 2,3 contres par match sur ses 10 derniers, et il lui en faut 1. Il est prévu à environ 35 minutes.",
+    "details": [
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -11.7,
+    "cote_mini": 1.37
    },
    {
     "match": "BKN@NYK",
@@ -996,6 +1280,61 @@
     "cote_mini": 1.48
    },
    {
+    "match": "ATL@SAS",
+    "equipes": [
+     "Atlanta Hawks",
+     "San Antonio Spurs"
+    ],
+    "tipoff_utc": "2026-12-28T00:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Stephon Castle",
+    "equipe": "San Antonio Spurs",
+    "stat": "int",
+    "cat": 8,
+    "sens": "plus",
+    "ligne": 0.5,
+    "cote": 1.24,
+    "chance": 70,
+    "texte": "plus de 0,5 interceptions",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 1,6 interceptions par match sur ses 10 derniers, et il lui en faut 1. Il est prévu à environ 34 minutes.",
+    "details": [
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -13.2,
+    "cote_mini": 1.43
+   },
+   {
     "match": "BKN@NYK",
     "equipes": [
      "Brooklyn Nets",
@@ -1011,7 +1350,7 @@
     "sens": "plus",
     "ligne": 4.5,
     "cote": 1.23,
-    "chance": 69.8,
+    "chance": 70.4,
     "texte": "plus de 4,5 points",
     "reel": [
      15,
@@ -1049,8 +1388,120 @@
     "bas": "sous la ligne dans ses 3 derniers matchs",
     "repeche": true,
     "etoiles": 2,
-    "gain": -14.1,
-    "cote_mini": 1.44
+    "gain": -13.4,
+    "cote_mini": 1.43
+   },
+   {
+    "match": "WAS@CLE",
+    "equipes": [
+     "Washington Wizards",
+     "Cleveland Cavaliers"
+    ],
+    "tipoff_utc": "2026-12-27T23:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Jarrett Allen",
+    "equipe": "Cleveland Cavaliers",
+    "stat": "ctr",
+    "cat": 9,
+    "sens": "plus",
+    "ligne": 0.5,
+    "cote": 1.4,
+    "chance": 61,
+    "texte": "plus de 0,5 contres",
+    "reel": [
+     17,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      17,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 1,4 contres par match sur ses 10 derniers, et il lui en faut 1. Il est prévu à environ 29 minutes.",
+    "details": [],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -14.6,
+    "cote_mini": 1.64
+   },
+   {
+    "match": "BKN@NYK",
+    "equipes": [
+     "Brooklyn Nets",
+     "New York Knicks"
+    ],
+    "tipoff_utc": "2026-12-27T23:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Mikel Brown Jr.",
+    "equipe": "Brooklyn Nets",
+    "stat": "tp",
+    "cat": 3,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.54,
+    "chance": 55.1,
+    "texte": "plus de 2,5 tirs à 3 pts",
+    "reel": [
+     12,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      12,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 3,9 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 30 minutes.",
+    "details": [
+     "Moyenne : 4 tirs à 3 points sur ses 5 derniers matchs, 3,9 sur 10.",
+     "Tirs à 3 points tentés : 9 par match sur ses 5 derniers, 8,3 sur 10.",
+     "Défense de New York Knicks sur les tirs à 3 points des arrières : 16e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 12 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "repeche": true,
+    "tente": true,
+    "etoiles": 2,
+    "gain": -15.1,
+    "cote_mini": 1.82
    },
    {
     "match": "CHA@MIA",
@@ -1068,7 +1519,7 @@
     "sens": "plus",
     "ligne": 0.5,
     "cote": 1.4,
-    "chance": 58.2,
+    "chance": 57.8,
     "texte": "plus de 0,5 tirs à 3 pts",
     "reel": [
      13,
@@ -1108,8 +1559,8 @@
     "repeche": false,
     "tente": true,
     "etoiles": 3,
-    "gain": -18.5,
-    "cote_mini": 1.72
+    "gain": -19.1,
+    "cote_mini": 1.74
    },
    {
     "match": "BKN@NYK",
@@ -1127,7 +1578,7 @@
     "sens": "plus",
     "ligne": 2.5,
     "cote": 1.38,
-    "chance": 58.5,
+    "chance": 58.4,
     "texte": "plus de 2,5 passes",
     "reel": [
      14,
@@ -1165,8 +1616,61 @@
     "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
     "repeche": true,
     "etoiles": 2,
-    "gain": -19.3,
-    "cote_mini": 1.71
+    "gain": -19.4,
+    "cote_mini": 1.72
+   },
+   {
+    "match": "ATL@SAS",
+    "equipes": [
+     "Atlanta Hawks",
+     "San Antonio Spurs"
+    ],
+    "tipoff_utc": "2026-12-28T00:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Luguentz Dort",
+    "equipe": "Atlanta Hawks",
+    "stat": "int",
+    "cat": 8,
+    "sens": "plus",
+    "ligne": 0.5,
+    "cote": 1.25,
+    "chance": 63,
+    "texte": "plus de 0,5 interceptions",
+    "reel": [
+     17,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      17,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 1,6 interceptions par match sur ses 10 derniers, et il lui en faut 1. Il est prévu à environ 31 minutes.",
+    "details": [],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -21.2,
+    "cote_mini": 1.59
    },
    {
     "match": "CHA@MIA",
