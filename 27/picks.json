@@ -2209,6 +2209,57 @@
      "froid": 0,
      "gain": 2.2,
      "cote_mini": 1.22
+    },
+    {
+     "ligue": "ACB",
+     "match": "ZAR@BUR",
+     "equipes": [
+      "Casademont Zaragoza",
+      "San Pablo Burgos"
+     ],
+     "tipoff_utc": "2026-12-27T15:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Shannon Evans",
+     "equipe": "San Pablo Burgos",
+     "stat": "reb",
+     "cat": 1,
+     "sens": "plus",
+     "ligne": 2.5,
+     "cote": 2.0,
+     "chance": 56.2,
+     "texte": "plus de 2,5 rebonds",
+     "reel": [
+      12,
+      20
+     ],
+     "forme": [
+      [
+       5,
+       5
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       12,
+       20
+      ]
+     ],
+     "minutes": 25,
+     "pourquoi": "Il tourne à 2,9 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 22 minutes.",
+     "details": [
+      "Moyenne : 3 rebonds sur ses 5 derniers matchs, 2,9 sur 10.",
+      "Défense de Casademont Zaragoza sur les rebonds des arrières : 10e sur 20, moyenne."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "gain": 12.4,
+     "cote_mini": 1.78
     }
    ]
   }

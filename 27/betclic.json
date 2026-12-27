@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
- "lu_utc": "2026-12-27T12:00Z",
- "lu_paris": "27/12 13h00",
+ "lu_utc": "2026-12-27T12:07Z",
+ "lu_paris": "27/12 13h07",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 27/12 03:00 AM ET + ESPN",
  "matchs": [
@@ -31600,9 +31600,9 @@
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 4.5,
+     "ligne": 9.5,
      "cote": null,
-     "chance": 96.6,
+     "chance": 80.4,
      "cote_mini": 1.04,
      "ev": null,
      "moyenne": 14.29,
@@ -31623,13 +31623,8 @@
       "orange",
       "vert"
      ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 80.4,
-      "cote_mini": 1.24,
-      "tout_vert": false
-     }
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Justin Jaworski",
@@ -31665,8 +31660,12 @@
       "cote": null,
       "chance": 69.3,
       "cote_mini": 1.44,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.36,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Laurynas Birutis",
@@ -31702,8 +31701,12 @@
       "cote": null,
       "chance": 69.2,
       "cote_mini": 1.45,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.37,
+      "vraie": true
+     },
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Justin Jaworski",
@@ -31739,8 +31742,12 @@
       "cote": null,
       "chance": 62.3,
       "cote_mini": 1.6,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.49,
+      "vraie": true
+     },
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Nicolas Brussino",
@@ -31776,8 +31783,12 @@
       "cote": null,
       "chance": 56.5,
       "cote_mini": 1.77,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.96,
+      "vraie": true
+     },
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Laurynas Birutis",
@@ -31813,8 +31824,12 @@
       "cote": null,
       "chance": 60.2,
       "cote_mini": 1.66,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.58,
+      "vraie": true
+     },
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Chase Audige",
@@ -31850,8 +31865,12 @@
       "cote": null,
       "chance": 61.7,
       "cote_mini": 1.62,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.49,
+      "vraie": true
+     },
+     "cw": 1.07,
+     "vraie": true
     }
    ],
    "ecartees": [],
@@ -33561,126 +33580,162 @@
      "equipe": "Casademont Zaragoza",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 80.4
+     "chance": 80.4,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Trae Bell-Haynes",
      "equipe": "Casademont Zaragoza",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 83.3
+     "chance": 83.3,
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Gabriel Olaseni",
      "equipe": "Casademont Zaragoza",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 81.3
+     "chance": 81.3,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Justin Jaworski",
      "equipe": "Casademont Zaragoza",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 92.7
+     "chance": 92.7,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Justin Jaworski",
      "equipe": "Casademont Zaragoza",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 88.6
+     "chance": 88.6,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Guillem Vives",
      "equipe": "Casademont Zaragoza",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 76.1
+     "chance": 76.1,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Nicolas Brussino",
      "equipe": "Casademont Zaragoza",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 87.0
+     "chance": 87.0,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Nicolas Brussino",
      "equipe": "Casademont Zaragoza",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 79.1
+     "chance": 79.1,
+     "cw": 1.2,
+     "vraie": true
     },
     {
      "joueur": "Laurynas Birutis",
      "equipe": "Casademont Zaragoza",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 85.8
+     "chance": 85.8,
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Laurynas Birutis",
      "equipe": "Casademont Zaragoza",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 90.4
+     "chance": 90.4,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Shannon Evans",
      "equipe": "San Pablo Burgos",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 83.4
+     "chance": 83.4,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Shannon Evans",
      "equipe": "San Pablo Burgos",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 76.0
+     "chance": 76.0,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Shannon Evans",
      "equipe": "San Pablo Burgos",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 83.4
+     "chance": 83.4,
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Chase Audige",
      "equipe": "San Pablo Burgos",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 85.3
+     "chance": 85.3,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Vlatko Cancar",
      "equipe": "San Pablo Burgos",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 78.4
+     "chance": 78.4,
+     "cw": 1.2,
+     "vraie": true
     },
     {
      "joueur": "Retin Obasohan",
      "equipe": "San Pablo Burgos",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 83.9
+     "chance": 83.9,
+     "cw": 1.16,
+     "vraie": true
     },
     {
      "joueur": "Christian Sengfelder",
      "equipe": "San Pablo Burgos",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 79.1
+     "chance": 79.1,
+     "cw": 1.26,
+     "vraie": true
     },
     {
      "joueur": "Christian Sengfelder",
      "equipe": "San Pablo Burgos",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 77.7
+     "chance": 77.7,
+     "cw": 1.28,
+     "vraie": true
     }
    ],
    "aide": {
@@ -33702,7 +33757,8 @@
      "Christian Sengfelder": -1.7,
      "Codé Mbengue": 1.6
     }
-   }
+   },
+   "pm": []
   },
   {
    "ligue": "ACB",
@@ -33729,9 +33785,9 @@
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 4.5,
+     "ligne": 9.5,
      "cote": null,
-     "chance": 97.2,
+     "chance": 80.3,
      "cote_mini": 1.03,
      "ev": null,
      "moyenne": 14.32,
@@ -33752,13 +33808,8 @@
       "vert",
       "vert"
      ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 80.3,
-      "cote_mini": 1.25,
-      "tout_vert": true
-     }
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Kendrick Perry",
@@ -33766,9 +33817,9 @@
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 4.5,
+     "ligne": 9.5,
      "cote": null,
-     "chance": 96.3,
+     "chance": 77.2,
      "cote_mini": 1.04,
      "ev": null,
      "moyenne": 13.69,
@@ -33789,13 +33840,8 @@
       "vert",
       "vert"
      ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 77.2,
-      "cote_mini": 1.29,
-      "tout_vert": false
-     }
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Amine Noua",
@@ -33831,8 +33877,12 @@
       "cote": null,
       "chance": 74.6,
       "cote_mini": 1.34,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.37,
+      "vraie": true
+     },
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Kendrick Perry",
@@ -33869,7 +33919,9 @@
       "chance": 60.6,
       "cote_mini": 1.65,
       "tout_vert": false
-     }
+     },
+     "cw": 1.03,
+     "vraie": true
     }
    ],
    "ecartees": [
@@ -35638,112 +35690,144 @@
      "equipe": "Unicaja Málaga",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 81.2
+     "chance": 81.2,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Kevin Knox II",
      "equipe": "Unicaja Málaga",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 82.9
+     "chance": 82.9,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Amine Noua",
      "equipe": "Unicaja Málaga",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 80.3
+     "chance": 80.3,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Amine Noua",
      "equipe": "Unicaja Málaga",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 93.6
+     "chance": 93.6,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Kendrick Perry",
      "equipe": "Unicaja Málaga",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 77.2
+     "chance": 77.2,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Kendrick Perry",
      "equipe": "Unicaja Málaga",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 85.6
+     "chance": 85.6,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Kendrick Perry",
      "equipe": "Unicaja Málaga",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 81.9
+     "chance": 81.9,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "George Conditt IV",
      "equipe": "Leyma Coruña",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 85.9
+     "chance": 85.9,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "George Conditt IV",
      "equipe": "Leyma Coruña",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 83.4
+     "chance": 83.4,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Paul Jorgensen",
      "equipe": "Leyma Coruña",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 78.8
+     "chance": 78.8,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Alonzo Verge",
      "equipe": "Leyma Coruña",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 92.6
+     "chance": 92.6,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Alonzo Verge",
      "equipe": "Leyma Coruña",
      "stat": "pts",
      "ligne": 14.5,
-     "chance": 76.4
+     "chance": 76.4,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Alonzo Verge",
      "equipe": "Leyma Coruña",
      "stat": "passes",
      "ligne": 4.5,
-     "chance": 76.1
+     "chance": 76.1,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Lukas Uleckas",
      "equipe": "Leyma Coruña",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 78.2
+     "chance": 78.2,
+     "cw": 1.31,
+     "vraie": true
     },
     {
      "joueur": "Lukas Uleckas",
      "equipe": "Leyma Coruña",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 91.4
+     "chance": 91.4,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Tomas Dimsa",
      "equipe": "Leyma Coruña",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 78.0
+     "chance": 78.0,
+     "cw": 1.08,
+     "vraie": true
     }
    ],
    "aide": {
@@ -35765,7 +35849,8 @@
      "Jacobo Diaz": 2.1,
      "Tomas Dimsa": -1.6
     }
-   }
+   },
+   "pm": []
   },
   {
    "ligue": "LNB",
