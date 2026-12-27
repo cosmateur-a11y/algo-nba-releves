@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T22:46Z",
+ "maj": "2026-12-27T23:21Z",
  "jours": {
   "2026-12-25": [
    {
@@ -880,7 +880,16 @@
     "etoiles": 2,
     "gain": -3.1,
     "cote_mini": 1.35,
-    "minutes": 33
+    "minutes": 33,
+    "fait": 3,
+    "joue": 36,
+    "score": [
+     102,
+     119
+    ],
+    "passe": true,
+    "bilan": "Il a fait 3 passes en 36 minutes : juste ce qu'il fallait.",
+    "relais": 1
    },
    {
     "match": "OKC@HOU",
@@ -937,7 +946,16 @@
     "etoiles": 2,
     "gain": -10.3,
     "cote_mini": 1.41,
-    "minutes": 29
+    "minutes": 29,
+    "fait": 13,
+    "joue": 29,
+    "score": [
+     102,
+     119
+    ],
+    "passe": true,
+    "bilan": "Il a fait 13 points en 29 minutes : 3 de plus qu'il n'en fallait.",
+    "relais": 1
    },
    {
     "match": "OKC@HOU",
@@ -993,7 +1011,16 @@
     "etoiles": 3,
     "gain": -13.0,
     "cote_mini": 1.48,
-    "minutes": 28
+    "minutes": 28,
+    "fait": 1,
+    "joue": 31,
+    "score": [
+     102,
+     119
+    ],
+    "passe": true,
+    "bilan": "Il a fait 1 interception en 31 minutes : juste ce qu'il fallait.",
+    "relais": 1
    },
    {
     "match": "OKC@HOU",
@@ -1051,120 +1078,16 @@
     "etoiles": 2,
     "gain": -13.4,
     "cote_mini": 1.47,
-    "minutes": 29
-   },
-   {
-    "match": "PHI@LAC",
-    "equipes": [
-     "Philadelphia 76ers",
-     "LA Clippers"
+    "minutes": 29,
+    "fait": 3,
+    "joue": 29,
+    "score": [
+     102,
+     119
     ],
-    "tipoff_utc": "2026-12-28T02:00:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "VJ Edgecombe",
-    "equipe": "Philadelphia 76ers",
-    "stat": "pas",
-    "cat": 2,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.21,
-    "chance": 88.0,
-    "texte": "plus de 2,5 passes",
-    "reel": [
-     20,
-     20
-    ],
-    "dix": [
-     10,
-     10
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      10,
-      10
-     ],
-     [
-      20,
-      20
-     ]
-    ],
-    "pourquoi": "Sans James, un gros passeur, il devrait avoir plus souvent le ballon. Il est prévu à environ 33 minutes.",
-    "details": [
-     "Moyenne : 4 passes sur ses 5 derniers matchs, 4,6 sur 10. Il lui en faut 3.",
-     "Défense de LA Clippers sur les passes des arrières : 19e sur 30, moyenne."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": null,
-    "repeche": false,
-    "etoiles": 3,
-    "gain": 6.5,
-    "cote_mini": 1.14
-   },
-   {
-    "match": "PHI@LAC",
-    "equipes": [
-     "Philadelphia 76ers",
-     "LA Clippers"
-    ],
-    "tipoff_utc": "2026-12-28T02:00:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Max Strus",
-    "equipe": "LA Clippers",
-    "stat": "reb",
-    "cat": 1,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.21,
-    "chance": 81.7,
-    "texte": "plus de 2,5 rebonds",
-    "reel": [
-     16,
-     20
-    ],
-    "dix": [
-     9,
-     10
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      9,
-      10
-     ],
-     [
-      16,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 5,1 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 29 minutes.",
-    "details": [
-     "Moyenne : 5,2 rebonds sur ses 5 derniers matchs, 5,1 sur 10.",
-     "Défense de Philadelphia 76ers sur les rebonds des arrières : 30e sur 30, ouverte, c'est bon pour lui.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 16 fois."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": null,
-    "repeche": false,
-    "etoiles": 3,
-    "gain": -1.1,
-    "cote_mini": 1.23
+    "passe": false,
+    "bilan": "Il a joué 29 minutes, comme prévu, mais n'a fait que 3 rebonds, il en fallait 5. À sa place : Alperen Sengun a pris 18 rebonds (8 prévus) et Amen Thompson a pris 10 rebonds (6 prévus).",
+    "relais": 1
    },
    {
     "match": "UTA@SAC",
@@ -1225,63 +1148,6 @@
     "cote_mini": 1.37
    },
    {
-    "match": "IND@DEN",
-    "equipes": [
-     "Indiana Pacers",
-     "Denver Nuggets"
-    ],
-    "tipoff_utc": "2026-12-28T01:00:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Ivica Zubac",
-    "equipe": "Indiana Pacers",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 9.5,
-    "cote": 1.25,
-    "chance": 78.6,
-    "texte": "plus de 9,5 points",
-    "reel": [
-     14,
-     20
-    ],
-    "dix": [
-     8,
-     10
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      8,
-      10
-     ],
-     [
-      14,
-      20
-     ]
-    ],
-    "pourquoi": "Sans Siakam, un gros marqueur, il devrait prendre plus de tirs. Il est prévu à environ 30 minutes.",
-    "details": [
-     "Moyenne : 13,4 points sur ses 5 derniers matchs, 14,4 sur 10. Il lui en faut 10.",
-     "Défense de Denver Nuggets sur les points des pivots : 11e sur 30, moyenne.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "repeche": true,
-    "etoiles": 2,
-    "gain": -1.8,
-    "cote_mini": 1.28
-   },
-   {
     "match": "MIL@ORL",
     "equipes": [
      "Milwaukee Bucks",
@@ -1338,180 +1204,6 @@
     "etoiles": 3,
     "gain": -3.2,
     "cote_mini": 1.29
-   },
-   {
-    "match": "POR@DET",
-    "equipes": [
-     "Portland Trail Blazers",
-     "Detroit Pistons"
-    ],
-    "tipoff_utc": "2026-12-28T00:00:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Toumani Camara",
-    "equipe": "Portland Trail Blazers",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 9.5,
-    "cote": 1.26,
-    "chance": 72.5,
-    "texte": "plus de 9,5 points",
-    "reel": [
-     14,
-     20
-    ],
-    "dix": [
-     9,
-     10
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      9,
-      10
-     ],
-     [
-      14,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 16,8 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 35 minutes.",
-    "details": [
-     "Moyenne : 19 points sur ses 5 derniers matchs, 16,8 sur 10.",
-     "Défense de Detroit Pistons sur les points des ailiers : 14e sur 30, moyenne.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": null,
-    "repeche": false,
-    "etoiles": 3,
-    "gain": -8.7,
-    "cote_mini": 1.38
-   },
-   {
-    "match": "MIN@GSW",
-    "equipes": [
-     "Minnesota Timberwolves",
-     "Golden State Warriors"
-    ],
-    "tipoff_utc": "2026-12-28T01:30:00Z",
-    "doutes": [
-     "Stephen Curry",
-     "Jonathan Kuminga"
-    ],
-    "type": "joueur",
-    "cible": "Brandin Podziemski",
-    "equipe": "Golden State Warriors",
-    "stat": "tp",
-    "cat": 3,
-    "sens": "plus",
-    "ligne": 1.5,
-    "cote": 1.29,
-    "chance": 70.2,
-    "texte": "plus de 1,5 tirs à 3 pts",
-    "reel": [
-     17,
-     20
-    ],
-    "dix": [
-     9,
-     10
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      9,
-      10
-     ],
-     [
-      17,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 3,3 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 2. Il est prévu à environ 34 minutes.",
-    "details": [
-     "Moyenne : 4 tirs à 3 points sur ses 5 derniers matchs, 3,3 sur 10.",
-     "Tirs à 3 points tentés : 8,4 par match sur ses 5 derniers, 6,7 sur 10.",
-     "Défense de Minnesota Timberwolves sur les tirs à 3 points des arrières : 12e sur 30, moyenne."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": null,
-    "repeche": false,
-    "tente": true,
-    "etoiles": 3,
-    "gain": -9.4,
-    "cote_mini": 1.43
-   },
-   {
-    "match": "POR@DET",
-    "equipes": [
-     "Portland Trail Blazers",
-     "Detroit Pistons"
-    ],
-    "tipoff_utc": "2026-12-28T00:00:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Jrue Holiday",
-    "equipe": "Portland Trail Blazers",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 9.5,
-    "cote": 1.28,
-    "chance": 70.5,
-    "texte": "plus de 9,5 points",
-    "reel": [
-     18,
-     20
-    ],
-    "dix": [
-     9,
-     10
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      9,
-      10
-     ],
-     [
-      18,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 13,4 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 30 minutes.",
-    "details": [
-     "Moyenne : 12,6 points sur ses 5 derniers matchs, 13,4 sur 10.",
-     "Défense de Detroit Pistons sur les points des arrières : 3e sur 30, fermée, ça ne l'aide pas."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": null,
-    "repeche": false,
-    "etoiles": 3,
-    "gain": -9.8,
-    "cote_mini": 1.42
    },
    {
     "match": "WAS@CLE",
@@ -1624,62 +1316,6 @@
     "cote_mini": 1.37
    },
    {
-    "match": "IND@DEN",
-    "equipes": [
-     "Indiana Pacers",
-     "Denver Nuggets"
-    ],
-    "tipoff_utc": "2026-12-28T01:00:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Cameron Johnson",
-    "equipe": "Denver Nuggets",
-    "stat": "reb",
-    "cat": 1,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.28,
-    "chance": 67.7,
-    "texte": "plus de 2,5 rebonds",
-    "reel": [
-     16,
-     20
-    ],
-    "dix": [
-     9,
-     10
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      9,
-      10
-     ],
-     [
-      16,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 3,5 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 28 minutes.",
-    "details": [
-     "Moyenne : 4,2 rebonds sur ses 5 derniers matchs, 3,5 sur 10.",
-     "Défense de Indiana Pacers sur les rebonds des ailiers : 20e sur 30, moyenne."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": null,
-    "repeche": false,
-    "etoiles": 3,
-    "gain": -13.3,
-    "cote_mini": 1.48
-   },
-   {
     "match": "BKN@NYK",
     "equipes": [
      "Brooklyn Nets",
@@ -1735,125 +1371,6 @@
     "etoiles": 2,
     "gain": -13.4,
     "cote_mini": 1.43
-   },
-   {
-    "match": "MEM@LAL",
-    "equipes": [
-     "Memphis Grizzlies",
-     "Los Angeles Lakers"
-    ],
-    "tipoff_utc": "2026-12-28T02:00:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Cedric Coward",
-    "equipe": "Memphis Grizzlies",
-    "stat": "tp",
-    "cat": 3,
-    "sens": "plus",
-    "ligne": 1.5,
-    "cote": 1.25,
-    "chance": 69.0,
-    "texte": "plus de 1,5 tirs à 3 pts",
-    "reel": [
-     15,
-     20
-    ],
-    "dix": [
-     8,
-     10
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      8,
-      10
-     ],
-     [
-      15,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 3,5 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 2. Il est prévu à environ 29 minutes.",
-    "details": [
-     "Moyenne : 3,8 tirs à 3 points sur ses 5 derniers matchs, 3,5 sur 10.",
-     "Tirs à 3 points tentés : 8,4 par match sur ses 5 derniers, 8,4 sur 10.",
-     "Défense de Los Angeles Lakers sur les tirs à 3 points des ailiers : 16e sur 30, moyenne.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-    "repeche": true,
-    "tente": true,
-    "etoiles": 2,
-    "gain": -13.8,
-    "cote_mini": 1.45
-   },
-   {
-    "match": "MIN@GSW",
-    "equipes": [
-     "Minnesota Timberwolves",
-     "Golden State Warriors"
-    ],
-    "tipoff_utc": "2026-12-28T01:30:00Z",
-    "doutes": [
-     "Stephen Curry",
-     "Jonathan Kuminga"
-    ],
-    "type": "joueur",
-    "cible": "Brandin Podziemski",
-    "equipe": "Golden State Warriors",
-    "stat": "pas",
-    "cat": 2,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.3,
-    "chance": 65.9,
-    "texte": "plus de 2,5 passes",
-    "reel": [
-     14,
-     20
-    ],
-    "dix": [
-     8,
-     10
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      8,
-      10
-     ],
-     [
-      14,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 4,5 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 34 minutes.",
-    "details": [
-     "Moyenne : 4,4 passes sur ses 5 derniers matchs, 4,5 sur 10.",
-     "Défense de Minnesota Timberwolves sur les passes des arrières : 11e sur 30, moyenne.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "repeche": true,
-    "etoiles": 2,
-    "gain": -14.3,
-    "cote_mini": 1.52
    },
    {
     "match": "WAS@CLE",
@@ -2084,6 +1601,633 @@
     "cote_mini": 1.72
    },
    {
+    "match": "CHA@MIA",
+    "equipes": [
+     "Charlotte Hornets",
+     "Miami Heat"
+    ],
+    "tipoff_utc": "2026-12-27T23:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Giannis Antetokounmpo",
+    "equipe": "Miami Heat",
+    "stat": "ctr",
+    "cat": 9,
+    "sens": "plus",
+    "ligne": 0.5,
+    "cote": 1.27,
+    "chance": 60,
+    "texte": "plus de 0,5 contres",
+    "reel": [
+     17,
+     20
+    ],
+    "dix": [
+     10,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      17,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 1,8 contres par match sur ses 10 derniers, et il lui en faut 1. Il est prévu à environ 30 minutes.",
+    "details": [],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -23.8,
+    "cote_mini": 1.67
+   },
+   {
+    "match": "PHI@LAC",
+    "equipes": [
+     "Philadelphia 76ers",
+     "LA Clippers"
+    ],
+    "tipoff_utc": "2026-12-28T02:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "VJ Edgecombe",
+    "equipe": "Philadelphia 76ers",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.21,
+    "chance": 88.0,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     20,
+     20
+    ],
+    "dix": [
+     10,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      20,
+      20
+     ]
+    ],
+    "pourquoi": "Sans James, un gros passeur, il devrait avoir plus souvent le ballon. Il est prévu à environ 33 minutes.",
+    "details": [
+     "Moyenne : 4 passes sur ses 5 derniers matchs, 4,6 sur 10. Il lui en faut 3.",
+     "Défense de LA Clippers sur les passes des arrières : 19e sur 30, moyenne."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": 6.5,
+    "cote_mini": 1.14
+   },
+   {
+    "match": "PHI@LAC",
+    "equipes": [
+     "Philadelphia 76ers",
+     "LA Clippers"
+    ],
+    "tipoff_utc": "2026-12-28T02:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Max Strus",
+    "equipe": "LA Clippers",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.21,
+    "chance": 81.7,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 5,1 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 29 minutes.",
+    "details": [
+     "Moyenne : 5,2 rebonds sur ses 5 derniers matchs, 5,1 sur 10.",
+     "Défense de Philadelphia 76ers sur les rebonds des arrières : 30e sur 30, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 16 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -1.1,
+    "cote_mini": 1.23
+   },
+   {
+    "match": "IND@DEN",
+    "equipes": [
+     "Indiana Pacers",
+     "Denver Nuggets"
+    ],
+    "tipoff_utc": "2026-12-28T01:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Ivica Zubac",
+    "equipe": "Indiana Pacers",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.25,
+    "chance": 78.6,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Sans Siakam, un gros marqueur, il devrait prendre plus de tirs. Il est prévu à environ 30 minutes.",
+    "details": [
+     "Moyenne : 13,4 points sur ses 5 derniers matchs, 14,4 sur 10. Il lui en faut 10.",
+     "Défense de Denver Nuggets sur les points des pivots : 11e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "repeche": true,
+    "etoiles": 2,
+    "gain": -1.8,
+    "cote_mini": 1.28
+   },
+   {
+    "match": "POR@DET",
+    "equipes": [
+     "Portland Trail Blazers",
+     "Detroit Pistons"
+    ],
+    "tipoff_utc": "2026-12-28T00:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Toumani Camara",
+    "equipe": "Portland Trail Blazers",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.26,
+    "chance": 72.5,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 16,8 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 35 minutes.",
+    "details": [
+     "Moyenne : 19 points sur ses 5 derniers matchs, 16,8 sur 10.",
+     "Défense de Detroit Pistons sur les points des ailiers : 14e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -8.7,
+    "cote_mini": 1.38
+   },
+   {
+    "match": "MIN@GSW",
+    "equipes": [
+     "Minnesota Timberwolves",
+     "Golden State Warriors"
+    ],
+    "tipoff_utc": "2026-12-28T01:30:00Z",
+    "doutes": [
+     "Stephen Curry",
+     "Jonathan Kuminga"
+    ],
+    "type": "joueur",
+    "cible": "Brandin Podziemski",
+    "equipe": "Golden State Warriors",
+    "stat": "tp",
+    "cat": 3,
+    "sens": "plus",
+    "ligne": 1.5,
+    "cote": 1.29,
+    "chance": 70.2,
+    "texte": "plus de 1,5 tirs à 3 pts",
+    "reel": [
+     17,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      17,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 3,3 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 2. Il est prévu à environ 34 minutes.",
+    "details": [
+     "Moyenne : 4 tirs à 3 points sur ses 5 derniers matchs, 3,3 sur 10.",
+     "Tirs à 3 points tentés : 8,4 par match sur ses 5 derniers, 6,7 sur 10.",
+     "Défense de Minnesota Timberwolves sur les tirs à 3 points des arrières : 12e sur 30, moyenne."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "tente": true,
+    "etoiles": 3,
+    "gain": -9.4,
+    "cote_mini": 1.43
+   },
+   {
+    "match": "POR@DET",
+    "equipes": [
+     "Portland Trail Blazers",
+     "Detroit Pistons"
+    ],
+    "tipoff_utc": "2026-12-28T00:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Jrue Holiday",
+    "equipe": "Portland Trail Blazers",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.28,
+    "chance": 70.5,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     18,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      18,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 13,4 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 30 minutes.",
+    "details": [
+     "Moyenne : 12,6 points sur ses 5 derniers matchs, 13,4 sur 10.",
+     "Défense de Detroit Pistons sur les points des arrières : 3e sur 30, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -9.8,
+    "cote_mini": 1.42
+   },
+   {
+    "match": "ATL@SAS",
+    "equipes": [
+     "Atlanta Hawks",
+     "San Antonio Spurs"
+    ],
+    "tipoff_utc": "2026-12-28T00:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Stephon Castle",
+    "equipe": "San Antonio Spurs",
+    "stat": "int",
+    "cat": 8,
+    "sens": "plus",
+    "ligne": 0.5,
+    "cote": 1.24,
+    "chance": 70,
+    "texte": "plus de 0,5 interceptions",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 1,6 interceptions par match sur ses 10 derniers, et il lui en faut 1. Il est prévu à environ 34 minutes.",
+    "details": [
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -13.2,
+    "cote_mini": 1.43
+   },
+   {
+    "match": "IND@DEN",
+    "equipes": [
+     "Indiana Pacers",
+     "Denver Nuggets"
+    ],
+    "tipoff_utc": "2026-12-28T01:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Cameron Johnson",
+    "equipe": "Denver Nuggets",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.28,
+    "chance": 67.7,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 3,5 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 28 minutes.",
+    "details": [
+     "Moyenne : 4,2 rebonds sur ses 5 derniers matchs, 3,5 sur 10.",
+     "Défense de Indiana Pacers sur les rebonds des ailiers : 20e sur 30, moyenne."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -13.3,
+    "cote_mini": 1.48
+   },
+   {
+    "match": "MEM@LAL",
+    "equipes": [
+     "Memphis Grizzlies",
+     "Los Angeles Lakers"
+    ],
+    "tipoff_utc": "2026-12-28T02:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Cedric Coward",
+    "equipe": "Memphis Grizzlies",
+    "stat": "tp",
+    "cat": 3,
+    "sens": "plus",
+    "ligne": 1.5,
+    "cote": 1.25,
+    "chance": 69.0,
+    "texte": "plus de 1,5 tirs à 3 pts",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 3,5 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 2. Il est prévu à environ 29 minutes.",
+    "details": [
+     "Moyenne : 3,8 tirs à 3 points sur ses 5 derniers matchs, 3,5 sur 10.",
+     "Tirs à 3 points tentés : 8,4 par match sur ses 5 derniers, 8,4 sur 10.",
+     "Défense de Los Angeles Lakers sur les tirs à 3 points des ailiers : 16e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "repeche": true,
+    "tente": true,
+    "etoiles": 2,
+    "gain": -13.8,
+    "cote_mini": 1.45
+   },
+   {
+    "match": "MIN@GSW",
+    "equipes": [
+     "Minnesota Timberwolves",
+     "Golden State Warriors"
+    ],
+    "tipoff_utc": "2026-12-28T01:30:00Z",
+    "doutes": [
+     "Stephen Curry",
+     "Jonathan Kuminga"
+    ],
+    "type": "joueur",
+    "cible": "Brandin Podziemski",
+    "equipe": "Golden State Warriors",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.3,
+    "chance": 65.9,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,5 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 34 minutes.",
+    "details": [
+     "Moyenne : 4,4 passes sur ses 5 derniers matchs, 4,5 sur 10.",
+     "Défense de Minnesota Timberwolves sur les passes des arrières : 11e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "repeche": true,
+    "etoiles": 2,
+    "gain": -14.3,
+    "cote_mini": 1.52
+   },
+   {
     "match": "MEM@LAL",
     "equipes": [
      "Memphis Grizzlies",
@@ -2149,9 +2293,7 @@
      "San Antonio Spurs"
     ],
     "tipoff_utc": "2026-12-28T00:00:00Z",
-    "doutes": [
-     "Stephon Castle"
-    ],
+    "doutes": [],
     "type": "joueur",
     "cible": "Luguentz Dort",
     "equipe": "Atlanta Hawks",
@@ -2253,59 +2395,6 @@
     "etoiles": 2,
     "gain": -21.6,
     "cote_mini": 1.73
-   },
-   {
-    "match": "CHA@MIA",
-    "equipes": [
-     "Charlotte Hornets",
-     "Miami Heat"
-    ],
-    "tipoff_utc": "2026-12-27T23:00:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Giannis Antetokounmpo",
-    "equipe": "Miami Heat",
-    "stat": "ctr",
-    "cat": 9,
-    "sens": "plus",
-    "ligne": 0.5,
-    "cote": 1.27,
-    "chance": 60,
-    "texte": "plus de 0,5 contres",
-    "reel": [
-     17,
-     20
-    ],
-    "dix": [
-     10,
-     10
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      10,
-      10
-     ],
-     [
-      17,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 1,8 contres par match sur ses 10 derniers, et il lui en faut 1. Il est prévu à environ 30 minutes.",
-    "details": [],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": null,
-    "repeche": false,
-    "etoiles": 3,
-    "gain": -23.8,
-    "cote_mini": 1.67
    },
    {
     "match": "IND@DEN",
