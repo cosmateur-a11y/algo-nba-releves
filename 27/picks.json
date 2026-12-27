@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T17:55Z",
+ "maj": "2026-12-27T18:13Z",
  "jours": {
   "2026-12-25": [
    {
@@ -824,7 +824,123 @@
     "relais": 1
    }
   ],
-  "2026-12-27": []
+  "2026-12-27": [
+   {
+    "match": "OKC@HOU",
+    "equipes": [
+     "Oklahoma City Thunder",
+     "Houston Rockets"
+    ],
+    "tipoff_utc": "2026-12-27T20:30:00Z",
+    "doutes": [
+     "Jabari Smith Jr."
+    ],
+    "type": "joueur",
+    "cible": "Kevin Durant",
+    "equipe": "Houston Rockets",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.3,
+    "chance": 74.5,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     17,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      17,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 33 minutes.",
+    "details": [
+     "Moyenne : 2,8 passes sur ses 5 derniers matchs, 4 sur 10.",
+     "Défense de Oklahoma City Thunder sur les passes des ailiers : 22e sur 30, ouverte, c'est bon pour lui."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "repeche": true,
+    "etoiles": 2,
+    "gain": -3.1,
+    "cote_mini": 1.35
+   },
+   {
+    "match": "OKC@HOU",
+    "equipes": [
+     "Oklahoma City Thunder",
+     "Houston Rockets"
+    ],
+    "tipoff_utc": "2026-12-27T20:30:00Z",
+    "doutes": [
+     "Jabari Smith Jr."
+    ],
+    "type": "joueur",
+    "cible": "Fred VanVleet",
+    "equipe": "Houston Rockets",
+    "stat": "int",
+    "cat": 8,
+    "sens": "plus",
+    "ligne": 0.5,
+    "cote": 1.28,
+    "chance": 68,
+    "texte": "plus de 0,5 interceptions",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 2 interceptions par match sur ses 10 derniers, et il lui en faut 1. Il est prévu à environ 29 minutes.",
+    "details": [
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -13.0,
+    "cote_mini": 1.48
+   }
+  ]
  },
  "ligues": {
   "ABA": {
@@ -2402,6 +2518,114 @@
      "passe": false,
      "bilan": "Il a joué 26 minutes, comme prévu, mais n'a fait que 2 rebonds : raté de peu. Aucun coéquipier n'a fait nettement plus que prévu : l'équipe en a fait moins au total.",
      "relais": 1
+    },
+    {
+     "ligue": "ACB",
+     "match": "RMA@BAR",
+     "equipes": [
+      "Real Madrid",
+      "Barcelona"
+     ],
+     "tipoff_utc": "2026-12-27T20:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Jaime Pradilla",
+     "equipe": "Real Madrid",
+     "stat": "reb",
+     "cat": 1,
+     "sens": "plus",
+     "ligne": 2.5,
+     "cote": 1.28,
+     "chance": 78.2,
+     "texte": "plus de 2,5 rebonds",
+     "reel": [
+      19,
+      20
+     ],
+     "forme": [
+      [
+       5,
+       5
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       19,
+       20
+      ]
+     ],
+     "minutes": 20,
+     "pourquoi": "Il tourne à 6 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 16 minutes.",
+     "details": [
+      "Moyenne : 5,2 rebonds sur ses 5 derniers matchs, 6 sur 10.",
+      "Défense de Barcelona sur les rebonds des pivots : 13e sur 20, moyenne."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "bas": null,
+     "repeche": false,
+     "etoiles": 3,
+     "gain": 0.1,
+     "cote_mini": 1.28
+    },
+    {
+     "ligue": "ACB",
+     "match": "RMA@BAR",
+     "equipes": [
+      "Real Madrid",
+      "Barcelona"
+     ],
+     "tipoff_utc": "2026-12-27T20:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Joel Parra",
+     "equipe": "Barcelona",
+     "stat": "reb",
+     "cat": 1,
+     "sens": "plus",
+     "ligne": 2.5,
+     "cote": 1.29,
+     "chance": 65.9,
+     "texte": "plus de 2,5 rebonds",
+     "reel": [
+      16,
+      20
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       16,
+       20
+      ]
+     ],
+     "minutes": 24,
+     "pourquoi": "Il tourne à 3,8 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 22 minutes.",
+     "details": [
+      "Moyenne : 4 rebonds sur ses 5 derniers matchs, 3,8 sur 10.",
+      "Défense de Real Madrid sur les rebonds des ailiers : 14e sur 20, ouverte, c'est bon pour lui."
+     ],
+     "forme3": [
+      2,
+      3
+     ],
+     "froid": 0,
+     "bas": "sous la ligne dans ses 3 derniers matchs",
+     "repeche": true,
+     "etoiles": 2,
+     "gain": -15.0,
+     "cote_mini": 1.52
     }
    ]
   }
