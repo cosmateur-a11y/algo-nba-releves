@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
- "lu_utc": "2026-12-27T09:55Z",
- "lu_paris": "27/12 10h55",
+ "lu_utc": "2026-12-27T12:00Z",
+ "lu_paris": "27/12 13h00",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 27/12 03:00 AM ET + ESPN",
  "matchs": [
@@ -26277,9 +26277,9 @@
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 4.5,
+     "ligne": 9.5,
      "cote": null,
-     "chance": 96.5,
+     "chance": 82.4,
      "cote_mini": 1.04,
      "ev": null,
      "moyenne": 14.75,
@@ -26300,13 +26300,8 @@
       "vert",
       "rouge"
      ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 82.4,
-      "cote_mini": 1.21,
-      "tout_vert": false
-     }
+     "cw": 1.11,
+     "vraie": true
     },
     {
      "joueur": "Aubrey Dawkins",
@@ -26314,9 +26309,9 @@
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 4.5,
+     "ligne": 9.5,
      "cote": null,
-     "chance": 95.7,
+     "chance": 76.7,
      "cote_mini": 1.05,
      "ev": null,
      "moyenne": 13.38,
@@ -26337,13 +26332,8 @@
       "orange",
       "vert"
      ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 76.7,
-      "cote_mini": 1.3,
-      "tout_vert": false
-     }
+     "cw": 1.17,
+     "vraie": true
     },
     {
      "joueur": "Michael Flowers",
@@ -26379,8 +26369,12 @@
       "cote": null,
       "chance": 70.6,
       "cote_mini": 1.42,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.34,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Fabio Mian",
@@ -26416,8 +26410,12 @@
       "cote": null,
       "chance": 59.8,
       "cote_mini": 1.67,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.86,
+      "vraie": true
+     },
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Joshua Kenneth Mballa",
@@ -26453,8 +26451,12 @@
       "cote": null,
       "chance": 58.7,
       "cote_mini": 1.7,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.37,
+      "vraie": true
+     },
+     "cw": 1.04,
+     "vraie": true
     }
    ],
    "ecartees": [],
@@ -31385,112 +31387,144 @@
      "equipe": "ÉB Pau-Lacq-Orthez",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 87.3
+     "chance": 87.3,
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Gregor Hrovat",
      "equipe": "ÉB Pau-Lacq-Orthez",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 82.4
+     "chance": 82.4,
+     "cw": 1.11,
+     "vraie": true
     },
     {
      "joueur": "Gregor Hrovat",
      "equipe": "ÉB Pau-Lacq-Orthez",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 77.1
+     "chance": 77.1,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Gregor Hrovat",
      "equipe": "ÉB Pau-Lacq-Orthez",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 82.4
+     "chance": 82.4,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Joshua Kenneth Mballa",
      "equipe": "ÉB Pau-Lacq-Orthez",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 79.4
+     "chance": 79.4,
+     "cw": 1.26,
+     "vraie": true
     },
     {
      "joueur": "Joshua Kenneth Mballa",
      "equipe": "ÉB Pau-Lacq-Orthez",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 86.9
+     "chance": 86.9,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Justin Briggs",
      "equipe": "ÉB Pau-Lacq-Orthez",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 82.4
+     "chance": 82.4,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Michael Flowers",
      "equipe": "ÉB Pau-Lacq-Orthez",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 91.8
+     "chance": 91.8,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Michael Flowers",
      "equipe": "ÉB Pau-Lacq-Orthez",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 80.0
+     "chance": 80.0,
+     "cw": 1.14,
+     "vraie": true
     },
     {
      "joueur": "Aubrey Dawkins",
      "equipe": "BCM Gravelines-Dunkerque",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 76.7
+     "chance": 76.7,
+     "cw": 1.17,
+     "vraie": true
     },
     {
      "joueur": "Aubrey Dawkins",
      "equipe": "BCM Gravelines-Dunkerque",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 92.2
+     "chance": 92.2,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Jaren Lewis",
      "equipe": "BCM Gravelines-Dunkerque",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 93.7
+     "chance": 93.7,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Jaren Lewis",
      "equipe": "BCM Gravelines-Dunkerque",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 92.9
+     "chance": 92.9,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Jaren Lewis",
      "equipe": "BCM Gravelines-Dunkerque",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 75.7
+     "chance": 75.7,
+     "cw": 1.37,
+     "vraie": true
     },
     {
      "joueur": "Leonard Bernard Thorpe",
      "equipe": "BCM Gravelines-Dunkerque",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 79.0
+     "chance": 79.0,
+     "cw": 1.15,
+     "vraie": true
     },
     {
      "joueur": "Leonard Bernard Thorpe",
      "equipe": "BCM Gravelines-Dunkerque",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 86.1
+     "chance": 86.1,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Mikael Hopkins",
@@ -31518,7 +31552,9 @@
      "equipe": "BCM Gravelines-Dunkerque",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 79.4
+     "chance": 79.4,
+     "cw": 1.12,
+     "vraie": true
     }
    ],
    "aide": {
@@ -31536,7 +31572,8 @@
      "Jaren Lewis": -2.2,
      "Mikael Hopkins": -2.9
     }
-   }
+   },
+   "pm": []
   },
   {
    "ligue": "ACB",
@@ -35783,8 +35820,12 @@
       "cote": null,
       "chance": 70.4,
       "cote_mini": 1.42,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.36,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Andrew Albicy",
@@ -35820,8 +35861,12 @@
       "cote": null,
       "chance": 76.3,
       "cote_mini": 1.31,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.68,
+      "vraie": true
+     },
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Mamadou Guisse",
@@ -35857,8 +35902,12 @@
       "cote": null,
       "chance": 57.2,
       "cote_mini": 1.75,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.28,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Nicolas Lang",
@@ -35894,8 +35943,12 @@
       "cote": null,
       "chance": 65.9,
       "cote_mini": 1.52,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.32,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Gavin Ware",
@@ -35931,8 +35984,12 @@
       "cote": null,
       "chance": 53.7,
       "cote_mini": 1.86,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.52,
+      "vraie": true
+     },
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Louis Labeyrie",
@@ -35968,8 +36025,12 @@
       "cote": null,
       "chance": 54.8,
       "cote_mini": 1.83,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.46,
+      "vraie": true
+     },
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Hugo Robineau",
@@ -36005,8 +36066,12 @@
       "cote": null,
       "chance": 66.0,
       "cote_mini": 1.51,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 2.25,
+      "vraie": true
+     },
+     "cw": 1.2,
+     "vraie": true
     }
    ],
    "ecartees": [],
@@ -41534,133 +41599,171 @@
      "equipe": "Limoges CSP",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 94.1
+     "chance": 94.1,
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Andrew Albicy",
      "equipe": "Limoges CSP",
      "stat": "passes",
      "ligne": 4.5,
-     "chance": 76.3
+     "chance": 76.3,
+     "cw": 1.68,
+     "vraie": true
     },
     {
      "joueur": "Gavin Ware",
      "equipe": "Limoges CSP",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 87.6
+     "chance": 87.6,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Gavin Ware",
      "equipe": "Limoges CSP",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 76.3
+     "chance": 76.3,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Hugo Invernizzi",
      "equipe": "Limoges CSP",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 77.8
+     "chance": 77.8,
+     "cw": 1.26,
+     "vraie": true
     },
     {
      "joueur": "Hugo Invernizzi",
      "equipe": "Limoges CSP",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 76.2
+     "chance": 76.2,
+     "cw": 1.23,
+     "vraie": true
     },
     {
      "joueur": "Leon Stergar",
      "equipe": "Limoges CSP",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 75.5
+     "chance": 75.5,
+     "cw": 1.47,
+     "vraie": true
     },
     {
      "joueur": "Louis Labeyrie",
      "equipe": "Limoges CSP",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 87.5
+     "chance": 87.5,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Louis Labeyrie",
      "equipe": "Limoges CSP",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 91.3
+     "chance": 91.3,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Mamadou Guisse",
      "equipe": "Limoges CSP",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 91.9
+     "chance": 91.9,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Mamadou Guisse",
      "equipe": "Limoges CSP",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 78.6
+     "chance": 78.6,
+     "cw": 1.11,
+     "vraie": true
     },
     {
      "joueur": "Nicolas Lang",
      "equipe": "Limoges CSP",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 91.3
+     "chance": 91.3,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Adrian Nelson",
      "equipe": "JL Bourg",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 76.3
+     "chance": 76.3,
+     "cw": 1.28,
+     "vraie": true
     },
     {
      "joueur": "Adrian Nelson",
      "equipe": "JL Bourg",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 86.6
+     "chance": 86.6,
+     "cw": 1.14,
+     "vraie": true
     },
     {
      "joueur": "Assemian Moulare",
      "equipe": "JL Bourg",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 94.4
+     "chance": 94.4,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Assemian Moulare",
      "equipe": "JL Bourg",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 82.3
+     "chance": 82.3,
+     "cw": 1.25,
+     "vraie": true
     },
     {
      "joueur": "Hugo Robineau",
      "equipe": "JL Bourg",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 87.4
+     "chance": 87.4,
+     "cw": 1.2,
+     "vraie": true
     },
     {
      "joueur": "Lionel Gaudoux",
      "equipe": "JL Bourg",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 86.9
+     "chance": 86.9,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Lionel Gaudoux",
      "equipe": "JL Bourg",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 87.9
+     "chance": 87.9,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Nathan Soliman",
@@ -41696,7 +41799,8 @@
      "Keith Jordan": -5.6,
      "Adrian Nelson": -3.7
     }
-   }
+   },
+   "pm": []
   },
   {
    "ligue": "BBL",
@@ -41717,43 +41821,6 @@
    "force": -1.0,
    "lignes": [],
    "sures": [
-    {
-     "joueur": "Jeremy Roach",
-     "equipe": "Baskets Oldenburg",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 94.2,
-     "cote_mini": 1.06,
-     "ev": null,
-     "moyenne": 13.16,
-     "minutes": 27.2,
-     "poste": "G",
-     "rang_poste": 16,
-     "sur": 18,
-     "forme5": 14.4,
-     "moy20": 13.83,
-     "min20": 27.7,
-     "defense": [
-      16,
-      8,
-      5
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 72.6,
-      "cote_mini": 1.38,
-      "tout_vert": false
-     }
-    },
     {
      "joueur": "Terrence Edwards",
      "equipe": "Science City Jena",
@@ -41788,8 +41855,12 @@
       "cote": null,
       "chance": 68.1,
       "cote_mini": 1.47,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.6,
+      "vraie": true
+     },
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Demajeo Wiggins",
@@ -41825,8 +41896,12 @@
       "cote": null,
       "chance": 76.8,
       "cote_mini": 1.3,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.14,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Ira Lee",
@@ -41862,8 +41937,12 @@
       "cote": null,
       "chance": 63.9,
       "cote_mini": 1.56,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.28,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     }
    ],
    "ecartees": [],
@@ -43532,91 +43611,108 @@
      "equipe": "Baskets Oldenburg",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 83.6
+     "chance": 83.6,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Nicholas Tischler",
      "equipe": "Baskets Oldenburg",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 82.9
-    },
-    {
-     "joueur": "Demajeo Wiggins",
-     "equipe": "Baskets Oldenburg",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 95.4
+     "chance": 82.9,
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Demajeo Wiggins",
      "equipe": "Baskets Oldenburg",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 92.0
+     "chance": 92.0,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Demajeo Wiggins",
      "equipe": "Baskets Oldenburg",
      "stat": "rebonds",
      "ligne": 6.5,
-     "chance": 76.8
+     "chance": 76.8,
+     "cw": 1.14,
+     "vraie": true
     },
     {
      "joueur": "London Perrantes",
      "equipe": "Science City Jena",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 76.9
+     "chance": 76.9,
+     "cw": 1.28,
+     "vraie": true
     },
     {
      "joueur": "London Perrantes",
      "equipe": "Science City Jena",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 85.6
+     "chance": 85.6,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Sacar Anim",
      "equipe": "Science City Jena",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 82.6
+     "chance": 82.6,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Terrence Edwards",
      "equipe": "Science City Jena",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 94.2
+     "chance": 94.2,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Ira Lee",
      "equipe": "Science City Jena",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.9
+     "chance": 89.9,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Ira Lee",
      "equipe": "Science City Jena",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 95.3
+     "chance": 95.3,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Jemarl Baker Jr.",
      "equipe": "Science City Jena",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 83.2
+     "chance": 83.2,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Jemarl Baker Jr.",
      "equipe": "Science City Jena",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 76.0
+     "chance": 76.0,
+     "cw": 1.1,
+     "vraie": true
     }
    ],
    "aide": {
@@ -43639,7 +43735,8 @@
      "Ira Lee": 1.8,
      "Sacar Anim": 3.6
     }
-   }
+   },
+   "pm": []
   },
   {
    "ligue": "ACB",

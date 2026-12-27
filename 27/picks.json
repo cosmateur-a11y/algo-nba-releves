@@ -1736,6 +1736,108 @@
    "2026-12-27": [
     {
      "ligue": "LNB",
+     "match": "LIM@BOU",
+     "equipes": [
+      "Limoges CSP",
+      "JL Bourg"
+     ],
+     "tipoff_utc": "2026-12-27T15:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Andrew Albicy",
+     "equipe": "Limoges CSP",
+     "stat": "pas",
+     "cat": 2,
+     "sens": "plus",
+     "ligne": 4.5,
+     "cote": 1.68,
+     "chance": 76.3,
+     "texte": "plus de 4,5 passes",
+     "reel": [
+      9,
+      12
+     ],
+     "forme": [
+      [
+       3,
+       5
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       9,
+       12
+      ]
+     ],
+     "minutes": 30,
+     "pourquoi": "Il tourne à 7,2 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 28 minutes.",
+     "details": [
+      "Moyenne : 6,4 passes sur ses 5 derniers matchs, 7,2 sur 10.",
+      "Défense de JL Bourg sur les passes des arrières : 12e sur 18, moyenne."
+     ],
+     "forme3": [
+      2,
+      3
+     ],
+     "froid": 0,
+     "gain": 28.2,
+     "cote_mini": 1.32
+    },
+    {
+     "ligue": "LNB",
+     "match": "PAU@GRA",
+     "equipes": [
+      "ÉB Pau-Lacq-Orthez",
+      "BCM Gravelines-Dunkerque"
+     ],
+     "tipoff_utc": "2026-12-27T15:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Fabio Mian",
+     "equipe": "ÉB Pau-Lacq-Orthez",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 9.5,
+     "cote": 1.86,
+     "chance": 59.8,
+     "texte": "plus de 9,5 points",
+     "reel": [
+      8,
+      13
+     ],
+     "forme": [
+      [
+       3,
+       5
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       8,
+       13
+      ]
+     ],
+     "minutes": 20,
+     "pourquoi": "Il tourne à 10,4 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 20 minutes.",
+     "details": [
+      "Moyenne : 8 points sur ses 5 derniers matchs, 10,4 sur 10.",
+      "Défense de BCM Gravelines-Dunkerque sur les points des ailiers : 3e sur 18, fermée, ça ne l'aide pas."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "gain": 11.2,
+     "cote_mini": 1.68
+    },
+    {
+     "ligue": "LNB",
      "match": "NAN@BBD",
      "equipes": [
       "Nanterre 92",
@@ -1787,6 +1889,111 @@
      "tente": true,
      "gain": 10.5,
      "cote_mini": 1.62
+    },
+    {
+     "ligue": "LNB",
+     "match": "PAU@GRA",
+     "equipes": [
+      "ÉB Pau-Lacq-Orthez",
+      "BCM Gravelines-Dunkerque"
+     ],
+     "tipoff_utc": "2026-12-27T15:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Jaren Lewis",
+     "equipe": "BCM Gravelines-Dunkerque",
+     "stat": "reb",
+     "cat": 1,
+     "sens": "plus",
+     "ligne": 4.5,
+     "cote": 1.37,
+     "chance": 75.7,
+     "texte": "plus de 4,5 rebonds",
+     "reel": [
+      9,
+      13
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       9,
+       13
+      ]
+     ],
+     "minutes": 30,
+     "pourquoi": "Il tourne à 6,4 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 30 minutes.",
+     "details": [
+      "Moyenne : 6 rebonds sur ses 5 derniers matchs, 6,4 sur 10.",
+      "Défense de ÉB Pau-Lacq-Orthez sur les rebonds des arrières : 6e sur 18, fermée, ça ne l'aide pas.",
+      "À savoir : sur ses 13 derniers matchs, il ne l'a fait que 9 fois."
+     ],
+     "forme3": [
+      2,
+      3
+     ],
+     "froid": 0,
+     "gain": 3.7,
+     "cote_mini": 1.33
+    },
+    {
+     "ligue": "LNB",
+     "match": "PAU@GRA",
+     "equipes": [
+      "ÉB Pau-Lacq-Orthez",
+      "BCM Gravelines-Dunkerque"
+     ],
+     "tipoff_utc": "2026-12-27T15:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Fabio Mian",
+     "equipe": "ÉB Pau-Lacq-Orthez",
+     "stat": "tp",
+     "cat": 3,
+     "sens": "plus",
+     "ligne": 0.5,
+     "cote": 1.49,
+     "chance": 69.5,
+     "texte": "plus de 0,5 tirs à 3 pts",
+     "reel": [
+      10,
+      13
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       10,
+       13
+      ]
+     ],
+     "minutes": 20,
+     "pourquoi": "Il tourne à 1,1 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 1. Il est prévu à environ 20 minutes.",
+     "details": [
+      "Moyenne : 1 tirs à 3 points sur ses 5 derniers matchs, 1,1 sur 10.",
+      "Tirs à 3 points tentés : 3 par match sur ses 5 derniers, 3,2 sur 10.",
+      "Défense de BCM Gravelines-Dunkerque sur les tirs à 3 points des ailiers : 15e sur 18, ouverte, c'est bon pour lui."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "tente": true,
+     "gain": 3.6,
+     "cote_mini": 1.44
     },
     {
      "ligue": "LNB",
@@ -1845,57 +2052,6 @@
    "2026-12-27": [
     {
      "ligue": "ACB",
-     "match": "BIL@TEN",
-     "equipes": [
-      "Bilbao Basket",
-      "La Laguna Tenerife"
-     ],
-     "tipoff_utc": "2026-12-27T12:00Z",
-     "doutes": [],
-     "type": "joueur",
-     "cible": "Kyle Guy",
-     "equipe": "La Laguna Tenerife",
-     "stat": "pts",
-     "cat": 0,
-     "sens": "plus",
-     "ligne": 14.5,
-     "cote": 2.0,
-     "chance": 56.4,
-     "texte": "plus de 14,5 points",
-     "reel": [
-      9,
-      12
-     ],
-     "forme": [
-      [
-       4,
-       5
-      ],
-      [
-       7,
-       10
-      ],
-      [
-       9,
-       12
-      ]
-     ],
-     "minutes": 23,
-     "pourquoi": "Il tourne à 16,8 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 22 minutes.",
-     "details": [
-      "Moyenne : 18,8 points sur ses 5 derniers matchs, 16,8 sur 10.",
-      "Défense de Bilbao Basket sur les points des arrières : 11e sur 20, moyenne."
-     ],
-     "forme3": [
-      2,
-      3
-     ],
-     "froid": 0,
-     "gain": 12.8,
-     "cote_mini": 1.78
-    },
-    {
-     "ligue": "ACB",
      "match": "MAN@JOV",
      "equipes": [
       "Baxi Manresa",
@@ -1951,6 +2107,57 @@
       "ligne": 0.5,
       "cote": 1.13
      }
+    },
+    {
+     "ligue": "ACB",
+     "match": "BIL@TEN",
+     "equipes": [
+      "Bilbao Basket",
+      "La Laguna Tenerife"
+     ],
+     "tipoff_utc": "2026-12-27T12:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Kyle Guy",
+     "equipe": "La Laguna Tenerife",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 14.5,
+     "cote": 2.0,
+     "chance": 56.4,
+     "texte": "plus de 14,5 points",
+     "reel": [
+      9,
+      12
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       9,
+       12
+      ]
+     ],
+     "minutes": 23,
+     "pourquoi": "Il tourne à 16,8 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 22 minutes.",
+     "details": [
+      "Moyenne : 18,8 points sur ses 5 derniers matchs, 16,8 sur 10.",
+      "Défense de Bilbao Basket sur les points des arrières : 11e sur 20, moyenne."
+     ],
+     "forme3": [
+      2,
+      3
+     ],
+     "froid": 0,
+     "gain": 12.8,
+     "cote_mini": 1.78
     },
     {
      "ligue": "ACB",
