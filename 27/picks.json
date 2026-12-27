@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T18:59Z",
+ "maj": "2026-12-27T19:00Z",
  "jours": {
   "2026-12-25": [
    {
@@ -890,9 +890,7 @@
      "Houston Rockets"
     ],
     "tipoff_utc": "2026-12-27T20:30:00Z",
-    "doutes": [
-     "Jabari Smith Jr."
-    ],
+    "doutes": [],
     "type": "joueur",
     "cible": "Kevin Durant",
     "equipe": "Houston Rockets",
@@ -1113,6 +1111,118 @@
     "cote_mini": 1.43
    },
    {
+    "match": "OKC@HOU",
+    "equipes": [
+     "Oklahoma City Thunder",
+     "Houston Rockets"
+    ],
+    "tipoff_utc": "2026-12-27T20:30:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Jabari Smith Jr.",
+    "equipe": "Houston Rockets",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.26,
+    "chance": 71.2,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 14,5 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 28 minutes.",
+    "details": [
+     "Moyenne : 11,8 points sur ses 5 derniers matchs, 14,5 sur 10.",
+     "Défense de Oklahoma City Thunder sur les points des ailiers : 20e sur 30, moyenne."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "repeche": true,
+    "etoiles": 2,
+    "gain": -10.3,
+    "cote_mini": 1.41
+   },
+   {
+    "match": "IND@DEN",
+    "equipes": [
+     "Indiana Pacers",
+     "Denver Nuggets"
+    ],
+    "tipoff_utc": "2026-12-28T01:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Cameron Johnson",
+    "equipe": "Denver Nuggets",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.28,
+    "chance": 69.3,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 3,5 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 28 minutes.",
+    "details": [
+     "Moyenne : 4,2 rebonds sur ses 5 derniers matchs, 3,5 sur 10.",
+     "Défense de Indiana Pacers sur les rebonds des ailiers : 20e sur 30, moyenne."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -11.3,
+    "cote_mini": 1.45
+   },
+   {
     "match": "WAS@CLE",
     "equipes": [
      "Washington Wizards",
@@ -1223,15 +1333,70 @@
     "cote_mini": 1.37
    },
    {
+    "match": "IND@DEN",
+    "equipes": [
+     "Indiana Pacers",
+     "Denver Nuggets"
+    ],
+    "tipoff_utc": "2026-12-28T01:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Ivica Zubac",
+    "equipe": "Indiana Pacers",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.25,
+    "chance": 70.0,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Sans Haliburton, un gros marqueur, il devrait prendre plus de tirs. Il est prévu à environ 28 minutes.",
+    "details": [
+     "Moyenne : 13,4 points sur ses 5 derniers matchs, 14,4 sur 10. Il lui en faut 10.",
+     "Défense de Denver Nuggets sur les points des pivots : 11e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "repeche": true,
+    "etoiles": 2,
+    "gain": -12.5,
+    "cote_mini": 1.43
+   },
+   {
     "match": "OKC@HOU",
     "equipes": [
      "Oklahoma City Thunder",
      "Houston Rockets"
     ],
     "tipoff_utc": "2026-12-27T20:30:00Z",
-    "doutes": [
-     "Jabari Smith Jr."
-    ],
+    "doutes": [],
     "type": "joueur",
     "cible": "Fred VanVleet",
     "equipe": "Houston Rockets",
@@ -1333,6 +1498,63 @@
     "etoiles": 3,
     "gain": -13.2,
     "cote_mini": 1.43
+   },
+   {
+    "match": "OKC@HOU",
+    "equipes": [
+     "Oklahoma City Thunder",
+     "Houston Rockets"
+    ],
+    "tipoff_utc": "2026-12-27T20:30:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Jabari Smith Jr.",
+    "equipe": "Houston Rockets",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.27,
+    "chance": 68.2,
+    "texte": "plus de 4,5 rebonds",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 6,8 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 28 minutes.",
+    "details": [
+     "Moyenne : 7,4 rebonds sur ses 5 derniers matchs, 6,8 sur 10.",
+     "Défense de Oklahoma City Thunder sur les rebonds des ailiers : 27e sur 30, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "repeche": true,
+    "etoiles": 2,
+    "gain": -13.4,
+    "cote_mini": 1.47
    },
    {
     "match": "BKN@NYK",
@@ -1714,6 +1936,61 @@
     ],
     "pourquoi": "Il tourne à 1,8 contres par match sur ses 10 derniers, et il lui en faut 1. Il est prévu à environ 30 minutes.",
     "details": [],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -23.8,
+    "cote_mini": 1.67
+   },
+   {
+    "match": "IND@DEN",
+    "equipes": [
+     "Indiana Pacers",
+     "Denver Nuggets"
+    ],
+    "tipoff_utc": "2026-12-28T01:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Andrew Nembhard",
+    "equipe": "Indiana Pacers",
+    "stat": "int",
+    "cat": 8,
+    "sens": "plus",
+    "ligne": 0.5,
+    "cote": 1.27,
+    "chance": 60,
+    "texte": "plus de 0,5 interceptions",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 1,3 interceptions par match sur ses 10 derniers, et il lui en faut 1. Il est prévu à environ 32 minutes.",
+    "details": [
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
     "forme3": [
      3,
      3

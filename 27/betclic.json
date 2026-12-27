@@ -1,9 +1,9 @@
 {
  "date": "2026-12-27",
- "lu_utc": "2026-12-27T18:59Z",
- "lu_paris": "27/12 19h59",
+ "lu_utc": "2026-12-27T19:00Z",
+ "lu_paris": "27/12 20h00",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 27/12 01:45 PM ET + ESPN",
+ "espn": "rapport NBA 27/12 02:00 PM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -60146,25 +60146,6 @@
      "important": false
     },
     {
-     "joueur": "Jabari Smith Jr.",
-     "equipe": "Houston Rockets",
-     "statut": "probable",
-     "source": "rapport NBA",
-     "detail": "",
-     "moy": [
-      13.9,
-      6.5,
-      1.6,
-      30.2
-     ],
-     "manques": 1,
-     "important": true,
-     "change": {
-      "avant": "incertain",
-      "quand": "2026-12-27T18:59Z"
-     }
-    },
-    {
      "joueur": "Ajay Mitchell",
      "equipe": "Oklahoma City Thunder",
      "statut": "out",
@@ -61043,10 +61024,35 @@
      "Julian Phillips": -1.8
     },
     "cran": {
+     "joshdix": [
+      41.0,
+      3.3,
+      0.7
+     ],
+     "kenrichwilliams": [
+      37.9,
+      8.3,
+      1.19
+     ],
+     "bennettstirtz": [
+      37.9,
+      7.2,
+      1.21
+     ],
+     "brooksbarnhizer": [
+      43.8,
+      0.9,
+      1.69
+     ],
      "nikolatopic": [
       37.6,
       4.3,
       1.04
+     ],
+     "niqueclifford": [
+      37.9,
+      3.8,
+      1.2
      ],
      "adaymara": [
       41.7,
@@ -61063,100 +61069,75 @@
       13.8,
       1.29
      ],
-     "niqueclifford": [
-      37.9,
-      3.8,
-      1.2
-     ],
-     "brooksbarnhizer": [
-      43.8,
-      0.9,
-      1.69
-     ],
-     "kenrichwilliams": [
-      37.9,
-      8.3,
-      1.19
-     ],
-     "joshdix": [
-      41.0,
-      3.3,
-      0.7
-     ],
-     "bennettstirtz": [
-      37.9,
-      7.2,
-      1.21
-     ],
-     "fredvanvleet": [
-      -1.7,
-      10.2,
-      1.19
+     "clintcapela": [
+      -0.9,
+      2.1,
+      1.22
      ],
      "tarieason": [
       -4.4,
       8.5,
       1.35
      ],
-     "bogdanbogdanovic": [
-      -5.0,
-      3.1,
-      1.13
-     ],
-     "jabarismith": [
-      -3.9,
-      11.0,
-      1.27
-     ],
-     "oscartshiebwe": [
-      -4.3,
-      1.7,
-      1.55
-     ],
-     "alperensengun": [
-      -3.1,
-      15.1,
-      1.5
-     ],
-     "clintcapela": [
-      -0.9,
-      2.1,
-      1.22
-     ],
-     "amenthompson": [
-      -3.6,
-      11.2,
-      1.55
-     ],
      "kevindurant": [
       -4.4,
       14.6,
       1.51
-     ],
-     "jaeseantate": [
-      -3.3,
-      1.1,
-      0.74
-     ],
-     "isaiahcrawford": [
-      -4.6,
-      1.3,
-      1.35
      ],
      "marcussmart": [
       -2.4,
       6.5,
       1.03
      ],
+     "reedsheppard": [
+      -4.4,
+      7.2,
+      1.17
+     ],
+     "fredvanvleet": [
+      -1.7,
+      10.2,
+      1.19
+     ],
+     "isaiahcrawford": [
+      -4.6,
+      1.3,
+      1.35
+     ],
+     "jabarismith": [
+      -3.9,
+      11.0,
+      1.27
+     ],
+     "alperensengun": [
+      -3.1,
+      15.1,
+      1.5
+     ],
+     "amenthompson": [
+      -3.6,
+      11.2,
+      1.55
+     ],
+     "jaeseantate": [
+      -3.3,
+      1.1,
+      0.74
+     ],
+     "oscartshiebwe": [
+      -4.3,
+      1.7,
+      1.55
+     ],
      "stevenadams": [
       -5.4,
       2.8,
       1.39
      ],
-     "reedsheppard": [
-      -4.4,
-      7.2,
-      1.17
+     "bogdanbogdanovic": [
+      -5.0,
+      3.1,
+      1.13
      ]
     }
    },
@@ -61189,7 +61170,20 @@
      "passes": 5.9,
      "sur": true
     }
-   }
+   },
+   "retours": [
+    {
+     "joueur": "Jabari Smith Jr.",
+     "equipe": "Houston Rockets",
+     "moy": [
+      13.9,
+      6.5,
+      1.6,
+      30.2
+     ],
+     "quand": "2026-12-27T19:00Z"
+    }
+   ]
   },
   {
    "match": "WAS@CLE",
@@ -62687,55 +62681,55 @@
      "Norchad Omier": 1.7
     },
     "cran": {
-     "tremann": [
-      8.8,
-      1.1,
-      1.07
-     ],
-     "felixokpara": [
-      6.3,
-      1.0,
-      1.4
-     ],
-     "anthonygill": [
-      6.3,
-      0.9,
-      1.33
-     ],
      "bubcarrington": [
       6.2,
       3.1,
       1.13
-     ],
-     "trejohnson": [
-      8.1,
-      7.2,
-      1.09
-     ],
-     "anthonydavis": [
-      11.1,
-      17.4,
-      1.44
      ],
      "ajdybantsa": [
       7.5,
       14.6,
       1.23
      ],
-     "deandreayton": [
-      6.0,
-      2.5,
-      1.35
+     "anthonygill": [
+      6.3,
+      0.9,
+      1.33
      ],
      "alexsarr": [
       7.5,
       8.8,
       1.33
      ],
-     "traeyoung": [
-      7.5,
-      11.9,
-      1.38
+     "anthonydavis": [
+      11.1,
+      17.4,
+      1.44
+     ],
+     "khrismiddleton": [
+      9.1,
+      3.0,
+      1.14
+     ],
+     "deandreayton": [
+      6.0,
+      2.5,
+      1.35
+     ],
+     "felixokpara": [
+      6.3,
+      1.0,
+      1.4
+     ],
+     "tremann": [
+      8.8,
+      1.1,
+      1.07
+     ],
+     "trejohnson": [
+      8.1,
+      7.2,
+      1.09
      ],
      "bilalcoulibaly": [
       7.5,
@@ -62747,54 +62741,19 @@
       5.2,
       1.36
      ],
-     "khrismiddleton": [
-      9.1,
-      3.0,
-      1.14
-     ],
-     "sammerrill": [
-      -9.6,
-      6.5,
-      1.34
-     ],
-     "mariohezonja": [
-      -10.5,
-      6.9,
-      1.13
+     "traeyoung": [
+      7.5,
+      11.9,
+      1.38
      ],
      "donovanmitchell": [
       -9.8,
       19.4,
       1.31
      ],
-     "jarrettallen": [
-      -9.8,
-      7.5,
-      1.71
-     ],
-     "meleekthomas": [
-      -12.6,
-      9.4,
-      1.14
-     ],
-     "peytonwatson": [
-      -8.7,
-      9.9,
-      1.16
-     ],
-     "thomasbryant": [
-      -13.9,
-      5.0,
-      1.51
-     ],
-     "evanmobley": [
-      -4.3,
-      11.3,
-      1.44
-     ],
-     "tyreseproctor": [
-      -11.2,
-      6.8,
+     "mariohezonja": [
+      -10.5,
+      6.9,
       1.13
      ],
      "jamesharden": [
@@ -62802,10 +62761,45 @@
       13.2,
       1.55
      ],
+     "thomasbryant": [
+      -13.9,
+      5.0,
+      1.51
+     ],
+     "jarrettallen": [
+      -9.8,
+      7.5,
+      1.71
+     ],
+     "tyreseproctor": [
+      -11.2,
+      6.8,
+      1.13
+     ],
+     "peytonwatson": [
+      -8.7,
+      9.9,
+      1.16
+     ],
+     "sammerrill": [
+      -9.6,
+      6.5,
+      1.34
+     ],
      "craigporter": [
       -12.5,
       2.0,
       1.32
+     ],
+     "meleekthomas": [
+      -12.6,
+      9.4,
+      1.14
+     ],
+     "evanmobley": [
+      -4.3,
+      11.3,
+      1.44
      ]
     }
    },
@@ -63640,65 +63634,115 @@
      "Keshad Johnson": 5.0
     },
     "cran": {
-     "hannessteinbach": [
-      23.2,
-      3.0,
-      1.4
-     ],
-     "sionjames": [
-      24.7,
-      4.5,
-      1.11
-     ],
-     "christiananderson": [
-      24.3,
-      6.3,
-      1.3
-     ],
-     "ryankalkbrenner": [
-      25.4,
-      2.8,
-      1.7
-     ],
-     "dennisschroder": [
-      33.7,
-      8.0,
-      1.16
-     ],
-     "liammcneeley": [
-      27.1,
-      3.1,
-      0.9
+     "graysonallen": [
+      29.8,
+      9.4,
+      1.36
      ],
      "brandonmiller": [
       27.6,
       16.8,
       1.1
      ],
+     "grantwilliams": [
+      26.5,
+      6.4,
+      1.16
+     ],
      "royceoneale": [
       26.3,
       4.5,
       1.13
      ],
-     "graysonallen": [
-      29.8,
-      9.4,
-      1.36
-     ],
-     "grantwilliams": [
-      26.5,
-      6.4,
+     "dennisschroder": [
+      33.7,
+      8.0,
       1.16
+     ],
+     "ryankalkbrenner": [
+      25.4,
+      2.8,
+      1.7
+     ],
+     "sionjames": [
+      24.7,
+      4.5,
+      1.11
+     ],
+     "liammcneeley": [
+      27.1,
+      3.1,
+      0.9
+     ],
+     "hannessteinbach": [
+      23.2,
+      3.0,
+      1.4
      ],
      "tidjanesalaun": [
       25.5,
       3.5,
       1.44
      ],
+     "christiananderson": [
+      24.3,
+      6.3,
+      1.3
+     ],
+     "timhardaway": [
+      -2.7,
+      5.5,
+      0.93
+     ],
+     "giannisantetokounmpo": [
+      -3.2,
+      17.1,
+      1.59
+     ],
+     "klaythompson": [
+      -4.0,
+      11.2,
+      1.19
+     ],
+     "andrewwiggins": [
+      -3.7,
+      6.2,
+      1.32
+     ],
+     "nickrichards": [
+      -3.5,
+      1.0,
+      1.58
+     ],
+     "pellelarsson": [
+      -3.0,
+      7.2,
+      1.49
+     ],
+     "bamadebayo": [
+      -4.9,
+      12.8,
+      1.57
+     ],
+     "bobbyportis": [
+      -4.9,
+      7.3,
+      1.0
+     ],
      "simonefontecchio": [
       -5.3,
       2.9,
       1.19
+     ],
+     "ryanconwell": [
+      -4.9,
+      7.8,
+      1.27
+     ],
+     "davionmitchell": [
+      -4.1,
+      10.8,
+      1.32
      ],
      "nikolajovic": [
       -3.7,
@@ -63710,60 +63754,10 @@
       2.7,
       1.28
      ],
-     "ryanconwell": [
-      -4.9,
-      7.8,
-      1.27
-     ],
-     "giannisantetokounmpo": [
-      -3.2,
-      17.1,
-      1.59
-     ],
-     "timhardaway": [
-      -2.7,
-      5.5,
-      0.93
-     ],
-     "bamadebayo": [
-      -4.9,
-      12.8,
-      1.57
-     ],
-     "pellelarsson": [
-      -3.0,
-      7.2,
-      1.49
-     ],
-     "bobbyportis": [
-      -4.9,
-      7.3,
-      1.0
-     ],
-     "davionmitchell": [
-      -4.1,
-      10.8,
-      1.32
-     ],
-     "nickrichards": [
-      -3.5,
-      1.0,
-      1.58
-     ],
      "drusmith": [
       -4.1,
       2.3,
       1.03
-     ],
-     "klaythompson": [
-      -4.0,
-      11.2,
-      1.19
-     ],
-     "andrewwiggins": [
-      -3.7,
-      6.2,
-      1.32
      ]
     }
    },
@@ -65567,35 +65561,30 @@
      "Dalton Knecht": 3.2
     },
     "cran": {
-     "juliusrandle": [
-      -13.5,
-      16.7,
-      1.42
-     ],
      "mikelbrown": [
       -11.2,
       12.9,
       1.24
+     ],
+     "moritzwagner": [
+      -6.7,
+      5.3,
+      1.58
      ],
      "egordemin": [
       -13.1,
       9.8,
       1.22
      ],
-     "tylerbilodeau": [
-      -17.7,
-      4.0,
-      1.54
+     "joshminott": [
+      -10.4,
+      3.1,
+      1.0
      ],
-     "keonellis": [
-      -13.7,
-      3.8,
-      1.2
-     ],
-     "treymurphy": [
-      -9.1,
-      12.2,
-      1.48
+     "juliusrandle": [
+      -13.5,
+      16.7,
+      1.42
      ],
      "dayronsharpe": [
       -12.6,
@@ -65607,20 +65596,15 @@
       2.1,
       1.43
      ],
-     "moritzwagner": [
-      -6.7,
-      5.3,
-      1.58
+     "tylerbilodeau": [
+      -17.7,
+      4.0,
+      1.54
      ],
-     "joshminott": [
-      -10.4,
-      3.1,
-      1.0
-     ],
-     "noahclowney": [
-      -13.5,
-      6.8,
-      1.28
+     "treymurphy": [
+      -9.1,
+      12.2,
+      1.48
      ],
      "jordanpoole": [
       -20.7,
@@ -65632,40 +65616,15 @@
       7.2,
       1.19
      ],
-     "tylerkolek": [
-      -4.5,
-      4.0,
-      1.1
+     "noahclowney": [
+      -13.5,
+      6.8,
+      1.28
      ],
-     "jordanclarkson": [
-      2.5,
-      4.2,
-      1.15
-     ],
-     "oganunoby": [
-      -1.7,
-      11.9,
-      1.29
-     ],
-     "jalenbrunson": [
-      -3.8,
-      21.4,
+     "keonellis": [
+      -13.7,
+      3.8,
       1.2
-     ],
-     "karlanthonytowns": [
-      -3.9,
-      13.7,
-      1.56
-     ],
-     "josealvarado": [
-      -6.1,
-      4.0,
-      1.25
-     ],
-     "joshhart": [
-      -4.7,
-      7.9,
-      1.08
      ],
      "andredrummond": [
       -0.6,
@@ -65677,20 +65636,55 @@
       2.4,
       1.43
      ],
+     "oganunoby": [
+      -1.7,
+      11.9,
+      1.29
+     ],
      "pacomedadiet": [
       -7.0,
       3.4,
       1.09
+     ],
+     "tylerkolek": [
+      -4.5,
+      4.0,
+      1.1
+     ],
+     "jalenbrunson": [
+      -3.8,
+      21.4,
+      1.2
+     ],
+     "karlanthonytowns": [
+      -3.9,
+      13.7,
+      1.56
+     ],
+     "joshhart": [
+      -4.7,
+      7.9,
+      1.08
+     ],
+     "landryshamet": [
+      -2.8,
+      8.4,
+      1.46
      ],
      "daltonknecht": [
       -7.9,
       2.9,
       1.0
      ],
-     "landryshamet": [
-      -2.8,
-      8.4,
-      1.46
+     "josealvarado": [
+      -6.1,
+      4.0,
+      1.25
+     ],
+     "jordanclarkson": [
+      2.5,
+      4.2,
+      1.15
      ],
      "mikalbridges": [
       -5.5,
@@ -67280,50 +67274,15 @@
      "Kevin Porter Jr.": -7.8
     },
     "cran": {
-     "tylerherro": [
-      16.4,
-      15.9,
-      1.29
-     ],
-     "carislevert": [
-      11.8,
-      2.5,
-      1.07
-     ],
-     "nateament": [
-      12.8,
-      5.5,
-      1.26
-     ],
-     "ryanrollins": [
-      5.5,
-      12.5,
-      1.12
-     ],
-     "kasparasjakucionis": [
-      19.5,
-      5.7,
-      1.34
-     ],
-     "ajgreen": [
-      5.8,
-      5.2,
-      1.27
-     ],
      "braydenburries": [
       5.7,
       11.3,
       1.23
      ],
-     "bogoljubmarkovic": [
-      3.3,
-      0.2,
-      2.0
-     ],
-     "kelelware": [
-      5.7,
-      10.3,
-      1.3
+     "ryanrollins": [
+      5.5,
+      12.5,
+      1.12
      ],
      "petenance": [
       -0.1,
@@ -67335,60 +67294,95 @@
       1.3,
       1.23
      ],
-     "wendellcarter": [
-      12.5,
-      8.0,
-      1.31
+     "nateament": [
+      12.8,
+      5.5,
+      1.26
      ],
-     "colincastleton": [
-      10.6,
-      1.5,
-      1.67
+     "bogoljubmarkovic": [
+      3.3,
+      0.2,
+      2.0
+     ],
+     "ajgreen": [
+      5.8,
+      5.2,
+      1.27
+     ],
+     "carislevert": [
+      11.8,
+      2.5,
+      1.07
+     ],
+     "kelelware": [
+      5.7,
+      10.3,
+      1.3
+     ],
+     "kasparasjakucionis": [
+      19.5,
+      5.7,
+      1.34
+     ],
+     "tylerherro": [
+      16.4,
+      15.9,
+      1.29
      ],
      "jevoncarter": [
       11.7,
       3.7,
       1.18
      ],
-     "tristandasilva": [
-      12.0,
-      10.7,
-      1.29
-     ],
-     "jalensuggs": [
-      12.7,
-      11.6,
-      1.17
-     ],
      "alexmorales": [
       14.1,
       1.4,
       1.05
-     ],
-     "kevinporter": [
-      8.4,
-      7.3,
-      1.38
      ],
      "jamalcain": [
       15.1,
       3.2,
       1.3
      ],
-     "nikolavucevic": [
-      11.2,
-      5.6,
-      1.08
+     "wendellcarter": [
+      12.5,
+      8.0,
+      1.31
+     ],
+     "anthonyblack": [
+      11.8,
+      10.7,
+      1.19
+     ],
+     "kevinporter": [
+      8.4,
+      7.3,
+      1.38
+     ],
+     "tristandasilva": [
+      12.0,
+      10.7,
+      1.29
      ],
      "desmondbane": [
       11.8,
       14.2,
       1.48
      ],
-     "anthonyblack": [
-      11.8,
-      10.7,
-      1.19
+     "colincastleton": [
+      10.6,
+      1.5,
+      1.67
+     ],
+     "jalensuggs": [
+      12.7,
+      11.6,
+      1.17
+     ],
+     "nikolavucevic": [
+      11.2,
+      5.6,
+      1.08
      ]
     }
    },
@@ -69409,110 +69403,75 @@
      "Maxime Raynaud": -9.3
     },
     "cran": {
-     "isaiahcollier": [
-      11.8,
-      4.4,
-      1.44
+     "jaxsonhayes": [
+      2.8,
+      5.8,
+      1.89
      ],
      "keyontegeorge": [
       2.3,
       14.8,
       1.36
      ],
+     "svimykhailiuk": [
+      4.4,
+      6.3,
+      1.23
+     ],
      "laurimarkkanen": [
       12.1,
       13.5,
       1.34
-     ],
-     "camthomas": [
-      2.5,
-      7.6,
-      1.38
-     ],
-     "kylefilipowski": [
-      8.9,
-      3.8,
-      1.16
-     ],
-     "tonybradley": [
-      7.9,
-      1.6,
-      1.29
-     ],
-     "jarenjackson": [
-      9.0,
-      10.5,
-      1.33
-     ],
-     "jaxsonhayes": [
-      2.8,
-      5.8,
-      1.89
      ],
      "bricesensabaugh": [
       2.3,
       10.8,
       1.32
      ],
-     "svimykhailiuk": [
-      4.4,
-      6.3,
-      1.23
-     ],
      "joshokogie": [
       2.3,
       3.6,
       0.95
      ],
-     "mobamba": [
-      9.1,
-      4.3,
-      1.61
+     "jarenjackson": [
+      9.0,
+      10.5,
+      1.33
+     ],
+     "kylefilipowski": [
+      8.9,
+      3.8,
+      1.16
      ],
      "acebailey": [
       2.3,
       12.2,
       1.27
      ],
-     "alexkaraban": [
-      8.2,
-      1.1,
-      0.64
+     "tonybradley": [
+      7.9,
+      1.6,
+      1.29
      ],
-     "deandrehunter": [
-      4.6,
-      11.2,
-      1.37
+     "camthomas": [
+      2.5,
+      7.6,
+      1.38
      ],
-     "dariusacuff": [
-      2.9,
-      22.5,
-      1.08
+     "mobamba": [
+      9.1,
+      4.3,
+      1.61
+     ],
+     "isaiahcollier": [
+      11.8,
+      4.4,
+      1.44
      ],
      "daeqwonplowden": [
       6.0,
       2.5,
       1.14
-     ],
-     "preciousachiuwa": [
-      4.9,
-      7.4,
-      1.28
-     ],
-     "emanuelsharp": [
-      2.9,
-      5.0,
-      1.05
-     ],
-     "maximeraynaud": [
-      1.4,
-      5.4,
-      1.43
-     ],
-     "zachlavine": [
-      9.4,
-      13.3,
-      1.44
      ],
      "malikmonk": [
       5.6,
@@ -69524,15 +69483,50 @@
       4.8,
       0.88
      ],
+     "maximeraynaud": [
+      1.4,
+      5.4,
+      1.43
+     ],
+     "alexkaraban": [
+      8.2,
+      1.1,
+      0.64
+     ],
+     "zachlavine": [
+      9.4,
+      13.3,
+      1.44
+     ],
+     "deandrehunter": [
+      4.6,
+      11.2,
+      1.37
+     ],
      "dylancardwell": [
       3.8,
       2.5,
       1.33
      ],
+     "preciousachiuwa": [
+      4.9,
+      7.4,
+      1.28
+     ],
+     "dariusacuff": [
+      2.9,
+      22.5,
+      1.08
+     ],
      "domantassabonis": [
       2.9,
       9.6,
       1.44
+     ],
+     "emanuelsharp": [
+      2.9,
+      5.0,
+      1.05
      ]
     }
    },
@@ -70813,80 +70807,85 @@
      "Elijah Harkless": -8.1
     },
     "cran": {
-     "toumanicamara": [
-      -9.8,
-      12.4,
-      1.15
-     ],
-     "johntonje": [
-      -10.5,
-      2.4,
-      1.0
-     ],
-     "donovanclingan": [
-      -9.8,
-      8.8,
-      1.33
-     ],
-     "garytrent": [
-      -15.8,
-      6.5,
-      1.07
-     ],
      "deniavdija": [
       -8.0,
       16.8,
       1.38
-     ],
-     "brandencarlson": [
-      -5.5,
-      2.0,
-      1.03
-     ],
-     "micahpotter": [
-      -7.6,
-      2.5,
-      1.17
-     ],
-     "scoothenderson": [
-      -9.8,
-      11.7,
-      1.14
-     ],
-     "jaysonkent": [
-      -8.2,
-      4.7,
-      1.01
-     ],
-     "jrueholiday": [
-      -3.6,
-      11.6,
-      1.19
-     ],
-     "sidycissoko": [
-      -9.8,
-      6.0,
-      1.14
-     ],
-     "yanghansen": [
-      1.7,
-      1.9,
-      1.44
      ],
      "jamorant": [
       -9.9,
       15.7,
       1.23
      ],
-     "duncanrobinson": [
-      -1.9,
-      10.7,
-      1.4
+     "garytrent": [
+      -15.8,
+      6.5,
+      1.07
      ],
-     "elijahharkless": [
-      -12.1,
-      3.1,
+     "johntonje": [
+      -10.5,
+      2.4,
+      1.0
+     ],
+     "yanghansen": [
+      1.7,
+      1.9,
+      1.44
+     ],
+     "micahpotter": [
+      -7.6,
+      2.5,
+      1.17
+     ],
+     "sidycissoko": [
+      -9.8,
+      6.0,
       1.14
+     ],
+     "brandencarlson": [
+      -5.5,
+      2.0,
+      1.03
+     ],
+     "jaysonkent": [
+      -8.2,
+      4.7,
+      1.01
+     ],
+     "scoothenderson": [
+      -9.8,
+      11.7,
+      1.14
+     ],
+     "donovanclingan": [
+      -9.8,
+      8.8,
+      1.33
+     ],
+     "jrueholiday": [
+      -3.6,
+      11.6,
+      1.19
+     ],
+     "toumanicamara": [
+      -9.8,
+      12.4,
+      1.15
+     ],
+     "javontegreen": [
+      -2.9,
+      5.2,
+      1.18
+     ],
+     "chazlanier": [
+      -9.6,
+      2.9,
+      1.37
+     ],
+     "paulreed": [
+      -1.1,
+      8.2,
+      1.22
      ],
      "tolusmith": [
       -5.8,
@@ -70898,29 +70897,14 @@
       5.5,
       1.21
      ],
-     "isaacjones": [
-      3.9,
-      0.7,
-      1.5
+     "duncanrobinson": [
+      -1.9,
+      10.7,
+      1.4
      ],
-     "danissjenkins": [
+     "ausarthompson": [
       -10.4,
-      13.4,
-      1.19
-     ],
-     "paulreed": [
-      -1.1,
-      8.2,
-      1.22
-     ],
-     "isaiahjoe": [
-      -7.5,
-      10.8,
-      1.35
-     ],
-     "chazlanier": [
-      -9.6,
-      2.9,
+      8.8,
       1.37
      ],
      "ronaldholland": [
@@ -70928,20 +70912,30 @@
       6.1,
       1.22
      ],
-     "ausarthompson": [
+     "isaiahjoe": [
+      -7.5,
+      10.8,
+      1.35
+     ],
+     "danissjenkins": [
       -10.4,
-      8.8,
-      1.37
+      13.4,
+      1.19
+     ],
+     "isaacjones": [
+      3.9,
+      0.7,
+      1.5
+     ],
+     "elijahharkless": [
+      -12.1,
+      3.1,
+      1.14
      ],
      "kevinhuerter": [
       -8.6,
       9.6,
       1.12
-     ],
-     "javontegreen": [
-      -2.9,
-      5.2,
-      1.18
      ]
     }
    },
@@ -71077,7 +71071,36 @@
     }
    ],
    "toutes": [],
-   "ecartees": [],
+   "ecartees": [
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)",
+    "Corey Kispert : Out (ESPN)"
+   ],
    "tipoff_utc": "2026-12-28T00:00:00Z",
    "equipes": [
     "Atlanta Hawks",
@@ -71088,7 +71111,7 @@
      "joueur": "Aaron Wiggins",
      "equipe": "Atlanta Hawks",
      "statut": "out",
-     "source": "ESPN",
+     "source": "ESPN + rapport NBA",
      "detail": "Wiggins has been diagnosed with left Achilles tendinitis and will be re-evaluated in 10-14 days, Brad Rowland of the Locked On Podcast Netwo",
      "moy": [
       13.2,
@@ -71103,7 +71126,7 @@
      "joueur": "Asa Newell",
      "equipe": "Atlanta Hawks",
      "statut": "out",
-     "source": "ESPN",
+     "source": "ESPN + rapport NBA",
      "detail": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, B",
      "moy": [
       4.7,
@@ -71118,7 +71141,7 @@
      "joueur": "CJ McCollum",
      "equipe": "Atlanta Hawks",
      "statut": "out",
-     "source": "ESPN",
+     "source": "ESPN + rapport NBA",
      "detail": "The Hawks announced Tuesday that McCollum (calf) has progressed to basketball activities and will be re-evaluated in approximately 10-to-14 ",
      "moy": [
       15.9,
@@ -71130,17 +71153,36 @@
      "important": true
     },
     {
+     "joueur": "Corey Kispert",
+     "equipe": "Atlanta Hawks",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "",
+     "moy": [
+      10.2,
+      3.3,
+      1.4,
+      18.8
+     ],
+     "manques": 0,
+     "important": false,
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-27T19:00Z"
+     }
+    },
+    {
      "joueur": "Henri Veesaar",
      "equipe": "Atlanta Hawks",
      "statut": "out",
-     "source": "ESPN",
+     "source": "ESPN + rapport NBA",
      "detail": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
     },
     {
      "joueur": "Jalen Johnson",
      "equipe": "Atlanta Hawks",
      "statut": "out",
-     "source": "ESPN",
+     "source": "ESPN + rapport NBA",
      "detail": "Johnson will be re-evaluated in approximately 10-14 days due to a sprained left ankle, Kevin Chouinard of the Hawks' official site reports.",
      "moy": [
       19.6,
@@ -71155,7 +71197,7 @@
      "joueur": "Mouhamed Gueye",
      "equipe": "Atlanta Hawks",
      "statut": "out",
-     "source": "ESPN",
+     "source": "ESPN + rapport NBA",
      "detail": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday."
     },
     {
@@ -71339,7 +71381,7 @@
      "equipe": "San Antonio Spurs",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 87.4,
+     "chance": 87.2,
      "cw": 1.03,
      "vraie": true
     },
@@ -71353,21 +71395,21 @@
      "vraie": true
     },
     {
-     "joueur": "Dylan Harper",
-     "equipe": "San Antonio Spurs",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 85.4,
-     "cw": 1.03,
-     "vraie": true
-    },
-    {
      "joueur": "Luguentz Dort",
      "equipe": "Atlanta Hawks",
      "stat": "trois-points",
      "ligne": 0.5,
      "chance": 85.2,
      "cw": 1.05,
+     "vraie": true
+    },
+    {
+     "joueur": "Dylan Harper",
+     "equipe": "San Antonio Spurs",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 85.2,
+     "cw": 1.03,
      "vraie": true
     }
    ],
@@ -71379,24 +71421,6 @@
      "ligne": 0.5,
      "chance": 91.6,
      "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Corey Kispert",
-     "equipe": "Atlanta Hawks",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 83.6,
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Corey Kispert",
-     "equipe": "Atlanta Hawks",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 84.3,
-     "cw": 1.04,
      "vraie": true
     },
     {
@@ -71503,7 +71527,7 @@
      "equipe": "San Antonio Spurs",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 87.4,
+     "chance": 87.2,
      "cw": 1.03,
      "vraie": true
     },
@@ -71530,7 +71554,7 @@
      "equipe": "San Antonio Spurs",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 82.3,
+     "chance": 82.0,
      "cw": 1.05,
      "vraie": true
     },
@@ -71566,7 +71590,7 @@
      "equipe": "San Antonio Spurs",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 85.4,
+     "chance": 85.2,
      "cw": 1.03,
      "vraie": true
     },
@@ -71593,7 +71617,7 @@
      "equipe": "San Antonio Spurs",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 93.0,
+     "chance": 92.9,
      "cw": 1.06,
      "vraie": true
     },
@@ -71602,58 +71626,12 @@
      "equipe": "San Antonio Spurs",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 77.2,
+     "chance": 76.9,
      "cw": 1.47,
      "vraie": true
     }
    ],
    "pm": [
-    {
-     "sens": "moins de",
-     "ligne_moy": 9.5,
-     "chance_moy": 45.0,
-     "ligne70": 14.5,
-     "chance70": 76.9,
-     "joueur": "Corey Kispert",
-     "equipe": "Atlanta Hawks",
-     "stat": "pts",
-     "poste": "F",
-     "moyenne": 10.69,
-     "minutes": 22.1,
-     "defense": [
-      6,
-      3,
-      14
-     ],
-     "couleurs": [
-      "rouge",
-      "rouge",
-      "orange"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 1.5,
-     "chance_moy": 40.9,
-     "ligne70": 3.5,
-     "chance70": 82.8,
-     "joueur": "Corey Kispert",
-     "equipe": "Atlanta Hawks",
-     "stat": "trois-points",
-     "poste": "F",
-     "moyenne": 1.96,
-     "minutes": 22.1,
-     "defense": [
-      8,
-      4,
-      15
-     ],
-     "couleurs": [
-      "rouge",
-      "rouge",
-      "orange"
-     ]
-    },
     {
      "sens": "moins de",
      "ligne_moy": 9.5,
@@ -71873,70 +71851,70 @@
      "Tobias Harris": -7.6
     },
     "cran": {
-     "nickeilalexanderwalker": [
-      10.6,
-      16.8,
-      1.17
-     ],
      "dysondaniels": [
-      10.6,
+      18.6,
       7.8,
       1.19
      ],
-     "kingstonflemings": [
-      11.4,
-      8.2,
-      1.19
-     ],
-     "coreykispert": [
-      7.4,
-      8.1,
-      1.26
-     ],
      "jocklandale": [
-      17.8,
+      25.8,
       4.9,
       1.4
      ],
      "dorianfinneysmith": [
-      12.2,
+      20.3,
       1.0,
       0.78
      ],
+     "zubyejiofor": [
+      17.6,
+      4.8,
+      1.35
+     ],
      "luguentzdort": [
-      10.0,
+      18.0,
       8.9,
       1.26
      ],
      "rayjdennis": [
-      4.5,
+      12.5,
       4.4,
       0.98
      ],
-     "zubyejiofor": [
-      9.5,
-      4.8,
-      1.35
+     "nickeilalexanderwalker": [
+      18.6,
+      16.8,
+      1.17
+     ],
+     "kingstonflemings": [
+      19.5,
+      8.2,
+      1.19
      ],
      "onyekaokongwu": [
-      10.6,
+      18.6,
       12.2,
       1.34
      ],
-     "harrisonbarnes": [
-      21.7,
-      3.5,
-      0.94
-     ],
-     "tarrisreed": [
-      23.4,
-      1.8,
-      1.28
+     "davidjonesgarcia": [
+      22.2,
+      1.4,
+      0.57
      ],
      "devinvassell": [
       23.0,
       10.6,
       1.18
+     ],
+     "julianchampagnie": [
+      21.1,
+      9.1,
+      1.2
+     ],
+     "dylanharper": [
+      29.1,
+      14.8,
+      1.25
      ],
      "carterbryant": [
       21.1,
@@ -71948,35 +71926,30 @@
       2.4,
       1.62
      ],
-     "dylanharper": [
-      29.1,
-      14.8,
-      1.25
-     ],
-     "jakobigillespie": [
-      16.1,
-      2.3,
-      1.23
-     ],
-     "julianchampagnie": [
-      21.1,
-      9.1,
-      1.2
+     "stephoncastle": [
+      21.3,
+      14.3,
+      1.3
      ],
      "tobiasharris": [
       12.6,
       7.8,
       1.19
      ],
-     "stephoncastle": [
-      21.3,
-      14.3,
-      1.3
+     "tarrisreed": [
+      23.4,
+      1.8,
+      1.28
      ],
-     "davidjonesgarcia": [
-      22.2,
-      1.4,
-      0.57
+     "jakobigillespie": [
+      16.1,
+      2.3,
+      1.23
+     ],
+     "harrisonbarnes": [
+      21.7,
+      3.5,
+      0.94
      ]
     }
    },
@@ -72015,6 +71988,94 @@
     {
      "joueur": "Jamal Murray",
      "equipe": "Denver Nuggets",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 93.8,
+     "cote_mini": 1.07,
+     "ev": null,
+     "moyenne": 3.2,
+     "minutes": 34.0,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 25,
+     "postes_ok": false,
+     "defense": [
+      25,
+      13,
+      9
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "rouge"
+     ],
+     "forme5": 4.2,
+     "moy20": 3.05,
+     "min20": 35.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 80.7,
+      "cote_mini": 1.24,
+      "tout_vert": true,
+      "cw": 1.1,
+      "vraie": true
+     },
+     "cinq": "probable",
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 14.5,
+     "cote": null,
+     "chance": 91.5,
+     "cote_mini": 1.09,
+     "ev": null,
+     "moyenne": 26.78,
+     "minutes": 34.0,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 24,
+     "postes_ok": false,
+     "defense": [
+      24,
+      12,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "forme5": 28.6,
+     "moy20": 26.9,
+     "min20": 35.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 19.5,
+      "cote": null,
+      "chance": 77.1,
+      "cote_mini": 1.3,
+      "tout_vert": false,
+      "cw": 1.13,
+      "vraie": true
+     },
+     "cinq": "probable",
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
      "stat": "passes",
      "sens": "plus de",
      "bookmaker": "Winamax",
@@ -72048,9 +72109,13 @@
       "cote": null,
       "chance": 69.4,
       "cote_mini": 1.44,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.25,
+      "vraie": true
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Christian Braun",
@@ -72088,9 +72153,13 @@
       "cote": null,
       "chance": 62.7,
       "cote_mini": 1.59,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.31,
+      "vraie": true
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Derrick Jones Jr.",
@@ -72128,8 +72197,12 @@
       "cote": null,
       "chance": 67.0,
       "cote_mini": 1.49,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.56,
+      "vraie": true
+     },
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Ivica Zubac",
@@ -72161,15 +72234,18 @@
      "forme5": 10.8,
      "moy20": 11.1,
      "min20": 27.6,
-     "plus_bas_propose": true,
      "monter": {
       "ligne": 9.5,
       "cote": null,
       "chance": 60.6,
       "cote_mini": 1.65,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.54,
+      "vraie": true
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Pascal Siakam",
@@ -72207,9 +72283,13 @@
       "cote": null,
       "chance": 61.3,
       "cote_mini": 1.63,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.45,
+      "vraie": true
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.05,
+     "vraie": true
     },
     {
      "joueur": "Nikola Jokic",
@@ -72247,49 +72327,13 @@
       "cote": null,
       "chance": 49.2,
       "cote_mini": 2.03,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.32,
+      "vraie": true
      },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Pascal Siakam",
-     "equipe": "Indiana Pacers",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 14.5,
-     "cote": null,
-     "chance": 85.6,
-     "cote_mini": 1.17,
-     "ev": null,
-     "moyenne": 21.31,
-     "minutes": 30.6,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 30,
-     "postes_ok": false,
-     "defense": [
-      7,
-      30,
-      11
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "orange"
-     ],
-     "forme5": 20.8,
-     "moy20": 21.7,
-     "min20": 31.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 19.5,
-      "cote": null,
-      "chance": 63.6,
-      "cote_mini": 1.57,
-      "tout_vert": false
-     },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Andrew Nembhard",
@@ -72327,9 +72371,13 @@
       "cote": null,
       "chance": 63.0,
       "cote_mini": 1.59,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.33,
+      "vraie": true
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.05,
+     "vraie": true
     },
     {
      "joueur": "Obi Toppin",
@@ -72406,49 +72454,13 @@
       "cote": null,
       "chance": 54.4,
       "cote_mini": 1.84,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.54,
+      "vraie": true
      },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Jamal Murray",
-     "equipe": "Denver Nuggets",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 1.5,
-     "cote": null,
-     "chance": 80.7,
-     "cote_mini": 1.24,
-     "ev": null,
-     "moyenne": 3.2,
-     "minutes": 34.0,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 25,
-     "postes_ok": false,
-     "defense": [
-      25,
-      13,
-      9
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "rouge"
-     ],
-     "forme5": 4.2,
-     "moy20": 3.05,
-     "min20": 35.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 2.5,
-      "cote": null,
-      "chance": 60.8,
-      "cote_mini": 1.64,
-      "tout_vert": false
-     },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Jamal Murray",
@@ -72486,9 +72498,13 @@
       "cote": null,
       "chance": 46.8,
       "cote_mini": 2.14,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.8,
+      "vraie": true
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.13,
+     "vraie": true
     },
     {
      "joueur": "Kris Dunn",
@@ -72526,48 +72542,12 @@
       "cote": null,
       "chance": 41.6,
       "cote_mini": 2.4,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Jamal Murray",
-     "equipe": "Denver Nuggets",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 19.5,
-     "cote": null,
-     "chance": 77.1,
-     "cote_mini": 1.3,
-     "ev": null,
-     "moyenne": 26.78,
-     "minutes": 34.0,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 24,
-     "postes_ok": false,
-     "defense": [
-      24,
-      12,
-      13
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ],
-     "forme5": 28.6,
-     "moy20": 26.9,
-     "min20": 35.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 24.5,
-      "cote": null,
-      "chance": 52.2,
-      "cote_mini": 1.92,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 2.45,
+      "vraie": true
      },
-     "cinq": "probable"
+     "cw": 1.3,
+     "vraie": true
     },
     {
      "joueur": "Christian Braun",
@@ -72605,9 +72585,13 @@
       "cote": null,
       "chance": 40.7,
       "cote_mini": 2.46,
-      "tout_vert": false
+      "tout_vert": false,
+      "cw": 1.8,
+      "vraie": true
      },
-     "cinq": "probable"
+     "cinq": "probable",
+     "cw": 1.13,
+     "vraie": true
     },
     {
      "joueur": "Kelly Oubre Jr.",
@@ -72645,8 +72629,12 @@
       "cote": null,
       "chance": 41.4,
       "cote_mini": 2.42,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.86,
+      "vraie": true
+     },
+     "cw": 1.15,
+     "vraie": true
     }
    ],
    "toutes": [],
@@ -72797,55 +72785,170 @@
     }
    },
    "handicap": "DEN -10.5",
-   "fun2": [
+   "fun": [
     {
      "joueur": "Kelly Oubre Jr.",
-     "equipe": "Indiana Pacers",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 76.6
-    },
-    {
-     "joueur": "Kelly Oubre Jr.",
-     "equipe": "Indiana Pacers",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 78.6
-    },
-    {
-     "joueur": "Pascal Siakam",
-     "equipe": "Indiana Pacers",
-     "stat": "pts",
-     "ligne": 14.5,
-     "chance": 85.6
-    },
-    {
-     "joueur": "Pascal Siakam",
-     "equipe": "Indiana Pacers",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 86.1
-    },
-    {
-     "joueur": "Pascal Siakam",
-     "equipe": "Indiana Pacers",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 82.1
-    },
-    {
-     "joueur": "Ivica Zubac",
      "equipe": "Indiana Pacers",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 92.4
+     "chance": 92.0,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "ligne": 14.5,
+     "chance": 91.5,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 90.6,
+     "cw": 1.02,
+     "vraie": true
+    },
+    {
+     "joueur": "Christian Braun",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 89.6,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Derrick Jones Jr.",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 89.4,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Ivica Zubac",
      "equipe": "Indiana Pacers",
      "stat": "rebonds",
      "ligne": 6.5,
-     "chance": 88.5
+     "chance": 88.5,
+     "cw": 1.08,
+     "vraie": true
+    },
+    {
+     "joueur": "Derrick Jones Jr.",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 87.8,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Cameron Johnson",
+     "equipe": "Denver Nuggets",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 86.4,
+     "cw": 1.03,
+     "vraie": true
+    },
+    {
+     "joueur": "Pascal Siakam",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 86.1,
+     "cw": 1.05,
+     "vraie": true
+    },
+    {
+     "joueur": "Nikola Jokic",
+     "equipe": "Denver Nuggets",
+     "stat": "rebonds",
+     "ligne": 6.5,
+     "chance": 86.1,
+     "cw": 1.02,
+     "vraie": true
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 92.0,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 76.6,
+     "cw": 1.15,
+     "vraie": true
+    },
+    {
+     "joueur": "Kelly Oubre Jr.",
+     "equipe": "Indiana Pacers",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 78.6,
+     "cw": 1.12,
+     "vraie": true
+    },
+    {
+     "joueur": "Pascal Siakam",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 86.1,
+     "cw": 1.05,
+     "vraie": true
+    },
+    {
+     "joueur": "Pascal Siakam",
+     "equipe": "Indiana Pacers",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 82.1,
+     "cw": 1.08,
+     "vraie": true
+    },
+    {
+     "joueur": "Ivica Zubac",
+     "equipe": "Indiana Pacers",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 92.4,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Ivica Zubac",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 95.5,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Ivica Zubac",
+     "equipe": "Indiana Pacers",
+     "stat": "rebonds",
+     "ligne": 6.5,
+     "chance": 88.5,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Obi Toppin",
@@ -72859,198 +72962,171 @@
      "equipe": "Indiana Pacers",
      "stat": "passes",
      "ligne": 4.5,
-     "chance": 85.0
+     "chance": 85.0,
+     "cw": 1.05,
+     "vraie": true
     },
     {
      "joueur": "Andrew Nembhard",
      "equipe": "Indiana Pacers",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 78.9
+     "chance": 78.9,
+     "cw": 1.11,
+     "vraie": true
     },
     {
      "joueur": "Aaron Nesmith",
      "equipe": "Indiana Pacers",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 76.6
+     "chance": 76.6,
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Aaron Nesmith",
      "equipe": "Indiana Pacers",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 84.9
+     "chance": 84.9,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Kris Dunn",
      "equipe": "Denver Nuggets",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 77.1
-    },
-    {
-     "joueur": "Nikola Jokic",
-     "equipe": "Denver Nuggets",
-     "stat": "pts",
-     "ligne": 14.5,
-     "chance": 88.4
+     "chance": 77.1,
+     "cw": 1.3,
+     "vraie": true
     },
     {
      "joueur": "Nikola Jokic",
      "equipe": "Denver Nuggets",
      "stat": "rebonds",
      "ligne": 6.5,
-     "chance": 86.1
+     "chance": 86.1,
+     "cw": 1.02,
+     "vraie": true
+    },
+    {
+     "joueur": "Nikola Jokic",
+     "equipe": "Denver Nuggets",
+     "stat": "passes",
+     "ligne": 4.5,
+     "chance": 93.1,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Nikola Jokic",
      "equipe": "Denver Nuggets",
      "stat": "passes",
      "ligne": 6.5,
-     "chance": 79.4
-    },
-    {
-     "joueur": "Cameron Johnson",
-     "equipe": "Denver Nuggets",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 92.2
+     "chance": 79.4,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Cameron Johnson",
      "equipe": "Denver Nuggets",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 86.4
+     "chance": 86.4,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Derrick Jones Jr.",
      "equipe": "Denver Nuggets",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 87.8
+     "chance": 87.8,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Derrick Jones Jr.",
      "equipe": "Denver Nuggets",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 89.4
+     "chance": 89.4,
+     "cw": 1.08,
+     "vraie": true
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
+     "stat": "pts",
+     "ligne": 14.5,
+     "chance": 91.5,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Jamal Murray",
      "equipe": "Denver Nuggets",
      "stat": "pts",
      "ligne": 19.5,
-     "chance": 77.1
+     "chance": 77.1,
+     "cw": 1.13,
+     "vraie": true
     },
     {
      "joueur": "Jamal Murray",
      "equipe": "Denver Nuggets",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 78.4
+     "chance": 78.4,
+     "cw": 1.13,
+     "vraie": true
     },
     {
      "joueur": "Jamal Murray",
      "equipe": "Denver Nuggets",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 90.6
+     "chance": 90.6,
+     "cw": 1.02,
+     "vraie": true
+    },
+    {
+     "joueur": "Jamal Murray",
+     "equipe": "Denver Nuggets",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 93.8,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Jamal Murray",
      "equipe": "Denver Nuggets",
      "stat": "trois-points",
      "ligne": 1.5,
-     "chance": 80.7
+     "chance": 80.7,
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Christian Braun",
      "equipe": "Denver Nuggets",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.6
+     "chance": 89.6,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Christian Braun",
      "equipe": "Denver Nuggets",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 76.8
-    }
-   ],
-   "fun": [
-    {
-     "joueur": "Jamal Murray",
-     "equipe": "Denver Nuggets",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 90.6
-    },
-    {
-     "joueur": "Christian Braun",
-     "equipe": "Denver Nuggets",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 89.6
-    },
-    {
-     "joueur": "Derrick Jones Jr.",
-     "equipe": "Denver Nuggets",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 89.4
-    },
-    {
-     "joueur": "Ivica Zubac",
-     "equipe": "Indiana Pacers",
-     "stat": "rebonds",
-     "ligne": 6.5,
-     "chance": 88.5
-    },
-    {
-     "joueur": "Nikola Jokic",
-     "equipe": "Denver Nuggets",
-     "stat": "pts",
-     "ligne": 14.5,
-     "chance": 88.4
-    },
-    {
-     "joueur": "Derrick Jones Jr.",
-     "equipe": "Denver Nuggets",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 87.8
-    },
-    {
-     "joueur": "Cameron Johnson",
-     "equipe": "Denver Nuggets",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 86.4
-    },
-    {
-     "joueur": "Pascal Siakam",
-     "equipe": "Indiana Pacers",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 86.1
-    },
-    {
-     "joueur": "Nikola Jokic",
-     "equipe": "Denver Nuggets",
-     "stat": "rebonds",
-     "ligne": 6.5,
-     "chance": 86.1
-    },
-    {
-     "joueur": "Pascal Siakam",
-     "equipe": "Indiana Pacers",
-     "stat": "pts",
-     "ligne": 14.5,
-     "chance": 85.6
+     "chance": 76.8,
+     "cw": 1.13,
+     "vraie": true
     }
    ],
    "pm": [
@@ -73109,15 +73185,45 @@
      "Spencer Jones": -4.1
     },
     "cran": {
+     "bradensmith": [
+      8.5,
+      4.0,
+      1.05
+     ],
+     "jaracewalker": [
+      9.4,
+      4.9,
+      1.07
+     ],
+     "pascalsiakam": [
+      5.4,
+      16.4,
+      1.32
+     ],
      "blakewesley": [
       1.8,
       2.7,
       1.19
      ],
+     "andrewnembhard": [
+      6.1,
+      10.8,
+      1.0
+     ],
      "kellyoubre": [
       5.4,
       10.3,
       1.46
+     ],
+     "jalenslawson": [
+      5.9,
+      3.0,
+      1.5
+     ],
+     "tjmcconnell": [
+      5.2,
+      7.4,
+      1.04
      ],
      "larrynance": [
       6.5,
@@ -73129,105 +73235,25 @@
       9.2,
       1.4
      ],
-     "andrewnembhard": [
-      6.1,
-      10.8,
-      1.0
-     ],
-     "jaracewalker": [
-      9.4,
-      4.9,
-      1.07
-     ],
      "obitoppin": [
       5.4,
       8.0,
       1.37
-     ],
-     "kobebrown": [
-      4.4,
-      2.9,
-      1.31
-     ],
-     "pascalsiakam": [
-      5.4,
-      16.4,
-      1.32
-     ],
-     "tjmcconnell": [
-      5.2,
-      7.4,
-      1.04
-     ],
-     "aaronnesmith": [
-      5.3,
-      9.9,
-      1.43
      ],
      "jayhuff": [
       5.7,
       4.3,
       1.43
      ],
-     "jalenslawson": [
-      5.9,
-      3.0,
-      1.5
+     "kobebrown": [
+      4.4,
+      2.9,
+      1.31
      ],
-     "bradensmith": [
-      8.5,
-      4.0,
-      1.05
-     ],
-     "alphadiallo": [
-      17.4,
-      2.0,
-      0.82
-     ],
-     "julianstrawther": [
-      15.0,
-      8.6,
-      1.29
-     ],
-     "derrickjones": [
-      18.5,
-      7.1,
-      1.51
-     ],
-     "christianbraun": [
-      20.7,
-      9.2,
-      1.29
-     ],
-     "nikolajokic": [
-      18.4,
-      15.8,
-      1.47
-     ],
-     "cameronjohnson": [
-      18.4,
-      10.2,
-      1.26
-     ],
-     "krisdunn": [
-      18.5,
-      4.6,
-      0.99
-     ],
-     "ryannembhard": [
-      17.8,
-      3.8,
-      0.94
-     ],
-     "tyusjones": [
-      20.8,
-      1.9,
-      0.9
-     ],
-     "marvinbagley": [
-      18.4,
-      4.9,
-      1.28
+     "aaronnesmith": [
+      5.3,
+      9.9,
+      1.43
      ],
      "daronholmes": [
       16.1,
@@ -73239,10 +73265,60 @@
       18.1,
       1.49
      ],
+     "cameronjohnson": [
+      18.4,
+      10.2,
+      1.26
+     ],
+     "derrickjones": [
+      18.5,
+      7.1,
+      1.51
+     ],
+     "marvinbagley": [
+      18.4,
+      4.9,
+      1.28
+     ],
+     "ryannembhard": [
+      17.8,
+      3.8,
+      0.94
+     ],
+     "alphadiallo": [
+      17.4,
+      2.0,
+      0.82
+     ],
+     "christianbraun": [
+      20.7,
+      9.2,
+      1.29
+     ],
+     "julianstrawther": [
+      15.0,
+      8.6,
+      1.29
+     ],
      "brycehopkins": [
       16.6,
       3.1,
       1.42
+     ],
+     "nikolajokic": [
+      18.4,
+      15.8,
+      1.47
+     ],
+     "krisdunn": [
+      18.5,
+      4.6,
+      0.99
+     ],
+     "tyusjones": [
+      20.8,
+      1.9,
+      0.9
      ]
     }
    },
@@ -74476,55 +74552,100 @@
      "Brandin Podziemski": 1.6
     },
     "cran": {
-     "ayodosunmu": [
-      10.3,
-      14.2,
-      1.26
-     ],
-     "jadenmcdaniels": [
-      11.8,
-      13.3,
-      1.3
-     ],
-     "lameloball": [
-      15.9,
-      17.8,
-      1.16
-     ],
-     "rudygobert": [
-      11.4,
-      7.1,
-      1.45
+     "isaiahevans": [
+      20.1,
+      1.3,
+      0.33
      ],
      "johnibroome": [
       5.8,
       1.2,
       1.1
      ],
+     "lameloball": [
+      15.9,
+      17.8,
+      1.16
+     ],
+     "ayodosunmu": [
+      10.3,
+      14.2,
+      1.26
+     ],
+     "jonathankuminga": [
+      12.6,
+      11.8,
+      1.28
+     ],
      "treylyles": [
       10.3,
       6.4,
       1.31
+     ],
+     "jadenmcdaniels": [
+      11.8,
+      13.3,
+      1.3
      ],
      "codywilliams": [
       15.2,
       0.8,
       0.18
      ],
-     "isaiahevans": [
-      20.1,
-      1.3,
-      0.33
+     "rudygobert": [
+      11.4,
+      7.1,
+      1.45
      ],
      "zyonpullin": [
       8.6,
       3.1,
       1.73
      ],
-     "jonathankuminga": [
-      12.6,
-      11.8,
-      1.28
+     "ljcryer": [
+      -7.4,
+      5.6,
+      1.18
+     ],
+     "willrichard": [
+      -7.3,
+      4.7,
+      1.33
+     ],
+     "grahamike": [
+      -4.8,
+      2.9,
+      1.29
+     ],
+     "stephencurry": [
+      2.8,
+      16.6,
+      1.73
+     ],
+     "malevyleons": [
+      -6.3,
+      1.4,
+      0.95
+     ],
+     "charlesbassey": [
+      -7.8,
+      7.0,
+      1.47
+     ],
+     "draymondgreen": [
+      -3.8,
+      4.2,
+      0.99
+     ],
+     "garypayton": [
+      -7.6,
+      4.8,
+      1.14
+     ],
+     "yaxellendeborg": [
+      -7.8,
+      14.8,
+      1.11
      ],
      "guisantos": [
       -7.8,
@@ -74536,65 +74657,20 @@
       6.3,
       0.82
      ],
-     "malevyleons": [
-      -6.3,
-      1.4,
-      0.95
-     ],
-     "ljcryer": [
-      -7.4,
-      5.6,
-      1.18
-     ],
-     "stephencurry": [
-      2.8,
-      16.6,
-      1.73
-     ],
-     "garypayton": [
-      -7.6,
-      4.8,
-      1.14
-     ],
-     "draymondgreen": [
-      -3.8,
-      4.2,
-      0.99
-     ],
-     "grahamike": [
-      -4.8,
-      2.9,
-      1.29
-     ],
-     "brandonwilliams": [
-      -2.5,
-      8.4,
-      1.29
-     ],
      "brandinpodziemski": [
       -7.8,
       11.9,
       1.46
-     ],
-     "charlesbassey": [
-      -7.8,
-      7.0,
-      1.47
-     ],
-     "yaxellendeborg": [
-      -7.8,
-      14.8,
-      1.11
      ],
      "alhorford": [
       -4.9,
       5.0,
       0.78
      ],
-     "willrichard": [
-      -7.3,
-      4.7,
-      1.33
+     "brandonwilliams": [
+      -2.5,
+      8.4,
+      1.29
      ]
     }
    },
@@ -75989,24 +76065,9 @@
      "Brandon Ingram": -4.2
     },
     "cran": {
-     "caleblove": [
-      -14.5,
-      2.0,
-      0.67
-     ],
-     "justinedwards": [
-      -5.4,
-      2.4,
-      1.18
-     ],
-     "deanwade": [
-      5.4,
-      3.7,
-      1.27
-     ],
-     "lebronjames": [
-      1.1,
-      13.2,
+     "tyresemaxey": [
+      -4.1,
+      16.1,
       1.41
      ],
      "adembona": [
@@ -76014,25 +76075,60 @@
       3.0,
       1.15
      ],
-     "dominickbarlow": [
-      -3.1,
-      5.9,
-      1.39
+     "rayanrupert": [
+      -11.7,
+      2.8,
+      1.0
+     ],
+     "deanwade": [
+      5.4,
+      3.7,
+      1.27
      ],
      "labaronphilon": [
       -4.9,
       3.3,
       1.06
      ],
+     "dominickbarlow": [
+      -3.1,
+      5.9,
+      1.39
+     ],
+     "jaylenbrown": [
+      6.7,
+      15.8,
+      1.28
+     ],
+     "lebronjames": [
+      1.1,
+      13.2,
+      1.41
+     ],
      "kentaviouscaldwellpope": [
       -6.0,
       5.2,
       1.15
      ],
-     "tyresemaxey": [
-      -4.1,
-      16.1,
-      1.41
+     "caleblove": [
+      -14.5,
+      2.0,
+      0.67
+     ],
+     "anferneesimons": [
+      -6.0,
+      8.1,
+      1.19
+     ],
+     "tackofall": [
+      -9.6,
+      1.2,
+      2.0
+     ],
+     "justinedwards": [
+      -5.4,
+      2.4,
+      1.18
      ],
      "vjedgecombe": [
       -6.0,
@@ -76044,95 +76140,75 @@
       4.6,
       1.23
      ],
-     "anferneesimons": [
-      -6.0,
-      8.1,
-      1.19
-     ],
-     "rayanrupert": [
-      -11.7,
-      2.8,
-      1.0
-     ],
-     "jaylenbrown": [
-      6.7,
-      15.8,
-      1.28
-     ],
-     "tackofall": [
-      -9.6,
-      1.2,
-      2.0
-     ],
-     "yanickonanniederhauser": [
-      -8.0,
-      4.2,
-      1.32
-     ],
-     "brooklopez": [
-      -6.6,
-      9.5,
-      1.37
-     ],
-     "babamiller": [
-      -6.9,
-      4.0,
-      1.54
-     ],
-     "keatonwagler": [
-      -6.1,
-      8.9,
-      1.17
-     ],
-     "camchristie": [
-      -5.2,
-      2.5,
-      1.0
-     ],
-     "kobesanders": [
-      -6.0,
-      4.8,
-      1.09
-     ],
      "aarongordon": [
       -3.0,
       8.4,
       1.2
-     ],
-     "gradeydick": [
-      -5.9,
-      5.2,
-      1.16
-     ],
-     "nickmartinelli": [
-      -5.9,
-      2.6,
-      1.27
-     ],
-     "jalenpickett": [
-      -6.8,
-      3.6,
-      1.0
-     ],
-     "brandoningram": [
-      -7.4,
-      13.4,
-      1.2
-     ],
-     "dariusgarland": [
-      -5.5,
-      14.1,
-      1.29
      ],
      "zekennaji": [
       -9.8,
       1.2,
       1.7
      ],
+     "jalenpickett": [
+      -6.8,
+      3.6,
+      1.0
+     ],
+     "dariusgarland": [
+      -5.5,
+      14.1,
+      1.29
+     ],
+     "kobesanders": [
+      -6.0,
+      4.8,
+      1.09
+     ],
+     "babamiller": [
+      -6.9,
+      4.0,
+      1.54
+     ],
      "maxstrus": [
       -6.6,
       7.3,
       1.1
+     ],
+     "brooklopez": [
+      -6.6,
+      9.5,
+      1.37
+     ],
+     "brandoningram": [
+      -7.4,
+      13.4,
+      1.2
+     ],
+     "keatonwagler": [
+      -6.1,
+      8.9,
+      1.17
+     ],
+     "nickmartinelli": [
+      -5.9,
+      2.6,
+      1.27
+     ],
+     "yanickonanniederhauser": [
+      -8.0,
+      4.2,
+      1.32
+     ],
+     "camchristie": [
+      -5.2,
+      2.5,
+      1.0
+     ],
+     "gradeydick": [
+      -5.9,
+      5.2,
+      1.16
      ]
     }
    },
@@ -77165,14 +77241,49 @@
      "Adou Thiero": 4.4
     },
     "cran": {
+     "krismurray": [
+      -11.0,
+      4.7,
+      1.27
+     ],
+     "zachedey": [
+      -7.8,
+      5.7,
+      1.64
+     ],
+     "taylorhendricks": [
+      -11.0,
+      7.0,
+      1.29
+     ],
+     "cameronboozer": [
+      2.4,
+      12.3,
+      1.26
+     ],
      "jaylenwells": [
       -11.0,
       7.3,
       1.22
      ],
-     "krismurray": [
+     "cedriccoward": [
       -11.0,
-      4.7,
+      15.2,
+      1.33
+     ],
+     "jeramigrant": [
+      -0.7,
+      7.5,
+      1.51
+     ],
+     "isaiahstewart": [
+      -8.3,
+      7.7,
+      1.26
+     ],
+     "oliviermaxenceprosper": [
+      -10.3,
+      3.9,
       1.27
      ],
      "scottypippen": [
@@ -77185,125 +77296,90 @@
       7.0,
       1.21
      ],
-     "jeramigrant": [
-      -0.7,
-      7.5,
-      1.51
+     "lawsonlovering": [
+      -4.2,
+      1.0,
+      1.0
      ],
      "jahmaimashack": [
       -12.2,
       1.4,
       0.81
      ],
-     "isaiahstewart": [
-      -8.3,
-      7.7,
-      1.26
-     ],
-     "cameronboozer": [
-      2.4,
-      12.3,
-      1.26
-     ],
-     "taylorhendricks": [
-      -11.0,
-      7.0,
-      1.29
-     ],
-     "lawsonlovering": [
-      -4.2,
-      1.0,
-      1.0
-     ],
-     "zachedey": [
-      -7.8,
-      5.7,
-      1.64
-     ],
-     "oliviermaxenceprosper": [
-      -10.3,
-      3.9,
-      1.27
-     ],
      "camspencer": [
       -11.0,
       11.7,
       1.44
-     ],
-     "cedriccoward": [
-      -11.0,
-      15.2,
-      1.33
-     ],
-     "walkerkessler": [
-      14.5,
-      7.2,
-      1.53
-     ],
-     "sandromamukelashvili": [
-      14.5,
-      6.8,
-      1.13
      ],
      "jadenhardy": [
       21.0,
       1.9,
       0.89
      ],
-     "kevonlooney": [
-      21.3,
-      1.4,
-      1.4
+     "austinreaves": [
+      18.8,
+      18.7,
+      1.35
      ],
      "cameroncarr": [
       13.7,
       3.4,
       1.0
      ],
-     "jakelaravia": [
-      14.5,
-      6.5,
-      1.11
-     ],
-     "quentingrimes": [
-      14.7,
-      9.8,
-      1.48
+     "adouthiero": [
+      13.6,
+      2.1,
+      1.14
      ],
      "matissethybulle": [
       14.8,
       5.2,
       1.19
      ],
-     "bronnyjames": [
-      20.4,
-      0.8,
-      2.14
+     "collinsexton": [
+      14.5,
+      8.3,
+      1.27
+     ],
+     "jakelaravia": [
+      14.5,
+      6.5,
+      1.11
+     ],
+     "walkerkessler": [
+      14.5,
+      7.2,
+      1.53
      ],
      "jarredvanderbilt": [
       14.6,
       1.1,
       1.38
      ],
-     "adouthiero": [
-      13.6,
-      2.1,
-      1.14
-     ],
-     "collinsexton": [
-      14.5,
-      8.3,
-      1.27
-     ],
-     "austinreaves": [
-      18.8,
-      18.7,
-      1.35
+     "kevonlooney": [
+      21.3,
+      1.4,
+      1.4
      ],
      "ziairewilliams": [
       14.5,
       5.5,
       1.36
+     ],
+     "quentingrimes": [
+      14.7,
+      9.8,
+      1.48
+     ],
+     "bronnyjames": [
+      20.4,
+      0.8,
+      2.14
+     ],
+     "sandromamukelashvili": [
+      14.5,
+      6.8,
+      1.13
      ]
     }
    },
