@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
- "lu_utc": "2026-12-27T08:14Z",
- "lu_paris": "27/12 09h14",
+ "lu_utc": "2026-12-27T09:14Z",
+ "lu_paris": "27/12 10h14",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 27/12 03:00 AM ET + ESPN",
  "matchs": [
@@ -53210,8 +53210,12 @@
       "cote": null,
       "chance": 73.1,
       "cote_mini": 1.37,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.14,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Vince Hunter",
@@ -53247,8 +53251,12 @@
       "cote": null,
       "chance": 62.9,
       "cote_mini": 1.59,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.58,
+      "vraie": true
+     },
+     "cw": 1.09,
+     "vraie": true
     }
    ],
    "ecartees": [],
@@ -55021,112 +55029,144 @@
      "equipe": "Bilbao Basket",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 83.8
+     "chance": 83.8,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Tryggvi Hlinason",
      "equipe": "Bilbao Basket",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 91.2
+     "chance": 91.2,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Darrun Hilliard",
      "equipe": "Bilbao Basket",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 76.8
+     "chance": 76.8,
+     "cw": 1.13,
+     "vraie": true
     },
     {
      "joueur": "Darrun Hilliard",
      "equipe": "Bilbao Basket",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 84.1
+     "chance": 84.1,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Margiris Normantas",
      "equipe": "Bilbao Basket",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 77.0
+     "chance": 77.0,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Nate Darling",
      "equipe": "Bilbao Basket",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 78.4
+     "chance": 78.4,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Nate Darling",
      "equipe": "Bilbao Basket",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 76.4
+     "chance": 76.4,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Luke Petrasek",
      "equipe": "Bilbao Basket",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 75.9
+     "chance": 75.9,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Wesley Van Beck",
      "equipe": "La Laguna Tenerife",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 83.2
+     "chance": 83.2,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Wesley Van Beck",
      "equipe": "La Laguna Tenerife",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 81.9
+     "chance": 81.9,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Aaron Doornekamp",
      "equipe": "La Laguna Tenerife",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 80.7
+     "chance": 80.7,
+     "cw": 1.25,
+     "vraie": true
     },
     {
      "joueur": "Jaime Fernández",
      "equipe": "La Laguna Tenerife",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 83.0
+     "chance": 83.0,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Vince Hunter",
      "equipe": "La Laguna Tenerife",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 86.2
+     "chance": 86.2,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Vince Hunter",
      "equipe": "La Laguna Tenerife",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 85.8
+     "chance": 85.8,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Kyle Guy",
      "equipe": "La Laguna Tenerife",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 81.5
+     "chance": 81.5,
+     "cw": 1.24,
+     "vraie": true
     },
     {
      "joueur": "Kyle Guy",
      "equipe": "La Laguna Tenerife",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 87.9
+     "chance": 87.9,
+     "cw": 1.04,
+     "vraie": true
     }
    ],
    "aide": {
@@ -55149,7 +55189,8 @@
      "Hector Alderete": -1.8,
      "Vince Hunter": 2.2
     }
-   }
+   },
+   "pm": []
   },
   {
    "ligue": "BBL",
