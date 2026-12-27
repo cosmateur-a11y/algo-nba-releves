@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
- "lu_utc": "2026-12-27T16:16Z",
- "lu_paris": "27/12 17h16",
+ "lu_utc": "2026-12-27T16:17Z",
+ "lu_paris": "27/12 17h17",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 27/12 08:15 AM ET + ESPN",
  "matchs": [
@@ -58091,43 +58091,6 @@
    "lignes": [],
    "sures": [
     {
-     "joueur": "Theo Maledon",
-     "equipe": "Real Madrid",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 92.0,
-     "cote_mini": 1.09,
-     "ev": null,
-     "moyenne": 11.6,
-     "minutes": 17.7,
-     "poste": "G",
-     "rang_poste": 13,
-     "sur": 18,
-     "forme5": 14.8,
-     "moy20": 11.65,
-     "min20": 19.4,
-     "defense": [
-      13,
-      2,
-      10
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "orange"
-     ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 66.0,
-      "cote_mini": 1.51,
-      "tout_vert": false
-     }
-    },
-    {
      "joueur": "Andres Feliz",
      "equipe": "Real Madrid",
      "stat": "pts",
@@ -58161,45 +58124,12 @@
       "cote": null,
       "chance": 63.9,
       "cote_mini": 1.57,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Kevin Punter",
-     "equipe": "Barcelona",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 88.3,
-     "cote_mini": 1.13,
-     "ev": null,
-     "moyenne": 11.42,
-     "minutes": 20.1,
-     "poste": "G",
-     "rang_poste": 10,
-     "sur": 18,
-     "forme5": 11.2,
-     "moy20": 12.35,
-     "min20": 23.5,
-     "defense": [
-      10,
-      1,
-      8
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "orange"
-     ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 64.4,
-      "cote_mini": 1.55,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.25,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     }
    ],
    "ecartees": [],
@@ -60048,35 +59978,36 @@
      "equipe": "Real Madrid",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 90.4
+     "chance": 90.4,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Edy Tavares",
      "equipe": "Real Madrid",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 81.0
+     "chance": 81.0,
+     "cw": 1.06,
+     "vraie": true
     },
     {
      "joueur": "Edy Tavares",
      "equipe": "Real Madrid",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 88.7
-    },
-    {
-     "joueur": "Theo Maledon",
-     "equipe": "Real Madrid",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 92.0
+     "chance": 88.7,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Theo Maledon",
      "equipe": "Real Madrid",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 83.7
+     "chance": 83.7,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Jaime Pradilla",
@@ -60090,7 +60021,9 @@
      "equipe": "Real Madrid",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 78.2
+     "chance": 78.2,
+     "cw": 1.28,
+     "vraie": true
     },
     {
      "joueur": "Aleksander Balcerowski",
@@ -60104,14 +60037,9 @@
      "equipe": "Barcelona",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 80.3
-    },
-    {
-     "joueur": "Kevin Punter",
-     "equipe": "Barcelona",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 88.3
+     "chance": 80.3,
+     "cw": 1.05,
+     "vraie": true
     },
     {
      "joueur": "Killian Hayes",
@@ -60157,7 +60085,8 @@
      "Stanley Umude": 3.1,
      "Olivier Nkamhoua": 1.7
     }
-   }
+   },
+   "pm": []
   },
   {
    "match": "OKC@HOU",
