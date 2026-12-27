@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "lu_utc": "2026-12-27T07:02Z",
- "lu_paris": "27/12 08h02",
+ "lu_utc": "2026-12-27T07:16Z",
+ "lu_paris": "27/12 08h16",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 26/12 10:00 PM ET + ESPN",
  "matchs": [
@@ -62246,9 +62246,9 @@
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 4.5,
+     "ligne": 9.5,
      "cote": null,
-     "chance": 96.6,
+     "chance": 77.7,
      "cote_mini": 1.03,
      "ev": null,
      "moyenne": 14.36,
@@ -62269,13 +62269,8 @@
       "vert",
       "vert"
      ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 77.7,
-      "cote_mini": 1.29,
-      "tout_vert": false
-     }
+     "cw": 1.17,
+     "vraie": true
     },
     {
      "joueur": "Kobi Simmons",
@@ -62311,8 +62306,12 @@
       "cote": null,
       "chance": 70.2,
       "cote_mini": 1.42,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.22,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Chris Duarte",
@@ -62348,8 +62347,12 @@
       "cote": null,
       "chance": 67.6,
       "cote_mini": 1.48,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.52,
+      "vraie": true
+     },
+     "cw": 1.08,
+     "vraie": true
     }
    ],
    "ecartees": [],
@@ -64233,112 +64236,144 @@
      "equipe": "Breogán",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 75.5
+     "chance": 75.5,
+     "cw": 1.13,
+     "vraie": true
     },
     {
      "joueur": "Rasir Bolton",
      "equipe": "Breogán",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 81.1
+     "chance": 81.1,
+     "cw": 1.05,
+     "vraie": true
     },
     {
      "joueur": "Mihajlo Andric",
      "equipe": "Breogán",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 76.7
+     "chance": 76.7,
+     "cw": 1.2,
+     "vraie": true
     },
     {
      "joueur": "Mihajlo Andric",
      "equipe": "Breogán",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 77.8
+     "chance": 77.8,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Tevin Brown",
      "equipe": "Breogán",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 78.7
+     "chance": 78.7,
+     "cw": 1.2,
+     "vraie": true
     },
     {
      "joueur": "Tevin Brown",
      "equipe": "Breogán",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 77.5
+     "chance": 77.5,
+     "cw": 1.21,
+     "vraie": true
     },
     {
      "joueur": "Tevin Brown",
      "equipe": "Breogán",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 86.9
+     "chance": 86.9,
+     "cw": 1.05,
+     "vraie": true
     },
     {
      "joueur": "Dominik Mavra",
      "equipe": "Breogán",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 87.8
+     "chance": 87.8,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Dominik Mavra",
      "equipe": "Breogán",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 77.5
+     "chance": 77.5,
+     "cw": 1.11,
+     "vraie": true
     },
     {
      "joueur": "Andersson Garcia",
      "equipe": "Breogán",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 80.5
+     "chance": 80.5,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Aleksandar Aranitovic",
      "equipe": "Breogán",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 76.1
+     "chance": 76.1,
+     "cw": 1.48,
+     "vraie": true
     },
     {
      "joueur": "Francis Alonso",
      "equipe": "Breogán",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 84.0
+     "chance": 84.0,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "D.J. Stewart Jr.",
      "equipe": "Baskonia Vitoria",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 83.5
+     "chance": 83.5,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Matteo Spagnolo",
      "equipe": "Baskonia Vitoria",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 76.4
+     "chance": 76.4,
+     "cw": 1.22,
+     "vraie": true
     },
     {
      "joueur": "Kobi Simmons",
      "equipe": "Baskonia Vitoria",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 93.1
+     "chance": 93.1,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Kobi Simmons",
      "equipe": "Baskonia Vitoria",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 78.8
+     "chance": 78.8,
+     "cw": 1.15,
+     "vraie": true
     },
     {
      "joueur": "Rodions Kurucs",
@@ -64352,14 +64387,18 @@
      "equipe": "Baskonia Vitoria",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 77.7
+     "chance": 77.7,
+     "cw": 1.17,
+     "vraie": true
     },
     {
      "joueur": "Chris Duarte",
      "equipe": "Baskonia Vitoria",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 89.2
+     "chance": 89.2,
+     "cw": 1.08,
+     "vraie": true
     }
    ],
    "aide": {
@@ -64379,7 +64418,8 @@
      "Damion Baugh": -6.2,
      "AJ Lawson": -4.2
     }
-   }
+   },
+   "pm": []
   },
   {
    "ligue": "ACB",
