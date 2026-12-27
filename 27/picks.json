@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T08:14Z",
+ "maj": "2026-12-27T13:25Z",
  "jours": {
   "2026-12-25": [
    {
@@ -2106,7 +2106,16 @@
      "mieux": {
       "ligne": 0.5,
       "cote": 1.13
-     }
+     },
+     "fait": 1,
+     "joue": 31,
+     "score": [
+      83,
+      69
+     ],
+     "passe": false,
+     "bilan": "Il a joué 31 minutes mais n'a fait que 1 tir à 3 points : raté de peu. À sa place : Luka Scuka a mis 4 tirs à 3 points (1 prévu).",
+     "relais": 1
     },
     {
      "ligue": "ACB",
