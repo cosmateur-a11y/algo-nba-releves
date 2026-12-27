@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T16:25Z",
+ "maj": "2026-12-27T17:12Z",
  "jours": {
   "2026-12-25": [
    {
@@ -1895,7 +1895,16 @@
      ],
      "froid": 0,
      "gain": 11.2,
-     "cote_mini": 1.68
+     "cote_mini": 1.68,
+     "fait": 2,
+     "joue": 18,
+     "score": [
+      89,
+      68
+     ],
+     "passe": false,
+     "bilan": "Il a joué 18 minutes, comme prévu, mais n'a fait que 2 points, il en fallait 10. Il a rentré 1 tir sur 8. À sa place : Ben Middlebrooks a marqué 9 points (4 prévus). Match à sens unique (89-68).",
+     "relais": 1
     },
     {
      "ligue": "LNB",
@@ -1949,7 +1958,16 @@
      "froid": 0,
      "tente": true,
      "gain": 10.5,
-     "cote_mini": 1.62
+     "cote_mini": 1.62,
+     "fait": 0,
+     "joue": 27,
+     "score": [
+      66,
+      95
+     ],
+     "passe": false,
+     "bilan": "Il a joué 27 minutes, comme prévu, mais n'a fait que 0 tir à 3 points, il en fallait 2. Aucun coéquipier n'a fait nettement plus que prévu. Match à sens unique (95-66).",
+     "relais": 1
     },
     {
      "ligue": "LNB",
@@ -2001,7 +2019,16 @@
      ],
      "froid": 0,
      "gain": 3.7,
-     "cote_mini": 1.33
+     "cote_mini": 1.33,
+     "fait": 4,
+     "joue": 33,
+     "score": [
+      89,
+      68
+     ],
+     "passe": false,
+     "bilan": "Il a joué 33 minutes, comme prévu, mais n'a fait que 4 rebonds : raté de peu. À sa place : Mikael Hopkins a pris 8 rebonds (4 prévus). Match à sens unique (89-68).",
+     "relais": 1
     },
     {
      "ligue": "LNB",
@@ -2054,7 +2081,16 @@
      "froid": 0,
      "tente": true,
      "gain": 3.6,
-     "cote_mini": 1.44
+     "cote_mini": 1.44,
+     "fait": 0,
+     "joue": 18,
+     "score": [
+      89,
+      68
+     ],
+     "passe": false,
+     "bilan": "Il a joué 18 minutes, comme prévu, mais n'a fait que 0 tir à 3 points : raté de peu. Aucun coéquipier n'a fait nettement plus que prévu : l'équipe en a fait moins au total. Match à sens unique (89-68).",
+     "relais": 1
     },
     {
      "ligue": "LNB",
@@ -2105,7 +2141,16 @@
      ],
      "froid": 0,
      "gain": 2.6,
-     "cote_mini": 1.28
+     "cote_mini": 1.28,
+     "fait": 4,
+     "joue": 15,
+     "score": [
+      66,
+      95
+     ],
+     "passe": false,
+     "bilan": "Trop peu de temps de jeu : 15 minutes au lieu de 22 prévues, 4 rebonds. À sa place : Donta Scott a pris 11 rebonds (5 prévus) et Devin McGlockton a pris 9 rebonds (5 prévus). Match à sens unique (95-66).",
+     "relais": 1
     },
     {
      "ligue": "LNB",
