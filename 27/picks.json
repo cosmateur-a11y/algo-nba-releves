@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T18:13Z",
+ "maj": "2026-12-27T18:50Z",
  "jours": {
   "2026-12-25": [
    {
@@ -884,6 +884,61 @@
     "cote_mini": 1.35
    },
    {
+    "match": "BKN@NYK",
+    "equipes": [
+     "Brooklyn Nets",
+     "New York Knicks"
+    ],
+    "tipoff_utc": "2026-12-27T23:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Josh Hart",
+    "equipe": "New York Knicks",
+    "stat": "int",
+    "cat": 8,
+    "sens": "plus",
+    "ligne": 0.5,
+    "cote": 1.21,
+    "chance": 73,
+    "texte": "plus de 0,5 interceptions",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 1,1 interceptions par match sur ses 10 derniers, et il lui en faut 1. Il est prévu à environ 34 minutes.",
+    "details": [
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -11.7,
+    "cote_mini": 1.37
+   },
+   {
     "match": "OKC@HOU",
     "equipes": [
      "Oklahoma City Thunder",
@@ -939,6 +994,232 @@
     "etoiles": 3,
     "gain": -13.0,
     "cote_mini": 1.48
+   },
+   {
+    "match": "BKN@NYK",
+    "equipes": [
+     "Brooklyn Nets",
+     "New York Knicks"
+    ],
+    "tipoff_utc": "2026-12-27T23:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Danny Wolf",
+    "equipe": "Brooklyn Nets",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.23,
+    "chance": 69.8,
+    "texte": "plus de 4,5 points",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 8,6 points par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 24 minutes.",
+    "details": [
+     "Moyenne : 5 points sur ses 5 derniers matchs, 8,6 sur 10.",
+     "Défense de New York Knicks sur les points des ailiers : 19e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "repeche": true,
+    "etoiles": 2,
+    "gain": -14.1,
+    "cote_mini": 1.44
+   },
+   {
+    "match": "CHA@MIA",
+    "equipes": [
+     "Charlotte Hornets",
+     "Miami Heat"
+    ],
+    "tipoff_utc": "2026-12-27T23:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Nikola Jovic",
+    "equipe": "Miami Heat",
+    "stat": "tp",
+    "cat": 3,
+    "sens": "plus",
+    "ligne": 0.5,
+    "cote": 1.4,
+    "chance": 58.2,
+    "texte": "plus de 0,5 tirs à 3 pts",
+    "reel": [
+     13,
+     20
+    ],
+    "dix": [
+     10,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      13,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 2 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 1. Il est prévu à environ 16 minutes.",
+    "details": [
+     "Moyenne : 1,6 tirs à 3 points sur ses 5 derniers matchs, 2 sur 10.",
+     "Tirs à 3 points tentés : 3,4 par match sur ses 5 derniers, 3,7 sur 10.",
+     "Défense de Charlotte Hornets sur les tirs à 3 points des ailiers : 18e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "tente": true,
+    "etoiles": 3,
+    "gain": -18.5,
+    "cote_mini": 1.72
+   },
+   {
+    "match": "BKN@NYK",
+    "equipes": [
+     "Brooklyn Nets",
+     "New York Knicks"
+    ],
+    "tipoff_utc": "2026-12-27T23:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Mikal Bridges",
+    "equipe": "New York Knicks",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.38,
+    "chance": 58.5,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,1 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 34 minutes.",
+    "details": [
+     "Moyenne : 4,2 passes sur ses 5 derniers matchs, 4,1 sur 10.",
+     "Défense de Brooklyn Nets sur les passes des arrières : 21e sur 30, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "repeche": true,
+    "etoiles": 2,
+    "gain": -19.3,
+    "cote_mini": 1.71
+   },
+   {
+    "match": "CHA@MIA",
+    "equipes": [
+     "Charlotte Hornets",
+     "Miami Heat"
+    ],
+    "tipoff_utc": "2026-12-27T23:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Giannis Antetokounmpo",
+    "equipe": "Miami Heat",
+    "stat": "ctr",
+    "cat": 9,
+    "sens": "plus",
+    "ligne": 0.5,
+    "cote": 1.27,
+    "chance": 60,
+    "texte": "plus de 0,5 contres",
+    "reel": [
+     17,
+     20
+    ],
+    "dix": [
+     10,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      17,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 1,8 contres par match sur ses 10 derniers, et il lui en faut 1. Il est prévu à environ 30 minutes.",
+    "details": [],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -23.8,
+    "cote_mini": 1.67
    }
   ]
  },
