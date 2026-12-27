@@ -1752,7 +1752,7 @@
      "sens": "plus",
      "ligne": 14.5,
      "cote": 2.0,
-     "chance": 56.4,
+     "chance": 54.4,
      "texte": "plus de 14,5 points",
      "reel": [
       9,
@@ -1783,8 +1783,13 @@
       3
      ],
      "froid": 0,
-     "gain": 12.8,
-     "cote_mini": 1.78
+     "gain": 8.8,
+     "cote_mini": 1.84,
+     "chaud": "chance",
+     "mieux": {
+      "ligne": 9.5,
+      "cote": 1.24
+     }
     },
     {
      "ligue": "ACB",
