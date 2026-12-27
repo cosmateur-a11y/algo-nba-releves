@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T00:41Z",
+ "maj": "2026-12-27T03:11Z",
  "jours": {
   "2026-12-25": [
    {
@@ -619,7 +619,16 @@
     "froid": 0,
     "gain": 4.1,
     "cote_mini": 1.71,
-    "minutes": 32
+    "minutes": 32,
+    "fait": 13,
+    "joue": 33,
+    "score": [
+     114,
+     118
+    ],
+    "passe": false,
+    "bilan": "Il a joué 33 minutes, comme prévu, mais n'a fait que 13 points, il en fallait 15. Il a rentré 6 tirs sur 17. À sa place : Cam Thomas a marqué 18 points (11 prévus).",
+    "relais": 1
    },
    {
     "match": "TOR@ORL",
@@ -674,7 +683,17 @@
     "froid": 0,
     "tente": true,
     "gain": 24.5,
-    "cote_mini": 1.69
+    "cote_mini": 1.69,
+    "minutes": 34,
+    "fait": 3,
+    "joue": 38,
+    "score": [
+     94,
+     84
+    ],
+    "passe": false,
+    "bilan": "Il a joué 38 minutes mais n'a fait que 3 tirs à 3 points : raté de peu. Aucun coéquipier n'a fait nettement plus que prévu : l'équipe en a fait moins au total.",
+    "relais": 1
    },
    {
     "match": "TOR@ORL",
@@ -729,7 +748,17 @@
     "froid": 0,
     "tente": true,
     "gain": 5.1,
-    "cote_mini": 1.38
+    "cote_mini": 1.38,
+    "minutes": 34,
+    "fait": 3,
+    "joue": 38,
+    "score": [
+     94,
+     84
+    ],
+    "passe": true,
+    "bilan": "Il a fait 3 tirs à 3 points en 38 minutes, 4 de plus que prévu : juste ce qu'il fallait.",
+    "relais": 1
    },
    {
     "match": "TOR@ORL",
@@ -782,7 +811,17 @@
     ],
     "froid": 0,
     "gain": 2.1,
-    "cote_mini": 1.4
+    "cote_mini": 1.4,
+    "minutes": 30,
+    "fait": 12,
+    "joue": 36,
+    "score": [
+     94,
+     84
+    ],
+    "passe": true,
+    "bilan": "Il a fait 12 rebonds en 36 minutes, 6 de plus que prévu : 5 de plus qu'il n'en fallait.",
+    "relais": 1
    }
   ]
  },
