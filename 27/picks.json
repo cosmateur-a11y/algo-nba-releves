@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T17:12Z",
+ "maj": "2026-12-27T17:55Z",
  "jours": {
   "2026-12-25": [
    {
@@ -824,68 +824,7 @@
     "relais": 1
    }
   ],
-  "2026-12-27": [
-   {
-    "match": "OKC@HOU",
-    "equipes": [
-     "Oklahoma City Thunder",
-     "Houston Rockets"
-    ],
-    "tipoff_utc": "2026-12-27T20:30:00Z",
-    "doutes": [
-     "Jabari Smith Jr."
-    ],
-    "type": "joueur",
-    "cible": "Amen Thompson",
-    "equipe": "Houston Rockets",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 14.5,
-    "cote": 1.8,
-    "chance": 59.4,
-    "texte": "plus de 14,5 points",
-    "reel": [
-     14,
-     20
-    ],
-    "dix": [
-     6,
-     10
-    ],
-    "forme": [
-     [
-      3,
-      5
-     ],
-     [
-      6,
-      10
-     ],
-     [
-      14,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 17 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 32 minutes.",
-    "details": [
-     "Moyenne : 15,2 points sur ses 5 derniers matchs, 17 sur 10.",
-     "Défense de Oklahoma City Thunder sur les points des arrières : 9e sur 30, fermée, ça ne l'aide pas."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 1,
-    "chaud": "forme",
-    "mieux": {
-     "ligne": 9.5,
-     "cote": 1.15
-    },
-    "gain": 6.9,
-    "cote_mini": 1.69
-   }
-  ]
+  "2026-12-27": []
  },
  "ligues": {
   "ABA": {
@@ -1844,7 +1783,16 @@
      ],
      "froid": 0,
      "gain": 28.2,
-     "cote_mini": 1.32
+     "cote_mini": 1.32,
+     "fait": 7,
+     "joue": 26,
+     "score": [
+      78,
+      82
+     ],
+     "passe": true,
+     "bilan": "Il a fait 7 passes en 26 minutes : 2 de plus qu'il n'en fallait.",
+     "relais": 1
     },
     {
      "ligue": "LNB",
@@ -2444,7 +2392,16 @@
      ],
      "froid": 0,
      "gain": 12.4,
-     "cote_mini": 1.78
+     "cote_mini": 1.78,
+     "fait": 2,
+     "joue": 26,
+     "score": [
+      81,
+      97
+     ],
+     "passe": false,
+     "bilan": "Il a joué 26 minutes, comme prévu, mais n'a fait que 2 rebonds : raté de peu. Aucun coéquipier n'a fait nettement plus que prévu : l'équipe en a fait moins au total.",
+     "relais": 1
     }
    ]
   }
