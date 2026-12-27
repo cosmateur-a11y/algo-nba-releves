@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T03:11Z",
+ "maj": "2026-12-27T06:47Z",
  "jours": {
   "2026-12-25": [
    {
@@ -989,7 +989,16 @@
      ],
      "froid": 0,
      "gain": 8.4,
-     "cote_mini": 1.72
+     "cote_mini": 1.72,
+     "fait": 23,
+     "joue": 30,
+     "score": [
+      105,
+      94
+     ],
+     "passe": true,
+     "bilan": "Il a fait 23 points en 30 minutes, 4 de plus que prévu : 8 de plus qu'il n'en fallait.",
+     "relais": 1
     },
     {
      "ligue": "NBL",
@@ -1046,7 +1055,16 @@
      "mieux": {
       "ligne": 9.5,
       "cote": 1.29
-     }
+     },
+     "fait": 10,
+     "joue": 29,
+     "score": [
+      105,
+      94
+     ],
+     "passe": false,
+     "bilan": "Il a joué 29 minutes, comme prévu, mais n'a fait que 10 points, il en fallait 15. Il a rentré 4 tirs sur 6. À sa place : Daniel Grida a marqué 14 points (3 prévus) et Kelan Martin a marqué 23 points (15 prévus).",
+     "relais": 1
     }
    ]
   },
