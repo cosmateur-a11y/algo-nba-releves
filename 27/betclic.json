@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
- "lu_utc": "2026-12-27T16:10Z",
- "lu_paris": "27/12 17h10",
+ "lu_utc": "2026-12-27T16:12Z",
+ "lu_paris": "27/12 17h12",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 27/12 08:15 AM ET + ESPN",
  "matchs": [
@@ -45928,8 +45928,12 @@
       "cote": null,
       "chance": 62.9,
       "cote_mini": 1.59,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.37,
+      "vraie": true
+     },
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Eddie Colbert",
@@ -45965,8 +45969,12 @@
       "cote": null,
       "chance": 62.4,
       "cote_mini": 1.6,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.46,
+      "vraie": true
+     },
+     "cw": 1.06,
+     "vraie": true
     },
     {
      "joueur": "Demarcus Demonia",
@@ -47746,14 +47754,18 @@
      "equipe": "Wurzburg Baskets",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 79.5
+     "chance": 79.5,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Calvin Wishart",
      "equipe": "Wurzburg Baskets",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 78.7
+     "chance": 78.7,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Calvin Wishart",
@@ -47767,7 +47779,9 @@
      "equipe": "Wurzburg Baskets",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 78.9
+     "chance": 78.9,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Sam Griffin",
@@ -47781,14 +47795,18 @@
      "equipe": "Wurzburg Baskets",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 81.6
+     "chance": 81.6,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Max Jones",
      "equipe": "Wurzburg Baskets",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 85.3
+     "chance": 85.3,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Max Jones",
@@ -47802,14 +47820,18 @@
      "equipe": "Wurzburg Baskets",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 92.2
+     "chance": 92.2,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Eddie Colbert",
      "equipe": "Wurzburg Baskets",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 87.6
+     "chance": 87.6,
+     "cw": 1.06,
+     "vraie": true
     },
     {
      "joueur": "Eddie Colbert",
@@ -47823,14 +47845,18 @@
      "equipe": "Brose Bamberg",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 78.6
+     "chance": 78.6,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Richard Balint",
      "equipe": "Brose Bamberg",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 85.1
+     "chance": 85.1,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Richard Balint",
@@ -47844,14 +47870,18 @@
      "equipe": "Brose Bamberg",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 78.2
+     "chance": 78.2,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Jordan Jones",
      "equipe": "Brose Bamberg",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 79.8
+     "chance": 79.8,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Demarcus Demonia",
@@ -47872,14 +47902,18 @@
      "equipe": "Brose Bamberg",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 93.2
+     "chance": 93.2,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Trevon Scott",
      "equipe": "Brose Bamberg",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 78.8
+     "chance": 78.8,
+     "cw": 1.17,
+     "vraie": true
     },
     {
      "joueur": "Trevon Scott",
@@ -47906,7 +47940,8 @@
      "Trevon Scott": -1.6,
      "Brendan Terry": 2.4
     }
-   }
+   },
+   "pm": []
   },
   {
    "ligue": "LNB",
