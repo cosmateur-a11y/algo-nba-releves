@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T13:25Z",
+ "maj": "2026-12-27T16:23Z",
  "jours": {
   "2026-12-25": [
    {
@@ -824,7 +824,68 @@
     "relais": 1
    }
   ],
-  "2026-12-27": []
+  "2026-12-27": [
+   {
+    "match": "OKC@HOU",
+    "equipes": [
+     "Oklahoma City Thunder",
+     "Houston Rockets"
+    ],
+    "tipoff_utc": "2026-12-27T20:30:00Z",
+    "doutes": [
+     "Jabari Smith Jr."
+    ],
+    "type": "joueur",
+    "cible": "Amen Thompson",
+    "equipe": "Houston Rockets",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 14.5,
+    "cote": 1.8,
+    "chance": 59.4,
+    "texte": "plus de 14,5 points",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     6,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 17 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 32 minutes.",
+    "details": [
+     "Moyenne : 15,2 points sur ses 5 derniers matchs, 17 sur 10.",
+     "Défense de Oklahoma City Thunder sur les points des arrières : 9e sur 30, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 1,
+    "chaud": "forme",
+    "mieux": {
+     "ligne": 9.5,
+     "cote": 1.15
+    },
+    "gain": 6.9,
+    "cote_mini": 1.69
+   }
+  ]
  },
  "ligues": {
   "ABA": {
@@ -2218,7 +2279,16 @@
      ],
      "froid": 0,
      "gain": 12.8,
-     "cote_mini": 1.78
+     "cote_mini": 1.78,
+     "fait": 17,
+     "joue": 25,
+     "score": [
+      105,
+      88
+     ],
+     "passe": true,
+     "bilan": "Il a fait 17 points en 25 minutes : 2 de plus qu'il n'en fallait.",
+     "relais": 1
     },
     {
      "ligue": "ACB",
@@ -2269,7 +2339,16 @@
      ],
      "froid": 0,
      "gain": 2.2,
-     "cote_mini": 1.22
+     "cote_mini": 1.22,
+     "fait": 17,
+     "joue": 25,
+     "score": [
+      105,
+      88
+     ],
+     "passe": true,
+     "bilan": "Il a fait 17 points en 25 minutes : 7 de plus qu'il n'en fallait.",
+     "relais": 1
     },
     {
      "ligue": "ACB",
