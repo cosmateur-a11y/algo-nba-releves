@@ -1,7 +1,7 @@
 {
  "date": "2026-12-27",
- "lu_utc": "2026-12-27T13:25Z",
- "lu_paris": "27/12 14h25",
+ "lu_utc": "2026-12-27T16:10Z",
+ "lu_paris": "27/12 17h10",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 27/12 08:15 AM ET + ESPN",
  "matchs": [
@@ -47961,8 +47961,12 @@
       "cote": null,
       "chance": 67.7,
       "cote_mini": 1.48,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.36,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Moses Wood",
@@ -47998,8 +48002,12 @@
       "cote": null,
       "chance": 66.6,
       "cote_mini": 1.5,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.34,
+      "vraie": true
+     },
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Carlos Stewart",
@@ -48035,8 +48043,12 @@
       "cote": null,
       "chance": 71.8,
       "cote_mini": 1.39,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.27,
+      "vraie": true
+     },
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Melvin Ajinca",
@@ -48072,8 +48084,12 @@
       "cote": null,
       "chance": 61.5,
       "cote_mini": 1.63,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.58,
+      "vraie": true
+     },
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Noah Locke",
@@ -48109,8 +48125,12 @@
       "cote": null,
       "chance": 71.1,
       "cote_mini": 1.41,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.27,
+      "vraie": true
+     },
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Jordan King",
@@ -48146,8 +48166,12 @@
       "cote": null,
       "chance": 68.1,
       "cote_mini": 1.47,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.49,
+      "vraie": true
+     },
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Lynn Kidd",
@@ -48183,8 +48207,12 @@
       "cote": null,
       "chance": 54.7,
       "cote_mini": 1.83,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.28,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     }
    ],
    "ecartees": [],
@@ -53648,119 +53676,153 @@
      "equipe": "Cholet Basket",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 77.9
+     "chance": 77.9,
+     "cw": 1.31,
+     "vraie": true
     },
     {
      "joueur": "Digue Diawara",
      "equipe": "Cholet Basket",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 78.5
+     "chance": 78.5,
+     "cw": 1.3,
+     "vraie": true
     },
     {
      "joueur": "Lynn Kidd",
      "equipe": "Cholet Basket",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 86.3
+     "chance": 86.3,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Lynn Kidd",
      "equipe": "Cholet Basket",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 82.1
+     "chance": 82.1,
+     "cw": 1.15,
+     "vraie": true
     },
     {
      "joueur": "Miralem Halilovic",
      "equipe": "Cholet Basket",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 90.0
+     "chance": 90.0,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Noah Locke",
      "equipe": "Cholet Basket",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 88.2
+     "chance": 88.2,
+     "cw": 1.05,
+     "vraie": true
     },
     {
      "joueur": "Noah Locke",
      "equipe": "Cholet Basket",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 88.5
+     "chance": 88.5,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Carlos Stewart",
      "equipe": "Le Mans Sarthe Basket",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 91.1
+     "chance": 91.1,
+     "cw": 1.05,
+     "vraie": true
     },
     {
      "joueur": "Carlos Stewart",
      "equipe": "Le Mans Sarthe Basket",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 89.6
+     "chance": 89.6,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Jordan King",
      "equipe": "Le Mans Sarthe Basket",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 87.5
+     "chance": 87.5,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Jordan King",
      "equipe": "Le Mans Sarthe Basket",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 88.4
+     "chance": 88.4,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Lucas Dufeal",
      "equipe": "Le Mans Sarthe Basket",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 82.6
+     "chance": 82.6,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Lucas Dufeal",
      "equipe": "Le Mans Sarthe Basket",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 81.0
+     "chance": 81.0,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Melvin Ajinca",
      "equipe": "Le Mans Sarthe Basket",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.4
+     "chance": 89.4,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Melvin Ajinca",
      "equipe": "Le Mans Sarthe Basket",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 83.9
+     "chance": 83.9,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Moses Wood",
      "equipe": "Le Mans Sarthe Basket",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 90.3
+     "chance": 90.3,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Moses Wood",
      "equipe": "Le Mans Sarthe Basket",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 90.0
+     "chance": 90.0,
+     "cw": 1.03,
+     "vraie": true
     }
    ],
    "aide": {
@@ -53780,7 +53842,8 @@
      "Leopold Delaunay": -1.7,
      "Nathan Kuta": 1.7
     }
-   }
+   },
+   "pm": []
   },
   {
    "ligue": "ACB",

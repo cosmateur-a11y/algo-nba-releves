@@ -2045,6 +2045,58 @@
      "froid": 0,
      "gain": 2.6,
      "cote_mini": 1.28
+    },
+    {
+     "ligue": "LNB",
+     "match": "CHO@MSB",
+     "equipes": [
+      "Cholet Basket",
+      "Le Mans Sarthe Basket"
+     ],
+     "tipoff_utc": "2026-12-27T17:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Tony Snell",
+     "equipe": "Cholet Basket",
+     "stat": "reb",
+     "cat": 1,
+     "sens": "plus",
+     "ligne": 2.5,
+     "cote": 1.72,
+     "chance": 60.5,
+     "texte": "plus de 2,5 rebonds",
+     "reel": [
+      11,
+      20
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       7,
+       10
+      ],
+      [
+       11,
+       20
+      ]
+     ],
+     "minutes": 20,
+     "pourquoi": "Sans Diarra, un gros rebondeur, il y a plus de rebonds à prendre. Il est prévu à environ 19 minutes.",
+     "details": [
+      "Moyenne : 4,2 rebonds sur ses 5 derniers matchs, 3,4 sur 10. Il lui en faut 3.",
+      "Défense de Le Mans Sarthe Basket sur les rebonds des arrières : 8e sur 18, moyenne.",
+      "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 11 fois."
+     ],
+     "forme3": [
+      2,
+      3
+     ],
+     "froid": 0,
+     "gain": 4.1,
+     "cote_mini": 1.66
     }
    ]
   },
