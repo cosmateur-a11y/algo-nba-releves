@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T22:08Z",
+ "maj": "2026-12-27T22:42Z",
  "jours": {
   "2026-12-25": [
    {
@@ -879,7 +879,8 @@
     "repeche": true,
     "etoiles": 2,
     "gain": -3.1,
-    "cote_mini": 1.35
+    "cote_mini": 1.35,
+    "minutes": 33
    },
    {
     "match": "OKC@HOU",
@@ -935,7 +936,8 @@
     "repeche": true,
     "etoiles": 2,
     "gain": -10.3,
-    "cote_mini": 1.41
+    "cote_mini": 1.41,
+    "minutes": 29
    },
    {
     "match": "OKC@HOU",
@@ -990,7 +992,8 @@
     "repeche": false,
     "etoiles": 3,
     "gain": -13.0,
-    "cote_mini": 1.48
+    "cote_mini": 1.48,
+    "minutes": 28
    },
    {
     "match": "OKC@HOU",
@@ -1047,7 +1050,8 @@
     "repeche": true,
     "etoiles": 2,
     "gain": -13.4,
-    "cote_mini": 1.47
+    "cote_mini": 1.47,
+    "minutes": 29
    },
    {
     "match": "PHI@LAC",
@@ -1336,6 +1340,63 @@
     "cote_mini": 1.29
    },
    {
+    "match": "POR@DET",
+    "equipes": [
+     "Portland Trail Blazers",
+     "Detroit Pistons"
+    ],
+    "tipoff_utc": "2026-12-28T00:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Toumani Camara",
+    "equipe": "Portland Trail Blazers",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.26,
+    "chance": 72.5,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 16,8 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 35 minutes.",
+    "details": [
+     "Moyenne : 19 points sur ses 5 derniers matchs, 16,8 sur 10.",
+     "Défense de Detroit Pistons sur les points des ailiers : 14e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -8.7,
+    "cote_mini": 1.38
+   },
+   {
     "match": "MIN@GSW",
     "equipes": [
      "Minnesota Timberwolves",
@@ -1405,63 +1466,6 @@
     "tipoff_utc": "2026-12-28T00:00:00Z",
     "doutes": [],
     "type": "joueur",
-    "cible": "Toumani Camara",
-    "equipe": "Portland Trail Blazers",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 9.5,
-    "cote": 1.26,
-    "chance": 71.7,
-    "texte": "plus de 9,5 points",
-    "reel": [
-     14,
-     20
-    ],
-    "dix": [
-     9,
-     10
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      9,
-      10
-     ],
-     [
-      14,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 16,8 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 35 minutes.",
-    "details": [
-     "Moyenne : 19 points sur ses 5 derniers matchs, 16,8 sur 10.",
-     "Défense de Detroit Pistons sur les points des ailiers : 14e sur 30, moyenne.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": null,
-    "repeche": false,
-    "etoiles": 3,
-    "gain": -9.7,
-    "cote_mini": 1.4
-   },
-   {
-    "match": "POR@DET",
-    "equipes": [
-     "Portland Trail Blazers",
-     "Detroit Pistons"
-    ],
-    "tipoff_utc": "2026-12-28T00:00:00Z",
-    "doutes": [],
-    "type": "joueur",
     "cible": "Jrue Holiday",
     "equipe": "Portland Trail Blazers",
     "stat": "pts",
@@ -1469,7 +1473,7 @@
     "sens": "plus",
     "ligne": 9.5,
     "cote": 1.28,
-    "chance": 70.4,
+    "chance": 70.5,
     "texte": "plus de 9,5 points",
     "reel": [
      18,
@@ -1506,8 +1510,8 @@
     "bas": null,
     "repeche": false,
     "etoiles": 3,
-    "gain": -9.9,
-    "cote_mini": 1.43
+    "gain": -9.8,
+    "cote_mini": 1.42
    },
    {
     "match": "WAS@CLE",
