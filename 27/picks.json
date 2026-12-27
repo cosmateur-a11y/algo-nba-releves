@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T19:02Z",
+ "maj": "2026-12-27T19:04Z",
  "jours": {
   "2026-12-25": [
    {
@@ -826,6 +826,64 @@
   ],
   "2026-12-27": [
    {
+    "match": "PHI@LAC",
+    "equipes": [
+     "Philadelphia 76ers",
+     "LA Clippers"
+    ],
+    "tipoff_utc": "2026-12-28T02:00:00Z",
+    "doutes": [
+     "Darius Garland"
+    ],
+    "type": "joueur",
+    "cible": "VJ Edgecombe",
+    "equipe": "Philadelphia 76ers",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.21,
+    "chance": 81.9,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     20,
+     20
+    ],
+    "dix": [
+     10,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      20,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,6 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 32 minutes.",
+    "details": [
+     "Moyenne : 4 passes sur ses 5 derniers matchs, 4,6 sur 10.",
+     "Défense de LA Clippers sur les passes des arrières : 19e sur 30, moyenne."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -0.9,
+    "cote_mini": 1.23
+   },
+   {
     "match": "UTA@SAC",
     "equipes": [
      "Utah Jazz",
@@ -996,6 +1054,65 @@
     "etoiles": 3,
     "gain": -3.2,
     "cote_mini": 1.29
+   },
+   {
+    "match": "PHI@LAC",
+    "equipes": [
+     "Philadelphia 76ers",
+     "LA Clippers"
+    ],
+    "tipoff_utc": "2026-12-28T02:00:00Z",
+    "doutes": [
+     "Darius Garland"
+    ],
+    "type": "joueur",
+    "cible": "Max Strus",
+    "equipe": "LA Clippers",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.21,
+    "chance": 75.9,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 5,1 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 24 minutes.",
+    "details": [
+     "Moyenne : 5,2 rebonds sur ses 5 derniers matchs, 5,1 sur 10.",
+     "Défense de Philadelphia 76ers sur les rebonds des arrières : 30e sur 30, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 16 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -8.2,
+    "cote_mini": 1.32
    },
    {
     "match": "MIN@GSW",
