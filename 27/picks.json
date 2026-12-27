@@ -1751,7 +1751,7 @@
      "sens": "plus",
      "ligne": 1.5,
      "cote": 1.78,
-     "chance": 62.8,
+     "chance": 62.1,
      "texte": "plus de 1,5 tirs à 3 pts",
      "reel": [
       11,
@@ -1785,8 +1785,8 @@
      ],
      "froid": 0,
      "tente": true,
-     "gain": 11.8,
-     "cote_mini": 1.6
+     "gain": 10.5,
+     "cote_mini": 1.62
     },
     {
      "ligue": "LNB",
@@ -1805,7 +1805,7 @@
      "sens": "plus",
      "ligne": 4.5,
      "cote": 1.31,
-     "chance": 79.0,
+     "chance": 78.3,
      "texte": "plus de 4,5 rebonds",
      "reel": [
       18,
@@ -1836,8 +1836,8 @@
       3
      ],
      "froid": 0,
-     "gain": 3.5,
-     "cote_mini": 1.27
+     "gain": 2.6,
+     "cote_mini": 1.28
     }
    ]
   },
