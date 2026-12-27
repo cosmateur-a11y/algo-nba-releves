@@ -1736,6 +1736,64 @@
    "2026-12-27": [
     {
      "ligue": "ACB",
+     "match": "MAN@JOV",
+     "equipes": [
+      "Baxi Manresa",
+      "Joventut de Badalona"
+     ],
+     "tipoff_utc": "2026-12-27T11:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Timmy Allen",
+     "equipe": "Baxi Manresa",
+     "stat": "tp",
+     "cat": 3,
+     "sens": "plus",
+     "ligne": 1.5,
+     "cote": 1.78,
+     "chance": 59.2,
+     "texte": "plus de 1,5 tirs à 3 pts",
+     "reel": [
+      5,
+      8
+     ],
+     "forme": [
+      [
+       3,
+       5
+      ],
+      [
+       5,
+       8
+      ],
+      [
+       5,
+       8
+      ]
+     ],
+     "minutes": 26,
+     "pourquoi": "Il tourne à 2 tirs à 3 points par match sur ses 8 derniers, et il lui en faut 2. Il est prévu à environ 26 minutes.",
+     "details": [
+      "Moyenne : 1,8 tirs à 3 points sur ses 5 derniers matchs, 2 sur 10.",
+      "Tirs à 3 points tentés : 4,8 par match sur ses 5 derniers, 5,1 sur 10.",
+      "Défense de Joventut de Badalona sur les tirs à 3 points des ailiers : 18e sur 20, ouverte, c'est bon pour lui."
+     ],
+     "forme3": [
+      2,
+      3
+     ],
+     "froid": 0,
+     "tente": false,
+     "gain": 5.4,
+     "cote_mini": 1.69,
+     "chaud": "tirs",
+     "mieux": {
+      "ligne": 0.5,
+      "cote": 1.13
+     }
+    },
+    {
+     "ligue": "ACB",
      "match": "BRE@BAS",
      "equipes": [
       "Breogán",

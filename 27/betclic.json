@@ -1,7 +1,7 @@
 {
  "date": "2026-12-26",
- "lu_utc": "2026-12-27T07:16Z",
- "lu_paris": "27/12 08h16",
+ "lu_utc": "2026-12-27T07:18Z",
+ "lu_paris": "27/12 08h18",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 26/12 10:00 PM ET + ESPN",
  "matchs": [
@@ -60048,9 +60048,9 @@
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 4.5,
+     "ligne": 9.5,
      "cote": null,
-     "chance": 95.7,
+     "chance": 81.1,
      "cote_mini": 1.05,
      "ev": null,
      "moyenne": 14.88,
@@ -60071,13 +60071,8 @@
       "orange",
       "orange"
      ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 81.1,
-      "cote_mini": 1.23,
-      "tout_vert": false
-     }
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Ricky Rubio",
@@ -60113,45 +60108,12 @@
       "cote": null,
       "chance": 69.3,
       "cote_mini": 1.44,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Pierre Oriola",
-     "equipe": "Baxi Manresa",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 92.2,
-     "cote_mini": 1.08,
-     "ev": null,
-     "moyenne": 6.14,
-     "minutes": 23.0,
-     "poste": "C",
-     "rang_poste": 13,
-     "sur": 18,
-     "forme5": 5.8,
-     "moy20": 6.1,
-     "min20": 21.7,
-     "defense": [
-      8,
-      16,
-      13
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 70.7,
-      "cote_mini": 1.41,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.54,
+      "vraie": true
+     },
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Alex Reyes",
@@ -60187,8 +60149,12 @@
       "cote": null,
       "chance": 66.5,
       "cote_mini": 1.5,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.5,
+      "vraie": true
+     },
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Emir Sulejmanovic",
@@ -60224,8 +60190,12 @@
       "cote": null,
       "chance": 62.9,
       "cote_mini": 1.59,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.47,
+      "vraie": true
+     },
+     "cw": 1.06,
+     "vraie": true
     }
    ],
    "ecartees": [],
@@ -62101,105 +62071,126 @@
      "equipe": "Baxi Manresa",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 91.9
+     "chance": 91.9,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Timmy Allen",
      "equipe": "Baxi Manresa",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 81.8
+     "chance": 81.8,
+     "cw": 1.13,
+     "vraie": true
     },
     {
      "joueur": "Pierre Oriola",
      "equipe": "Baxi Manresa",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 88.2
-    },
-    {
-     "joueur": "Pierre Oriola",
-     "equipe": "Baxi Manresa",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 92.2
+     "chance": 88.2,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Luka Scuka",
      "equipe": "Baxi Manresa",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 79.4
+     "chance": 79.4,
+     "cw": 1.23,
+     "vraie": true
     },
     {
      "joueur": "JD Notae",
      "equipe": "Baxi Manresa",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 82.9
+     "chance": 82.9,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Ricky Rubio",
      "equipe": "Joventut de Badalona",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 92.8
+     "chance": 92.8,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Ricky Rubio",
      "equipe": "Joventut de Badalona",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 87.8
+     "chance": 87.8,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Nicolas Laprovittola",
      "equipe": "Joventut de Badalona",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 81.1
+     "chance": 81.1,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Nicolas Laprovittola",
      "equipe": "Joventut de Badalona",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 84.0
+     "chance": 84.0,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Nicolas Laprovittola",
      "equipe": "Joventut de Badalona",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 89.5
+     "chance": 89.5,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Emir Sulejmanovic",
      "equipe": "Joventut de Badalona",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 76.5
+     "chance": 76.5,
+     "cw": 1.13,
+     "vraie": true
     },
     {
      "joueur": "Emir Sulejmanovic",
      "equipe": "Joventut de Badalona",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 86.3
+     "chance": 86.3,
+     "cw": 1.06,
+     "vraie": true
     },
     {
      "joueur": "Alex Reyes",
      "equipe": "Joventut de Badalona",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.9
+     "chance": 89.9,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Alex Reyes",
      "equipe": "Joventut de Badalona",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 87.8
+     "chance": 87.8,
+     "cw": 1.06,
+     "vraie": true
     }
    ],
    "aide": {
@@ -62219,7 +62210,8 @@
      "Nicolas Laprovittola": 4.0,
      "Kwan Cheatham": -4.7
     }
-   }
+   },
+   "pm": []
   },
   {
    "ligue": "ACB",
