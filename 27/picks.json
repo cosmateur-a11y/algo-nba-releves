@@ -1732,6 +1732,113 @@
      "bilan": "Il a joué 21 minutes, comme prévu, mais n'a fait que 6 points, il en fallait 15. Il a rentré 1 tir sur 6. À sa place : Elwin Ndjock a marqué 16 points (9 prévus).",
      "relais": 1
     }
+   ],
+   "2026-12-27": [
+    {
+     "ligue": "LNB",
+     "match": "NAN@BBD",
+     "equipes": [
+      "Nanterre 92",
+      "Boulazac Dordogne"
+     ],
+     "tipoff_utc": "2026-12-27T15:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Antoine Eito",
+     "equipe": "Boulazac Dordogne",
+     "stat": "tp",
+     "cat": 3,
+     "sens": "plus",
+     "ligne": 1.5,
+     "cote": 1.78,
+     "chance": 62.8,
+     "texte": "plus de 1,5 tirs à 3 pts",
+     "reel": [
+      11,
+      20
+     ],
+     "forme": [
+      [
+       3,
+       5
+      ],
+      [
+       6,
+       10
+      ],
+      [
+       11,
+       20
+      ]
+     ],
+     "minutes": 28,
+     "pourquoi": "Il tourne à 1,7 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 2. Il est prévu à environ 27 minutes.",
+     "details": [
+      "Moyenne : 1,8 tirs à 3 points sur ses 5 derniers matchs, 1,7 sur 10.",
+      "Tirs à 3 points tentés : 5 par match sur ses 5 derniers, 5,1 sur 10.",
+      "Défense de Nanterre 92 sur les tirs à 3 points des arrières : 3e sur 18, fermée, ça ne l'aide pas.",
+      "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 11 fois."
+     ],
+     "forme3": [
+      2,
+      3
+     ],
+     "froid": 0,
+     "tente": true,
+     "gain": 11.8,
+     "cote_mini": 1.6
+    },
+    {
+     "ligue": "LNB",
+     "match": "NAN@BBD",
+     "equipes": [
+      "Nanterre 92",
+      "Boulazac Dordogne"
+     ],
+     "tipoff_utc": "2026-12-27T15:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Mitchell Saxen",
+     "equipe": "Nanterre 92",
+     "stat": "reb",
+     "cat": 1,
+     "sens": "plus",
+     "ligne": 4.5,
+     "cote": 1.31,
+     "chance": 79.0,
+     "texte": "plus de 4,5 rebonds",
+     "reel": [
+      18,
+      20
+     ],
+     "forme": [
+      [
+       5,
+       5
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       18,
+       20
+      ]
+     ],
+     "minutes": 22,
+     "pourquoi": "Il tourne à 7,5 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 20 minutes.",
+     "details": [
+      "Moyenne : 6,4 rebonds sur ses 5 derniers matchs, 7,5 sur 10.",
+      "Défense de Boulazac Dordogne sur les rebonds des pivots : 9e sur 18, moyenne."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "gain": 3.5,
+     "cote_mini": 1.27
+    }
    ]
   },
   "ACB": {
