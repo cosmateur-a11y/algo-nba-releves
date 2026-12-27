@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T19:00Z",
+ "maj": "2026-12-27T19:02Z",
  "jours": {
   "2026-12-25": [
    {
@@ -998,6 +998,67 @@
     "cote_mini": 1.29
    },
    {
+    "match": "MIN@GSW",
+    "equipes": [
+     "Minnesota Timberwolves",
+     "Golden State Warriors"
+    ],
+    "tipoff_utc": "2026-12-28T01:30:00Z",
+    "doutes": [
+     "Stephen Curry",
+     "Jonathan Kuminga"
+    ],
+    "type": "joueur",
+    "cible": "Brandin Podziemski",
+    "equipe": "Golden State Warriors",
+    "stat": "tp",
+    "cat": 3,
+    "sens": "plus",
+    "ligne": 1.5,
+    "cote": 1.29,
+    "chance": 70.2,
+    "texte": "plus de 1,5 tirs à 3 pts",
+    "reel": [
+     17,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      17,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 3,3 tirs à 3 points par match sur ses 10 derniers, et il lui en faut 2. Il est prévu à environ 34 minutes.",
+    "details": [
+     "Moyenne : 4 tirs à 3 points sur ses 5 derniers matchs, 3,3 sur 10.",
+     "Tirs à 3 points tentés : 8,4 par match sur ses 5 derniers, 6,7 sur 10.",
+     "Défense de Minnesota Timberwolves sur les tirs à 3 points des arrières : 12e sur 30, moyenne."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "tente": true,
+    "etoiles": 3,
+    "gain": -9.4,
+    "cote_mini": 1.43
+   },
+   {
     "match": "POR@DET",
     "equipes": [
      "Portland Trail Blazers",
@@ -1612,6 +1673,66 @@
     "etoiles": 2,
     "gain": -13.4,
     "cote_mini": 1.43
+   },
+   {
+    "match": "MIN@GSW",
+    "equipes": [
+     "Minnesota Timberwolves",
+     "Golden State Warriors"
+    ],
+    "tipoff_utc": "2026-12-28T01:30:00Z",
+    "doutes": [
+     "Stephen Curry",
+     "Jonathan Kuminga"
+    ],
+    "type": "joueur",
+    "cible": "Brandin Podziemski",
+    "equipe": "Golden State Warriors",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.3,
+    "chance": 65.9,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,5 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 34 minutes.",
+    "details": [
+     "Moyenne : 4,4 passes sur ses 5 derniers matchs, 4,5 sur 10.",
+     "Défense de Minnesota Timberwolves sur les passes des arrières : 11e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "repeche": true,
+    "etoiles": 2,
+    "gain": -14.3,
+    "cote_mini": 1.52
    },
    {
     "match": "WAS@CLE",
