@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T22:46Z",
+ "maj": "2026-12-28T22:47Z",
  "jours": {
   "2026-12-25": [
    {
@@ -2802,6 +2802,63 @@
     "etoiles": 3,
     "gain": -1.9,
     "cote_mini": 1.38
+   },
+   {
+    "match": "NOP@TOR",
+    "equipes": [
+     "New Orleans Pelicans",
+     "Toronto Raptors"
+    ],
+    "tipoff_utc": "2026-12-29T00:30:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Michael Porter Jr.",
+    "equipe": "New Orleans Pelicans",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.26,
+    "chance": 74.6,
+    "texte": "plus de 4,5 rebonds",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 7,8 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 32 minutes.",
+    "details": [
+     "Moyenne : 9 rebonds sur ses 5 derniers matchs, 7,8 sur 10.",
+     "Défense de Toronto Raptors sur les rebonds des ailiers : 7e sur 30, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "nouveau": 8,
+    "etoiles": 3,
+    "gain": -6.0,
+    "cote_mini": 1.35
    }
   ]
  },
