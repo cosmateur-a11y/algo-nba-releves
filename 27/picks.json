@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T01:44Z",
+ "maj": "2026-12-28T07:16Z",
  "jours": {
   "2026-12-25": [
    {
@@ -1809,7 +1809,16 @@
     "etoiles": 3,
     "gain": -8.5,
     "cote_mini": 1.38,
-    "minutes": 36
+    "minutes": 36,
+    "fait": 24,
+    "passe": true,
+    "joue": 37,
+    "score": [
+     104,
+     97
+    ],
+    "bilan": "Il a fait 24 points en 37 minutes : 14 de plus qu'il n'en fallait.",
+    "relais": 1
    },
    {
     "match": "POR@DET",
@@ -1866,7 +1875,16 @@
     "etoiles": 3,
     "gain": -9.8,
     "cote_mini": 1.42,
-    "minutes": 31
+    "minutes": 31,
+    "fait": 15,
+    "passe": true,
+    "joue": 29,
+    "score": [
+     104,
+     97
+    ],
+    "bilan": "Il a fait 15 points en 29 minutes : 5 de plus qu'il n'en fallait.",
+    "relais": 1
    },
    {
     "match": "ATL@SAS",
@@ -1922,7 +1940,16 @@
     "etoiles": 3,
     "gain": -13.2,
     "cote_mini": 1.43,
-    "minutes": 34
+    "minutes": 34,
+    "fait": 0,
+    "passe": false,
+    "joue": 28,
+    "score": [
+     132,
+     96
+    ],
+    "bilan": "Trop peu de temps de jeu : 28 minutes au lieu de 34 prévues, 0 interception. Match à sens unique (132-96).",
+    "relais": 1
    },
    {
     "match": "ATL@SAS",
@@ -1976,7 +2003,16 @@
     "etoiles": 3,
     "gain": -21.2,
     "cote_mini": 1.59,
-    "minutes": 28
+    "minutes": 28,
+    "fait": 0,
+    "passe": false,
+    "joue": 23,
+    "score": [
+     132,
+     96
+    ],
+    "bilan": "Trop peu de temps de jeu : 23 minutes au lieu de 28 prévues, 0 interception. Match à sens unique (132-96).",
+    "relais": 1
    },
    {
     "match": "IND@DEN",
@@ -2033,7 +2069,17 @@
     "repeche": true,
     "etoiles": 2,
     "gain": -1.5,
-    "cote_mini": 1.27
+    "cote_mini": 1.27,
+    "fait": 13,
+    "passe": true,
+    "minutes": 28,
+    "joue": 25,
+    "score": [
+     125,
+     102
+    ],
+    "bilan": "Il a fait 13 points en 25 minutes : 3 de plus qu'il n'en fallait.",
+    "relais": 1
    },
    {
     "match": "MIN@GSW",
@@ -2093,7 +2139,17 @@
     "tente": true,
     "etoiles": 3,
     "gain": -9.4,
-    "cote_mini": 1.43
+    "cote_mini": 1.43,
+    "fait": 2,
+    "passe": true,
+    "minutes": 34,
+    "joue": 36,
+    "score": [
+     105,
+     104
+    ],
+    "bilan": "Il a fait 2 tirs à 3 points en 36 minutes : juste ce qu'il fallait.",
+    "relais": 1
    },
    {
     "match": "IND@DEN",
@@ -2149,7 +2205,17 @@
     "repeche": false,
     "etoiles": 3,
     "gain": -13.3,
-    "cote_mini": 1.48
+    "cote_mini": 1.48,
+    "fait": 3,
+    "passe": true,
+    "minutes": 25,
+    "joue": 28,
+    "score": [
+     125,
+     102
+    ],
+    "bilan": "Il a fait 3 rebonds en 28 minutes : juste ce qu'il fallait.",
+    "relais": 1
    },
    {
     "match": "MIN@GSW",
@@ -2208,7 +2274,17 @@
     "repeche": true,
     "etoiles": 2,
     "gain": -14.3,
-    "cote_mini": 1.52
+    "cote_mini": 1.52,
+    "fait": 4,
+    "passe": true,
+    "minutes": 34,
+    "joue": 36,
+    "score": [
+     105,
+     104
+    ],
+    "bilan": "Il a fait 4 passes en 36 minutes : 1 de plus qu'il n'en fallait.",
+    "relais": 1
    },
    {
     "match": "IND@DEN",
@@ -2263,7 +2339,17 @@
     "repeche": false,
     "etoiles": 3,
     "gain": -23.8,
-    "cote_mini": 1.67
+    "cote_mini": 1.67,
+    "fait": 0,
+    "passe": false,
+    "minutes": 32,
+    "joue": 26,
+    "score": [
+     125,
+     102
+    ],
+    "bilan": "Trop peu de temps de jeu : 26 minutes au lieu de 32 prévues, 0 interception. Match à sens unique (125-102).",
+    "relais": 1
    },
    {
     "match": "PHI@LAC",
@@ -2320,7 +2406,17 @@
     "repeche": false,
     "etoiles": 3,
     "gain": 2.6,
-    "cote_mini": 1.18
+    "cote_mini": 1.18,
+    "fait": 9,
+    "passe": true,
+    "minutes": 26,
+    "joue": 33,
+    "score": [
+     117,
+     119
+    ],
+    "bilan": "Il a fait 9 rebonds en 33 minutes, 7 de plus que prévu : 6 de plus qu'il n'en fallait.",
+    "relais": 1
    },
    {
     "match": "PHI@LAC",
@@ -2376,7 +2472,17 @@
     "repeche": false,
     "etoiles": 3,
     "gain": 1.0,
-    "cote_mini": 1.2
+    "cote_mini": 1.2,
+    "fait": 4,
+    "passe": true,
+    "minutes": 34,
+    "joue": 37,
+    "score": [
+     117,
+     119
+    ],
+    "bilan": "Il a fait 4 passes en 37 minutes : 1 de plus qu'il n'en fallait.",
+    "relais": 1
    },
    {
     "match": "MEM@LAL",
@@ -2435,7 +2541,17 @@
     "tente": true,
     "etoiles": 2,
     "gain": -12.8,
-    "cote_mini": 1.44
+    "cote_mini": 1.44,
+    "fait": 2,
+    "passe": true,
+    "minutes": 30,
+    "joue": 33,
+    "score": [
+     110,
+     98
+    ],
+    "bilan": "Il a fait 2 tirs à 3 points en 33 minutes : juste ce qu'il fallait.",
+    "relais": 1
    },
    {
     "match": "MEM@LAL",
@@ -2492,7 +2608,17 @@
     "repeche": true,
     "etoiles": 2,
     "gain": -18.1,
-    "cote_mini": 1.65
+    "cote_mini": 1.65,
+    "fait": 3,
+    "passe": true,
+    "minutes": 32,
+    "joue": 35,
+    "score": [
+     110,
+     98
+    ],
+    "bilan": "Il a fait 3 rebonds en 35 minutes : juste ce qu'il fallait.",
+    "relais": 1
    },
    {
     "match": "MEM@LAL",
@@ -2551,9 +2677,20 @@
     "tente": true,
     "etoiles": 2,
     "gain": -19.1,
-    "cote_mini": 1.66
+    "cote_mini": 1.66,
+    "fait": 1,
+    "passe": false,
+    "minutes": 32,
+    "joue": 35,
+    "score": [
+     110,
+     98
+    ],
+    "bilan": "Il a joué 35 minutes, comme prévu, mais n'a fait que 1 tir à 3 points : raté de peu. Aucun coéquipier n'a fait nettement plus que prévu : l'équipe en a fait moins au total.",
+    "relais": 1
    }
-  ]
+  ],
+  "2026-12-28": []
  },
  "ligues": {
   "ABA": {
