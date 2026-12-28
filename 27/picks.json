@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T22:47Z",
+ "maj": "2026-12-28T22:51Z",
  "jours": {
   "2026-12-25": [
    {
@@ -2859,6 +2859,63 @@
     "etoiles": 3,
     "gain": -6.0,
     "cote_mini": 1.35
+   },
+   {
+    "match": "GSW@PHX",
+    "equipes": [
+     "Golden State Warriors",
+     "Phoenix Suns"
+    ],
+    "tipoff_utc": "2026-12-29T02:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Collin Gillespie",
+    "equipe": "Phoenix Suns",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.23,
+    "chance": 75.8,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,1 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 27 minutes.",
+    "details": [
+     "Moyenne : 5,4 passes sur ses 5 derniers matchs, 4,1 sur 10.",
+     "Défense de Golden State Warriors sur les passes des arrières : 21e sur 30, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "repeche": true,
+    "etoiles": 2,
+    "gain": -6.8,
+    "cote_mini": 1.32
    }
   ]
  },
