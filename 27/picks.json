@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-28T22:51Z",
+ "maj": "2026-12-28T22:53Z",
  "jours": {
   "2026-12-25": [
    {
@@ -2804,6 +2804,62 @@
     "cote_mini": 1.38
    },
    {
+    "match": "MIN@DEN",
+    "equipes": [
+     "Minnesota Timberwolves",
+     "Denver Nuggets"
+    ],
+    "tipoff_utc": "2026-12-29T03:30:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Jaden McDaniels",
+    "equipe": "Minnesota Timberwolves",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.33,
+    "chance": 73.4,
+    "texte": "plus de 4,5 rebonds",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 6,8 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 35 minutes.",
+    "details": [
+     "Moyenne : 5,6 rebonds sur ses 5 derniers matchs, 6,8 sur 10.",
+     "Défense de Denver Nuggets sur les rebonds des ailiers : 13e sur 30, moyenne."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "repeche": true,
+    "etoiles": 2,
+    "gain": -2.4,
+    "cote_mini": 1.37
+   },
+   {
     "match": "NOP@TOR",
     "equipes": [
      "New Orleans Pelicans",
@@ -2916,6 +2972,120 @@
     "etoiles": 2,
     "gain": -6.8,
     "cote_mini": 1.32
+   },
+   {
+    "match": "MIN@DEN",
+    "equipes": [
+     "Minnesota Timberwolves",
+     "Denver Nuggets"
+    ],
+    "tipoff_utc": "2026-12-29T03:30:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Jamal Murray",
+    "equipe": "Denver Nuggets",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.22,
+    "chance": 75.9,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,1 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 35 minutes.",
+    "details": [
+     "Moyenne : 4,8 rebonds sur ses 5 derniers matchs, 4,1 sur 10.",
+     "Défense de Minnesota Timberwolves sur les rebonds des arrières : 26e sur 30, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 16 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "repeche": true,
+    "etoiles": 2,
+    "gain": -7.4,
+    "cote_mini": 1.32
+   },
+   {
+    "match": "MIN@DEN",
+    "equipes": [
+     "Minnesota Timberwolves",
+     "Denver Nuggets"
+    ],
+    "tipoff_utc": "2026-12-29T03:30:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Jaden McDaniels",
+    "equipe": "Minnesota Timberwolves",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.26,
+    "chance": 72.1,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,2 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 35 minutes.",
+    "details": [
+     "Moyenne : 2,6 passes sur ses 5 derniers matchs, 4,2 sur 10.",
+     "Défense de Denver Nuggets sur les passes des ailiers : 29e sur 30, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "repeche": true,
+    "etoiles": 2,
+    "gain": -9.2,
+    "cote_mini": 1.39
    }
   ]
  },
