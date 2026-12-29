@@ -30,6 +30,8 @@ def cinqs(m, d, date, memo):
 
 
 MINI = (("pts", .4), ("reb", .3), ("pas", .3))
+# 29/12 21h (SA DEMANDE, cas Llull 5,0 points) : 1re ligne Winamax = 4,5 points ; 6 ou moins = trop juste, pas montré dans « Ils en profitent »
+MONTRE = lambda s, v: v > 6 if s == "pts" else v >= profite.BAS[s]
 
 
 def cumuler(e, equipe, cur, nom=None):
@@ -47,11 +49,11 @@ def gagnants(e, m, R, cur):
     O = {}
     for n, (eq, S) in (e.get("gains") or {}).items():
         if n not in cur: continue
-        T = {s: [S[s][0], cur[n][i]] for i, (s, mini) in enumerate(MINI, 1) if s in S and cur[n][i] >= profite.BAS[s] and (S[s][0] is None or cur[n][i] - S[s][0] >= mini)}
+        T = {s: [S[s][0], cur[n][i]] for i, (s, mini) in enumerate(MINI, 1) if s in S and MONTRE(s, cur[n][i]) and (S[s][0] is None or cur[n][i] - S[s][0] >= mini)}
         if T: O[n] = [n, eq, T, []]
     dehors = {profite.simple(y["joueur"]) for y in R.values() if y["etat"] == "absent"}
     for n, L in (m.get("profite") or {}).items():
-        V = [list(p[:5]) for p in L if profite.simple(p[4]) in dehors and p[5]]
+        V = [list(p[:5]) for p in L if profite.simple(p[4]) in dehors and p[5] and MONTRE(p[0], p[2])]
         if V and (n in O or n in cur): O.setdefault(n, [n, cur[n][0], {}, []])[3] = V
     poids = lambda o: sum((b - (a or 0)) * (1 if s == "pts" else 2) for s, (a, b) in o[2].items()) + sum((v[2] - v[1]) * (1 if v[0] == "pts" else 2) / 3 for v in o[3])
     return sorted(O.values(), key=lambda o: -poids(o))[:6]
