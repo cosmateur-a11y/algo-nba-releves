@@ -577,7 +577,7 @@
     "sens": "plus",
     "ligne": 9.5,
     "cote": 1.23,
-    "chance": 72.8,
+    "chance": 74.0,
     "texte": "plus de 9,5 points",
     "reel": [
      7,
@@ -598,7 +598,7 @@
      ]
     ],
     "minutes": 26,
-    "pourquoi": "Il tourne à 14,8 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 23 minutes.",
+    "pourquoi": "Il tourne à 14,8 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 25 minutes.",
     "details": [
      "Moyenne : 18,2 points sur ses 5 derniers matchs, 14,8 sur 10.",
      "Défense de KK Budućnost sur les points des ailiers : 34e sur 35, ouverte, c'est bon pour lui.",
@@ -613,7 +613,7 @@
     "contre": [
      "sous la ligne dans ses 3 derniers matchs"
     ],
-    "absence": "Si Brown ne joue toujours pas (13,5 points et 26 minutes par match), il devrait prendre plus de tirs."
+    "absence": "Sans Brown (13,5 points et 26 minutes par match), il devrait prendre plus de tirs."
    },
    {
     "ligue": "EC",
@@ -632,7 +632,7 @@
     "sens": "plus",
     "ligne": 4.5,
     "cote": 1.23,
-    "chance": 67.3,
+    "chance": 69.2,
     "texte": "plus de 4,5 points",
     "reel": [
      11,
@@ -653,7 +653,7 @@
      ]
     ],
     "minutes": 19,
-    "pourquoi": "Il tourne à 7,5 points par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 15 minutes.",
+    "pourquoi": "Il tourne à 7,5 points par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 17 minutes.",
     "peu": true,
     "details": [
      "Moyenne : 8 points sur ses 5 derniers matchs, 7,5 sur 10.",
@@ -667,10 +667,10 @@
     "froid": 0,
     "bas": "sous la ligne dans ses 3 derniers matchs",
     "contre": [
-     "chance de 67 % (il en faut 70)",
+     "chance de 69 % (il en faut 70)",
      "sous la ligne dans ses 3 derniers matchs"
     ],
-    "absence": "Si Brown ne joue toujours pas (13,5 points et 26 minutes par match), il devrait prendre plus de tirs."
+    "absence": "Sans Brown (13,5 points et 26 minutes par match), il devrait prendre plus de tirs."
    },
    {
     "ligue": "EC",
@@ -689,7 +689,7 @@
     "sens": "plus",
     "ligne": 9.5,
     "cote": 1.47,
-    "chance": 68.6,
+    "chance": 68.2,
     "texte": "plus de 9,5 points",
     "reel": [
      12,
@@ -1282,6 +1282,118 @@
     ]
    },
    {
+    "ligue": "EL",
+    "match": "MTA@HTA",
+    "equipes": [
+     "Maccabi Tel Aviv",
+     "Hapoel Tel Aviv"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Vasilije Micic",
+    "equipe": "Hapoel Tel Aviv",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.5,
+    "chance": 69.3,
+    "texte": "plus de 4,5 passes",
+    "reel": [
+     8,
+     20
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      20
+     ]
+    ],
+    "minutes": 27,
+    "pourquoi": "Il tourne à 6,2 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 26 minutes.",
+    "details": [
+     "Moyenne : 7 passes sur ses 5 derniers matchs, 6,2 sur 10.",
+     "Défense de Maccabi Tel Aviv sur les passes des arrières : 19e sur 21, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 8 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 69 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ],
+    "absence": "Sans Satoransky (4,2 passes et 22 minutes par match), il devrait avoir plus souvent le ballon."
+   },
+   {
+    "ligue": "EL",
+    "match": "MTA@HTA",
+    "equipes": [
+     "Maccabi Tel Aviv",
+     "Hapoel Tel Aviv"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Daniel Oturu",
+    "equipe": "Hapoel Tel Aviv",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.39,
+    "chance": 69.8,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     13,
+     20
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      13,
+      20
+     ]
+    ],
+    "minutes": 23,
+    "pourquoi": "Il tourne à 12,1 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 22 minutes.",
+    "details": [
+     "Moyenne : 14,6 points sur ses 5 derniers matchs, 12,1 sur 10.",
+     "Défense de Maccabi Tel Aviv sur les points des pivots : 7e sur 21, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 69 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
     "ligue": "EC",
     "match": "TEN@VEN",
     "equipes": [
@@ -1672,118 +1784,6 @@
    },
    {
     "ligue": "EL",
-    "match": "MTA@HTA",
-    "equipes": [
-     "Maccabi Tel Aviv",
-     "Hapoel Tel Aviv"
-    ],
-    "tipoff_utc": "2026-12-29T19:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Vasilije Micic",
-    "equipe": "Hapoel Tel Aviv",
-    "stat": "pas",
-    "cat": 2,
-    "sens": "plus",
-    "ligne": 4.5,
-    "cote": 1.5,
-    "chance": 69.3,
-    "texte": "plus de 4,5 passes",
-    "reel": [
-     8,
-     20
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      7,
-      10
-     ],
-     [
-      8,
-      20
-     ]
-    ],
-    "minutes": 27,
-    "pourquoi": "Il tourne à 6,2 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 26 minutes.",
-    "details": [
-     "Moyenne : 7 passes sur ses 5 derniers matchs, 6,2 sur 10.",
-     "Défense de Maccabi Tel Aviv sur les passes des arrières : 19e sur 21, ouverte, c'est bon pour lui.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 8 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "contre": [
-     "chance de 69 % (il en faut 70)",
-     "sous la ligne dans ses 3 derniers matchs"
-    ],
-    "absence": "Sans Satoransky (4,2 passes et 22 minutes par match), il devrait avoir plus souvent le ballon."
-   },
-   {
-    "ligue": "EL",
-    "match": "MTA@HTA",
-    "equipes": [
-     "Maccabi Tel Aviv",
-     "Hapoel Tel Aviv"
-    ],
-    "tipoff_utc": "2026-12-29T19:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Daniel Oturu",
-    "equipe": "Hapoel Tel Aviv",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 9.5,
-    "cote": 1.39,
-    "chance": 69.8,
-    "texte": "plus de 9,5 points",
-    "reel": [
-     13,
-     20
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      8,
-      10
-     ],
-     [
-      13,
-      20
-     ]
-    ],
-    "minutes": 23,
-    "pourquoi": "Il tourne à 12,1 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 22 minutes.",
-    "details": [
-     "Moyenne : 14,6 points sur ses 5 derniers matchs, 12,1 sur 10.",
-     "Défense de Maccabi Tel Aviv sur les points des pivots : 7e sur 21, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-    "contre": [
-     "chance de 69 % (il en faut 70)",
-     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-     "défense adverse fermée à son poste"
-    ]
-   },
-   {
-    "ligue": "EL",
     "match": "VAL@BAS",
     "equipes": [
      "Valencia Basket",
@@ -2009,8 +2009,229 @@
      "défense adverse fermée à son poste"
     ],
     "absence": "Si Perrin ne joue toujours pas (7,2 rebonds et 22 minutes par match), il y a plus de rebonds à prendre."
+   },
+   {
+    "ligue": "EC",
+    "match": "SIA@MRO",
+    "equipes": [
+     "Siauliai",
+     "Maxima Roma"
+    ],
+    "tipoff_utc": "2026-12-29T19:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Cedric Henderson Jr.",
+    "equipe": "Siauliai",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.31,
+    "chance": 67.0,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     5,
+     8
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      5,
+      8
+     ]
+    ],
+    "minutes": 27,
+    "pourquoi": "Il tourne à 3,8 rebonds par match sur ses 8 derniers, et il lui en faut 3. Il est prévu à environ 26 minutes.",
+    "details": [
+     "Moyenne : 2,8 rebonds sur ses 5 derniers matchs, 3,8 sur 10.",
+     "Défense de Maxima Roma sur les rebonds des arrières : 22e sur 35, moyenne."
+    ],
+    "forme3": [
+     1,
+     3
+    ],
+    "froid": 1,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 67 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ],
+    "absence": "Si Pacevičius ne joue toujours pas (5,0 rebonds et 21 minutes par match), il y a plus de rebonds à prendre."
+   },
+   {
+    "ligue": "EC",
+    "match": "SIA@MRO",
+    "equipes": [
+     "Siauliai",
+     "Maxima Roma"
+    ],
+    "tipoff_utc": "2026-12-29T19:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Dayvion Mcknight",
+    "equipe": "Siauliai",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.5,
+    "chance": 60.2,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     7,
+     11
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      7,
+      11
+     ]
+    ],
+    "minutes": 24,
+    "pourquoi": "Il tourne à 11 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 25 minutes.",
+    "details": [
+     "Moyenne : 13,8 points sur ses 5 derniers matchs, 11 sur 10.",
+     "Défense de Maxima Roma sur les points des arrières : 17e sur 35, moyenne.",
+     "À savoir : sur ses 11 derniers matchs, il ne l'a fait que 7 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 60 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ],
+    "absence": "Si Pacevičius ne joue toujours pas (10,1 points et 21 minutes par match), il devrait prendre plus de tirs."
+   },
+   {
+    "ligue": "EC",
+    "match": "SIA@MRO",
+    "equipes": [
+     "Siauliai",
+     "Maxima Roma"
+    ],
+    "tipoff_utc": "2026-12-29T19:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Dovydas Romančenko",
+    "equipe": "Siauliai",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.44,
+    "chance": 59.7,
+    "texte": "plus de 4,5 points",
+    "reel": [
+     6,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      6,
+      10
+     ]
+    ],
+    "minutes": 20,
+    "pourquoi": "Il tourne à 6,9 points par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 19 minutes.",
+    "peu": true,
+    "details": [
+     "Moyenne : 6,6 points sur ses 5 derniers matchs, 6,9 sur 10.",
+     "Défense de Maxima Roma sur les points des ailiers : 13e sur 35, moyenne."
+    ],
+    "forme3": [
+     1,
+     3
+    ],
+    "froid": 1,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 59 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ],
+    "absence": "Si Pacevičius ne joue toujours pas (10,1 points et 21 minutes par match), il devrait prendre plus de tirs."
+   },
+   {
+    "ligue": "EC",
+    "match": "SIA@MRO",
+    "equipes": [
+     "Siauliai",
+     "Maxima Roma"
+    ],
+    "tipoff_utc": "2026-12-29T19:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Carl Wheatle",
+    "equipe": "Maxima Roma",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.3,
+    "chance": 76.1,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     15,
+     19
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      19
+     ]
+    ],
+    "minutes": 21,
+    "pourquoi": "Il tourne à 4,5 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 20 minutes.",
+    "details": [
+     "Moyenne : 5 rebonds sur ses 5 derniers matchs, 4,5 sur 10.",
+     "Défense de Siauliai sur les rebonds des ailiers : 8e sur 35, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
    }
   ]
  },
- "maj": "2026-12-29T13:42Z"
+ "maj": "2026-12-29T13:45Z"
 }
