@@ -43,4 +43,7 @@ jobs:
         run: |
           python3 .github/veille/demander.py 27/betclic.json || { echo "aucun recalcul à demander"; exit 0; }
           if [ -z "$CLE" ]; then echo "pas de clé CLE_VEILLE : recalcul fait par la tâche avant le match"; exit 0; fi
+          # un recalcul en échec depuis moins d'une heure n'est pas redemandé (minutes GitHub limitées)
+          U=https://api.github.com/repos/cosmateur-a11y/algo-nba-app/actions/workflows/recalcul.yml
+          curl -sS -H "Authorization: Bearer $CLE" "$U/runs?per_page=1" | python3 -c "import json,sys;from datetime import datetime as d,timezone as z;r=(json.load(sys.stdin).get('workflow_runs') or [{}])[0];a=(d.now(z.utc)-d.fromisoformat(r['created_at'].replace('Z','+00:00'))).total_seconds() if r else 9e9;sys.exit(1 if r and (r['status']!='completed' or r['conclusion']!='success' and a<3600) else 0)" || { echo "recalcul déjà en cours ou en échec récent"; exit 0; }
           curl -sS -f -X POST -H "Authorization: Bearer $CLE" -H "Accept: application/vnd.github+json" https://api.github.com/repos/cosmateur-a11y/algo-nba-app/actions/workflows/recalcul.yml/dispatches -d '{"ref":"main"}' && echo "recalcul demandé"
