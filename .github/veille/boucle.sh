@@ -8,6 +8,7 @@ for n in $(seq 1 "$N"); do
   echo "=== passage $n à $(date -u +%H:%M:%S)"
   for i in 1 2 3; do
     git fetch -q origin main && git reset -q --hard origin/main
+    python3 .github/veille/json_ok.py . >/dev/null || { git fetch -q --deepen=30 origin main; python3 .github/veille/json_ok.py . --reparer; }
     timeout 240 python3 .github/veille/veille.py . || echo "veille en échec"
     git add 27; git diff --cached --quiet && { echo "rien à publier"; break; }
     m="Veille : effectifs"; [ "$(git diff --cached --name-only)" = "27/veille_etat.json" ] && m="Veille : contrôle, rien de neuf"; git commit -q -m "$m $(date -u +%H:%M)"; git push -q && break
