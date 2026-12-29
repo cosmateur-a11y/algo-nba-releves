@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T20:50Z",
- "lu_paris": "29/12 21h50",
+ "lu_utc": "2026-12-29T21:02Z",
+ "lu_paris": "29/12 22h02",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 03:45 PM ET + ESPN",
  "matchs": [
@@ -46857,6 +46857,26 @@
      ],
      "manques": 6,
      "important": false
+    },
+    {
+     "joueur": "Jayson Kent",
+     "equipe": "Portland Trail Blazers",
+     "moy": [
+      5.4,
+      2.7,
+      0.3,
+      17.8
+     ],
+     "manques": 0,
+     "important": false,
+     "statut": "incertain",
+     "source": "rapport NBA",
+     "detail": "rapport de 29/12 04:00 PM ET",
+     "veille": "2026-12-29T21:02Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-29T21:02Z"
+     }
     }
    ],
    "score_m20": [
@@ -47668,6 +47688,15 @@
      "connu": true,
      "quand": "2026-12-29T19:35Z",
      "eviter": []
+    },
+    {
+     "joueur": "Jayson Kent",
+     "equipe": "Portland Trail Blazers",
+     "etat": "incertain",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-29T21:02Z",
+     "eviter": []
     }
    ]
   },
@@ -48173,9 +48202,9 @@
     {
      "joueur": "Jaylen Brown",
      "equipe": "Philadelphia 76ers",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Brown (hamstring) is questionable for Tuesday's game against Sacramento due to left hamstring injury management.",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "rapport de 29/12 04:00 PM ET",
      "moy": [
       19.9,
       5.5,
@@ -48185,9 +48214,10 @@
      "manques": 0,
      "important": true,
      "change": {
-      "avant": "présent",
-      "quand": "2026-12-29T18:09Z"
-     }
+      "avant": "incertain",
+      "quand": "2026-12-29T21:02Z"
+     },
+     "veille": "2026-12-29T21:02Z"
     },
     {
      "joueur": "Joel Embiid",
@@ -48801,7 +48831,21 @@
      "moyenne": null
     }
    ],
+   "a_recalculer": {
+    "Jaylen Brown": [
+     "Philadelphia 76ers",
+     "absent"
+    ]
+   },
    "infos": [
+    {
+     "joueur": "Jaylen Brown",
+     "equipe": "Philadelphia 76ers",
+     "etat": "absent",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-29T21:02Z"
+    },
     {
      "joueur": "Keegan Murray",
      "equipe": "Sacramento Kings",
@@ -48817,24 +48861,6 @@
      "motif": "",
      "connu": true,
      "quand": "2026-12-29T19:35Z"
-    },
-    {
-     "joueur": "Jaylen Brown",
-     "equipe": "Philadelphia 76ers",
-     "etat": "incertain",
-     "motif": "",
-     "source": "rapport NBA, RotoWire",
-     "quand": "2026-12-29T18:09Z",
-     "eviter": [
-      [
-       "Kentavious Caldwell-Pope",
-       "pts"
-      ],
-      [
-       "Anfernee Simons",
-       "pts"
-      ]
-     ]
     },
     {
      "joueur": "Joel Embiid",
