@@ -1,7 +1,12 @@
 {
  "date": "2026-12-29",
+<<<<<<< Updated upstream
  "lu_utc": "2026-12-29T19:26Z",
  "lu_paris": "29/12 20h26",
+=======
+ "lu_utc": "2026-12-29T19:25Z",
+ "lu_paris": "29/12 20h25",
+>>>>>>> Stashed changes
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 01:00 PM ET + ESPN",
  "matchs": [
@@ -5530,7 +5535,17 @@
      "quand": "2026-12-29T06:36Z"
     }
    ],
-   "pm": []
+   "pm": [],
+   "infos": [
+    {
+     "joueur": "Will Johnston",
+     "equipe": "Sydney Kings",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    }
+   ]
   },
   {
    "ligue": "EC",
@@ -7459,7 +7474,41 @@
       "G"
      ]
     ]
-   }
+   },
+   "infos": [
+    {
+     "joueur": "DeVante Jones",
+     "equipe": "London Lions",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Jerrick Harding",
+     "equipe": "Turk Telekom",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Shaquielle McKissic",
+     "equipe": "Turk Telekom",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Tarik Phillip",
+     "equipe": "London Lions",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    }
+   ]
   },
   {
    "ligue": "BBL",
@@ -9493,7 +9542,17 @@
      "Terrell Harris": -3.6
     }
    },
-   "pm": []
+   "pm": [],
+   "infos": [
+    {
+     "joueur": "Terrell Harris",
+     "equipe": "TBB Trier",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    }
+   ]
   },
   {
    "ligue": "EL",
@@ -11508,6 +11567,22 @@
      "quand": "2026-12-29T14:05Z"
     },
     {
+     "joueur": "Guerschon Yabusele",
+     "equipe": "Panathinaikos",
+     "etat": "absent",
+     "motif": "injury report",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Nigel Hayes-Davies",
+     "equipe": "Panathinaikos",
+     "etat": "absent",
+     "motif": "injury report",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
      "joueur": "Shane Larkin",
      "equipe": "Fenerbahçe",
      "etat": "absent",
@@ -11549,6 +11624,14 @@
        ]
       ]
      }
+    },
+    {
+     "joueur": "Sylvain Francisco",
+     "equipe": "Panathinaikos",
+     "etat": "absent",
+     "motif": "raisons personnelles, pas du voyage",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
     }
    ]
   },
@@ -13705,7 +13788,40 @@
       "G"
      ]
     ]
-   }
+   },
+   "infos": [
+    {
+     "joueur": "Darius Brown II",
+     "equipe": "Dolomiti Energia Trento",
+     "etat": "absent",
+     "motif": "lésion au mollet",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "vus": [
+      [
+       "Charlie Brown Jr.",
+       "pts",
+       11.1,
+       24.7,
+       3
+      ],
+      [
+       "Charlie Brown Jr.",
+       "pas",
+       2.4,
+       7.3,
+       3
+      ],
+      [
+       "Quincy Olivari",
+       "pts",
+       15.0,
+       19.7,
+       3
+      ]
+     ]
+    }
+   ]
   },
   {
    "ligue": "EC",
@@ -15702,7 +15818,33 @@
       "F"
      ]
     ]
-   }
+   },
+   "infos": [
+    {
+     "joueur": "Cedi Osman",
+     "equipe": "PAOK",
+     "etat": "absent",
+     "motif": "ménisque, retour en février",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "vus": [
+      [
+       "Nikos Chougkaz",
+       "pts",
+       1.5,
+       6.8,
+       5
+      ],
+      [
+       "Kyle Alexander",
+       "pts",
+       7.0,
+       11.6,
+       5
+      ]
+     ]
+    }
+   ]
   },
   {
    "ligue": "EC",
@@ -17666,7 +17808,41 @@
       "G"
      ]
     ]
-   }
+   },
+   "infos": [
+    {
+     "joueur": "Tyrese Samuel",
+     "equipe": "JL Bourg",
+     "etat": "absent",
+     "motif": "parti le 14/12",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Ryan Mikesell",
+     "equipe": "Bv Chemnitz 99",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Stefan Smith",
+     "equipe": "Bv Chemnitz 99",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Tyger Campbell",
+     "equipe": "JL Bourg",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    }
+   ]
   },
   {
    "ligue": "BBL",
@@ -23906,6 +24082,30 @@
    },
    "infos": [
     {
+     "joueur": "Marcelinho Huertas",
+     "equipe": "La Laguna Tenerife",
+     "etat": "absent",
+     "motif": "n'est plus au club",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "vus": [
+      [
+       "Jaime Fernández",
+       "pas",
+       1.7,
+       4.8,
+       4
+      ],
+      [
+       "Bruno Fitipaldo",
+       "pas",
+       3.8,
+       4.7,
+       3
+      ]
+     ]
+    },
+    {
      "joueur": "Sir'Jabari Rice",
      "equipe": "Reyer Venezia",
      "etat": "absent",
@@ -28075,7 +28275,17 @@
      "Lucas Beaufort": 2.8
     }
    },
-   "pm": []
+   "pm": [],
+   "infos": [
+    {
+     "joueur": "Nick Ongenda",
+     "equipe": "Baxi Manresa",
+     "etat": "absent",
+     "motif": "blessé",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    }
+   ]
   },
   {
    "ligue": "EC",
@@ -30330,7 +30540,25 @@
      "Carl Wheatle": -3.8
     }
    },
-   "pm": []
+   "pm": [],
+   "infos": [
+    {
+     "joueur": "Kassim Nicholson",
+     "equipe": "Siauliai",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Martynas Pacevičius",
+     "equipe": "Siauliai",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    }
+   ]
   },
   {
    "ligue": "EL",
@@ -32471,7 +32699,26 @@
      "AJ Lawson": -3.4
     }
    },
-   "pm": []
+   "pm": [],
+   "infos": [
+    {
+     "joueur": "Jasiel Rivero",
+     "equipe": "Valencia Basket",
+     "etat": "incertain",
+     "motif": "décidé au dernier moment",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": []
+    },
+    {
+     "joueur": "Zacharie Perrin",
+     "equipe": "Baskonia Vitoria",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    }
+   ]
   },
   {
    "ligue": "EL",
@@ -34599,7 +34846,63 @@
      "Nikola Tanaskovic": -2.4,
      "Antonio Reeves": -2.7
     }
-   }
+   },
+   "infos": [
+    {
+     "joueur": "Luca Vildoza",
+     "equipe": "KK Partizan",
+     "etat": "absent",
+     "motif": "injury report",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Maodo Lo",
+     "equipe": "Zalgiris Kaunas",
+     "etat": "absent",
+     "motif": "pas du voyage",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Vanja Marinkovic",
+     "equipe": "KK Partizan",
+     "etat": "absent",
+     "motif": "injury report",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Lamar Stevens",
+     "equipe": "KK Partizan",
+     "etat": "incertain",
+     "motif": "décidé au dernier moment",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": [
+      [
+       "Tonye Jekiri",
+       "pts"
+      ]
+     ]
+    },
+    {
+     "joueur": "Arnas Butkevicius",
+     "equipe": "Zalgiris Kaunas",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Nikola Tanaskovic",
+     "equipe": "KK Partizan",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    }
+   ]
   },
   {
    "ligue": "EL",
@@ -36746,6 +37049,46 @@
    },
    "infos": [
     {
+     "joueur": "Davion Mintz",
+     "equipe": "BC Dubai",
+     "etat": "absent",
+     "motif": "injury report",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Facundo Campazzo",
+     "equipe": "Real Madrid",
+     "etat": "absent",
+     "motif": "côte cassée",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "vus": [
+      [
+       "Andres Feliz",
+       "pts",
+       12.6,
+       15.4,
+       5
+      ],
+      [
+       "Sergio Llull",
+       "pas",
+       1.4,
+       3.0,
+       4
+      ]
+     ]
+    },
+    {
+     "joueur": "McKinley Wright IV",
+     "equipe": "BC Dubai",
+     "etat": "absent",
+     "motif": "pas joué depuis 4 journées",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
      "joueur": "Timothe Luwawu",
      "equipe": "Real Madrid",
      "etat": "absent",
@@ -38306,6 +38649,51 @@
        ]
       ]
      }
+    },
+    {
+     "joueur": "Baba Miller",
+     "equipe": "LA Clippers",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": [
+      [
+       "Brook Lopez",
+       "reb"
+      ],
+      [
+       "Brandon Ingram",
+       "reb"
+      ]
+     ]
+    },
+    {
+     "joueur": "Isaiah Jackson",
+     "equipe": "LA Clippers",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": []
+    },
+    {
+     "joueur": "Jarace Walker",
+     "equipe": "Indiana Pacers",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": []
+    },
+    {
+     "joueur": "Pascal Siakam",
+     "equipe": "Indiana Pacers",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": []
     }
    ]
   },
@@ -39831,6 +40219,30 @@
    },
    "infos": [
     {
+     "joueur": "Aaron Wiggins",
+     "equipe": "Atlanta Hawks",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "vus": [
+      [
+       "Luguentz Dort",
+       "pts",
+       9.7,
+       13.8,
+       5
+      ],
+      [
+       "Kingston Flemings",
+       "pts",
+       8.4,
+       12.4,
+       5
+      ]
+     ]
+    },
+    {
      "joueur": "Dailyn Swain",
      "equipe": "Chicago Bulls",
      "etat": "absent",
@@ -39839,12 +40251,76 @@
      "quand": "2026-12-29T16:18Z"
     },
     {
+     "joueur": "Jalen Smith",
+     "equipe": "Chicago Bulls",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "vus": [
+      [
+       "Patrick Williams",
+       "pts",
+       5.7,
+       9.6,
+       5
+      ],
+      [
+       "Matas Buzelis",
+       "reb",
+       4.5,
+       5.9,
+       7
+      ],
+      [
+       "Isaac Okoro",
+       "reb",
+       2.5,
+       3.7,
+       7
+      ],
+      [
+       "Patrick Williams",
+       "reb",
+       2.7,
+       3.8,
+       5
+      ]
+     ]
+    },
+    {
+     "joueur": "Jaylin Sellers",
+     "equipe": "Chicago Bulls",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
      "joueur": "Rafael Castro",
      "equipe": "Atlanta Hawks",
      "etat": "absent",
      "motif": "",
      "source": "rapport NBA",
      "quand": "2026-12-29T17:09Z"
+    },
+    {
+     "joueur": "Corey Kispert",
+     "equipe": "Atlanta Hawks",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": []
+    },
+    {
+     "joueur": "Nic Claxton",
+     "equipe": "Chicago Bulls",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": []
     },
     {
      "joueur": "Zach Collins",
@@ -41194,7 +41670,105 @@
       "G"
      ]
     ]
-   }
+   },
+   "infos": [
+    {
+     "joueur": "Coby White",
+     "equipe": "Charlotte Hornets",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "vus": [
+      [
+       "Dennis Schroder",
+       "pts",
+       6.5,
+       14.3,
+       3
+      ],
+      [
+       "Dennis Schroder",
+       "pas",
+       2.7,
+       6.0,
+       3
+      ],
+      [
+       "Christian Anderson",
+       "pas",
+       2.8,
+       3.7,
+       3
+      ]
+     ]
+    },
+    {
+     "joueur": "Goga Bitadze",
+     "equipe": "Orlando Magic",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "vus": [
+      [
+       "Nikola Vucevic",
+       "reb",
+       4.1,
+       7.2,
+       6
+      ]
+     ]
+    },
+    {
+     "joueur": "Jase Richardson",
+     "equipe": "Orlando Magic",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": []
+    },
+    {
+     "joueur": "Moussa Diabate",
+     "equipe": "Charlotte Hornets",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": [
+      [
+       "Naz Reid",
+       "pts"
+      ],
+      [
+       "Ryan Kalkbrenner",
+       "reb"
+      ],
+      [
+       "Tidjane Salaun",
+       "pts"
+      ],
+      [
+       "Hannes Steinbach",
+       "pts"
+      ],
+      [
+       "Hannes Steinbach",
+       "reb"
+      ]
+     ]
+    },
+    {
+     "joueur": "Naz Reid",
+     "equipe": "Charlotte Hornets",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": []
+    }
+   ]
   },
   {
    "match": "MIL@OKC",
@@ -41980,6 +42554,91 @@
     ]
    },
    "infos": [
+    {
+     "joueur": "Ajay Mitchell",
+     "equipe": "Oklahoma City Thunder",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "vus": [
+      [
+       "Jared McCain",
+       "pts",
+       14.8,
+       22.1,
+       7
+      ],
+      [
+       "Shai Gilgeous-Alexander",
+       "pts",
+       30.3,
+       32.3,
+       6
+      ],
+      [
+       "Nikola Topic",
+       "pas",
+       0.8,
+       2.7,
+       6
+      ],
+      [
+       "Bennett Stirtz",
+       "pas",
+       1.6,
+       3.1,
+       7
+      ]
+     ]
+    },
+    {
+     "joueur": "Jaylin Williams",
+     "equipe": "Oklahoma City Thunder",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Kam Jones",
+     "equipe": "Milwaukee Bucks",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Kyle Kuzma",
+     "equipe": "Milwaukee Bucks",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "vus": [
+      [
+       "Ousmane Dieng",
+       "pts",
+       5.1,
+       8.6,
+       5
+      ],
+      [
+       "Kel'el Ware",
+       "pts",
+       11.0,
+       14.4,
+       7
+      ],
+      [
+       "Nate Ament",
+       "pts",
+       6.3,
+       9.3,
+       6
+      ]
+     ]
+    },
     {
      "joueur": "Ryan Rollins",
      "equipe": "Milwaukee Bucks",
@@ -43279,7 +43938,33 @@
       "G"
      ]
     ]
-   }
+   },
+   "infos": [
+    {
+     "joueur": "Kyrie Irving",
+     "equipe": "Dallas Mavericks",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "vus": [
+      [
+       "Walter Clayton Jr.",
+       "pts",
+       5.8,
+       8.9,
+       10
+      ],
+      [
+       "Max Christie",
+       "pts",
+       5.9,
+       8.3,
+       9
+      ]
+     ]
+    }
+   ]
   },
   {
    "match": "SAS@MEM",
@@ -44908,6 +45593,56 @@
      "manque": 9,
      "moyenne": 8.5
     }
+   ],
+   "infos": [
+    {
+     "joueur": "Kris Murray",
+     "equipe": "Memphis Grizzlies",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": [
+      [
+       "Cedric Coward",
+       "reb"
+      ],
+      [
+       "Jerami Grant",
+       "reb"
+      ]
+     ]
+    },
+    {
+     "joueur": "Victor Wembanyama",
+     "equipe": "San Antonio Spurs",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": [
+      [
+       "Julian Champagnie",
+       "pts"
+      ],
+      [
+       "Julian Champagnie",
+       "reb"
+      ],
+      [
+       "Carter Bryant",
+       "pts"
+      ],
+      [
+       "Carter Bryant",
+       "reb"
+      ],
+      [
+       "Luke Kornet",
+       "pts"
+      ]
+     ]
+    }
    ]
   },
   {
@@ -46297,6 +47032,17 @@
      "manque": 26,
      "moyenne": 20.9
     }
+   ],
+   "infos": [
+    {
+     "joueur": "Donovan Clingan",
+     "equipe": "Portland Trail Blazers",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": []
+    }
    ]
   },
   {
@@ -47431,6 +48177,22 @@
    },
    "infos": [
     {
+     "joueur": "Keegan Murray",
+     "equipe": "Sacramento Kings",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Leaky Black",
+     "equipe": "Sacramento Kings",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
      "joueur": "Jaylen Brown",
      "equipe": "Philadelphia 76ers",
      "etat": "incertain",
@@ -47445,6 +48207,62 @@
       [
        "Anfernee Simons",
        "pts"
+      ]
+     ]
+    },
+    {
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": [
+      [
+       "LeBron James",
+       "pts"
+      ],
+      [
+       "Jabari Walker",
+       "pts"
+      ],
+      [
+       "Adem Bona",
+       "pts"
+      ],
+      [
+       "Adem Bona",
+       "reb"
+      ]
+     ]
+    },
+    {
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": [
+      [
+       "Joel Embiid",
+       "pts"
+      ],
+      [
+       "Jabari Walker",
+       "pts"
+      ],
+      [
+       "Jabari Walker",
+       "reb"
+      ],
+      [
+       "Adem Bona",
+       "pts"
+      ],
+      [
+       "Adem Bona",
+       "reb"
       ]
      ]
     }
@@ -48671,7 +49489,39 @@
      "passes": 8.0,
      "sur": false
     }
-   }
+   },
+   "infos": [
+    {
+     "joueur": "Luka Doncic",
+     "equipe": "Los Angeles Lakers",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z",
+     "eviter": [
+      [
+       "Matisse Thybulle",
+       "pts"
+      ],
+      [
+       "Austin Reaves",
+       "pts"
+      ],
+      [
+       "Austin Reaves",
+       "pas"
+      ],
+      [
+       "Quentin Grimes",
+       "pts"
+      ],
+      [
+       "Quentin Grimes",
+       "pas"
+      ]
+     ]
+    }
+   ]
   },
   {
    "ligue": "NBL",
@@ -54199,7 +55049,33 @@
      "Arnas Velicka": -3.4,
      "Harry Rouhliadeff": -5.6
     }
-   }
+   },
+   "infos": [
+    {
+     "joueur": "Flynn Cameron",
+     "equipe": "Adelaide 36ers",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Jacob Holt",
+     "equipe": "Brisbane Bullets",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    },
+    {
+     "joueur": "Keanu Rasmussen",
+     "equipe": "Adelaide 36ers",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:25Z"
+    }
+   ]
   },
   {
    "ligue": "ACB",
@@ -83422,7 +84298,7 @@
      "etat": "incertain",
      "motif": "",
      "source": "basketguru.fr",
-     "quand": "2026-12-29T18:50Z",
+     "quand": "2026-12-29T14:05Z",
      "eviter": []
     }
    ]
@@ -94448,7 +95324,7 @@
      "etat": "incertain",
      "motif": "",
      "source": "basketguru.fr",
-     "quand": "2026-12-29T14:06Z",
+     "quand": "2026-12-29T14:05Z",
      "eviter": [
       [
        "Jeremy Morgan",

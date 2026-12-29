@@ -47,23 +47,33 @@ def eviter(m, prof, nom, equipe):
 
 def poser(b, depot):
     d = Path(depot) / "27"; I = lire(d / "infos_match.json", {}); V = {}; P = {}; E = lire(d / "effets_match.json", {}); memo = {}; hier = (utc() - timedelta(hours=30)).strftime("%Y-%m-%dT%H:%M"); E = {c: v for c, v in E.items() if c.split(":", 2)[2] > hier}
-    for q, lg, mt, tip, eq, nom, avant, apres, src, _ in lire(d / "veille.json", {"changements": []})["changements"]:
+    VJ = lire(d / "veille.json", {"changements": []})
+    for q, lg, mt, tip, eq, nom, avant, apres, src, _ in VJ["changements"]:
         V.setdefault(f"{lg}:{mt}:{tip[:16]}", []).append({"joueur": nom, "equipe": eq, "etat": {"présent": "revient"}.get(apres, apres), "motif": "", "source": src, "quand": q})
     for m in b["matchs"]:
         m.pop("infos", None); k = cle(m); R = {}
         for x in sorted(I.get(k, []) + V.get(k, []), key=lambda x: x["quand"]):
             a = R.get(profite.simple(x["joueur"])); y = dict(x)
-            if a and a["etat"] == y["etat"] and not y["motif"]: y["motif"] = a["motif"]
+            if a and a["etat"] == y["etat"]: y["motif"] = y["motif"] or a["motif"]; y["quand"] = a["quand"]      # même nouvelle revue plus tard : garder la première heure
             if not y["motif"]: y["motif"] = next((s["statut"].split("(", 1)[1].rstrip(")") for s in m.get("absents") or [] if s["joueur"] == x["joueur"] and "(" in s["statut"]), "")
             y["motif"] = FR.get(y["motif"].strip().lower(), y["motif"])
             R[profite.simple(x["joueur"])] = y
+        # 2.36 (29/12 20h24) : absents déjà connus des matchs à venir dans les 14 h, sinon le fil ne montre que les changements ; heure = première fois vue ; pas ceux absents depuis plus de 5 matchs
+        if m["tipoff_utc"][:16] < (utc() + timedelta(hours=14)).strftime("%Y-%m-%dT%H:%M"):
+            deja = E.setdefault(k, {"prevus": {}, "effets": {}}).setdefault("connus", {})
+            for a in m.get("absents") or []:
+                n, s = profite.simple(a["joueur"]), a["statut"].lower()
+                if n in R or not a.get("moy") or a["moy"][3] < 12 or a.get("manques", 99) > 5: continue
+                mot = a["statut"].split("(", 1)[1].rstrip(")") if "(" in a["statut"] else ""; etat = "verifier" if s.startswith("absent au dernier") else "absent" if s.startswith(("out", "douteux", "doubtful", "absent", "forfait")) else "incertain"
+                if deja.get(n, ["", ""])[1] != etat: deja[n] = [utc().strftime("%Y-%m-%dT%H:%MZ"), etat]
+                R[n] = {"joueur": a["joueur"], "equipe": a["equipe"], "etat": etat, "motif": "absent au dernier match" if etat == "verifier" else FR.get(mot.strip().lower(), mot), "connu": True, "quand": deja[n][0]}
         F = effets(E, k, R.values(), prevus(m, d, b.get("date"), memo))
         if not R: continue
         lg = m.get("ligue") or "NBA"; f = d / f"{profite.FIC.get(lg)}.json"; prof = P.get(lg) or P.setdefault(lg, lire(f, {"joueurs": [], "equipes": [], "matchs": []}))
         for y in R.values():
             if y["etat"] in ("incertain", "diminue"): y["eviter"] = eviter(m, prof, y["joueur"], y["equipe"])
             z = profite.simple(y["joueur"])
-            if z in F: y["effets"] = F[z]
+            if z in F: y["effets"] = {**F[z], "L": [t for t in F[z]["L"] if max(t[2], t[3]) >= profite.BAS[t[1]]]}
             vus = [[n, *p[:4]] for n, L in (m.get("profite") or {}).items() for p in L if profite.simple(p[4]) == z]
             if vus and y["etat"] == "absent": y["vus"] = sorted(vus, key=lambda t: t[2] - t[3])[:4]
         m["infos"] = sorted(R.values(), key=lambda y: (ETATS.index(y["etat"]), y["joueur"]))

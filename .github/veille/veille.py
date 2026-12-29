@@ -131,7 +131,9 @@ def main(depot, essai=False):
     panne = {s: v for s, v in etat.items() if (v == "ok") != (J["sources"].get(s, "ok") == "ok")}
     for x in neufs: print(f"{x[0]} {x[1]} : {x[4]} ({x[3]}, {x[8]} min) {x[5]} -> {x[6]} [{x[7]}]")
     print("SOURCES :", etat, "|", len(venir), "matchs suivis | changements :", len(neufs))
-    if essai or not (neufs or panne): return bool(neufs)
+    if essai: return bool(neufs)
+    (d / "veille_etat.json").write_text(json.dumps({"controle": f"{NOW:%Y-%m-%dT%H:%MZ}", "matchs": len(venir), "sources": etat, "changements": len(neufs)}, ensure_ascii=False))      # 2.36 : « dernier contrôle » du fil d'actu
+    if not (neufs or panne): return False
     J.update(maj=f"{NOW:%Y-%m-%dT%H:%MZ}", sources=etat); J["changements"] = ([[J["maj"], *x] for x in neufs] + J["changements"])[:200]; (d / "veille.json").write_text(json.dumps(J, ensure_ascii=False, indent=1))
     if neufs:
         import infos_match; infos_match.poser(B, depot)

@@ -10,7 +10,7 @@ for n in $(seq 1 "$N"); do
     git fetch -q origin main && git reset -q --hard origin/main
     timeout 240 python3 .github/veille/veille.py . || echo "veille en échec"
     git add 27; git diff --cached --quiet && { echo "rien à publier"; break; }
-    git commit -q -m "Veille : effectifs $(date -u +%H:%M)"; git push -q && break
+    m="Veille : effectifs"; [ "$(git diff --cached --name-only)" = "27/veille_etat.json" ] && m="Veille : contrôle, rien de neuf"; git commit -q -m "$m $(date -u +%H:%M)"; git push -q && break
   done
   if python3 .github/veille/demander.py 27/betclic.json; then
     if [ -z "$CLE" ]; then echo "pas de clé CLE_VEILLE : recalcul fait avant le match"
