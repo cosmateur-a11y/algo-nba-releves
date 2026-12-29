@@ -2099,6 +2099,125 @@
     ]
    },
    {
+    "match": "LAC@IND",
+    "equipes": [
+     "LA Clippers",
+     "Indiana Pacers"
+    ],
+    "tipoff_utc": "2026-12-30T00:00:00Z",
+    "doutes": [
+     "Pascal Siakam"
+    ],
+    "type": "joueur",
+    "cible": "Aaron Nesmith",
+    "equipe": "Indiana Pacers",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.25,
+    "chance": 70.0,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     13,
+     20
+    ],
+    "dix": [
+     6,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      13,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 3,3 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 31 minutes.",
+    "details": [
+     "Moyenne : 2,8 rebonds sur ses 5 derniers matchs, 3,3 sur 10.",
+     "Défense de LA Clippers sur les rebonds des arrières : 16e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "match": "LAC@IND",
+    "equipes": [
+     "LA Clippers",
+     "Indiana Pacers"
+    ],
+    "tipoff_utc": "2026-12-30T00:00:00Z",
+    "doutes": [
+     "Pascal Siakam"
+    ],
+    "type": "joueur",
+    "cible": "Brook Lopez",
+    "equipe": "LA Clippers",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.44,
+    "chance": 66.5,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     11,
+     20
+    ],
+    "dix": [
+     5,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      11,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 11 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 25 minutes.",
+    "details": [
+     "Moyenne : 17,2 points sur ses 5 derniers matchs, 11 sur 10.",
+     "Défense de Indiana Pacers sur les points des pivots : 15e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 11 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "chance de 66 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ]
+   },
+   {
     "match": "CHI@ATL",
     "equipes": [
      "Chicago Bulls",
@@ -2327,125 +2446,6 @@
     "contre": [
      "chance de 69 % (il en faut 70)",
      "défense adverse fermée à son poste"
-    ]
-   },
-   {
-    "match": "LAC@IND",
-    "equipes": [
-     "LA Clippers",
-     "Indiana Pacers"
-    ],
-    "tipoff_utc": "2026-12-30T00:00:00Z",
-    "doutes": [
-     "Pascal Siakam"
-    ],
-    "type": "joueur",
-    "cible": "Aaron Nesmith",
-    "equipe": "Indiana Pacers",
-    "stat": "reb",
-    "cat": 1,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.25,
-    "chance": 70.0,
-    "texte": "plus de 2,5 rebonds",
-    "reel": [
-     13,
-     20
-    ],
-    "dix": [
-     6,
-     10
-    ],
-    "forme": [
-     [
-      3,
-      5
-     ],
-     [
-      6,
-      10
-     ],
-     [
-      13,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 3,3 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 31 minutes.",
-    "details": [
-     "Moyenne : 2,8 rebonds sur ses 5 derniers matchs, 3,3 sur 10.",
-     "Défense de LA Clippers sur les rebonds des arrières : 16e sur 30, moyenne.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "sous la ligne dans ses 3 derniers matchs"
-    ]
-   },
-   {
-    "match": "LAC@IND",
-    "equipes": [
-     "LA Clippers",
-     "Indiana Pacers"
-    ],
-    "tipoff_utc": "2026-12-30T00:00:00Z",
-    "doutes": [
-     "Pascal Siakam"
-    ],
-    "type": "joueur",
-    "cible": "Brook Lopez",
-    "equipe": "LA Clippers",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 9.5,
-    "cote": 1.44,
-    "chance": 66.5,
-    "texte": "plus de 9,5 points",
-    "reel": [
-     11,
-     20
-    ],
-    "dix": [
-     5,
-     10
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      5,
-      10
-     ],
-     [
-      11,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 11 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 25 minutes.",
-    "details": [
-     "Moyenne : 17,2 points sur ses 5 derniers matchs, 11 sur 10.",
-     "Défense de Indiana Pacers sur les points des pivots : 15e sur 30, moyenne.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 11 fois."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "chance de 66 % (il en faut 70)",
-     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
     ]
    },
    {
@@ -3871,5 +3871,5 @@
    }
   ]
  },
- "maj": "2026-12-29T22:28Z"
+ "maj": "2026-12-29T22:35Z"
 }
