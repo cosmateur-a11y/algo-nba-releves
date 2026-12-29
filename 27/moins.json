@@ -945,393 +945,6 @@
     ]
    },
    {
-    "ligue": "EC",
-    "match": "TEN@VEN",
-    "equipes": [
-     "La Laguna Tenerife",
-     "Reyer Venezia"
-    ],
-    "tipoff_utc": "2026-12-29T19:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Glynn Watson",
-    "equipe": "Reyer Venezia",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 9.5,
-    "cote": 1.21,
-    "chance": 71.5,
-    "texte": "plus de 9,5 points",
-    "reel": [
-     9,
-     11
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      8,
-      10
-     ],
-     [
-      9,
-      11
-     ]
-    ],
-    "minutes": 25,
-    "pourquoi": "Si Candi (arrière) ne joue toujours pas, il devrait prendre plus de tirs. Il est prévu à environ 23 minutes.",
-    "details": [
-     "Moyenne : 16,4 points sur ses 5 derniers matchs, 15,3 sur 10. Il lui en faut 10.",
-     "Défense de La Laguna Tenerife sur les points des arrières : 10e sur 35, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 11 derniers matchs, il ne l'a fait que 9 fois."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-    "contre": [
-     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-     "défense adverse fermée à son poste"
-    ],
-    "absence": "Si Candi (arrière) ne joue toujours pas, il devrait prendre plus de tirs."
-   },
-   {
-    "ligue": "EC",
-    "match": "TEN@VEN",
-    "equipes": [
-     "La Laguna Tenerife",
-     "Reyer Venezia"
-    ],
-    "tipoff_utc": "2026-12-29T19:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Kyran Ky Bowman",
-    "equipe": "Reyer Venezia",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 4.5,
-    "cote": 1.27,
-    "chance": 71.0,
-    "texte": "plus de 4,5 points",
-    "reel": [
-     9,
-     12
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      7,
-      10
-     ],
-     [
-      9,
-      12
-     ]
-    ],
-    "minutes": 23,
-    "pourquoi": "Si Candi (arrière) ne joue toujours pas, il devrait prendre plus de tirs. Il est prévu à environ 23 minutes.",
-    "details": [
-     "Moyenne : 7,6 points sur ses 5 derniers matchs, 6,5 sur 10. Il lui en faut 5.",
-     "Défense de La Laguna Tenerife sur les points des arrières : 10e sur 35, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 12 derniers matchs, il ne l'a fait que 9 fois."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-    "contre": [
-     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-     "défense adverse fermée à son poste"
-    ],
-    "absence": "Si Candi (arrière) ne joue toujours pas, il devrait prendre plus de tirs."
-   },
-   {
-    "ligue": "EC",
-    "match": "TEN@VEN",
-    "equipes": [
-     "La Laguna Tenerife",
-     "Reyer Venezia"
-    ],
-    "tipoff_utc": "2026-12-29T19:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Bruno Fitipaldo",
-    "equipe": "La Laguna Tenerife",
-    "stat": "pas",
-    "cat": 2,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.34,
-    "chance": 67.6,
-    "texte": "plus de 2,5 passes",
-    "reel": [
-     6,
-     9
-    ],
-    "forme": [
-     [
-      3,
-      5
-     ],
-     [
-      6,
-      9
-     ],
-     [
-      6,
-      9
-     ]
-    ],
-    "minutes": 20,
-    "pourquoi": "Sans Huertas (arrière), il passe de 3,8 à 4,7 passes (en 3 matchs). Il est prévu à environ 18 minutes.",
-    "details": [
-     "Moyenne : 3,4 passes sur ses 5 derniers matchs, 4,1 sur 10. Il lui en faut 3.",
-     "Défense de Reyer Venezia sur les passes des arrières : 8e sur 35, fermée, ça ne l'aide pas."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-    "contre": [
-     "chance de 67 % (il en faut 70)",
-     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-     "défense adverse fermée à son poste"
-    ],
-    "absence": "Sans Huertas (arrière), il passe de 3,8 à 4,7 passes (en 3 matchs)."
-   },
-   {
-    "ligue": "EC",
-    "match": "TEN@VEN",
-    "equipes": [
-     "La Laguna Tenerife",
-     "Reyer Venezia"
-    ],
-    "tipoff_utc": "2026-12-29T19:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Jaime Fernández",
-    "equipe": "La Laguna Tenerife",
-    "stat": "pas",
-    "cat": 2,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.3,
-    "chance": 55.0,
-    "texte": "plus de 2,5 passes",
-    "reel": [
-     5,
-     10
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      5,
-      10
-     ],
-     [
-      5,
-      10
-     ]
-    ],
-    "minutes": 20,
-    "pourquoi": "Sans Huertas (arrière), il passe de 1,7 à 4,8 passes (en 4 matchs). Il est prévu à environ 14 minutes.",
-    "details": [
-     "Moyenne : 4,2 passes sur ses 5 derniers matchs, 2,9 sur 10. Il lui en faut 3.",
-     "Défense de Reyer Venezia sur les passes des arrières : 8e sur 35, fermée, ça ne l'aide pas."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-    "contre": [
-     "chance de 55 % (il en faut 70)",
-     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-     "défense adverse fermée à son poste"
-    ],
-    "absence": "Sans Huertas (arrière), il passe de 1,7 à 4,8 passes (en 4 matchs)."
-   },
-   {
-    "ligue": "EC",
-    "match": "TOR@ROS",
-    "equipes": [
-     "Derthona Basket Tortona",
-     "Rostock Seawolves"
-    ],
-    "tipoff_utc": "2026-12-29T19:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Justin Gorham",
-    "equipe": "Derthona Basket Tortona",
-    "stat": "reb",
-    "cat": 1,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.23,
-    "chance": 68.6,
-    "texte": "plus de 2,5 rebonds",
-    "reel": [
-     7,
-     11
-    ],
-    "forme": [
-     [
-      3,
-      5
-     ],
-     [
-      6,
-      10
-     ],
-     [
-      7,
-      11
-     ]
-    ],
-    "minutes": 25,
-    "pourquoi": "Il tourne à 3,5 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 25 minutes.",
-    "details": [
-     "Moyenne : 2,8 rebonds sur ses 5 derniers matchs, 3,5 sur 10.",
-     "Défense de Rostock Seawolves sur les rebonds des ailiers : 32e sur 35, ouverte, c'est bon pour lui.",
-     "À savoir : sur ses 11 derniers matchs, il ne l'a fait que 7 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "contre": [
-     "chance de 68 % (il en faut 70)",
-     "sous la ligne dans ses 3 derniers matchs"
-    ]
-   },
-   {
-    "ligue": "EC",
-    "match": "TOR@ROS",
-    "equipes": [
-     "Derthona Basket Tortona",
-     "Rostock Seawolves"
-    ],
-    "tipoff_utc": "2026-12-29T19:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Artur Konontsuk",
-    "equipe": "Rostock Seawolves",
-    "stat": "reb",
-    "cat": 1,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.42,
-    "chance": 67.8,
-    "texte": "plus de 2,5 rebonds",
-    "reel": [
-     8,
-     11
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      8,
-      10
-     ],
-     [
-      8,
-      11
-     ]
-    ],
-    "minutes": 24,
-    "pourquoi": "Il tourne à 3,5 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 23 minutes.",
-    "details": [
-     "Moyenne : 3,4 rebonds sur ses 5 derniers matchs, 3,5 sur 10.",
-     "Défense de Derthona Basket Tortona sur les rebonds des ailiers : 33e sur 35, ouverte, c'est bon pour lui."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-    "contre": [
-     "chance de 67 % (il en faut 70)",
-     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
-    ]
-   },
-   {
-    "ligue": "EC",
-    "match": "TOR@ROS",
-    "equipes": [
-     "Derthona Basket Tortona",
-     "Rostock Seawolves"
-    ],
-    "tipoff_utc": "2026-12-29T19:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "T.J. Crockett",
-    "equipe": "Rostock Seawolves",
-    "stat": "reb",
-    "cat": 1,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.38,
-    "chance": 66.7,
-    "texte": "plus de 2,5 rebonds",
-    "reel": [
-     8,
-     11
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      8,
-      10
-     ],
-     [
-      8,
-      11
-     ]
-    ],
-    "minutes": 27,
-    "pourquoi": "Il tourne à 3,8 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 27 minutes.",
-    "details": [
-     "Moyenne : 4 rebonds sur ses 5 derniers matchs, 3,8 sur 10.",
-     "Défense de Derthona Basket Tortona sur les rebonds des arrières : 14e sur 35, moyenne."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-    "contre": [
-     "chance de 66 % (il en faut 70)",
-     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
-    ]
-   },
-   {
     "ligue": "BBL",
     "match": "JEN@WUR",
     "equipes": [
@@ -1549,6 +1162,502 @@
      "plus d'une fois sous la ligne sur ses 10 derniers matchs",
      "défense adverse fermée à son poste"
     ]
+   },
+   {
+    "ligue": "EC",
+    "match": "TOR@ROS",
+    "equipes": [
+     "Derthona Basket Tortona",
+     "Rostock Seawolves"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Justin Gorham",
+    "equipe": "Derthona Basket Tortona",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.23,
+    "chance": 70.8,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     7,
+     11
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      7,
+      11
+     ]
+    ],
+    "minutes": 25,
+    "pourquoi": "Il tourne à 3,5 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 25 minutes.",
+    "details": [
+     "Moyenne : 2,8 rebonds sur ses 5 derniers matchs, 3,5 sur 10.",
+     "Défense de Rostock Seawolves sur les rebonds des ailiers : 32e sur 35, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 11 derniers matchs, il ne l'a fait que 7 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "ligue": "EC",
+    "match": "TOR@ROS",
+    "equipes": [
+     "Derthona Basket Tortona",
+     "Rostock Seawolves"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "T.J. Crockett",
+    "equipe": "Rostock Seawolves",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.38,
+    "chance": 67.2,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     8,
+     11
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      8,
+      11
+     ]
+    ],
+    "minutes": 27,
+    "pourquoi": "Il tourne à 3,8 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 27 minutes.",
+    "details": [
+     "Moyenne : 4 rebonds sur ses 5 derniers matchs, 3,8 sur 10.",
+     "Défense de Derthona Basket Tortona sur les rebonds des arrières : 14e sur 35, moyenne."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 67 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ]
+   },
+   {
+    "ligue": "EC",
+    "match": "TOR@ROS",
+    "equipes": [
+     "Derthona Basket Tortona",
+     "Rostock Seawolves"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Artur Konontsuk",
+    "equipe": "Rostock Seawolves",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.42,
+    "chance": 66.9,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     8,
+     11
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      8,
+      11
+     ]
+    ],
+    "minutes": 24,
+    "pourquoi": "Il tourne à 3,5 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 23 minutes.",
+    "details": [
+     "Moyenne : 3,4 rebonds sur ses 5 derniers matchs, 3,5 sur 10.",
+     "Défense de Derthona Basket Tortona sur les rebonds des ailiers : 33e sur 35, ouverte, c'est bon pour lui."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 66 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ]
+   },
+   {
+    "ligue": "EC",
+    "match": "TOR@ROS",
+    "equipes": [
+     "Derthona Basket Tortona",
+     "Rostock Seawolves"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Zach Copeland",
+    "equipe": "Rostock Seawolves",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.86,
+    "chance": 65.5,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     6,
+     11
+    ],
+    "forme": [
+     [
+      1,
+      5
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      6,
+      11
+     ]
+    ],
+    "minutes": 24,
+    "pourquoi": "Il tourne à 3,3 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 24 minutes.",
+    "details": [
+     "Moyenne : 1,8 rebonds sur ses 5 derniers matchs, 3,3 sur 10.",
+     "Défense de Derthona Basket Tortona sur les rebonds des arrières : 14e sur 35, moyenne."
+    ],
+    "forme3": [
+     1,
+     3
+    ],
+    "froid": 1,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 65 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "ligue": "EC",
+    "match": "TEN@VEN",
+    "equipes": [
+     "La Laguna Tenerife",
+     "Reyer Venezia"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Bruno Fitipaldo",
+    "equipe": "La Laguna Tenerife",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.34,
+    "chance": 67.6,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     6,
+     9
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      6,
+      9
+     ]
+    ],
+    "minutes": 20,
+    "pourquoi": "Sans Huertas (arrière), il passe de 3,8 à 4,7 passes (en 3 matchs). Il est prévu à environ 18 minutes.",
+    "details": [
+     "Moyenne : 3,4 passes sur ses 5 derniers matchs, 4,1 sur 10. Il lui en faut 3.",
+     "Défense de Reyer Venezia sur les passes des arrières : 8e sur 35, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 67 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "défense adverse fermée à son poste"
+    ],
+    "absence": "Sans Huertas (arrière), il passe de 3,8 à 4,7 passes (en 3 matchs)."
+   },
+   {
+    "ligue": "EC",
+    "match": "TEN@VEN",
+    "equipes": [
+     "La Laguna Tenerife",
+     "Reyer Venezia"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Jaime Fernández",
+    "equipe": "La Laguna Tenerife",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.3,
+    "chance": 55.0,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     5,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      5,
+      10
+     ]
+    ],
+    "minutes": 20,
+    "pourquoi": "Sans Huertas (arrière), il passe de 1,7 à 4,8 passes (en 4 matchs). Il est prévu à environ 14 minutes.",
+    "details": [
+     "Moyenne : 4,2 passes sur ses 5 derniers matchs, 2,9 sur 10. Il lui en faut 3.",
+     "Défense de Reyer Venezia sur les passes des arrières : 8e sur 35, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 55 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "défense adverse fermée à son poste"
+    ],
+    "absence": "Sans Huertas (arrière), il passe de 1,7 à 4,8 passes (en 4 matchs)."
+   },
+   {
+    "ligue": "EC",
+    "match": "TEN@VEN",
+    "equipes": [
+     "La Laguna Tenerife",
+     "Reyer Venezia"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Glynn Watson",
+    "equipe": "Reyer Venezia",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.21,
+    "chance": 71.5,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     9,
+     11
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ]
+    ],
+    "minutes": 25,
+    "pourquoi": "Il tourne à 15,3 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 23 minutes.",
+    "details": [
+     "Moyenne : 16,4 points sur ses 5 derniers matchs, 15,3 sur 10.",
+     "Défense de La Laguna Tenerife sur les points des arrières : 10e sur 35, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 11 derniers matchs, il ne l'a fait que 9 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "ligue": "EC",
+    "match": "TEN@VEN",
+    "equipes": [
+     "La Laguna Tenerife",
+     "Reyer Venezia"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Kyran Ky Bowman",
+    "equipe": "Reyer Venezia",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.27,
+    "chance": 71.0,
+    "texte": "plus de 4,5 points",
+    "reel": [
+     9,
+     12
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      9,
+      12
+     ]
+    ],
+    "minutes": 23,
+    "pourquoi": "Il tourne à 6,5 points par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 23 minutes.",
+    "details": [
+     "Moyenne : 7,6 points sur ses 5 derniers matchs, 6,5 sur 10.",
+     "Défense de La Laguna Tenerife sur les points des arrières : 10e sur 35, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 12 derniers matchs, il ne l'a fait que 9 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "ligue": "EL",
+    "match": "VAL@BAS",
+    "equipes": [
+     "Valencia Basket",
+     "Baskonia Vitoria"
+    ],
+    "tipoff_utc": "2026-12-29T19:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Kenan Kamenjas",
+    "equipe": "Baskonia Vitoria",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.37,
+    "chance": 67.8,
+    "texte": "plus de 4,5 points",
+    "reel": [
+     10,
+     20
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      10,
+      20
+     ]
+    ],
+    "minutes": 18,
+    "pourquoi": "Si Perrin (pivot) ne joue toujours pas, il devrait prendre plus de tirs. Il est prévu à environ 15 minutes.",
+    "peu": true,
+    "details": [
+     "Moyenne : 5,6 points sur ses 5 derniers matchs, 6,8 sur 10. Il lui en faut 5.",
+     "Défense de Valencia Basket sur les points des pivots : 5e sur 21, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 10 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 67 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ],
+    "absence": "Si Perrin (pivot) ne joue toujours pas, il devrait prendre plus de tirs."
    },
    {
     "ligue": "EC",
@@ -1882,66 +1991,8 @@
      "chance de 67 % (il en faut 70)",
      "sous la ligne dans ses 3 derniers matchs"
     ]
-   },
-   {
-    "ligue": "EL",
-    "match": "VAL@BAS",
-    "equipes": [
-     "Valencia Basket",
-     "Baskonia Vitoria"
-    ],
-    "tipoff_utc": "2026-12-29T19:30Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Kenan Kamenjas",
-    "equipe": "Baskonia Vitoria",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 4.5,
-    "cote": 1.37,
-    "chance": 67.8,
-    "texte": "plus de 4,5 points",
-    "reel": [
-     10,
-     20
-    ],
-    "forme": [
-     [
-      3,
-      5
-     ],
-     [
-      6,
-      10
-     ],
-     [
-      10,
-      20
-     ]
-    ],
-    "minutes": 18,
-    "pourquoi": "Si Perrin (pivot) ne joue toujours pas, il devrait prendre plus de tirs. Il est prévu à environ 15 minutes.",
-    "peu": true,
-    "details": [
-     "Moyenne : 5,6 points sur ses 5 derniers matchs, 6,8 sur 10. Il lui en faut 5.",
-     "Défense de Valencia Basket sur les points des pivots : 5e sur 21, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 10 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "contre": [
-     "chance de 67 % (il en faut 70)",
-     "sous la ligne dans ses 3 derniers matchs",
-     "défense adverse fermée à son poste"
-    ],
-    "absence": "Si Perrin (pivot) ne joue toujours pas, il devrait prendre plus de tirs."
    }
   ]
  },
- "maj": "2026-12-29T18:11Z"
+ "maj": "2026-12-29T18:26Z"
 }
