@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T22:55Z",
- "lu_paris": "29/12 23h55",
+ "lu_utc": "2026-12-29T23:04Z",
+ "lu_paris": "30/12 00h04",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 05:45 PM ET + ESPN",
  "matchs": [
@@ -38853,6 +38853,16 @@
      ]
     ]
    },
+   "a_recalculer": {
+    "Moussa Diabate": [
+     "Charlotte Hornets",
+     "revient"
+    ],
+    "Naz Reid": [
+     "Charlotte Hornets",
+     "revient"
+    ]
+   },
    "gains": [
     [
      "Dennis Schroder",
@@ -38957,21 +38967,20 @@
      ]
     },
     {
-     "joueur": "Naz Reid",
-     "equipe": "Charlotte Hornets",
-     "etat": "incertain",
-     "motif": "",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z",
-     "eviter": []
-    },
-    {
      "joueur": "Moussa Diabate",
      "equipe": "Charlotte Hornets",
      "etat": "revient",
      "motif": "",
      "source": "rapport NBA, RotoWire",
      "quand": "2026-12-29T22:53Z"
+    },
+    {
+     "joueur": "Naz Reid",
+     "equipe": "Charlotte Hornets",
+     "etat": "revient",
+     "motif": "",
+     "source": "rapport NBA, RotoWire",
+     "quand": "2026-12-29T23:04Z"
     }
    ]
   },
@@ -40556,6 +40565,16 @@
      ]
     ]
    },
+   "a_recalculer": {
+    "Isaiah Jackson": [
+     "LA Clippers",
+     "revient"
+    ],
+    "Baba Miller": [
+     "LA Clippers",
+     "revient"
+    ]
+   },
    "gains": [
     [
      "Kobe Sanders",
@@ -40654,29 +40673,18 @@
     {
      "joueur": "Baba Miller",
      "equipe": "LA Clippers",
-     "etat": "incertain",
+     "etat": "revient",
      "motif": "",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z",
-     "eviter": [
-      [
-       "Brook Lopez",
-       "reb"
-      ],
-      [
-       "Brandon Ingram",
-       "reb"
-      ]
-     ]
+     "source": "rapport NBA",
+     "quand": "2026-12-29T23:04Z"
     },
     {
      "joueur": "Isaiah Jackson",
      "equipe": "LA Clippers",
-     "etat": "incertain",
+     "etat": "revient",
      "motif": "",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z",
-     "eviter": []
+     "source": "rapport NBA",
+     "quand": "2026-12-29T23:04Z"
     },
     {
      "joueur": "Pascal Siakam",
