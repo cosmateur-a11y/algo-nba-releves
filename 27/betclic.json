@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T16:18Z",
- "lu_paris": "29/12 17h18",
+ "lu_utc": "2026-12-29T17:09Z",
+ "lu_paris": "29/12 18h09",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 10:00 AM ET + ESPN",
  "matchs": [
@@ -37024,9 +37024,9 @@
     {
      "joueur": "Rafael Castro",
      "equipe": "Atlanta Hawks",
-     "statut": "incertain",
+     "statut": "out",
      "source": "rapport NBA",
-     "detail": "",
+     "detail": "rapport de 29/12 12:00 PM ET",
      "moy": [
       2.0,
       1.0,
@@ -37034,7 +37034,12 @@
       4.0
      ],
      "manques": 0,
-     "important": false
+     "important": false,
+     "veille": "2026-12-29T17:09Z",
+     "change": {
+      "avant": "incertain",
+      "quand": "2026-12-29T17:09Z"
+     }
     },
     {
      "joueur": "Jalen Smith",
