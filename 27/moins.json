@@ -2105,10 +2105,7 @@
      "Charlotte Hornets"
     ],
     "tipoff_utc": "2026-12-30T00:00:00Z",
-    "doutes": [
-     "Moussa Diabate",
-     "Naz Reid"
-    ],
+    "doutes": [],
     "type": "joueur",
     "cible": "Tristan da Silva",
     "equipe": "Orlando Magic",
@@ -2164,10 +2161,7 @@
      "Charlotte Hornets"
     ],
     "tipoff_utc": "2026-12-30T00:00:00Z",
-    "doutes": [
-     "Moussa Diabate",
-     "Naz Reid"
-    ],
+    "doutes": [],
     "type": "joueur",
     "cible": "Grant Williams",
     "equipe": "Charlotte Hornets",
@@ -2224,22 +2218,19 @@
      "Charlotte Hornets"
     ],
     "tipoff_utc": "2026-12-30T00:00:00Z",
-    "doutes": [
-     "Moussa Diabate",
-     "Naz Reid"
-    ],
+    "doutes": [],
     "type": "joueur",
-    "cible": "Wendell Carter Jr.",
-    "equipe": "Orlando Magic",
+    "cible": "Moussa Diabate",
+    "equipe": "Charlotte Hornets",
     "stat": "reb",
     "cat": 1,
     "sens": "plus",
     "ligne": 6.5,
-    "cote": 1.38,
-    "chance": 66.4,
+    "cote": 1.28,
+    "chance": 69.1,
     "texte": "plus de 6,5 rebonds",
     "reel": [
-     17,
+     18,
      20
     ],
     "dix": [
@@ -2256,14 +2247,18 @@
       10
      ],
      [
-      17,
+      18,
       20
      ]
     ],
-    "pourquoi": "Il tourne à 8,5 rebonds par match sur ses 10 derniers, et il lui en faut 7. Il est prévu à environ 32 minutes.",
+    "pourquoi": "Il tourne à 9,3 rebonds par match sur ses 10 derniers, et il lui en faut 7. Il est prévu à environ 26 minutes.",
     "details": [
-     "Moyenne : 8 rebonds sur ses 5 derniers matchs, 8,5 sur 10.",
-     "Défense de Charlotte Hornets sur les rebonds des pivots : 2e sur 30, fermée, ça ne l'aide pas."
+     "Moyenne : 9,4 rebonds sur ses 5 derniers matchs, 9,3 sur 10.",
+     "Défense de Orlando Magic sur les rebonds des ailiers : 2e sur 30, fermée, ça ne l'aide pas."
+    ],
+    "risque": [
+     15,
+     "revient après 3 matchs manqués"
     ],
     "forme3": [
      2,
@@ -2273,9 +2268,67 @@
     "bas": "sous la ligne dans ses 3 derniers matchs",
     "ligue": "NBA",
     "contre": [
-     "chance de 66 % (il en faut 70)",
+     "chance de 69 % (il en faut 70)",
      "sous la ligne dans ses 3 derniers matchs",
-     "défense adverse fermée à son poste"
+     "défense adverse fermée à son poste",
+     "risque de peu jouer (revient après 3 matchs manqués)"
+    ]
+   },
+   {
+    "match": "ORL@CHA",
+    "equipes": [
+     "Orlando Magic",
+     "Charlotte Hornets"
+    ],
+    "tipoff_utc": "2026-12-30T00:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Naz Reid",
+    "equipe": "Charlotte Hornets",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 6.5,
+    "cote": 1.32,
+    "chance": 67.7,
+    "texte": "plus de 6,5 rebonds",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 10,2 rebonds par match sur ses 10 derniers, et il lui en faut 7. Il est prévu à environ 35 minutes.",
+    "details": [
+     "Moyenne : 10,2 rebonds sur ses 5 derniers matchs, 10,2 sur 10.",
+     "Défense de Orlando Magic sur les rebonds des pivots : 15e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "ligue": "NBA",
+    "contre": [
+     "chance de 67 % (il en faut 70)"
     ]
    },
    {
@@ -3925,5 +3978,5 @@
    }
   ]
  },
- "maj": "2026-12-29T22:55Z"
+ "maj": "2026-12-29T23:05Z"
 }
