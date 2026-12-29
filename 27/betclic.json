@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T13:51Z",
- "lu_paris": "29/12 14h51",
+ "lu_utc": "2026-12-29T13:56Z",
+ "lu_paris": "29/12 14h56",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 02:00 AM ET + ESPN",
  "matchs": [
@@ -7437,7 +7437,29 @@
      "Jerrick Harding": -2.2
     }
    },
-   "pm": []
+   "pm": [],
+   "profite": {
+    "Landrius Horton": [
+     [
+      "pts",
+      6.5,
+      16.0,
+      5,
+      "DeVante Jones",
+      false,
+      "G"
+     ],
+     [
+      "pas",
+      1.8,
+      3.4,
+      5,
+      "DeVante Jones",
+      false,
+      "G"
+     ]
+    ]
+   }
   },
   {
    "ligue": "BBL",
@@ -13589,7 +13611,40 @@
      "Juwan Morgan": -1.7
     }
    },
-   "pm": []
+   "pm": [],
+   "profite": {
+    "Charlie Brown Jr.": [
+     [
+      "pts",
+      11.1,
+      24.7,
+      3,
+      "Darius Brown II",
+      true,
+      "G"
+     ],
+     [
+      "pas",
+      2.4,
+      7.3,
+      3,
+      "Darius Brown II",
+      true,
+      "G"
+     ]
+    ],
+    "Quincy Olivari": [
+     [
+      "pts",
+      15.0,
+      19.7,
+      3,
+      "Darius Brown II",
+      true,
+      "G"
+     ]
+    ]
+   }
   },
   {
    "ligue": "EC",
@@ -15562,7 +15617,31 @@
      "Ben Moore": -1.8
     }
    },
-   "pm": []
+   "pm": [],
+   "profite": {
+    "Kyle Alexander": [
+     [
+      "pts",
+      7.0,
+      11.6,
+      5,
+      "Cedi Osman",
+      true,
+      "F"
+     ]
+    ],
+    "Nikos Chougkaz": [
+     [
+      "pts",
+      1.5,
+      6.8,
+      5,
+      "Cedi Osman",
+      true,
+      "F"
+     ]
+    ]
+   }
   },
   {
    "ligue": "EC",
@@ -17502,7 +17581,31 @@
      "Hugo Robineau": -1.6
     }
    },
-   "pm": []
+   "pm": [],
+   "profite": {
+    "Assemian Moulare": [
+     [
+      "pas",
+      2.8,
+      5.0,
+      4,
+      "Tyger Campbell",
+      false,
+      "G"
+     ]
+    ],
+    "Johnny Berhanemeskel": [
+     [
+      "pts",
+      6.8,
+      12.2,
+      4,
+      "Tyger Campbell",
+      false,
+      "G"
+     ]
+    ]
+   }
   },
   {
    "ligue": "BBL",
@@ -23535,7 +23638,31 @@
      "Enoch Boakye": 6.2
     }
    },
-   "pm": []
+   "pm": [],
+   "profite": {
+    "Jaime Fernández": [
+     [
+      "pas",
+      1.7,
+      4.8,
+      4,
+      "Marcelinho Huertas",
+      true,
+      "G"
+     ]
+    ],
+    "Bruno Fitipaldo": [
+     [
+      "pas",
+      3.8,
+      4.7,
+      3,
+      "Marcelinho Huertas",
+      true,
+      "G"
+     ]
+    ]
+   }
   },
   {
    "ligue": "EC",
@@ -27804,6 +27931,1993 @@
   {
    "ligue": "EC",
    "equipes": [
+    "BC Balkan Botevgrad",
+    "Baxi Manresa"
+   ],
+   "match": "BLK@MAN",
+   "tipoff_utc": "2026-12-29T19:30Z",
+   "score_m20": [
+    74.2,
+    85.2
+   ],
+   "score_moteur": [
+    76.8,
+    82.6
+   ],
+   "force": 12.7,
+   "lignes": [],
+   "sures": [
+    {
+     "joueur": "Javante McCoy",
+     "equipe": "BC Balkan Botevgrad",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 94.7,
+     "cote_mini": 1.06,
+     "ev": null,
+     "moyenne": 20.64,
+     "minutes": 31.2,
+     "poste": "G",
+     "rang_poste": 32,
+     "sur": 32,
+     "forme5": 23.0,
+     "moy20": 21.67,
+     "min20": 30.9,
+     "defense": [
+      32,
+      10,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "orange"
+     ],
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 79.4,
+      "cote_mini": 1.26,
+      "tout_vert": false,
+      "cw": 1.17,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Pierre Oriola",
+     "equipe": "Baxi Manresa",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 89.1,
+     "cote_mini": 1.12,
+     "ev": null,
+     "moyenne": 5.59,
+     "minutes": 18.4,
+     "poste": "C",
+     "rang_poste": 24,
+     "sur": 32,
+     "forme5": 6.6,
+     "moy20": 5.44,
+     "min20": 18.1,
+     "defense": [
+      11,
+      22,
+      24
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "vert"
+     ],
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 64.3,
+      "cote_mini": 1.55,
+      "tout_vert": false
+     }
+    }
+   ],
+   "ecartees": [],
+   "note": "Absents : un joueur régulier qui a manqué le dernier match est retiré (pas de liste officielle).",
+   "releve": {
+    "ligue": "EC",
+    "teams": [
+     "BC Balkan Botevgrad",
+     "Baxi Manresa"
+    ],
+    "tipoff_utc": "2026-12-29T19:30Z",
+    "M20": [
+     74.2,
+     85.2
+    ],
+    "attaque_defense": [
+     74.2,
+     85.2
+    ],
+    "joueurs": [
+     {
+      "nom": "Alex Ducas",
+      "equipe": "BC Balkan Botevgrad",
+      "moyennes": [
+       1.69,
+       1.51,
+       0.22,
+       0.5
+      ],
+      "paliers": [
+       [
+        5,
+        12.88
+       ],
+       [
+        3,
+        30.12
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        1,
+        44.34
+       ]
+      ],
+      "five": "",
+      "echelle": [
+       [
+        12.9,
+        2.2
+       ],
+       [
+        30.1,
+        5.3
+       ],
+       [],
+       [
+        44.3,
+        18.2,
+        5.3,
+        1.8
+       ]
+      ],
+      "minutes": [
+       15.3,
+       11.9,
+       10,
+       5
+      ],
+      "intervalles": [
+       [
+        0,
+        5,
+        0,
+        3
+       ],
+       [
+        0,
+        4,
+        0,
+        2
+       ],
+       [
+        0,
+        2,
+        0,
+        1
+       ],
+       [
+        0,
+        1,
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "nom": "Gael Bonilla",
+      "equipe": "BC Balkan Botevgrad",
+      "moyennes": [
+       5.42,
+       5.13,
+       2.52,
+       0.11
+      ],
+      "paliers": [
+       [
+        5,
+        59.22
+       ],
+       [
+        5,
+        58.28
+       ],
+       [
+        3,
+        53.3
+       ],
+       [
+        1,
+        17.13
+       ]
+      ],
+      "five": "probable",
+      "echelle": [
+       [
+        59.2,
+        19.3,
+        4.3
+       ],
+       [
+        85.0,
+        58.3,
+        38.0,
+        15.9,
+        3.5
+       ],
+       [
+        53.3,
+        18.2,
+        2.6
+       ],
+       [
+        17.1,
+        2.6
+       ]
+      ],
+      "minutes": [
+       25.3,
+       22.9,
+       8,
+       5
+      ],
+      "intervalles": [
+       [
+        0,
+        13,
+        0,
+        13
+       ],
+       [
+        1,
+        10,
+        1,
+        8
+       ],
+       [
+        0,
+        6,
+        2,
+        6
+       ],
+       [
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "nom": "Dimitar Dimitrov",
+      "equipe": "BC Balkan Botevgrad",
+      "moyennes": [
+       5.09,
+       1.06,
+       0.84,
+       0.98
+      ],
+      "paliers": [
+       [
+        5,
+        58.05
+       ],
+       [
+        3,
+        15.91
+       ],
+       [
+        3,
+        11.28
+       ],
+       [
+        1,
+        65.53
+       ]
+      ],
+      "five": "",
+      "echelle": [
+       [
+        58.0,
+        16.7,
+        2.3
+       ],
+       [
+        15.9,
+        1.8
+       ],
+       [
+        11.3,
+        1.8
+       ],
+       [
+        65.5,
+        34.4,
+        13.1,
+        3.7
+       ]
+      ],
+      "minutes": [
+       19.6,
+       21.3,
+       7,
+       5
+      ],
+      "intervalles": [
+       [
+        0,
+        13,
+        2,
+        13
+       ],
+       [
+        0,
+        2,
+        1,
+        2
+       ],
+       [
+        0,
+        3,
+        0,
+        3
+       ],
+       [
+        0,
+        2,
+        0,
+        2
+       ]
+      ]
+     },
+     {
+      "nom": "Javante McCoy",
+      "equipe": "BC Balkan Botevgrad",
+      "moyennes": [
+       20.64,
+       3.9,
+       3.17,
+       1.1
+      ],
+      "paliers": [
+       [
+        20,
+        59.68
+       ],
+       [
+        3,
+        76.2
+       ],
+       [
+        3,
+        59.6
+       ],
+       [
+        1,
+        65.35
+       ]
+      ],
+      "five": "probable",
+      "echelle": [
+       [
+        98.4,
+        94.7,
+        79.4,
+        59.7,
+        35.8,
+        15.2,
+        4.1
+       ],
+       [
+        76.2,
+        41.1,
+        17.8,
+        4.8
+       ],
+       [
+        59.6,
+        32.5,
+        15.9,
+        5.9,
+        2.1
+       ],
+       [
+        65.3,
+        37.9,
+        18.7,
+        7.3,
+        1.8
+       ]
+      ],
+      "minutes": [
+       30.9,
+       35.1,
+       9,
+       5
+      ],
+      "intervalles": [
+       [
+        0,
+        33,
+        18,
+        33
+       ],
+       [
+        0,
+        7,
+        4,
+        7
+       ],
+       [
+        0,
+        13,
+        1,
+        13
+       ],
+       [
+        0,
+        3,
+        0,
+        3
+       ]
+      ]
+     },
+     {
+      "nom": "Konstantin Toshkov",
+      "equipe": "BC Balkan Botevgrad",
+      "moyennes": [
+       8.04,
+       2.96,
+       2.18,
+       1.08
+      ],
+      "paliers": [
+       [
+        5,
+        76.34
+       ],
+       [
+        3,
+        58.99
+       ],
+       [
+        3,
+        44.69
+       ],
+       [
+        1,
+        63.89
+       ]
+      ],
+      "five": "probable",
+      "echelle": [
+       [
+        76.3,
+        41.0,
+        15.3,
+        2.3
+       ],
+       [
+        59.0,
+        26.4,
+        8.3,
+        1.8
+       ],
+       [
+        44.7,
+        14.7,
+        1.8
+       ],
+       [
+        63.9,
+        37.5,
+        19.5,
+        6.6,
+        3.5
+       ]
+      ],
+      "minutes": [
+       30.4,
+       30.4,
+       10,
+       5
+      ],
+      "intervalles": [
+       [
+        4,
+        17,
+        4,
+        17
+       ],
+       [
+        0,
+        6,
+        2,
+        5
+       ],
+       [
+        0,
+        4,
+        0,
+        4
+       ],
+       [
+        0,
+        3,
+        0,
+        3
+       ]
+      ]
+     },
+     {
+      "nom": "Nikolay Grozev",
+      "equipe": "BC Balkan Botevgrad",
+      "moyennes": [
+       1.7,
+       0.15,
+       0.38,
+       0.07
+      ],
+      "paliers": [
+       [
+        5,
+        10.66
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        3,
+        1.99
+       ],
+       [
+        1,
+        13.39
+       ]
+      ],
+      "five": "probable",
+      "echelle": [
+       [
+        10.7
+       ],
+       [],
+       [
+        2.0
+       ],
+       [
+        13.4,
+        2.1
+       ]
+      ],
+      "minutes": [
+       9.7,
+       9.6,
+       9,
+       5
+      ],
+      "intervalles": [
+       [
+        0,
+        6,
+        0,
+        6
+       ],
+       [
+        0,
+        3,
+        0,
+        0
+       ],
+       [
+        0,
+        2,
+        0,
+        2
+       ],
+       [
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "nom": "Ulrich Chomche",
+      "equipe": "BC Balkan Botevgrad",
+      "moyennes": [
+       5.16,
+       5.32,
+       0.38,
+       0.0
+      ],
+      "paliers": [
+       [
+        5,
+        54.88
+       ],
+       [
+        5,
+        60.22
+       ],
+       [
+        3,
+        3.09
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "five": "probable",
+      "echelle": [
+       [
+        54.9,
+        17.5,
+        2.2
+       ],
+       [
+        85.7,
+        60.2,
+        37.7,
+        19.8,
+        8.1,
+        2.3
+       ],
+       [
+        3.1
+       ],
+       []
+      ],
+      "minutes": [
+       17.5,
+       18.8,
+       10,
+       5
+      ],
+      "intervalles": [
+       [
+        0,
+        16,
+        0,
+        16
+       ],
+       [
+        3,
+        10,
+        3,
+        8
+       ],
+       [
+        0,
+        2,
+        0,
+        2
+       ],
+       [
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "nom": "Aleksandar Stoimenov",
+      "equipe": "BC Balkan Botevgrad",
+      "moyennes": [
+       9.14,
+       2.11,
+       1.26,
+       0.97
+      ],
+      "paliers": [
+       [
+        10,
+        50.41
+       ],
+       [
+        3,
+        41.45
+       ],
+       [
+        3,
+        20.71
+       ],
+       [
+        1,
+        63.28
+       ]
+      ],
+      "five": "",
+      "echelle": [
+       [
+        82.9,
+        50.4,
+        20.2,
+        3.0
+       ],
+       [
+        41.5,
+        12.3,
+        3.7
+       ],
+       [
+        20.7,
+        2.3
+       ],
+       [
+        63.3,
+        34.3,
+        13.7,
+        4.6
+       ]
+      ],
+      "minutes": [
+       22.0,
+       20.3,
+       10,
+       5
+      ],
+      "intervalles": [
+       [
+        3,
+        22,
+        3,
+        10
+       ],
+       [
+        0,
+        5,
+        1,
+        5
+       ],
+       [
+        0,
+        4,
+        0,
+        3
+       ],
+       [
+        0,
+        2,
+        0,
+        2
+       ]
+      ]
+     },
+     {
+      "nom": "Stefan Pot",
+      "equipe": "BC Balkan Botevgrad",
+      "moyennes": [
+       12.59,
+       3.78,
+       4.61,
+       1.46
+      ],
+      "paliers": [
+       [
+        10,
+        69.94
+       ],
+       [
+        3,
+        71.75
+       ],
+       [
+        5,
+        54.46
+       ],
+       [
+        1,
+        76.48
+       ]
+      ],
+      "five": "",
+      "echelle": [
+       [
+        93.1,
+        69.9,
+        40.6,
+        18.4,
+        6.0,
+        1.8
+       ],
+       [
+        71.8,
+        41.1,
+        16.6,
+        3.3
+       ],
+       [
+        82.4,
+        54.5,
+        26.7,
+        10.0,
+        1.8
+       ],
+       [
+        76.5,
+        49.5,
+        26.3,
+        10.6,
+        4.7
+       ]
+      ],
+      "minutes": [
+       27.6,
+       27.6,
+       2,
+       2
+      ],
+      "intervalles": [
+       [
+        6,
+        25,
+        6,
+        25
+       ],
+       [
+        3,
+        4,
+        3,
+        4
+       ],
+       [
+        3,
+        7,
+        3,
+        7
+       ],
+       [
+        0,
+        3,
+        0,
+        3
+       ]
+      ]
+     },
+     {
+      "nom": "Lukasz Kolenda",
+      "equipe": "Baxi Manresa",
+      "moyennes": [
+       5.31,
+       1.29,
+       0.73,
+       0.83
+      ],
+      "paliers": [
+       [
+        5,
+        58.78
+       ],
+       [
+        3,
+        21.32
+       ],
+       [
+        3,
+        8.28
+       ],
+       [
+        1,
+        60.26
+       ]
+      ],
+      "five": "",
+      "echelle": [
+       [
+        58.8,
+        19.6,
+        4.7
+       ],
+       [
+        21.3,
+        4.0
+       ],
+       [
+        8.3
+       ],
+       [
+        60.3,
+        27.9,
+        10.6,
+        3.5
+       ]
+      ],
+      "minutes": [
+       16.4,
+       16.5,
+       10,
+       5
+      ],
+      "intervalles": [
+       [
+        0,
+        14,
+        0,
+        11
+       ],
+       [
+        0,
+        2,
+        0,
+        2
+       ],
+       [
+        0,
+        2,
+        0,
+        2
+       ],
+       [
+        0,
+        3,
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "nom": "Rafa Villar",
+      "equipe": "Baxi Manresa",
+      "moyennes": [
+       2.72,
+       1.86,
+       2.22,
+       0.22
+      ],
+      "paliers": [
+       [
+        5,
+        28.99
+       ],
+       [
+        3,
+        34.44
+       ],
+       [
+        3,
+        46.33
+       ],
+       [
+        1,
+        26.82
+       ]
+      ],
+      "five": "probable",
+      "echelle": [
+       [
+        29.0,
+        3.9
+       ],
+       [
+        34.4,
+        7.3,
+        2.2
+       ],
+       [
+        46.3,
+        13.1,
+        2.5
+       ],
+       [
+        26.8,
+        8.1
+       ]
+      ],
+      "minutes": [
+       18.1,
+       17.3,
+       6,
+       5
+      ],
+      "intervalles": [
+       [
+        0,
+        5,
+        0,
+        5
+       ],
+       [
+        0,
+        4,
+        0,
+        4
+       ],
+       [
+        1,
+        4,
+        1,
+        4
+       ],
+       [
+        0,
+        0,
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "nom": "Timmy Allen",
+      "equipe": "Baxi Manresa",
+      "moyennes": [
+       17.15,
+       3.55,
+       2.4,
+       1.42
+      ],
+      "paliers": [
+       [
+        15,
+        65.0
+       ],
+       [
+        3,
+        69.83
+       ],
+       [
+        3,
+        49.81
+       ],
+       [
+        1,
+        74.18
+       ]
+      ],
+      "five": "probable",
+      "echelle": [
+       [
+        98.6,
+        85.6,
+        65.0,
+        42.5,
+        21.0,
+        7.5,
+        2.0
+       ],
+       [
+        69.8,
+        36.3,
+        14.1,
+        2.7
+       ],
+       [
+        49.8,
+        19.7,
+        8.0,
+        2.5
+       ],
+       [
+        74.2,
+        47.3,
+        26.5,
+        12.2,
+        4.0
+       ]
+      ],
+      "minutes": [
+       26.7,
+       27.4,
+       7,
+       5
+      ],
+      "intervalles": [
+       [
+        6,
+        30,
+        6,
+        25
+       ],
+       [
+        1,
+        6,
+        2,
+        6
+       ],
+       [
+        1,
+        4,
+        1,
+        4
+       ],
+       [
+        0,
+        4,
+        0,
+        4
+       ]
+      ]
+     },
+     {
+      "nom": "Eric Vila",
+      "equipe": "Baxi Manresa",
+      "moyennes": [
+       3.8,
+       2.62,
+       0.88,
+       0.66
+      ],
+      "paliers": [
+       [
+        5,
+        43.0
+       ],
+       [
+        3,
+        51.26
+       ],
+       [
+        3,
+        12.67
+       ],
+       [
+        1,
+        53.32
+       ]
+      ],
+      "five": "probable",
+      "echelle": [
+       [
+        43.0,
+        9.7,
+        2.2
+       ],
+       [
+        51.3,
+        23.2,
+        6.9,
+        1.8
+       ],
+       [
+        12.7,
+        2.7
+       ],
+       [
+        53.3,
+        22.0,
+        8.5,
+        2.0
+       ]
+      ],
+      "minutes": [
+       17.0,
+       16.8,
+       10,
+       5
+      ],
+      "intervalles": [
+       [
+        0,
+        13,
+        0,
+        7
+       ],
+       [
+        0,
+        6,
+        0,
+        5
+       ],
+       [
+        0,
+        3,
+        0,
+        3
+       ],
+       [
+        0,
+        3,
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "nom": "Pierre Oriola",
+      "equipe": "Baxi Manresa",
+      "moyennes": [
+       9.87,
+       5.59,
+       1.7,
+       0.54
+      ],
+      "paliers": [
+       [
+        10,
+        54.62
+       ],
+       [
+        5,
+        64.33
+       ],
+       [
+        3,
+        33.93
+       ],
+       [
+        1,
+        48.55
+       ]
+      ],
+      "five": "probable",
+      "echelle": [
+       [
+        84.9,
+        54.6,
+        23.8,
+        5.8,
+        1.9
+       ],
+       [
+        89.1,
+        64.3,
+        41.8,
+        19.2,
+        7.0,
+        1.8
+       ],
+       [
+        33.9,
+        8.2,
+        1.8
+       ],
+       [
+        48.6,
+        17.9,
+        3.6
+       ]
+      ],
+      "minutes": [
+       18.5,
+       18.4,
+       10,
+       5
+      ],
+      "intervalles": [
+       [
+        3,
+        19,
+        3,
+        15
+       ],
+       [
+        3,
+        16,
+        4,
+        16
+       ],
+       [
+        0,
+        6,
+        0,
+        3
+       ],
+       [
+        0,
+        2,
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "nom": "Ferran Bassas",
+      "equipe": "Baxi Manresa",
+      "moyennes": [
+       6.17,
+       1.75,
+       4.52,
+       1.4
+      ],
+      "paliers": [
+       [
+        5,
+        61.72
+       ],
+       [
+        3,
+        35.67
+       ],
+       [
+        3,
+        78.82
+       ],
+       [
+        1,
+        69.34
+       ]
+      ],
+      "five": "",
+      "echelle": [
+       [
+        61.7,
+        30.4,
+        10.9,
+        2.1
+       ],
+       [
+        35.7,
+        9.0,
+        1.8
+       ],
+       [
+        78.8,
+        49.4,
+        26.7,
+        11.1,
+        3.0
+       ],
+       [
+        69.3,
+        43.9,
+        27.8,
+        16.5,
+        6.5,
+        4.0
+       ]
+      ],
+      "minutes": [
+       17.0,
+       16.6,
+       10,
+       5
+      ],
+      "intervalles": [
+       [
+        0,
+        13,
+        0,
+        11
+       ],
+       [
+        0,
+        4,
+        0,
+        1
+       ],
+       [
+        2,
+        8,
+        2,
+        7
+       ],
+       [
+        0,
+        3,
+        0,
+        3
+       ]
+      ]
+     },
+     {
+      "nom": "Luka Scuka",
+      "equipe": "Baxi Manresa",
+      "moyennes": [
+       4.11,
+       3.12,
+       0.81,
+       0.72
+      ],
+      "paliers": [
+       [
+        5,
+        45.47
+       ],
+       [
+        3,
+        63.48
+       ],
+       [
+        3,
+        9.91
+       ],
+       [
+        1,
+        53.63
+       ]
+      ],
+      "five": "probable",
+      "echelle": [
+       [
+        45.5,
+        14.6,
+        3.5
+       ],
+       [
+        63.5,
+        28.6,
+        9.7,
+        2.4
+       ],
+       [
+        9.9,
+        1.8
+       ],
+       [
+        53.6,
+        26.3,
+        9.5,
+        3.6
+       ]
+      ],
+      "minutes": [
+       16.2,
+       16.2,
+       5,
+       5
+      ],
+      "intervalles": [
+       [
+        0,
+        9,
+        0,
+        9
+       ],
+       [
+        1,
+        5,
+        1,
+        5
+       ],
+       [
+        0,
+        2,
+        0,
+        2
+       ],
+       [
+        0,
+        1,
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "nom": "Hugo Benitez",
+      "equipe": "Baxi Manresa",
+      "moyennes": [
+       9.05,
+       2.35,
+       4.13,
+       0.79
+      ],
+      "paliers": [
+       [
+        5,
+        81.67
+       ],
+       [
+        3,
+        47.48
+       ],
+       [
+        3,
+        73.06
+       ],
+       [
+        1,
+        56.73
+       ]
+      ],
+      "five": "probable",
+      "echelle": [
+       [
+        81.7,
+        47.4,
+        22.4,
+        7.6,
+        1.8
+       ],
+       [
+        47.5,
+        19.1,
+        5.0,
+        1.8
+       ],
+       [
+        73.1,
+        45.2,
+        22.9,
+        8.1,
+        2.7
+       ],
+       [
+        56.7,
+        27.3,
+        11.2,
+        3.5
+       ]
+      ],
+      "minutes": [
+       22.1,
+       23.0,
+       9,
+       5
+      ],
+      "intervalles": [
+       [
+        0,
+        24,
+        0,
+        14
+       ],
+       [
+        1,
+        5,
+        1,
+        3
+       ],
+       [
+        2,
+        7,
+        2,
+        7
+       ],
+       [
+        0,
+        3,
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "nom": "JD Notae",
+      "equipe": "Baxi Manresa",
+      "moyennes": [
+       11.67,
+       2.34,
+       2.08,
+       1.9
+      ],
+      "paliers": [
+       [
+        10,
+        65.5
+       ],
+       [
+        3,
+        48.23
+       ],
+       [
+        3,
+        41.14
+       ],
+       [
+        2,
+        60.64
+       ]
+      ],
+      "five": "probable",
+      "echelle": [
+       [
+        91.0,
+        65.5,
+        35.2,
+        15.4,
+        4.6
+       ],
+       [
+        48.2,
+        15.2,
+        2.3
+       ],
+       [
+        41.1,
+        13.1,
+        4.0
+       ],
+       [
+        82.1,
+        60.6,
+        39.3,
+        18.7,
+        8.5,
+        3.1
+       ]
+      ],
+      "minutes": [
+       20.3,
+       17.5,
+       10,
+       5
+      ],
+      "intervalles": [
+       [
+        0,
+        22,
+        0,
+        18
+       ],
+       [
+        1,
+        4,
+        1,
+        3
+       ],
+       [
+        0,
+        7,
+        0,
+        3
+       ],
+       [
+        0,
+        4,
+        0,
+        4
+       ]
+      ]
+     },
+     {
+      "nom": "Chibuzo Agbo",
+      "equipe": "Baxi Manresa",
+      "moyennes": [
+       6.85,
+       2.44,
+       0.04,
+       1.51
+      ],
+      "paliers": [
+       [
+        5,
+        66.85
+       ],
+       [
+        3,
+        49.29
+       ],
+       [
+        3,
+        0
+       ],
+       [
+        2,
+        50.35
+       ]
+      ],
+      "five": "probable",
+      "echelle": [
+       [
+        66.9,
+        33.6,
+        11.0,
+        2.5
+       ],
+       [
+        49.3,
+        19.3,
+        5.3
+       ],
+       [],
+       [
+        73.5,
+        50.3,
+        28.1,
+        13.9,
+        6.7,
+        3.5
+       ]
+      ],
+      "minutes": [
+       17.9,
+       16.5,
+       7,
+       5
+      ],
+      "intervalles": [
+       [
+        2,
+        14,
+        3,
+        11
+       ],
+       [
+        0,
+        6,
+        0,
+        6
+       ],
+       [
+        0,
+        1,
+        0,
+        0
+       ],
+       [
+        0,
+        4,
+        1,
+        2
+       ]
+      ]
+     },
+     {
+      "nom": "Isaiah Mobley",
+      "equipe": "Baxi Manresa",
+      "moyennes": [
+       5.13,
+       3.0,
+       0.81,
+       0.82
+      ],
+      "paliers": [
+       [
+        5,
+        57.64
+       ],
+       [
+        3,
+        57.39
+       ],
+       [
+        3,
+        15.99
+       ],
+       [
+        1,
+        58.47
+       ]
+      ],
+      "five": "",
+      "echelle": [
+       [
+        57.6,
+        19.9,
+        4.0
+       ],
+       [
+        57.4,
+        31.6,
+        13.3,
+        3.3
+       ],
+       [
+        16.0,
+        6.0,
+        1.8
+       ],
+       [
+        58.5,
+        27.8,
+        11.9,
+        3.6
+       ]
+      ],
+      "minutes": [
+       19.6,
+       20.2,
+       10,
+       5
+      ],
+      "intervalles": [
+       [
+        0,
+        14,
+        0,
+        8
+       ],
+       [
+        1,
+        7,
+        1,
+        4
+       ],
+       [
+        0,
+        5,
+        0,
+        2
+       ],
+       [
+        0,
+        2,
+        0,
+        2
+       ]
+      ]
+     }
+    ],
+    "published": "2026-12-29T13:55:07Z"
+   },
+   "absents": [
+    {
+     "equipe": "BC Balkan Botevgrad",
+     "joueur": "Darnell Edge",
+     "statut": "Absent au dernier match",
+     "moy": [
+      12.3,
+      3.0,
+      3.3,
+      31.0
+     ],
+     "manques": 8,
+     "important": true
+    },
+    {
+     "equipe": "Baxi Manresa",
+     "joueur": "Nick Ongenda",
+     "statut": "Out (blessé)",
+     "moy": [
+      11.2,
+      5.7,
+      0.9,
+      21.8
+     ],
+     "manques": 1,
+     "important": true,
+     "change": {
+      "avant": "Absent au dernier match",
+      "quand": "2026-12-29T13:55Z"
+     }
+    }
+   ],
+   "fun2": [
+    {
+     "joueur": "Gael Bonilla",
+     "equipe": "BC Balkan Botevgrad",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 85.0
+    },
+    {
+     "joueur": "Javante McCoy",
+     "equipe": "BC Balkan Botevgrad",
+     "stat": "pts",
+     "ligne": 14.5,
+     "chance": 79.4,
+     "cw": 1.17,
+     "vraie": true
+    },
+    {
+     "joueur": "Javante McCoy",
+     "equipe": "BC Balkan Botevgrad",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 76.2
+    },
+    {
+     "joueur": "Konstantin Toshkov",
+     "equipe": "BC Balkan Botevgrad",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 76.3,
+     "cw": 1.2,
+     "vraie": true
+    },
+    {
+     "joueur": "Aleksandar Stoimenov",
+     "equipe": "BC Balkan Botevgrad",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.9
+    },
+    {
+     "joueur": "Stefan Pot",
+     "equipe": "BC Balkan Botevgrad",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 93.1
+    },
+    {
+     "joueur": "Stefan Pot",
+     "equipe": "BC Balkan Botevgrad",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 82.4
+    },
+    {
+     "joueur": "Stefan Pot",
+     "equipe": "BC Balkan Botevgrad",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 76.5
+    },
+    {
+     "joueur": "Timmy Allen",
+     "equipe": "Baxi Manresa",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 85.6,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Pierre Oriola",
+     "equipe": "Baxi Manresa",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 84.9,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Pierre Oriola",
+     "equipe": "Baxi Manresa",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 89.1
+    },
+    {
+     "joueur": "Ferran Bassas",
+     "equipe": "Baxi Manresa",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 78.8
+    },
+    {
+     "joueur": "Hugo Benitez",
+     "equipe": "Baxi Manresa",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 81.7,
+     "cw": 1.13,
+     "vraie": true
+    },
+    {
+     "joueur": "JD Notae",
+     "equipe": "Baxi Manresa",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 91.0,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "JD Notae",
+     "equipe": "Baxi Manresa",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 82.1
+    }
+   ],
+   "aide": {
+    "star": {
+     "BC Balkan Botevgrad": "Javante McCoy",
+     "Baxi Manresa": "Timmy Allen"
+    },
+    "min5": {
+     "David Okwera": -6.2,
+     "Alex Ducas": -3.4,
+     "Javante McCoy": 4.3,
+     "Ulrich Chomche": 2.3,
+     "Martin Sotirov": -3.0,
+     "Pavlin Ivanov": -5.3,
+     "Gael Bonilla": -2.4,
+     "Dimitar Dimitrov": 1.7,
+     "Ferran Bassas": -2.6,
+     "Isaiah Mobley": 2.1,
+     "JD Notae": -2.8,
+     "Lucas Beaufort": 2.8
+    }
+   },
+   "pm": []
+  },
+  {
+   "ligue": "EC",
+   "equipes": [
     "Siauliai",
     "Maxima Roma"
    ],
@@ -30058,1984 +32172,6 @@
      "Simas Jarumbauskas": 4.4,
      "Fatts Russell": -1.7,
      "Carl Wheatle": -3.8
-    }
-   },
-   "pm": []
-  },
-  {
-   "ligue": "EC",
-   "equipes": [
-    "BC Balkan Botevgrad",
-    "Baxi Manresa"
-   ],
-   "match": "BLK@MAN",
-   "tipoff_utc": "2026-12-29T19:30Z",
-   "score_m20": [
-    74.3,
-    85.3
-   ],
-   "score_moteur": [
-    76.8,
-    82.8
-   ],
-   "force": 12.7,
-   "lignes": [],
-   "sures": [
-    {
-     "joueur": "Javante McCoy",
-     "equipe": "BC Balkan Botevgrad",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 94.1,
-     "cote_mini": 1.06,
-     "ev": null,
-     "moyenne": 20.59,
-     "minutes": 31.2,
-     "poste": "G",
-     "rang_poste": 32,
-     "sur": 32,
-     "forme5": 23.0,
-     "moy20": 21.67,
-     "min20": 30.9,
-     "defense": [
-      32,
-      10,
-      18
-     ],
-     "couleurs": [
-      "vert",
-      "rouge",
-      "orange"
-     ],
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 80.4,
-      "cote_mini": 1.24,
-      "tout_vert": false,
-      "cw": 1.17,
-      "vraie": true
-     },
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Pierre Oriola",
-     "equipe": "Baxi Manresa",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 87.2,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 5.23,
-     "minutes": 18.2,
-     "poste": "C",
-     "rang_poste": 24,
-     "sur": 32,
-     "forme5": 6.6,
-     "moy20": 5.44,
-     "min20": 18.1,
-     "defense": [
-      11,
-      22,
-      24
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "vert"
-     ],
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 63.1,
-      "cote_mini": 1.59,
-      "tout_vert": false
-     }
-    }
-   ],
-   "ecartees": [],
-   "note": "Absents : un joueur régulier qui a manqué le dernier match est retiré (pas de liste officielle).",
-   "releve": {
-    "ligue": "EC",
-    "teams": [
-     "BC Balkan Botevgrad",
-     "Baxi Manresa"
-    ],
-    "tipoff_utc": "2026-12-29T19:30Z",
-    "M20": [
-     74.3,
-     85.3
-    ],
-    "attaque_defense": [
-     74.3,
-     85.3
-    ],
-    "joueurs": [
-     {
-      "nom": "Alex Ducas",
-      "equipe": "BC Balkan Botevgrad",
-      "moyennes": [
-       1.7,
-       1.5,
-       0.24,
-       0.51
-      ],
-      "paliers": [
-       [
-        5,
-        14.99
-       ],
-       [
-        3,
-        28.39
-       ],
-       [
-        3,
-        1.99
-       ],
-       [
-        1,
-        46.31
-       ]
-      ],
-      "five": "",
-      "echelle": [
-       [
-        15.0
-       ],
-       [
-        28.4,
-        3.4
-       ],
-       [
-        2.0
-       ],
-       [
-        46.3,
-        15.7,
-        6.1,
-        1.8
-       ]
-      ],
-      "minutes": [
-       15.3,
-       11.9,
-       10,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        5,
-        0,
-        3
-       ],
-       [
-        0,
-        4,
-        0,
-        2
-       ],
-       [
-        0,
-        2,
-        0,
-        1
-       ],
-       [
-        0,
-        1,
-        0,
-        1
-       ]
-      ]
-     },
-     {
-      "nom": "Gael Bonilla",
-      "equipe": "BC Balkan Botevgrad",
-      "moyennes": [
-       5.49,
-       5.0,
-       2.53,
-       0.12
-      ],
-      "paliers": [
-       [
-        5,
-        58.1
-       ],
-       [
-        5,
-        58.1
-       ],
-       [
-        3,
-        51.67
-       ],
-       [
-        1,
-        19.49
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        58.1,
-        20.2,
-        3.3
-       ],
-       [
-        84.2,
-        58.1,
-        32.2,
-        16.2,
-        5.9,
-        2.6
-       ],
-       [
-        51.7,
-        19.4,
-        4.0
-       ],
-       [
-        19.5,
-        2.1
-       ]
-      ],
-      "minutes": [
-       25.3,
-       22.9,
-       8,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        13,
-        0,
-        13
-       ],
-       [
-        1,
-        10,
-        1,
-        8
-       ],
-       [
-        0,
-        6,
-        2,
-        6
-       ],
-       [
-        0,
-        0,
-        0,
-        0
-       ]
-      ]
-     },
-     {
-      "nom": "Dimitar Dimitrov",
-      "equipe": "BC Balkan Botevgrad",
-      "moyennes": [
-       5.1,
-       1.05,
-       0.84,
-       0.97
-      ],
-      "paliers": [
-       [
-        5,
-        57.2
-       ],
-       [
-        3,
-        16.17
-       ],
-       [
-        3,
-        12.81
-       ],
-       [
-        1,
-        63.29
-       ]
-      ],
-      "five": "",
-      "echelle": [
-       [
-        57.2,
-        16.4,
-        1.9
-       ],
-       [
-        16.2,
-        3.2
-       ],
-       [
-        12.8
-       ],
-       [
-        63.3,
-        35.0,
-        15.6,
-        2.2
-       ]
-      ],
-      "minutes": [
-       19.6,
-       21.3,
-       7,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        13,
-        2,
-        13
-       ],
-       [
-        0,
-        2,
-        1,
-        2
-       ],
-       [
-        0,
-        3,
-        0,
-        3
-       ],
-       [
-        0,
-        2,
-        0,
-        2
-       ]
-      ]
-     },
-     {
-      "nom": "Javante McCoy",
-      "equipe": "BC Balkan Botevgrad",
-      "moyennes": [
-       20.59,
-       4.0,
-       3.11,
-       1.1
-      ],
-      "paliers": [
-       [
-        20,
-        57.89
-       ],
-       [
-        3,
-        75.46
-       ],
-       [
-        3,
-        58.18
-       ],
-       [
-        1,
-        65.83
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        98.4,
-        94.1,
-        80.4,
-        57.9,
-        36.5,
-        18.0,
-        6.1,
-        1.8
-       ],
-       [
-        75.5,
-        42.5,
-        18.1,
-        7.3,
-        1.8
-       ],
-       [
-        58.2,
-        30.9,
-        12.8,
-        6.8,
-        3.1
-       ],
-       [
-        65.8,
-        39.1,
-        17.1,
-        6.9,
-        1.8
-       ]
-      ],
-      "minutes": [
-       30.9,
-       35.1,
-       9,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        33,
-        18,
-        33
-       ],
-       [
-        0,
-        7,
-        4,
-        7
-       ],
-       [
-        0,
-        13,
-        1,
-        13
-       ],
-       [
-        0,
-        3,
-        0,
-        3
-       ]
-      ]
-     },
-     {
-      "nom": "Konstantin Toshkov",
-      "equipe": "BC Balkan Botevgrad",
-      "moyennes": [
-       7.99,
-       2.89,
-       2.19,
-       1.05
-      ],
-      "paliers": [
-       [
-        5,
-        76.16
-       ],
-       [
-        3,
-        56.62
-       ],
-       [
-        3,
-        42.92
-       ],
-       [
-        1,
-        64.27
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        76.2,
-        41.9,
-        12.6,
-        2.3
-       ],
-       [
-        56.6,
-        25.4,
-        7.3,
-        1.8
-       ],
-       [
-        42.9,
-        14.4,
-        4.5
-       ],
-       [
-        64.3,
-        37.0,
-        18.1,
-        5.1,
-        2.5
-       ]
-      ],
-      "minutes": [
-       30.4,
-       30.4,
-       10,
-       5
-      ],
-      "intervalles": [
-       [
-        4,
-        17,
-        4,
-        17
-       ],
-       [
-        0,
-        6,
-        2,
-        5
-       ],
-       [
-        0,
-        4,
-        0,
-        4
-       ],
-       [
-        0,
-        3,
-        0,
-        3
-       ]
-      ]
-     },
-     {
-      "nom": "Nikolay Grozev",
-      "equipe": "BC Balkan Botevgrad",
-      "moyennes": [
-       1.71,
-       0.14,
-       0.34,
-       0.07
-      ],
-      "paliers": [
-       [
-        5,
-        13.1
-       ],
-       [
-        3,
-        0
-       ],
-       [
-        3,
-        2.78
-       ],
-       [
-        1,
-        13.78
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        13.1
-       ],
-       [],
-       [
-        2.8
-       ],
-       [
-        13.8,
-        1.8
-       ]
-      ],
-      "minutes": [
-       9.7,
-       9.6,
-       9,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        6,
-        0,
-        6
-       ],
-       [
-        0,
-        3,
-        0,
-        0
-       ],
-       [
-        0,
-        2,
-        0,
-        2
-       ],
-       [
-        0,
-        0,
-        0,
-        0
-       ]
-      ]
-     },
-     {
-      "nom": "Ulrich Chomche",
-      "equipe": "BC Balkan Botevgrad",
-      "moyennes": [
-       5.17,
-       5.35,
-       0.41,
-       0.0
-      ],
-      "paliers": [
-       [
-        5,
-        54.19
-       ],
-       [
-        5,
-        62.71
-       ],
-       [
-        3,
-        3.03
-       ],
-       [
-        1,
-        0
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        54.2,
-        19.5,
-        2.2
-       ],
-       [
-        86.4,
-        62.7,
-        38.6,
-        19.2,
-        6.1,
-        2.3
-       ],
-       [
-        3.0
-       ],
-       []
-      ],
-      "minutes": [
-       17.5,
-       18.8,
-       10,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        16,
-        0,
-        16
-       ],
-       [
-        3,
-        10,
-        3,
-        8
-       ],
-       [
-        0,
-        2,
-        0,
-        2
-       ],
-       [
-        0,
-        0,
-        0,
-        0
-       ]
-      ]
-     },
-     {
-      "nom": "Aleksandar Stoimenov",
-      "equipe": "BC Balkan Botevgrad",
-      "moyennes": [
-       9.17,
-       2.06,
-       1.27,
-       0.96
-      ],
-      "paliers": [
-       [
-        5,
-        81.34
-       ],
-       [
-        3,
-        41.79
-       ],
-       [
-        3,
-        22.67
-       ],
-       [
-        1,
-        62.03
-       ]
-      ],
-      "five": "",
-      "echelle": [
-       [
-        81.3,
-        48.6,
-        19.6,
-        3.5
-       ],
-       [
-        41.8,
-        13.2,
-        2.2
-       ],
-       [
-        22.7,
-        2.8
-       ],
-       [
-        62.0,
-        34.5,
-        14.8,
-        6.6
-       ]
-      ],
-      "minutes": [
-       22.0,
-       20.3,
-       10,
-       5
-      ],
-      "intervalles": [
-       [
-        3,
-        22,
-        3,
-        10
-       ],
-       [
-        0,
-        5,
-        1,
-        5
-       ],
-       [
-        0,
-        4,
-        0,
-        3
-       ],
-       [
-        0,
-        2,
-        0,
-        2
-       ]
-      ]
-     },
-     {
-      "nom": "Stefan Pot",
-      "equipe": "BC Balkan Botevgrad",
-      "moyennes": [
-       12.52,
-       3.62,
-       4.56,
-       1.45
-      ],
-      "paliers": [
-       [
-        10,
-        69.62
-       ],
-       [
-        3,
-        70.76
-       ],
-       [
-        5,
-        53.97
-       ],
-       [
-        1,
-        76.48
-       ]
-      ],
-      "five": "",
-      "echelle": [
-       [
-        94.4,
-        69.6,
-        40.2,
-        16.8,
-        5.5,
-        1.8
-       ],
-       [
-        70.8,
-        40.8,
-        11.9,
-        3.3
-       ],
-       [
-        82.9,
-        54.0,
-        22.9,
-        9.6,
-        1.8
-       ],
-       [
-        76.5,
-        49.9,
-        25.6,
-        10.3,
-        2.2
-       ]
-      ],
-      "minutes": [
-       27.6,
-       27.6,
-       2,
-       2
-      ],
-      "intervalles": [
-       [
-        6,
-        25,
-        6,
-        25
-       ],
-       [
-        3,
-        4,
-        3,
-        4
-       ],
-       [
-        3,
-        7,
-        3,
-        7
-       ],
-       [
-        0,
-        3,
-        0,
-        3
-       ]
-      ]
-     },
-     {
-      "nom": "Lukasz Kolenda",
-      "equipe": "Baxi Manresa",
-      "moyennes": [
-       5.08,
-       1.13,
-       0.66,
-       0.74
-      ],
-      "paliers": [
-       [
-        5,
-        56.5
-       ],
-       [
-        3,
-        16.68
-       ],
-       [
-        3,
-        7.26
-       ],
-       [
-        1,
-        56.71
-       ]
-      ],
-      "five": "",
-      "echelle": [
-       [
-        56.5,
-        17.1,
-        2.5
-       ],
-       [
-        16.7,
-        3.6
-       ],
-       [
-        7.3,
-        2.1
-       ],
-       [
-        56.7,
-        24.8,
-        8.6,
-        3.6
-       ]
-      ],
-      "minutes": [
-       16.4,
-       16.5,
-       10,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        14,
-        0,
-        11
-       ],
-       [
-        0,
-        2,
-        0,
-        2
-       ],
-       [
-        0,
-        2,
-        0,
-        2
-       ],
-       [
-        0,
-        3,
-        0,
-        1
-       ]
-      ]
-     },
-     {
-      "nom": "Rafa Villar",
-      "equipe": "Baxi Manresa",
-      "moyennes": [
-       2.62,
-       1.72,
-       2.13,
-       0.2
-      ],
-      "paliers": [
-       [
-        5,
-        25.7
-       ],
-       [
-        3,
-        31.06
-       ],
-       [
-        3,
-        42.71
-       ],
-       [
-        1,
-        27.06
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        25.7
-       ],
-       [
-        31.1,
-        2.4
-       ],
-       [
-        42.7,
-        13.8,
-        3.2
-       ],
-       [
-        27.1,
-        4.0
-       ]
-      ],
-      "minutes": [
-       18.1,
-       17.3,
-       6,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        5,
-        0,
-        5
-       ],
-       [
-        0,
-        4,
-        0,
-        4
-       ],
-       [
-        1,
-        4,
-        1,
-        4
-       ],
-       [
-        0,
-        0,
-        0,
-        0
-       ]
-      ]
-     },
-     {
-      "nom": "Timmy Allen",
-      "equipe": "Baxi Manresa",
-      "moyennes": [
-       17.1,
-       3.4,
-       2.34,
-       1.39
-      ],
-      "paliers": [
-       [
-        15,
-        66.08
-       ],
-       [
-        3,
-        66.78
-       ],
-       [
-        3,
-        48.09
-       ],
-       [
-        1,
-        71.19
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        97.5,
-        87.9,
-        66.1,
-        39.5,
-        20.2,
-        7.8,
-        2.5
-       ],
-       [
-        66.8,
-        34.1,
-        13.7,
-        2.9
-       ],
-       [
-        48.1,
-        16.2,
-        2.5
-       ],
-       [
-        71.2,
-        45.7,
-        27.9,
-        11.9,
-        4.4
-       ]
-      ],
-      "minutes": [
-       26.7,
-       27.4,
-       7,
-       5
-      ],
-      "intervalles": [
-       [
-        6,
-        30,
-        6,
-        25
-       ],
-       [
-        1,
-        6,
-        2,
-        6
-       ],
-       [
-        1,
-        4,
-        1,
-        4
-       ],
-       [
-        0,
-        4,
-        0,
-        4
-       ]
-      ]
-     },
-     {
-      "nom": "Eric Vila",
-      "equipe": "Baxi Manresa",
-      "moyennes": [
-       3.7,
-       2.51,
-       0.82,
-       0.63
-      ],
-      "paliers": [
-       [
-        5,
-        40.57
-       ],
-       [
-        3,
-        50.78
-       ],
-       [
-        3,
-        9.34
-       ],
-       [
-        1,
-        51.31
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        40.6,
-        6.0
-       ],
-       [
-        50.8,
-        20.4,
-        5.8
-       ],
-       [
-        9.3,
-        2.5
-       ],
-       [
-        51.3,
-        23.6,
-        6.4
-       ]
-      ],
-      "minutes": [
-       17.0,
-       16.8,
-       10,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        13,
-        0,
-        7
-       ],
-       [
-        0,
-        6,
-        0,
-        5
-       ],
-       [
-        0,
-        3,
-        0,
-        3
-       ],
-       [
-        0,
-        3,
-        0,
-        1
-       ]
-      ]
-     },
-     {
-      "nom": "Pierre Oriola",
-      "equipe": "Baxi Manresa",
-      "moyennes": [
-       9.54,
-       5.23,
-       1.59,
-       0.49
-      ],
-      "paliers": [
-       [
-        10,
-        53.16
-       ],
-       [
-        5,
-        63.06
-       ],
-       [
-        3,
-        28.31
-       ],
-       [
-        1,
-        46.33
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        83.5,
-        53.2,
-        20.2,
-        5.6,
-        2.1
-       ],
-       [
-        87.2,
-        63.1,
-        32.6,
-        15.3,
-        7.8,
-        2.8
-       ],
-       [
-        28.3,
-        8.1,
-        1.8
-       ],
-       [
-        46.3,
-        15.9,
-        2.2
-       ]
-      ],
-      "minutes": [
-       18.5,
-       18.4,
-       10,
-       5
-      ],
-      "intervalles": [
-       [
-        3,
-        19,
-        3,
-        15
-       ],
-       [
-        3,
-        16,
-        4,
-        16
-       ],
-       [
-        0,
-        6,
-        0,
-        3
-       ],
-       [
-        0,
-        2,
-        0,
-        1
-       ]
-      ]
-     },
-     {
-      "nom": "Ferran Bassas",
-      "equipe": "Baxi Manresa",
-      "moyennes": [
-       5.96,
-       1.59,
-       4.46,
-       1.34
-      ],
-      "paliers": [
-       [
-        5,
-        58.53
-       ],
-       [
-        3,
-        30.5
-       ],
-       [
-        5,
-        50.17
-       ],
-       [
-        1,
-        69.03
-       ]
-      ],
-      "five": "",
-      "echelle": [
-       [
-        58.5,
-        28.0,
-        11.5,
-        3.3
-       ],
-       [
-        30.5,
-        7.7,
-        1.8
-       ],
-       [
-        77.5,
-        50.2,
-        25.4,
-        9.3,
-        1.8
-       ],
-       [
-        69.0,
-        43.7,
-        25.0,
-        12.2,
-        8.0,
-        3.6
-       ]
-      ],
-      "minutes": [
-       17.0,
-       16.6,
-       10,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        13,
-        0,
-        11
-       ],
-       [
-        0,
-        4,
-        0,
-        1
-       ],
-       [
-        2,
-        8,
-        2,
-        7
-       ],
-       [
-        0,
-        3,
-        0,
-        3
-       ]
-      ]
-     },
-     {
-      "nom": "Luka Scuka",
-      "equipe": "Baxi Manresa",
-      "moyennes": [
-       3.97,
-       2.94,
-       0.75,
-       0.65
-      ],
-      "paliers": [
-       [
-        5,
-        45.27
-       ],
-       [
-        3,
-        59.37
-       ],
-       [
-        3,
-        8.84
-       ],
-       [
-        1,
-        53.51
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        45.3,
-        9.9,
-        2.1
-       ],
-       [
-        59.4,
-        27.3,
-        7.3
-       ],
-       [
-        8.8
-       ],
-       [
-        53.5,
-        22.2,
-        5.9,
-        2.1
-       ]
-      ],
-      "minutes": [
-       16.2,
-       16.2,
-       5,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        9,
-        0,
-        9
-       ],
-       [
-        1,
-        5,
-        1,
-        5
-       ],
-       [
-        0,
-        2,
-        0,
-        2
-       ],
-       [
-        0,
-        1,
-        0,
-        1
-       ]
-      ]
-     },
-     {
-      "nom": "Hugo Benitez",
-      "equipe": "Baxi Manresa",
-      "moyennes": [
-       8.84,
-       2.27,
-       4.07,
-       0.76
-      ],
-      "paliers": [
-       [
-        5,
-        82.18
-       ],
-       [
-        3,
-        48.47
-       ],
-       [
-        3,
-        74.0
-       ],
-       [
-        1,
-        55.75
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        82.2,
-        46.8,
-        19.2,
-        6.1,
-        1.8
-       ],
-       [
-        48.5,
-        14.0,
-        3.5
-       ],
-       [
-        74.0,
-        47.0,
-        21.9,
-        7.6,
-        2.3
-       ],
-       [
-        55.7,
-        25.9,
-        10.3,
-        4.5
-       ]
-      ],
-      "minutes": [
-       22.1,
-       23.0,
-       9,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        24,
-        0,
-        14
-       ],
-       [
-        1,
-        5,
-        1,
-        3
-       ],
-       [
-        2,
-        7,
-        2,
-        7
-       ],
-       [
-        0,
-        3,
-        0,
-        1
-       ]
-      ]
-     },
-     {
-      "nom": "JD Notae",
-      "equipe": "Baxi Manresa",
-      "moyennes": [
-       11.44,
-       2.19,
-       2.03,
-       1.85
-      ],
-      "paliers": [
-       [
-        10,
-        61.96
-       ],
-       [
-        3,
-        42.88
-       ],
-       [
-        3,
-        38.86
-       ],
-       [
-        2,
-        58.85
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        88.4,
-        62.0,
-        35.1,
-        15.5,
-        3.6
-       ],
-       [
-        42.9,
-        12.0,
-        2.8
-       ],
-       [
-        38.9,
-        13.6,
-        2.7
-       ],
-       [
-        82.3,
-        58.9,
-        36.2,
-        18.7,
-        8.6,
-        3.3
-       ]
-      ],
-      "minutes": [
-       20.3,
-       17.5,
-       10,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        22,
-        0,
-        18
-       ],
-       [
-        1,
-        4,
-        1,
-        3
-       ],
-       [
-        0,
-        7,
-        0,
-        3
-       ],
-       [
-        0,
-        4,
-        0,
-        4
-       ]
-      ]
-     },
-     {
-      "nom": "Chibuzo Agbo",
-      "equipe": "Baxi Manresa",
-      "moyennes": [
-       6.68,
-       2.27,
-       0.09,
-       1.44
-      ],
-      "paliers": [
-       [
-        5,
-        67.3
-       ],
-       [
-        3,
-        44.61
-       ],
-       [
-        3,
-        0
-       ],
-       [
-        1,
-        71.9
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        67.3,
-        30.1,
-        9.2,
-        3.0
-       ],
-       [
-        44.6,
-        18.6,
-        5.7,
-        2.1
-       ],
-       [],
-       [
-        71.9,
-        49.0,
-        24.8,
-        14.4,
-        6.9,
-        3.7
-       ]
-      ],
-      "minutes": [
-       17.9,
-       16.5,
-       7,
-       5
-      ],
-      "intervalles": [
-       [
-        2,
-        14,
-        3,
-        11
-       ],
-       [
-        0,
-        6,
-        0,
-        6
-       ],
-       [
-        0,
-        1,
-        0,
-        0
-       ],
-       [
-        0,
-        4,
-        1,
-        2
-       ]
-      ]
-     },
-     {
-      "nom": "Isaiah Mobley",
-      "equipe": "Baxi Manresa",
-      "moyennes": [
-       4.88,
-       2.77,
-       0.76,
-       0.76
-      ],
-      "paliers": [
-       [
-        5,
-        54.31
-       ],
-       [
-        3,
-        54.02
-       ],
-       [
-        3,
-        16.29
-       ],
-       [
-        1,
-        55.96
-       ]
-      ],
-      "five": "",
-      "echelle": [
-       [
-        54.3,
-        16.8,
-        4.1
-       ],
-       [
-        54.0,
-        25.5,
-        10.5,
-        5.7
-       ],
-       [
-        16.3,
-        5.3
-       ],
-       [
-        56.0,
-        26.6,
-        9.5,
-        3.3
-       ]
-      ],
-      "minutes": [
-       19.6,
-       20.2,
-       10,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        14,
-        0,
-        8
-       ],
-       [
-        1,
-        7,
-        1,
-        4
-       ],
-       [
-        0,
-        5,
-        0,
-        2
-       ],
-       [
-        0,
-        2,
-        0,
-        2
-       ]
-      ]
-     }
-    ],
-    "published": "2026-12-29T11:22:36Z"
-   },
-   "absents": [
-    {
-     "equipe": "BC Balkan Botevgrad",
-     "joueur": "Darnell Edge",
-     "statut": "Absent au dernier match",
-     "moy": [
-      12.3,
-      3.0,
-      3.3,
-      31.0
-     ],
-     "manques": 8,
-     "important": true
-    },
-    {
-     "equipe": "Baxi Manresa",
-     "joueur": "Nick Ongenda",
-     "statut": "Absent au dernier match",
-     "moy": [
-      11.2,
-      5.7,
-      0.9,
-      21.8
-     ],
-     "manques": 1,
-     "important": true
-    }
-   ],
-   "fun2": [
-    {
-     "joueur": "Gael Bonilla",
-     "equipe": "BC Balkan Botevgrad",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 84.2
-    },
-    {
-     "joueur": "Javante McCoy",
-     "equipe": "BC Balkan Botevgrad",
-     "stat": "pts",
-     "ligne": 14.5,
-     "chance": 80.4,
-     "cw": 1.17,
-     "vraie": true
-    },
-    {
-     "joueur": "Javante McCoy",
-     "equipe": "BC Balkan Botevgrad",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 75.5
-    },
-    {
-     "joueur": "Konstantin Toshkov",
-     "equipe": "BC Balkan Botevgrad",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 76.2,
-     "cw": 1.2,
-     "vraie": true
-    },
-    {
-     "joueur": "Aleksandar Stoimenov",
-     "equipe": "BC Balkan Botevgrad",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 81.3
-    },
-    {
-     "joueur": "Stefan Pot",
-     "equipe": "BC Balkan Botevgrad",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 94.4
-    },
-    {
-     "joueur": "Stefan Pot",
-     "equipe": "BC Balkan Botevgrad",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 82.9
-    },
-    {
-     "joueur": "Stefan Pot",
-     "equipe": "BC Balkan Botevgrad",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 76.5
-    },
-    {
-     "joueur": "Timmy Allen",
-     "equipe": "Baxi Manresa",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 87.9,
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Pierre Oriola",
-     "equipe": "Baxi Manresa",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 83.5,
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Pierre Oriola",
-     "equipe": "Baxi Manresa",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 87.2
-    },
-    {
-     "joueur": "Ferran Bassas",
-     "equipe": "Baxi Manresa",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 77.5
-    },
-    {
-     "joueur": "Hugo Benitez",
-     "equipe": "Baxi Manresa",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 82.2,
-     "cw": 1.13,
-     "vraie": true
-    },
-    {
-     "joueur": "JD Notae",
-     "equipe": "Baxi Manresa",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 88.4,
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "JD Notae",
-     "equipe": "Baxi Manresa",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 82.3
-    }
-   ],
-   "aide": {
-    "star": {
-     "BC Balkan Botevgrad": "Javante McCoy",
-     "Baxi Manresa": "Timmy Allen"
-    },
-    "min5": {
-     "David Okwera": -6.2,
-     "Alex Ducas": -3.4,
-     "Javante McCoy": 4.3,
-     "Ulrich Chomche": 2.3,
-     "Martin Sotirov": -3.0,
-     "Pavlin Ivanov": -5.3,
-     "Gael Bonilla": -2.4,
-     "Dimitar Dimitrov": 1.7,
-     "Ferran Bassas": -2.6,
-     "Isaiah Mobley": 2.1,
-     "JD Notae": -2.8,
-     "Lucas Beaufort": 2.8
     }
    },
    "pm": []
@@ -36292,6 +36428,30 @@
      "Andres Feliz": 2.3,
      "Nick Smith Jr.": -2.8
     }
+   },
+   "profite": {
+    "Sergio Llull": [
+     [
+      "pas",
+      1.4,
+      3.0,
+      4,
+      "Facundo Campazzo",
+      true,
+      "G"
+     ]
+    ],
+    "Andres Feliz": [
+     [
+      "pts",
+      12.6,
+      15.4,
+      5,
+      "Facundo Campazzo",
+      true,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -37552,105 +37712,75 @@
      "Jalen Wilson": -4.8
     },
     "cran": {
-     "calebwilson": [
-      5.3,
-      15.5,
-      1.16
-     ],
-     "nicclaxton": [
-      -8.9,
-      5.6,
-      1.64
-     ],
      "zachcollins": [
       -4.6,
       3.6,
       1.04
-     ],
-     "patrickwilliams": [
-      -10.5,
-      5.4,
-      1.24
      ],
      "matasbuzelis": [
       -10.2,
       11.9,
       1.42
      ],
+     "leonardmiller": [
+      0.3,
+      4.9,
+      1.24
+     ],
      "joshgiddey": [
       -8.7,
       10.3,
       1.01
+     ],
+     "calebwilson": [
+      5.3,
+      15.5,
+      1.16
      ],
      "isaacokoro": [
       -10.2,
       6.5,
       1.36
      ],
-     "jordanhawkins": [
-      -8.4,
-      5.8,
-      1.15
+     "buddyhield": [
+      -10.2,
+      8.9,
+      1.4
      ],
      "noaessengue": [
       -11.7,
       5.0,
       1.31
      ],
-     "buddyhield": [
-      -10.2,
-      8.9,
-      1.4
-     ],
-     "leonardmiller": [
-      0.3,
-      4.9,
-      1.24
-     ],
-     "normanpowell": [
-      1.2,
-      15.7,
-      1.38
+     "nicclaxton": [
+      -8.9,
+      5.6,
+      1.64
      ],
      "dailynswain": [
       -6.4,
       3.0,
       1.1
      ],
+     "jordanhawkins": [
+      -8.4,
+      5.8,
+      1.15
+     ],
      "trejones": [
       -10.2,
       9.7,
       1.45
      ],
-     "kingstonflemings": [
-      9.7,
-      8.5,
-      1.15
+     "normanpowell": [
+      1.2,
+      15.7,
+      1.38
      ],
-     "dorianfinneysmith": [
-      10.2,
-      1.1,
-      0.64
-     ],
-     "nickeilalexanderwalker": [
-      9.1,
-      16.6,
-      1.14
-     ],
-     "jocklandale": [
-      16.4,
-      5.1,
-      1.42
-     ],
-     "rayjdennis": [
-      3.3,
-      4.7,
-      1.02
-     ],
-     "coreykispert": [
-      7.4,
-      8.1,
-      1.26
+     "patrickwilliams": [
+      -10.5,
+      5.4,
+      1.24
      ],
      "dysondaniels": [
       9.1,
@@ -37662,20 +37792,50 @@
       12.2,
       1.19
      ],
+     "kingstonflemings": [
+      9.7,
+      8.5,
+      1.15
+     ],
+     "rayjdennis": [
+      3.3,
+      4.7,
+      1.02
+     ],
      "zubyejiofor": [
       8.8,
       4.9,
       1.33
+     ],
+     "onyekaokongwu": [
+      9.1,
+      12.2,
+      1.33
+     ],
+     "jocklandale": [
+      16.4,
+      5.1,
+      1.42
+     ],
+     "dorianfinneysmith": [
+      10.2,
+      1.1,
+      0.64
      ],
      "luguentzdort": [
       9.2,
       8.8,
       1.25
      ],
-     "onyekaokongwu": [
+     "nickeilalexanderwalker": [
       9.1,
-      12.2,
-      1.33
+      16.6,
+      1.14
+     ],
+     "coreykispert": [
+      7.4,
+      8.1,
+      1.26
      ]
     }
    },
@@ -37709,6 +37869,83 @@
     "Corey Kispert": [
      14,
      "a manqué le match d'avant"
+    ]
+   },
+   "profite": {
+    "Luguentz Dort": [
+     [
+      "pts",
+      9.7,
+      13.8,
+      5,
+      "Aaron Wiggins",
+      true,
+      "G"
+     ]
+    ],
+    "Kingston Flemings": [
+     [
+      "pts",
+      8.4,
+      12.4,
+      5,
+      "Aaron Wiggins",
+      true,
+      "G"
+     ]
+    ],
+    "Matas Buzelis": [
+     [
+      "reb",
+      4.5,
+      5.9,
+      7,
+      "Jalen Smith",
+      true,
+      "F"
+     ]
+    ],
+    "Zach Collins": [
+     [
+      "pts",
+      2.8,
+      5.6,
+      7,
+      "Jalen Smith",
+      true,
+      "F"
+     ]
+    ],
+    "Isaac Okoro": [
+     [
+      "reb",
+      2.5,
+      3.7,
+      7,
+      "Jalen Smith",
+      true,
+      "F"
+     ]
+    ],
+    "Patrick Williams": [
+     [
+      "pts",
+      5.7,
+      9.6,
+      5,
+      "Jalen Smith",
+      true,
+      "F"
+     ],
+     [
+      "reb",
+      2.7,
+      3.8,
+      5,
+      "Jalen Smith",
+      true,
+      "F"
+     ]
     ]
    }
   },
@@ -38814,10 +39051,15 @@
      "Hannes Steinbach": 2.0
     },
     "cran": {
-     "jamalcain": [
-      15.1,
-      3.1,
-      1.3
+     "kevinporter": [
+      8.4,
+      8.5,
+      1.43
+     ],
+     "tristandasilva": [
+      12.0,
+      10.7,
+      1.29
      ],
      "colincastleton": [
       9.4,
@@ -38829,10 +39071,15 @@
       4.8,
       0.9
      ],
-     "tristandasilva": [
-      12.0,
-      10.7,
-      1.29
+     "jalensuggs": [
+      12.7,
+      11.2,
+      1.2
+     ],
+     "wendellcarter": [
+      12.5,
+      8.2,
+      1.32
      ],
      "nikolavucevic": [
       11.2,
@@ -38844,55 +39091,25 @@
       13.9,
       1.47
      ],
-     "anthonyblack": [
-      11.8,
-      10.3,
-      1.24
-     ],
-     "kevinporter": [
-      8.4,
-      8.5,
-      1.43
-     ],
      "alexmorales": [
       13.2,
       1.4,
       1.14
-     ],
-     "wendellcarter": [
-      12.5,
-      8.2,
-      1.32
-     ],
-     "jalensuggs": [
-      12.7,
-      11.2,
-      1.2
      ],
      "jevoncarter": [
       11.7,
       3.6,
       1.19
      ],
-     "sionjames": [
-      -0.4,
-      4.4,
-      1.1
-     ],
-     "liammcneeley": [
-      3.9,
+     "jamalcain": [
+      15.1,
       3.1,
-      0.9
+      1.3
      ],
-     "ryankalkbrenner": [
-      0.3,
-      3.0,
-      1.61
-     ],
-     "graysonallen": [
-      4.7,
-      9.7,
-      1.39
+     "anthonyblack": [
+      11.8,
+      10.3,
+      1.24
      ],
      "tidjanesalaun": [
       0.4,
@@ -38904,40 +39121,60 @@
       4.3,
       1.11
      ],
-     "moussadiabate": [
-      6.3,
-      6.5,
-      1.57
-     ],
-     "nazreid": [
-      1.1,
-      16.8,
-      1.09
-     ],
      "dennisschroder": [
       8.7,
       8.1,
       1.19
      ],
-     "hannessteinbach": [
-      -2.1,
-      3.1,
-      1.35
+     "sionjames": [
+      -0.4,
+      4.4,
+      1.1
      ],
-     "grantwilliams": [
-      1.8,
-      6.7,
-      1.2
+     "graysonallen": [
+      4.7,
+      9.7,
+      1.39
      ],
      "brandonmiller": [
       2.5,
       16.9,
       1.14
      ],
+     "liammcneeley": [
+      3.9,
+      3.1,
+      0.9
+     ],
      "christiananderson": [
       -0.0,
       6.1,
       1.38
+     ],
+     "moussadiabate": [
+      6.3,
+      6.5,
+      1.57
+     ],
+     "grantwilliams": [
+      1.8,
+      6.7,
+      1.2
+     ],
+     "hannessteinbach": [
+      -2.1,
+      3.1,
+      1.35
+     ],
+     "ryankalkbrenner": [
+      0.3,
+      3.0,
+      1.61
+     ],
+     "nazreid": [
+      1.1,
+      16.8,
+      1.09
      ]
     }
    },
@@ -39005,6 +39242,50 @@
      "passes": 4.6,
      "sur": true
     }
+   },
+   "profite": {
+    "Nikola Vucevic": [
+     [
+      "reb",
+      4.1,
+      7.2,
+      6,
+      "Goga Bitadze",
+      true,
+      "C"
+     ]
+    ],
+    "Dennis Schroder": [
+     [
+      "pts",
+      6.5,
+      14.3,
+      3,
+      "Coby White",
+      true,
+      "G"
+     ],
+     [
+      "pas",
+      2.7,
+      6.0,
+      3,
+      "Coby White",
+      true,
+      "G"
+     ]
+    ],
+    "Christian Anderson": [
+     [
+      "pas",
+      2.8,
+      3.7,
+      3,
+      "Coby White",
+      true,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -40251,10 +40532,30 @@
      "Johnny Furphy": -8.8
     },
     "cran": {
-     "brooklopez": [
-      -7.9,
-      9.0,
-      1.42
+     "brandoningram": [
+      -7.4,
+      13.4,
+      1.2
+     ],
+     "keatonwagler": [
+      -7.5,
+      9.2,
+      1.18
+     ],
+     "aarongordon": [
+      -4.0,
+      8.8,
+      1.14
+     ],
+     "gradeydick": [
+      -7.3,
+      5.3,
+      1.2
+     ],
+     "babamiller": [
+      -6.9,
+      4.0,
+      1.54
      ],
      "dariusgarland": [
       -5.5,
@@ -40266,60 +40567,65 @@
       5.0,
       1.11
      ],
-     "keatonwagler": [
-      -7.5,
-      9.2,
-      1.18
+     "brooklopez": [
+      -7.9,
+      9.0,
+      1.42
      ],
      "isaiahjackson": [
       -5.7,
       4.8,
       1.44
      ],
-     "brandoningram": [
-      -7.4,
-      13.4,
-      1.2
+     "zekennaji": [
+      -9.8,
+      1.2,
+      1.7
      ],
      "camchristie": [
       -6.8,
       2.9,
       0.98
      ],
-     "gradeydick": [
-      -7.3,
-      5.3,
-      1.2
-     ],
      "jalenpickett": [
       -8.7,
       3.9,
       0.98
-     ],
-     "babamiller": [
-      -6.9,
-      4.0,
-      1.54
      ],
      "maxstrus": [
       -7.9,
       7.5,
       1.11
      ],
-     "zekennaji": [
-      -9.8,
-      1.2,
-      1.7
-     ],
-     "aarongordon": [
-      -4.0,
-      8.8,
-      1.14
-     ],
      "yanickonanniederhauser": [
       -10.0,
       4.2,
       1.4
+     ],
+     "kobebrown": [
+      -5.9,
+      3.0,
+      1.37
+     ],
+     "obitoppin": [
+      -3.7,
+      7.8,
+      1.42
+     ],
+     "pascalsiakam": [
+      -1.8,
+      16.4,
+      1.32
+     ],
+     "blakewesley": [
+      -9.4,
+      3.3,
+      0.91
+     ],
+     "andrewnembhard": [
+      -3.2,
+      10.8,
+      0.97
      ],
      "larrynance": [
       -2.7,
@@ -40331,65 +40637,40 @@
       4.7,
       1.41
      ],
-     "obitoppin": [
-      -3.7,
-      7.8,
-      1.42
-     ],
-     "kobebrown": [
-      -5.9,
-      3.0,
-      1.37
-     ],
      "jalenslawson": [
       -3.4,
       3.1,
       1.56
      ],
-     "bradensmith": [
-      -0.7,
-      3.8,
-      1.06
-     ],
-     "blakewesley": [
-      -9.4,
-      3.3,
-      0.91
-     ],
-     "jaracewalker": [
-      -0.1,
-      4.7,
-      1.16
-     ],
-     "andrewnembhard": [
-      -3.2,
-      10.8,
-      0.97
-     ],
-     "kellyoubre": [
-      -3.7,
-      10.2,
-      1.47
+     "aaronnesmith": [
+      -1.8,
+      9.9,
+      1.43
      ],
      "tjmcconnell": [
       -3.7,
       7.2,
       1.02
      ],
+     "bradensmith": [
+      -0.7,
+      3.8,
+      1.06
+     ],
+     "jaracewalker": [
+      -0.1,
+      4.7,
+      1.16
+     ],
      "ivicazubac": [
       -3.7,
       8.9,
       1.4
      ],
-     "pascalsiakam": [
-      -1.8,
-      16.4,
-      1.32
-     ],
-     "aaronnesmith": [
-      -1.8,
-      9.9,
-      1.43
+     "kellyoubre": [
+      -3.7,
+      10.2,
+      1.47
      ]
     }
    },
@@ -41483,110 +41764,85 @@
      "Santi Aldama": 9.0
     },
     "cran": {
-     "pellelarsson": [
-      -3.0,
-      7.3,
-      1.5
-     ],
-     "giannisantetokounmpo": [
-      -3.2,
-      16.8,
-      1.61
-     ],
-     "davionmitchell": [
-      -4.1,
-      10.6,
-      1.31
-     ],
-     "nickrichards": [
-      -3.5,
-      1.0,
-      1.58
-     ],
-     "bamadebayo": [
-      -4.0,
-      12.5,
-      1.56
-     ],
-     "bobbyportis": [
-      -4.0,
-      7.3,
-      1.05
-     ],
-     "nikolajovic": [
-      -3.7,
-      4.0,
-      1.46
-     ],
-     "timhardaway": [
-      -2.7,
-      5.5,
-      0.93
-     ],
-     "myrongardner": [
-      -4.6,
-      2.7,
-      1.28
-     ],
-     "ryanconwell": [
-      -4.0,
-      7.5,
-      1.24
-     ],
      "andrewwiggins": [
       -3.7,
       6.2,
       1.33
      ],
-     "drusmith": [
-      -3.8,
-      2.3,
-      0.95
-     ],
-     "simonefontecchio": [
-      -5.3,
-      2.9,
-      1.19
+     "pellelarsson": [
+      -3.0,
+      7.3,
+      1.5
      ],
      "klaythompson": [
       -4.0,
       11.2,
       1.22
      ],
-     "marcussasser": [
-      19.2,
-      3.5,
-      1.03
-     ],
-     "moussacisse": [
-      17.3,
-      0.8,
-      1.33
-     ],
-     "zaccharierisacher": [
-      15.3,
-      8.6,
+     "myrongardner": [
+      -4.6,
+      2.7,
       1.28
      ],
-     "najimarshall": [
-      16.8,
+     "bobbyportis": [
+      -4.0,
       7.3,
-      1.26
+      1.05
      ],
-     "cooperflagg": [
-      15.3,
-      18.8,
+     "bamadebayo": [
+      -4.0,
+      12.5,
+      1.56
+     ],
+     "simonefontecchio": [
+      -5.3,
+      2.9,
+      1.19
+     ],
+     "nikolajovic": [
+      -3.7,
+      4.0,
+      1.46
+     ],
+     "nickrichards": [
+      -3.5,
+      1.0,
       1.58
+     ],
+     "giannisantetokounmpo": [
+      -3.2,
+      16.8,
+      1.61
+     ],
+     "drusmith": [
+      -3.8,
+      2.3,
+      0.95
+     ],
+     "davionmitchell": [
+      -4.1,
+      10.6,
+      1.31
+     ],
+     "ryanconwell": [
+      -4.0,
+      7.5,
+      1.24
+     ],
+     "timhardaway": [
+      -2.7,
+      5.5,
+      0.93
      ],
      "sergiodelarrea": [
       17.0,
       3.5,
       1.14
      ],
-     "santialdama": [
-      15.3,
-      5.7,
-      1.34
+     "marcussasser": [
+      19.2,
+      3.5,
+      1.03
      ],
      "walterclayton": [
       15.3,
@@ -41598,20 +41854,45 @@
       7.0,
       1.08
      ],
-     "danielgafford": [
-      15.3,
-      6.7,
-      1.69
-     ],
-     "calebmartin": [
-      14.6,
-      6.3,
-      1.2
+     "najimarshall": [
+      16.8,
+      7.3,
+      1.26
      ],
      "maxchristie": [
       15.3,
       4.5,
       1.46
+     ],
+     "danielgafford": [
+      15.3,
+      6.7,
+      1.69
+     ],
+     "zaccharierisacher": [
+      15.3,
+      8.6,
+      1.28
+     ],
+     "cooperflagg": [
+      15.3,
+      18.8,
+      1.58
+     ],
+     "santialdama": [
+      15.3,
+      5.7,
+      1.34
+     ],
+     "moussacisse": [
+      17.3,
+      0.8,
+      1.33
+     ],
+     "calebmartin": [
+      14.6,
+      6.3,
+      1.2
      ]
     }
    },
@@ -41658,7 +41939,31 @@
      "moyenne": null
     }
    ],
-   "risque": {}
+   "risque": {},
+   "profite": {
+    "Max Christie": [
+     [
+      "pts",
+      5.9,
+      8.3,
+      9,
+      "Kyrie Irving",
+      true,
+      "G"
+     ]
+    ],
+    "Walter Clayton Jr.": [
+     [
+      "pts",
+      5.8,
+      8.9,
+      10,
+      "Kyrie Irving",
+      true,
+      "G"
+     ]
+    ]
+   }
   },
   {
    "match": "SAS@MEM",
@@ -43103,15 +43408,55 @@
      "Javon Small": -2.1
     },
     "cran": {
+     "carterbryant": [
+      -3.4,
+      5.2,
+      1.27
+     ],
+     "harrisonbarnes": [
+      -2.3,
+      3.5,
+      0.97
+     ],
+     "julianchampagnie": [
+      -3.4,
+      9.1,
+      1.19
+     ],
+     "jordanmclaughlin": [
+      -2.2,
+      2.4,
+      1.21
+     ],
      "tarrisreed": [
       -1.1,
       1.9,
       1.26
      ],
-     "lukekornet": [
-      -1.5,
-      2.4,
-      1.62
+     "davidjonesgarcia": [
+      -2.4,
+      1.7,
+      0.74
+     ],
+     "dylanharper": [
+      4.6,
+      15.1,
+      1.25
+     ],
+     "stephoncastle": [
+      -2.7,
+      14.4,
+      1.31
+     ],
+     "jakobigillespie": [
+      -7.7,
+      2.6,
+      1.22
+     ],
+     "tobiasharris": [
+      -11.8,
+      8.0,
+      1.2
      ],
      "devinvassell": [
       -1.0,
@@ -43123,85 +43468,10 @@
       22.6,
       1.45
      ],
-     "jakobigillespie": [
-      -7.7,
-      2.6,
-      1.22
-     ],
-     "julianchampagnie": [
-      -3.4,
-      9.1,
-      1.19
-     ],
-     "dylanharper": [
-      4.6,
-      15.1,
-      1.25
-     ],
-     "carterbryant": [
-      -3.4,
-      5.2,
-      1.27
-     ],
-     "tobiasharris": [
-      -11.8,
-      8.0,
-      1.2
-     ],
-     "davidjonesgarcia": [
-      -2.4,
-      1.7,
-      0.74
-     ],
-     "jordanmclaughlin": [
-      -2.2,
+     "lukekornet": [
+      -1.5,
       2.4,
-      1.21
-     ],
-     "harrisonbarnes": [
-      -2.3,
-      3.5,
-      0.97
-     ],
-     "stephoncastle": [
-      -2.7,
-      14.4,
-      1.31
-     ],
-     "jaylenwells": [
-      -10.3,
-      7.4,
-      1.22
-     ],
-     "jahmaimashack": [
-      -11.8,
-      1.4,
-      0.81
-     ],
-     "zachedey": [
-      -7.9,
-      5.8,
-      1.59
-     ],
-     "isaiahstewart": [
-      -9.1,
-      8.1,
-      1.25
-     ],
-     "camspencer": [
-      -10.3,
-      11.8,
-      1.44
-     ],
-     "krismurray": [
-      -11.0,
-      4.7,
-      1.27
-     ],
-     "oliviermaxenceprosper": [
-      -10.3,
-      3.9,
-      1.27
+      1.62
      ],
      "lawsonlovering": [
       -4.2,
@@ -43213,25 +43483,60 @@
       6.7,
       1.18
      ],
-     "cedriccoward": [
+     "camspencer": [
       -10.3,
-      15.6,
-      1.3
+      11.8,
+      1.44
      ],
-     "scottypippen": [
-      2.0,
-      6.3,
-      1.24
+     "isaiahstewart": [
+      -9.1,
+      8.1,
+      1.25
+     ],
+     "zachedey": [
+      -7.9,
+      5.8,
+      1.59
+     ],
+     "jahmaimashack": [
+      -11.8,
+      1.4,
+      0.81
      ],
      "cameronboozer": [
       2.1,
       12.2,
       1.27
      ],
+     "cedriccoward": [
+      -10.3,
+      15.6,
+      1.3
+     ],
+     "jaylenwells": [
+      -10.3,
+      7.4,
+      1.22
+     ],
+     "scottypippen": [
+      2.0,
+      6.3,
+      1.24
+     ],
      "jeramigrant": [
       -1.8,
       7.4,
       1.43
+     ],
+     "oliviermaxenceprosper": [
+      -10.3,
+      3.9,
+      1.27
+     ],
+     "krismurray": [
+      -11.0,
+      4.7,
+      1.27
      ],
      "taylorhendricks": [
       -10.3,
@@ -43784,25 +44089,35 @@
      "Nikola Topic": 7.4
     },
     "cran": {
-     "kasparasjakucionis": [
-      13.1,
-      6.0,
-      1.33
+     "bogoljubmarkovic": [
+      -2.3,
+      0.7,
+      1.0
      ],
-     "cormacryan": [
-      -14.1,
-      2.4,
-      1.5
+     "petenance": [
+      -5.2,
+      4.6,
+      1.22
+     ],
+     "ousmanedieng": [
+      2.0,
+      5.1,
+      1.2
+     ],
+     "jerichosims": [
+      5.9,
+      1.3,
+      1.33
      ],
      "carislevert": [
       6.7,
       2.5,
       1.07
      ],
-     "ousmanedieng": [
-      2.0,
-      5.1,
-      1.2
+     "kasparasjakucionis": [
+      13.1,
+      6.0,
+      1.33
      ],
      "ryanrollins": [
       -0.1,
@@ -43814,65 +44129,50 @@
       15.9,
       1.27
      ],
-     "ajgreen": [
-      0.2,
-      5.5,
-      1.25
-     ],
-     "jerichosims": [
-      5.9,
-      1.3,
-      1.33
-     ],
-     "nateament": [
-      6.3,
-      5.5,
-      1.28
-     ],
-     "bogoljubmarkovic": [
-      -2.3,
-      0.7,
-      1.0
+     "kelelware": [
+      -0.5,
+      10.8,
+      1.27
      ],
      "braydenburries": [
       -0.5,
       11.6,
       1.26
      ],
-     "petenance": [
-      -5.2,
-      4.6,
-      1.22
+     "nateament": [
+      6.3,
+      5.5,
+      1.28
      ],
-     "kelelware": [
-      -0.5,
-      10.8,
-      1.27
+     "ajgreen": [
+      0.2,
+      5.5,
+      1.25
      ],
-     "adaymara": [
+     "cormacryan": [
+      -14.1,
       2.4,
-      9.5,
-      1.44
+      1.5
      ],
      "joshdix": [
       1.6,
       3.5,
       0.77
      ],
+     "isaiahhartenstein": [
+      1.9,
+      6.9,
+      1.31
+     ],
      "jaredmccain": [
       -0.4,
       13.8,
       1.35
      ],
-     "brooksbarnhizer": [
-      4.8,
-      1.2,
-      1.61
-     ],
-     "kenrichwilliams": [
-      -0.4,
-      8.2,
-      1.19
+     "niqueclifford": [
+      -1.1,
+      3.9,
+      1.14
      ],
      "micahpeavy": [
       3.7,
@@ -43884,30 +44184,35 @@
       4.8,
       1.19
      ],
+     "shaigilgeousalexander": [
+      2.8,
+      23.5,
+      1.33
+     ],
      "bennettstirtz": [
       -0.4,
       7.4,
       1.26
      ],
-     "shaigilgeousalexander": [
-      2.8,
-      23.5,
-      1.33
+     "kenrichwilliams": [
+      -0.4,
+      8.2,
+      1.19
      ],
      "alexcaruso": [
       8.1,
       6.2,
       1.4
      ],
-     "niqueclifford": [
-      -1.1,
-      3.9,
-      1.14
+     "brooksbarnhizer": [
+      4.8,
+      1.2,
+      1.61
      ],
-     "isaiahhartenstein": [
-      1.9,
-      6.9,
-      1.31
+     "adaymara": [
+      2.4,
+      9.5,
+      1.44
      ]
     }
    },
@@ -43948,6 +44253,107 @@
     "Alex Caruso": [
      14,
      "a manqué le match d'avant"
+    ]
+   },
+   "profite": {
+    "Shai Gilgeous-Alexander": [
+     [
+      "pts",
+      30.3,
+      32.3,
+      6,
+      "Ajay Mitchell",
+      true,
+      "G"
+     ]
+    ],
+    "Alex Caruso": [
+     [
+      "pas",
+      2.8,
+      3.7,
+      3,
+      "Ajay Mitchell",
+      true,
+      "G"
+     ]
+    ],
+    "Kenrich Williams": [
+     [
+      "pas",
+      1.4,
+      2.7,
+      7,
+      "Ajay Mitchell",
+      true,
+      "G"
+     ]
+    ],
+    "Jared McCain": [
+     [
+      "pts",
+      14.8,
+      22.1,
+      7,
+      "Ajay Mitchell",
+      true,
+      "G"
+     ]
+    ],
+    "Bennett Stirtz": [
+     [
+      "pas",
+      1.6,
+      3.1,
+      7,
+      "Ajay Mitchell",
+      true,
+      "G"
+     ]
+    ],
+    "Ousmane Dieng": [
+     [
+      "pts",
+      5.1,
+      8.6,
+      5,
+      "Kyle Kuzma",
+      true,
+      "F"
+     ]
+    ],
+    "Kel'el Ware": [
+     [
+      "pts",
+      11.0,
+      14.4,
+      7,
+      "Kyle Kuzma",
+      true,
+      "F"
+     ]
+    ],
+    "Nate Ament": [
+     [
+      "pts",
+      6.3,
+      9.3,
+      6,
+      "Kyle Kuzma",
+      true,
+      "F"
+     ]
+    ],
+    "Nikola Topic": [
+     [
+      "pas",
+      0.8,
+      2.7,
+      6,
+      "Ajay Mitchell",
+      true,
+      "G"
+     ]
     ]
    }
   },
@@ -45140,14 +45546,34 @@
      "Chris Youngblood": -1.8
     },
     "cran": {
+     "grantnelson": [
+      -13.2,
+      2.1,
+      1.41
+     ],
+     "treymurphy": [
+      -9.1,
+      11.9,
+      1.45
+     ],
+     "joshminott": [
+      -9.6,
+      3.0,
+      1.13
+     ],
+     "juliusrandle": [
+      -12.5,
+      16.9,
+      1.42
+     ],
      "tylerbilodeau": [
       -15.2,
       4.1,
       1.55
      ],
-     "egordemin": [
-      -13.1,
-      10.1,
+     "noahclowney": [
+      -12.5,
+      7.0,
       1.21
      ],
      "joshuajefferson": [
@@ -45155,135 +45581,115 @@
       2.4,
       1.0
      ],
-     "joshminott": [
-      -9.6,
-      3.0,
-      1.13
-     ],
-     "treymurphy": [
-      -9.1,
-      11.9,
-      1.45
-     ],
-     "dannywolf": [
-      -12.5,
-      7.3,
-      1.16
-     ],
-     "mikelbrown": [
-      -11.2,
-      12.8,
-      1.22
-     ],
-     "grantnelson": [
-      -13.2,
-      2.1,
-      1.41
-     ],
-     "juliusrandle": [
-      -12.5,
-      16.9,
-      1.42
-     ],
      "keonellis": [
       -13.7,
       3.9,
       1.23
-     ],
-     "noahclowney": [
-      -12.5,
-      7.0,
-      1.21
-     ],
-     "dayronsharpe": [
-      -12.0,
-      6.7,
-      1.46
-     ],
-     "jordanpoole": [
-      -19.2,
-      7.4,
-      1.51
      ],
      "moritzwagner": [
       -6.7,
       5.0,
       1.58
      ],
-     "toumanicamara": [
-      -13.6,
-      13.1,
-      1.13
+     "mikelbrown": [
+      -11.2,
+      12.8,
+      1.22
      ],
-     "brandencarlson": [
-      -9.1,
-      2.0,
-      1.03
+     "jordanpoole": [
+      -19.2,
+      7.4,
+      1.51
      ],
-     "deniavdija": [
-      -11.8,
-      16.6,
-      1.36
+     "dayronsharpe": [
+      -12.0,
+      6.7,
+      1.46
+     ],
+     "dannywolf": [
+      -12.5,
+      7.3,
+      1.16
+     ],
+     "egordemin": [
+      -13.1,
+      10.1,
+      1.21
      ],
      "sidycissoko": [
       -13.6,
       5.9,
       1.15
      ],
-     "jrueholiday": [
-      -7.3,
-      11.6,
-      1.19
-     ],
-     "robertwilliams": [
-      -9.5,
-      3.6,
-      1.47
-     ],
-     "micahpotter": [
-      -10.8,
-      2.5,
-      1.14
-     ],
-     "damianlillard": [
-      -2.3,
-      15.1,
-      1.39
-     ],
-     "donovanclingan": [
+     "scoothenderson": [
       -13.6,
-      8.4,
-      1.36
+      11.6,
+      1.17
      ],
      "yanghansen": [
       -2.1,
       1.9,
       1.46
      ],
-     "scoothenderson": [
-      -13.6,
-      11.6,
-      1.17
-     ],
-     "jamorant": [
-      -12.9,
-      15.2,
-      1.24
-     ],
      "johntonje": [
       -14.1,
       2.4,
       1.0
+     ],
+     "jrueholiday": [
+      -7.3,
+      11.6,
+      1.19
+     ],
+     "toumanicamara": [
+      -13.6,
+      13.1,
+      1.13
+     ],
+     "damianlillard": [
+      -2.3,
+      15.1,
+      1.39
+     ],
+     "deniavdija": [
+      -11.8,
+      16.6,
+      1.36
+     ],
+     "robertwilliams": [
+      -9.5,
+      3.6,
+      1.47
+     ],
+     "donovanclingan": [
+      -13.6,
+      8.4,
+      1.36
+     ],
+     "brandencarlson": [
+      -9.1,
+      2.0,
+      1.03
      ],
      "garytrent": [
       -18.4,
       6.4,
       1.04
      ],
+     "jamorant": [
+      -12.9,
+      15.2,
+      1.24
+     ],
      "jaysonkent": [
       -11.9,
       4.5,
       1.03
+     ],
+     "micahpotter": [
+      -10.8,
+      2.5,
+      1.14
      ]
     }
    },
@@ -46260,54 +46666,24 @@
      "Maxime Raynaud": -9.4
     },
     "cran": {
-     "vjedgecombe": [
-      -21.9,
-      11.8,
-      1.16
-     ],
-     "anferneesimons": [
-      -21.9,
-      8.1,
-      1.19
-     ],
-     "joelembiid": [
-      -12.3,
-      14.9,
-      1.35
-     ],
-     "jabariwalker": [
-      -20.8,
-      4.6,
-      1.23
-     ],
      "tyresemaxey": [
       -20.0,
       16.6,
       1.42
      ],
-     "justinedwards": [
-      -20.4,
-      2.4,
-      1.18
+     "tackofall": [
+      -24.6,
+      1.2,
+      2.0
      ],
-     "rayanrupert": [
-      -26.7,
-      2.8,
-      1.0
+     "deanwade": [
+      -10.0,
+      3.6,
+      1.3
      ],
-     "jaylenbrown": [
-      -9.1,
-      15.8,
-      1.26
-     ],
-     "labaronphilon": [
-      -19.9,
-      3.3,
-      1.06
-     ],
-     "kentaviouscaldwellpope": [
+     "anferneesimons": [
       -21.9,
-      5.3,
+      8.1,
       1.19
      ],
      "dominickbarlow": [
@@ -46315,55 +46691,95 @@
       5.8,
       1.4
      ],
+     "rayanrupert": [
+      -26.7,
+      2.8,
+      1.0
+     ],
+     "labaronphilon": [
+      -19.9,
+      3.3,
+      1.06
+     ],
+     "jaylenbrown": [
+      -9.1,
+      15.8,
+      1.26
+     ],
+     "jabariwalker": [
+      -20.8,
+      4.6,
+      1.23
+     ],
+     "joelembiid": [
+      -12.3,
+      14.9,
+      1.35
+     ],
+     "justinedwards": [
+      -20.4,
+      2.4,
+      1.18
+     ],
      "lebronjames": [
       -13.9,
       13.2,
       1.41
      ],
-     "tackofall": [
-      -24.6,
-      1.2,
-      2.0
-     ],
-     "adembona": [
-      -19.3,
-      2.8,
+     "vjedgecombe": [
+      -21.9,
+      11.8,
       1.16
      ],
-     "deanwade": [
-      -10.0,
-      3.6,
-      1.3
+     "kentaviouscaldwellpope": [
+      -21.9,
+      5.3,
+      1.19
      ],
      "caleblove": [
       -29.5,
       2.0,
       0.67
      ],
-     "emanuelsharp": [
+     "adembona": [
+      -19.3,
+      2.8,
+      1.16
+     ],
+     "dariusacuff": [
       2.7,
-      4.8,
-      1.04
-     ],
-     "maximeraynaud": [
-      1.3,
-      5.4,
-      1.41
-     ],
-     "daeqwonplowden": [
-      5.3,
-      2.5,
-      1.14
+      22.6,
+      1.08
      ],
      "zachlavine": [
       8.7,
       12.7,
       1.44
      ],
-     "dariusacuff": [
-      2.7,
-      22.6,
-      1.08
+     "alexkaraban": [
+      8.2,
+      1.1,
+      0.64
+     ],
+     "daeqwonplowden": [
+      5.3,
+      2.5,
+      1.14
+     ],
+     "maximeraynaud": [
+      1.3,
+      5.4,
+      1.41
+     ],
+     "malikmonk": [
+      4.9,
+      6.3,
+      1.27
+     ],
+     "gabevincent": [
+      1.5,
+      4.8,
+      0.87
      ],
      "preciousachiuwa": [
       4.2,
@@ -46375,30 +46791,20 @@
       9.4,
       1.5
      ],
-     "gabevincent": [
-      1.5,
+     "emanuelsharp": [
+      2.7,
       4.8,
-      0.87
-     ],
-     "deandrehunter": [
-      3.9,
-      11.1,
-      1.36
-     ],
-     "malikmonk": [
-      4.9,
-      6.3,
-      1.27
+      1.04
      ],
      "dylancardwell": [
       3.6,
       2.5,
       1.31
      ],
-     "alexkaraban": [
-      8.2,
-      1.1,
-      0.64
+     "deandrehunter": [
+      3.9,
+      11.1,
+      1.36
      ]
     }
    },
@@ -47530,75 +47936,130 @@
      "Adou Thiero": 4.4
     },
     "cran": {
-     "bogdanbogdanovic": [
-      -4.4,
-      2.8,
-      1.2
-     ],
-     "alperensengun": [
-      -3.1,
-      15.6,
-      1.51
-     ],
      "jabarismith": [
       -3.9,
       10.8,
       1.29
      ],
-     "stevenadams": [
-      -5.0,
-      2.5,
-      1.42
+     "bogdanbogdanovic": [
+      -4.4,
+      2.8,
+      1.2
      ],
      "isaiahcrawford": [
       -4.3,
       1.2,
       1.35
      ],
-     "jaeseantate": [
-      -3.2,
-      1.1,
-      0.74
-     ],
-     "kevindurant": [
-      -4.4,
-      14.5,
-      1.5
-     ],
      "reedsheppard": [
       -4.4,
       7.2,
       1.15
      ],
-     "oscartshiebwe": [
-      -4.0,
-      1.5,
-      1.55
-     ],
-     "amenthompson": [
-      -3.6,
-      10.8,
-      1.59
+     "fredvanvleet": [
+      -1.7,
+      10.2,
+      1.19
      ],
      "clintcapela": [
       -0.9,
       2.1,
       1.22
      ],
-     "marcussmart": [
-      -2.4,
-      6.3,
-      1.01
+     "oscartshiebwe": [
+      -4.0,
+      1.5,
+      1.55
+     ],
+     "jaeseantate": [
+      -3.2,
+      1.1,
+      0.74
      ],
      "tarieason": [
       -4.4,
       8.2,
       1.39
      ],
-     "fredvanvleet": [
-      -1.7,
-      10.2,
+     "kevindurant": [
+      -4.4,
+      14.5,
+      1.5
+     ],
+     "marcussmart": [
+      -2.4,
+      6.3,
+      1.01
+     ],
+     "stevenadams": [
+      -5.0,
+      2.5,
+      1.42
+     ],
+     "alperensengun": [
+      -3.1,
+      15.6,
+      1.51
+     ],
+     "amenthompson": [
+      -3.6,
+      10.8,
+      1.59
+     ],
+     "quentingrimes": [
+      -12.3,
+      10.6,
+      1.48
+     ],
+     "kevonlooney": [
+      -4.4,
+      1.4,
+      1.4
+     ],
+     "ziairewilliams": [
+      -11.4,
+      5.4,
+      1.38
+     ],
+     "walkerkessler": [
+      -11.2,
+      7.0,
+      1.55
+     ],
+     "sandromamukelashvili": [
+      -11.4,
+      6.3,
+      1.06
+     ],
+     "jakelaravia": [
+      -11.4,
+      6.5,
+      1.14
+     ],
+     "jadenhardy": [
+      -4.7,
+      1.9,
+      0.89
+     ],
+     "collinsexton": [
+      -11.4,
+      8.3,
+      1.22
+     ],
+     "austinreaves": [
+      -8.2,
+      18.9,
+      1.39
+     ],
+     "matissethybulle": [
+      -10.9,
+      5.2,
       1.19
+     ],
+     "carsoncooper": [
+      -24.0,
+      1.0,
+      2.0
      ],
      "bronnyjames": [
       -5.3,
@@ -47610,70 +48071,15 @@
       1.1,
       1.38
      ],
-     "lukadoncic": [
-      -5.8,
-      25.7,
-      1.4
-     ],
-     "kevonlooney": [
-      -4.4,
-      1.4,
-      1.4
-     ],
-     "jakelaravia": [
-      -11.4,
-      6.5,
-      1.14
-     ],
      "adouthiero": [
       -13.1,
       2.1,
       1.12
      ],
-     "quentingrimes": [
-      -12.3,
-      10.6,
-      1.48
-     ],
-     "austinreaves": [
-      -8.2,
-      18.9,
-      1.39
-     ],
-     "ziairewilliams": [
-      -11.4,
-      5.4,
-      1.38
-     ],
-     "sandromamukelashvili": [
-      -11.4,
-      6.3,
-      1.06
-     ],
-     "jadenhardy": [
-      -4.7,
-      1.9,
-      0.89
-     ],
-     "matissethybulle": [
-      -10.9,
-      5.2,
-      1.19
-     ],
-     "collinsexton": [
-      -11.4,
-      8.3,
-      1.22
-     ],
-     "carsoncooper": [
-      -24.0,
-      1.0,
-      2.0
-     ],
-     "walkerkessler": [
-      -11.2,
-      7.0,
-      1.55
+     "lukadoncic": [
+      -5.8,
+      25.7,
+      1.4
      ]
     }
    },
@@ -59810,6 +60216,50 @@
      "Tomas Talcis": 1.5,
      "Toms Skuja": 2.8
     }
+   },
+   "profite": {
+    "Balsa Koprivica": [
+     [
+      "pts",
+      5.2,
+      12.3,
+      3,
+      "Sekou Doumbouya",
+      false,
+      "F"
+     ],
+     [
+      "reb",
+      3.5,
+      6.7,
+      3,
+      "Sekou Doumbouya",
+      false,
+      "F"
+     ]
+    ],
+    "Chase Audige": [
+     [
+      "pts",
+      9.9,
+      17.0,
+      4,
+      "DJ Steward",
+      false,
+      "G"
+     ]
+    ],
+    "Raúl Lobaco": [
+     [
+      "pts",
+      3.1,
+      6.8,
+      4,
+      "DJ Steward",
+      false,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -61848,6 +62298,39 @@
      "Christian Bishop": 2.2,
      "Malcolm Hill": 4.1
     }
+   },
+   "profite": {
+    "Roman Bedime": [
+     [
+      "reb",
+      2.5,
+      5.6,
+      5,
+      "Race Thompson",
+      false,
+      "F"
+     ]
+    ],
+    "Jacob Knauf": [
+     [
+      "pts",
+      2.7,
+      7.0,
+      4,
+      "Race Thompson",
+      false,
+      "F"
+     ],
+     [
+      "reb",
+      1.5,
+      3.2,
+      4,
+      "Race Thompson",
+      false,
+      "F"
+     ]
+    ]
    }
   },
   {
@@ -63935,6 +64418,19 @@
      "Terrell Carter": 2.9,
      "Gabe Brown": -2.6
     }
+   },
+   "profite": {
+    "Zach Nutall": [
+     [
+      "pas",
+      1.6,
+      3.0,
+      3,
+      "Bryce Jones",
+      false,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -66117,6 +66613,61 @@
      "Felipe Haase": -2.7,
      "Tajh Green": -3.6
     }
+   },
+   "profite": {
+    "Benny Schroder": [
+     [
+      "pts",
+      7.0,
+      11.8,
+      4,
+      "De'Jour Reaves",
+      true,
+      "G"
+     ]
+    ],
+    "Nicolas Pavrette": [
+     [
+      "pts",
+      4.9,
+      10.0,
+      3,
+      "Martin Breunig",
+      true,
+      "C"
+     ],
+     [
+      "reb",
+      4.7,
+      8.0,
+      3,
+      "Martin Breunig",
+      true,
+      "C"
+     ]
+    ],
+    "Gian Aydinoglu": [
+     [
+      "pas",
+      3.4,
+      5.2,
+      4,
+      "De'Jour Reaves",
+      true,
+      "G"
+     ]
+    ],
+    "Juwan Gary": [
+     [
+      "reb",
+      2.7,
+      4.0,
+      3,
+      "Martin Breunig",
+      true,
+      "C"
+     ]
+    ]
    }
   },
   {
@@ -68248,6 +68799,41 @@
      "Santi Yusta": 3.6,
      "Georgios Papagiannis": -2.5
     }
+   },
+   "profite": {
+    "Bruno Fernando": [
+     [
+      "pts",
+      7.7,
+      14.0,
+      3,
+      "Collin Malcolm",
+      false,
+      "F"
+     ]
+    ],
+    "Dario Saric": [
+     [
+      "pts",
+      11.8,
+      14.0,
+      3,
+      "Collin Malcolm",
+      false,
+      "F"
+     ]
+    ],
+    "Santi Yusta": [
+     [
+      "pts",
+      6.1,
+      8.3,
+      3,
+      "Collin Malcolm",
+      false,
+      "F"
+     ]
+    ]
    }
   },
   {
@@ -74054,6 +74640,52 @@
      "David N'Guessan": 1.8,
      "Stanley Whittaker": 1.6
     }
+   },
+   "profite": {
+    "Kyle Kuric": [
+     [
+      "pts",
+      9.3,
+      12.8,
+      5,
+      "James Akinjo",
+      false,
+      "G"
+     ]
+    ],
+    "Jassel Perez": [
+     [
+      "pts",
+      17.9,
+      22.0,
+      5,
+      "Stanley Whittaker",
+      false,
+      "G"
+     ]
+    ],
+    "Andrzej Pluta": [
+     [
+      "pts",
+      7.2,
+      11.4,
+      5,
+      "Stanley Whittaker",
+      false,
+      "G"
+     ]
+    ],
+    "Isaac Vazquez": [
+     [
+      "pts",
+      5.0,
+      8.2,
+      4,
+      "Stanley Whittaker",
+      false,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -75955,6 +76587,79 @@
      "Adin Vrabac": -3.0,
      "Gary Browne": 2.0
     }
+   },
+   "profite": {
+    "Corey Davis": [
+     [
+      "pts",
+      3.6,
+      9.0,
+      3,
+      "Gerald Ayayi",
+      false,
+      "G"
+     ],
+     [
+      "pas",
+      3.4,
+      7.3,
+      3,
+      "Gerald Ayayi",
+      false,
+      "G"
+     ]
+    ],
+    "Nico Mannion": [
+     [
+      "reb",
+      2.8,
+      4.3,
+      3,
+      "Gerald Ayayi",
+      false,
+      "G"
+     ]
+    ],
+    "Paul Watson": [
+     [
+      "reb",
+      2.4,
+      6.0,
+      3,
+      "Gerald Ayayi",
+      false,
+      "G"
+     ]
+    ],
+    "Erik Stevenson": [
+     [
+      "pts",
+      10.2,
+      14.7,
+      3,
+      "Gerald Ayayi",
+      false,
+      "G"
+     ],
+     [
+      "reb",
+      4.0,
+      5.7,
+      3,
+      "Gerald Ayayi",
+      false,
+      "G"
+     ],
+     [
+      "pas",
+      2.0,
+      3.0,
+      3,
+      "Gerald Ayayi",
+      false,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -84573,6 +85278,41 @@
      "Justinian Jessup": 2.9,
      "Tobias Jansen": -2.4
     }
+   },
+   "profite": {
+    "David DeJulius": [
+     [
+      "pts",
+      8.2,
+      12.8,
+      4,
+      "Lonnie Walker IV",
+      false,
+      "G"
+     ]
+    ],
+    "Jaylen Nowell": [
+     [
+      "pts",
+      8.2,
+      10.8,
+      4,
+      "Lonnie Walker IV",
+      false,
+      "G"
+     ]
+    ],
+    "Furkan Korkmaz": [
+     [
+      "pts",
+      3.0,
+      8.3,
+      3,
+      "Lonnie Walker IV",
+      false,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -86519,6 +87259,50 @@
      "Nimrod Levy": 1.9,
      "Shake Milton": -2.4
     }
+   },
+   "profite": {
+    "Dusan Miletic": [
+     [
+      "reb",
+      4.0,
+      6.0,
+      3,
+      "Devontae Cacok",
+      false,
+      "F"
+     ]
+    ],
+    "Nimrod Levy": [
+     [
+      "pts",
+      5.3,
+      8.0,
+      3,
+      "Devontae Cacok",
+      false,
+      "F"
+     ]
+    ],
+    "David Roddy": [
+     [
+      "pts",
+      7.6,
+      16.0,
+      3,
+      "Devontae Cacok",
+      false,
+      "F"
+     ],
+     [
+      "reb",
+      3.9,
+      5.0,
+      3,
+      "Devontae Cacok",
+      false,
+      "F"
+     ]
+    ]
    }
   },
   {
@@ -88714,6 +89498,19 @@
      "Kaleb Tarczewski": 1.8,
      "Leonardo Faggian": 1.9
     }
+   },
+   "profite": {
+    "Jeff Dowtin Jr.": [
+     [
+      "pts",
+      13.9,
+      17.0,
+      3,
+      "John Petrucelli",
+      false,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -90877,6 +91674,30 @@
      "Tommaso Baldasso": -2.3,
      "Kevin Kokila": -1.6
     }
+   },
+   "profite": {
+    "Devon Hall": [
+     [
+      "pts",
+      8.6,
+      11.0,
+      4,
+      "Marko Guduric",
+      false,
+      "G"
+     ]
+    ],
+    "R.J. Cole": [
+     [
+      "pts",
+      7.7,
+      11.8,
+      4,
+      "Marko Guduric",
+      false,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -93098,6 +93919,41 @@
      "Rodrigue Beaubois": 2.4,
      "Jared Rhoden": -1.6
     }
+   },
+   "profite": {
+    "Allan Julien Dokossi": [
+     [
+      "pts",
+      5.5,
+      8.9,
+      7,
+      "T.J Warren",
+      false,
+      "F"
+     ]
+    ],
+    "Daulton Hommes": [
+     [
+      "pts",
+      3.4,
+      6.8,
+      4,
+      "Jared Rhoden",
+      false,
+      "G"
+     ]
+    ],
+    "Alize Johnson": [
+     [
+      "pts",
+      3.4,
+      7.3,
+      7,
+      "T.J Warren",
+      false,
+      "F"
+     ]
+    ]
    }
   },
   {
@@ -95183,6 +96039,19 @@
      "Jean-Marc Pansa": 1.9,
      "Kaiser Gates": -2.5
     }
+   },
+   "profite": {
+    "Wilhelm Falk": [
+     [
+      "pts",
+      2.1,
+      5.1,
+      7,
+      "Souley Boum",
+      true,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -97157,7 +98026,40 @@
      ],
      "quand": "2026-12-29T07:48Z"
     }
-   ]
+   ],
+   "profite": {
+    "Alex Barcello": [
+     [
+      "pts",
+      11.2,
+      14.7,
+      3,
+      "Brandon Childress",
+      false,
+      "G"
+     ]
+    ],
+    "Sergi Quintela": [
+     [
+      "pts",
+      3.5,
+      8.3,
+      3,
+      "Brandon Childress",
+      false,
+      "G"
+     ],
+     [
+      "pas",
+      1.8,
+      3.0,
+      3,
+      "Brandon Childress",
+      false,
+      "G"
+     ]
+    ]
+   }
   },
   {
    "ligue": "NBL",
@@ -129520,7 +130422,31 @@
      ],
      "quand": "2026-12-29T07:48Z"
     }
-   ]
+   ],
+   "profite": {
+    "Vladimir Lucic": [
+     [
+      "pts",
+      5.8,
+      9.2,
+      4,
+      "MarJon Beauchamp",
+      true,
+      "F"
+     ]
+    ],
+    "Johannes Thiemann": [
+     [
+      "pts",
+      6.2,
+      8.8,
+      4,
+      "MarJon Beauchamp",
+      true,
+      "F"
+     ]
+    ]
+   }
   },
   {
    "ligue": "ACB",
@@ -131783,6 +132709,39 @@
      "Brandon Childress": 2.1,
      "Sergi Quintela": 2.9
     }
+   },
+   "profite": {
+    "Alex Barcello": [
+     [
+      "pts",
+      11.2,
+      14.7,
+      3,
+      "Brandon Childress",
+      false,
+      "G"
+     ]
+    ],
+    "Sergi Quintela": [
+     [
+      "pts",
+      3.5,
+      8.3,
+      3,
+      "Brandon Childress",
+      false,
+      "G"
+     ],
+     [
+      "pas",
+      1.8,
+      3.0,
+      3,
+      "Brandon Childress",
+      false,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -135973,7 +136932,62 @@
      ],
      "quand": "2026-12-29T07:48Z"
     }
-   ]
+   ],
+   "profite": {
+    "Daniel Keppeler": [
+     [
+      "reb",
+      2.3,
+      4.0,
+      3,
+      "Hason Ward",
+      false,
+      "F"
+     ]
+    ],
+    "Nicolas Pavrette": [
+     [
+      "pts",
+      4.9,
+      10.0,
+      3,
+      "Martin Breunig",
+      true,
+      "C"
+     ],
+     [
+      "reb",
+      4.7,
+      8.0,
+      3,
+      "Martin Breunig",
+      true,
+      "C"
+     ]
+    ],
+    "Yuval Hochstadter": [
+     [
+      "reb",
+      3.1,
+      4.3,
+      3,
+      "Hason Ward",
+      false,
+      "F"
+     ]
+    ],
+    "Juwan Gary": [
+     [
+      "reb",
+      2.7,
+      4.0,
+      3,
+      "Martin Breunig",
+      true,
+      "C"
+     ]
+    ]
+   }
   },
   {
    "ligue": "BBL",
@@ -144120,6 +145134,70 @@
      "Mateo Seric": -2.9,
      "Nighael Ceaser": 1.6
     }
+   },
+   "profite": {
+    "Jacob Knauf": [
+     [
+      "pts",
+      1.7,
+      4.8,
+      5,
+      "Race Thompson",
+      false,
+      "F"
+     ],
+     [
+      "reb",
+      0.7,
+      3.8,
+      5,
+      "Race Thompson",
+      false,
+      "F"
+     ]
+    ],
+    "Radii Caisin": [
+     [
+      "pts",
+      7.1,
+      14.3,
+      3,
+      "Race Thompson",
+      false,
+      "F"
+     ],
+     [
+      "reb",
+      2.9,
+      4.7,
+      3,
+      "Race Thompson",
+      false,
+      "F"
+     ]
+    ],
+    "Till Pape": [
+     [
+      "pts",
+      11.1,
+      13.8,
+      5,
+      "Race Thompson",
+      false,
+      "F"
+     ]
+    ],
+    "Jannis Seckendorff": [
+     [
+      "pts",
+      4.3,
+      7.6,
+      5,
+      "Ryan Mikesell",
+      false,
+      "F"
+     ]
+    ]
    }
   },
   {
@@ -146235,6 +147313,30 @@
      "Gabriele Procida": 2.9,
      "Eli John Ndiaye": -3.4
     }
+   },
+   "profite": {
+    "Sergio Llull": [
+     [
+      "pts",
+      6.2,
+      11.0,
+      4,
+      "Timothe Luwawu",
+      false,
+      "G"
+     ]
+    ],
+    "Andres Feliz": [
+     [
+      "pas",
+      2.5,
+      4.0,
+      5,
+      "Facundo Campazzo",
+      true,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -159792,6 +160894,19 @@
      "Josep Peris": 2.0,
      "Aleksa Ilic": -2.1
     }
+   },
+   "profite": {
+    "Wilhelm Falk": [
+     [
+      "pts",
+      2.1,
+      5.1,
+      7,
+      "Souley Boum",
+      true,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -161923,6 +163038,41 @@
      "Dani García": 5.7,
      "Darius McGhee": -4.7
     }
+   },
+   "profite": {
+    "Jassel Perez": [
+     [
+      "pts",
+      17.9,
+      22.0,
+      5,
+      "Stanley Whittaker",
+      false,
+      "G"
+     ]
+    ],
+    "Andrzej Pluta": [
+     [
+      "pts",
+      7.2,
+      11.4,
+      5,
+      "Stanley Whittaker",
+      false,
+      "G"
+     ]
+    ],
+    "Isaac Vazquez": [
+     [
+      "pts",
+      5.0,
+      8.2,
+      4,
+      "Stanley Whittaker",
+      false,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -164173,6 +165323,19 @@
      "Owen Aquino": 5.3,
      "Cameron McGriff": 2.3
     }
+   },
+   "profite": {
+    "Kyle Kuric": [
+     [
+      "pts",
+      9.3,
+      12.8,
+      5,
+      "James Akinjo",
+      false,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -168194,6 +169357,30 @@
      "Zach Ensminger": -7.4,
      "Stefan Momirov": -4.7
     }
+   },
+   "profite": {
+    "Benny Schroder": [
+     [
+      "pts",
+      7.0,
+      11.8,
+      4,
+      "De'Jour Reaves",
+      true,
+      "G"
+     ]
+    ],
+    "Gian Aydinoglu": [
+     [
+      "pas",
+      3.4,
+      5.2,
+      4,
+      "De'Jour Reaves",
+      true,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -182124,6 +183311,19 @@
      "Kenan Kamenjas": -4.1,
      "Stanley Umude": 2.5
     }
+   },
+   "profite": {
+    "Stanley Umude": [
+     [
+      "pts",
+      6.6,
+      9.0,
+      3,
+      "Tyrese Martin",
+      false,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -189853,6 +191053,30 @@
      "Neal Sako": 1.6,
      "Mario Saint-Supery": 2.6
     }
+   },
+   "profite": {
+    "Sergio Llull": [
+     [
+      "pts",
+      6.2,
+      11.0,
+      4,
+      "Timothe Luwawu",
+      false,
+      "G"
+     ]
+    ],
+    "Andres Feliz": [
+     [
+      "pas",
+      2.5,
+      4.0,
+      5,
+      "Facundo Campazzo",
+      true,
+      "G"
+     ]
+    ]
    }
   },
   {
@@ -192120,6 +193344,30 @@
      "Moritz Krimmer": 1.8,
      "Terrell Harris": -3.6
     }
+   },
+   "profite": {
+    "Vladimir Lucic": [
+     [
+      "pts",
+      5.8,
+      9.2,
+      4,
+      "MarJon Beauchamp",
+      true,
+      "F"
+     ]
+    ],
+    "Johannes Thiemann": [
+     [
+      "pts",
+      6.2,
+      8.8,
+      4,
+      "MarJon Beauchamp",
+      true,
+      "F"
+     ]
+    ]
    }
   }
  ]
