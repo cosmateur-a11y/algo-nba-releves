@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T03:11Z",
+ "maj": "2026-12-29T06:36Z",
  "jours": {
   "2026-12-25": [
    {
@@ -2945,7 +2945,17 @@
     "repeche": true,
     "etoiles": 2,
     "gain": -8.1,
-    "cote_mini": 1.34
+    "cote_mini": 1.34,
+    "minutes": 27,
+    "fait": 2,
+    "joue": 17,
+    "score": [
+     110,
+     107
+    ],
+    "passe": false,
+    "bilan": "Trop peu de temps de jeu : 17 minutes au lieu de 27 prévues, 2 passes. À sa place : Dejounte Murray a fait 6 passes (3 prévus).",
+    "relais": 1
    },
    {
     "match": "MIN@DEN",
@@ -3001,7 +3011,17 @@
     "repeche": true,
     "etoiles": 2,
     "gain": -2.4,
-    "cote_mini": 1.37
+    "cote_mini": 1.37,
+    "minutes": 36,
+    "fait": 4,
+    "joue": 34,
+    "score": [
+     101,
+     113
+    ],
+    "passe": false,
+    "bilan": "Il a joué 34 minutes, comme prévu, mais n'a fait que 4 rebonds : raté de peu. À sa place : Rudy Gobert a pris 20 rebonds (11 prévus) et Donte DiVincenzo a pris 5 rebonds (0 prévu).",
+    "relais": 1
    },
    {
     "match": "MIN@DEN",
@@ -3058,7 +3078,17 @@
     "repeche": true,
     "etoiles": 2,
     "gain": -7.4,
-    "cote_mini": 1.32
+    "cote_mini": 1.32,
+    "minutes": 34,
+    "fait": 4,
+    "joue": 37,
+    "score": [
+     101,
+     113
+    ],
+    "passe": true,
+    "bilan": "Il a fait 4 rebonds en 37 minutes : 1 de plus qu'il n'en fallait.",
+    "relais": 1
    },
    {
     "match": "MIN@DEN",
@@ -3115,7 +3145,17 @@
     "repeche": true,
     "etoiles": 2,
     "gain": -9.2,
-    "cote_mini": 1.39
+    "cote_mini": 1.39,
+    "minutes": 36,
+    "fait": 4,
+    "joue": 34,
+    "score": [
+     101,
+     113
+    ],
+    "passe": true,
+    "bilan": "Il a fait 4 passes en 34 minutes : 1 de plus qu'il n'en fallait.",
+    "relais": 1
    }
   ]
  },
@@ -3359,6 +3399,62 @@
      "passe": false,
      "bilan": "Il a joué 29 minutes, comme prévu, mais n'a fait que 10 points, il en fallait 15. Il a rentré 4 tirs sur 6. À sa place : Daniel Grida a marqué 14 points (3 prévus) et Kelan Martin a marqué 23 points (15 prévus).",
      "relais": 1
+    }
+   ],
+   "2026-12-29": [
+    {
+     "ligue": "NBL",
+     "match": "MEL@SYD",
+     "equipes": [
+      "Melbourne United",
+      "Sydney Kings"
+     ],
+     "tipoff_utc": "2026-12-29T08:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Kendric Davis",
+     "equipe": "Sydney Kings",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 19.5,
+     "cote": 1.25,
+     "chance": 75.3,
+     "texte": "plus de 19,5 points",
+     "reel": [
+      16,
+      20
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       16,
+       20
+      ]
+     ],
+     "minutes": 36,
+     "pourquoi": "Il tourne à 26,2 points par match sur ses 10 derniers, et il lui en faut 20. Il est prévu à environ 37 minutes.",
+     "details": [
+      "Moyenne : 25,2 points sur ses 5 derniers matchs, 26,2 sur 10.",
+      "Défense de Melbourne United sur les points des arrières : 1re sur 10, fermée, ça ne l'aide pas."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "bas": null,
+     "repeche": false,
+     "etoiles": 3,
+     "gain": -5.9,
+     "cote_mini": 1.33
     }
    ]
   },
