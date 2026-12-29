@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T21:03Z",
- "lu_paris": "29/12 22h03",
+ "lu_utc": "2026-12-29T21:22Z",
+ "lu_paris": "29/12 22h22",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 04:00 PM ET + ESPN",
  "matchs": [
@@ -49169,6 +49169,12 @@
      "moyenne": 20.9
     }
    ],
+   "a_recalculer": {
+    "Damian Lillard": [
+     "Portland Trail Blazers",
+     "revient"
+    ]
+   },
    "infos": [
     {
      "joueur": "Donovan Clingan",
@@ -49187,6 +49193,14 @@
      "source": "rapport NBA",
      "quand": "2026-12-29T21:02Z",
      "eviter": []
+    },
+    {
+     "joueur": "Damian Lillard",
+     "equipe": "Portland Trail Blazers",
+     "etat": "revient",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-29T21:22Z"
     }
    ]
   },
