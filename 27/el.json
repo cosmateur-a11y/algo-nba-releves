@@ -1,5 +1,5 @@
 {
- "calcule_utc": "2026-12-29T17:30Z",
+ "calcule_utc": "2026-12-29T18:41Z",
  "matchs": [
   {
    "ligue": "EL",
@@ -10321,6 +10321,120 @@
      ]
     },
     {
+     "nom": "Tamir Blatt",
+     "equipe": "Maccabi Tel Aviv",
+     "code": "MTA",
+     "poste": "G",
+     "statut": "Out (ischio-jambiers)",
+     "jouer": 0,
+     "minutes": 0.0,
+     "prevu": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "chances": {
+      "pts": [],
+      "rebonds": [],
+      "passes": [],
+      "trois-points": []
+     },
+     "saison": [],
+     "derniers": [
+      [
+       "2026-02-12",
+       "BAY",
+       25,
+       20,
+       6,
+       9,
+       6
+      ],
+      [
+       "2026-03-13",
+       "MIL",
+       16,
+       6,
+       0,
+       5,
+       2
+      ],
+      [
+       "2026-03-20",
+       "ASV",
+       20,
+       14,
+       3,
+       13,
+       4
+      ],
+      [
+       "2026-03-24",
+       "FEN",
+       21,
+       10,
+       1,
+       8,
+       3
+      ],
+      [
+       "2026-03-26",
+       "DUB",
+       15,
+       4,
+       2,
+       5,
+       0
+      ],
+      [
+       "2026-04-02",
+       "EFS",
+       21,
+       12,
+       3,
+       5,
+       4
+      ],
+      [
+       "2026-04-07",
+       "BAS",
+       14,
+       3,
+       0,
+       4,
+       1
+      ],
+      [
+       "2026-04-09",
+       "PRS",
+       17,
+       0,
+       0,
+       4,
+       0
+      ],
+      [
+       "2026-04-12",
+       "HTA",
+       19,
+       5,
+       3,
+       4,
+       1
+      ],
+      [
+       "2026-04-16",
+       "VIR",
+       21,
+       7,
+       1,
+       10,
+       1
+      ]
+     ]
+    },
+    {
      "nom": "Yam Madar",
      "equipe": "Maccabi Tel Aviv",
      "code": "MTA",
@@ -12307,7 +12421,7 @@
       ]
      }
     ],
-    "published": "2026-12-29T13:40:10Z"
+    "published": "2026-12-29T18:41:29Z"
    },
    "absents": [
     {
@@ -12339,6 +12453,11 @@
      "equipe": "Maccabi Tel Aviv",
      "joueur": "Kamar Baldwin",
      "statut": "Out (6 à 8 semaines)"
+    },
+    {
+     "equipe": "Hapoel Tel Aviv",
+     "joueur": "Tamir Blatt",
+     "statut": "Out (ischio-jambiers)"
     }
    ],
    "fun2": [
