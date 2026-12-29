@@ -3178,7 +3178,7 @@
     "sens": "plus",
     "ligne": 4.5,
     "cote": 1.26,
-    "chance": 77.1,
+    "chance": 73.2,
     "texte": "plus de 4,5 passes",
     "reel": [
      13,
@@ -3202,7 +3202,7 @@
       20
      ]
     ],
-    "pourquoi": "Il tourne à 5,7 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 33 minutes.",
+    "pourquoi": "Il tourne à 5,7 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 31 minutes.",
     "details": [
      "Moyenne : 8 passes sur ses 5 derniers matchs, 5,7 sur 10.",
      "Défense de Brooklyn Nets sur les passes des arrières : 22e sur 30, ouverte, c'est bon pour lui.",
@@ -3237,7 +3237,7 @@
     "sens": "plus",
     "ligne": 2.5,
     "cote": 1.21,
-    "chance": 69.8,
+    "chance": 69.5,
     "texte": "plus de 2,5 passes",
     "reel": [
      15,
@@ -3290,6 +3290,65 @@
      "Donovan Clingan"
     ],
     "type": "joueur",
+    "cible": "Damian Lillard",
+    "equipe": "Portland Trail Blazers",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 14.5,
+    "cote": 1.45,
+    "chance": 68.5,
+    "texte": "plus de 14,5 points",
+    "reel": [
+     15,
+     18
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      18
+     ]
+    ],
+    "pourquoi": "Il tourne à 21,3 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 27 minutes.",
+    "details": [
+     "Moyenne : 24 points sur ses 5 derniers matchs, 21,3 sur 10.",
+     "Défense de Brooklyn Nets sur les points des arrières : 11e sur 30, moyenne."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "chance de 68 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ]
+   },
+   {
+    "match": "BKN@POR",
+    "equipes": [
+     "Brooklyn Nets",
+     "Portland Trail Blazers"
+    ],
+    "tipoff_utc": "2026-12-30T03:00:00Z",
+    "doutes": [
+     "Donovan Clingan"
+    ],
+    "type": "joueur",
     "cible": "Julius Randle",
     "equipe": "Brooklyn Nets",
     "stat": "pas",
@@ -3297,7 +3356,7 @@
     "sens": "plus",
     "ligne": 2.5,
     "cote": 1.23,
-    "chance": 69.0,
+    "chance": 68.5,
     "texte": "plus de 2,5 passes",
     "reel": [
      16,
@@ -3326,65 +3385,6 @@
      "Moyenne : 3,8 passes sur ses 5 derniers matchs, 3,4 sur 10.",
      "Défense de Portland Trail Blazers sur les passes des ailiers : 14e sur 30, moyenne.",
      "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 16 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "chance de 69 % (il en faut 70)",
-     "sous la ligne dans ses 3 derniers matchs"
-    ]
-   },
-   {
-    "match": "BKN@POR",
-    "equipes": [
-     "Brooklyn Nets",
-     "Portland Trail Blazers"
-    ],
-    "tipoff_utc": "2026-12-30T03:00:00Z",
-    "doutes": [
-     "Donovan Clingan"
-    ],
-    "type": "joueur",
-    "cible": "Deni Avdija",
-    "equipe": "Portland Trail Blazers",
-    "stat": "pas",
-    "cat": 2,
-    "sens": "plus",
-    "ligne": 4.5,
-    "cote": 1.36,
-    "chance": 68.6,
-    "texte": "plus de 4,5 passes",
-    "reel": [
-     15,
-     20
-    ],
-    "dix": [
-     8,
-     10
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      8,
-      10
-     ],
-     [
-      15,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 6,6 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 35 minutes.",
-    "details": [
-     "Moyenne : 6,6 passes sur ses 5 derniers matchs, 6,6 sur 10.",
-     "Défense de Brooklyn Nets sur les passes des ailiers : 16e sur 30, moyenne."
     ],
     "forme3": [
      2,
@@ -3880,5 +3880,5 @@
    }
   ]
  },
- "maj": "2026-12-29T21:28Z"
+ "maj": "2026-12-29T21:30Z"
 }
