@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T07:14Z",
+ "maj": "2026-12-29T15:12Z",
  "jours": {
   "2026-12-25": [
    {
@@ -3455,7 +3455,16 @@
      "repeche": false,
      "etoiles": 3,
      "gain": -8.8,
-     "cote_mini": 1.37
+     "cote_mini": 1.37,
+     "fait": 26,
+     "joue": 36,
+     "score": [
+      109,
+      97
+     ],
+     "passe": true,
+     "bilan": "Il a fait 26 points en 36 minutes : 6 de plus qu'il n'en fallait.",
+     "relais": 1
     }
    ]
   },
