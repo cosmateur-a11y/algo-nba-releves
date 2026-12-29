@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T17:11Z",
- "lu_paris": "29/12 18h11",
+ "lu_utc": "2026-12-29T17:29Z",
+ "lu_paris": "29/12 18h29",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 10:00 AM ET + ESPN",
  "matchs": [
@@ -11235,7 +11235,7 @@
     {
      "equipe": "Fenerbahçe",
      "joueur": "Shane Larkin",
-     "statut": "Incertain (décidé au dernier moment)",
+     "statut": "Out (Undisclosed)",
      "moy": [
       9.6,
       1.4,
@@ -11245,9 +11245,12 @@
      "manques": 1,
      "important": false,
      "change": {
-      "avant": "Absent au dernier match",
-      "quand": "2026-12-29T13:40Z"
-     }
+      "avant": "Incertain (décidé au dernier moment)",
+      "quand": "2026-12-29T17:29Z"
+     },
+     "source": "365Scores",
+     "detail": "Undisclosed",
+     "veille": "2026-12-29T17:29Z"
     },
     {
      "equipe": "Panathinaikos",
@@ -11489,7 +11492,13 @@
      "Dwight Powell": 1.6
     }
    },
-   "pm": []
+   "pm": [],
+   "a_recalculer": {
+    "Shane Larkin": [
+     "Fenerbahçe",
+     "absent"
+    ]
+   }
   },
   {
    "ligue": "EC",
