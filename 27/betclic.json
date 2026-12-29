@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T13:41Z",
- "lu_paris": "29/12 14h41",
+ "lu_utc": "2026-12-29T13:42Z",
+ "lu_paris": "29/12 14h42",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 02:00 AM ET + ESPN",
  "matchs": [
@@ -29938,43 +29938,6 @@
    "lignes": [],
    "sures": [
     {
-     "joueur": "Chris Duarte",
-     "equipe": "Baskonia Vitoria",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 90.7,
-     "cote_mini": 1.1,
-     "ev": null,
-     "moyenne": 11.64,
-     "minutes": 18.4,
-     "poste": "G",
-     "rang_poste": 11,
-     "sur": 20,
-     "forme5": 14.0,
-     "moy20": 11.44,
-     "min20": 20.3,
-     "defense": [
-      11,
-      18,
-      2
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "rouge"
-     ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 63.5,
-      "cote_mini": 1.57,
-      "tout_vert": false
-     }
-    },
-    {
      "joueur": "Kobi Simmons",
      "equipe": "Baskonia Vitoria",
      "stat": "pts",
@@ -30008,8 +29971,12 @@
       "cote": null,
       "chance": 60.2,
       "cote_mini": 1.66,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.47,
+      "vraie": true
+     },
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Neal Sako",
@@ -30045,8 +30012,12 @@
       "cote": null,
       "chance": 70.0,
       "cote_mini": 1.43,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.14,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     }
    ],
    "ecartees": [
@@ -31981,42 +31952,45 @@
      "equipe": "Valencia Basket",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 77.8
-    },
-    {
-     "joueur": "Kameron Taylor",
-     "equipe": "Valencia Basket",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 89.4
+     "chance": 77.8,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Neal Sako",
      "equipe": "Valencia Basket",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 89.1
+     "chance": 89.1,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Armoni Brooks",
      "equipe": "Valencia Basket",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 76.7
+     "chance": 76.7,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Armoni Brooks",
      "equipe": "Valencia Basket",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 88.4
+     "chance": 88.4,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "AJ Lawson",
      "equipe": "Baskonia Vitoria",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 79.4
+     "chance": 79.4,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "AJ Lawson",
@@ -32030,35 +32004,36 @@
      "equipe": "Baskonia Vitoria",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 81.9
+     "chance": 81.9,
+     "cw": 1.05,
+     "vraie": true
     },
     {
      "joueur": "Kobi Simmons",
      "equipe": "Baskonia Vitoria",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 90.3
+     "chance": 90.3,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Kobi Simmons",
      "equipe": "Baskonia Vitoria",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 76.9
-    },
-    {
-     "joueur": "Chris Duarte",
-     "equipe": "Baskonia Vitoria",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 90.7
+     "chance": 76.9,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Chris Duarte",
      "equipe": "Baskonia Vitoria",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 84.4
+     "chance": 84.4,
+     "cw": 1.02,
+     "vraie": true
     }
    ],
    "aide": {
@@ -32081,7 +32056,8 @@
      "Chris Duarte": 1.8,
      "AJ Lawson": -3.4
     }
-   }
+   },
+   "pm": []
   },
   {
    "ligue": "EL",
