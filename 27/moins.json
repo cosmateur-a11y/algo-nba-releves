@@ -346,119 +346,6 @@
     "tipoff_utc": "2026-12-29T17:45Z",
     "doutes": [],
     "type": "joueur",
-    "cible": "Talen Horton-Tucker",
-    "equipe": "Fenerbahçe",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 9.5,
-    "cote": 1.22,
-    "chance": 81.5,
-    "texte": "plus de 9,5 points",
-    "reel": [
-     14,
-     20
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      9,
-      10
-     ],
-     [
-      14,
-      20
-     ]
-    ],
-    "minutes": 22,
-    "pourquoi": "Il tourne à 16,1 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 18 minutes.",
-    "details": [
-     "Moyenne : 14,2 points sur ses 5 derniers matchs, 16,1 sur 10.",
-     "Défense de Panathinaikos sur les points des arrières : 4e sur 21, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "contre": [
-     "sous la ligne dans ses 3 derniers matchs",
-     "défense adverse fermée à son poste"
-    ],
-    "absence": "Si Larkin ne joue toujours pas (9,6 points et 20 minutes par match), il devrait prendre plus de tirs."
-   },
-   {
-    "ligue": "EL",
-    "match": "PAO@FEN",
-    "equipes": [
-     "Panathinaikos",
-     "Fenerbahçe"
-    ],
-    "tipoff_utc": "2026-12-29T17:45Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Wade Baldwin IV",
-    "equipe": "Fenerbahçe",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 9.5,
-    "cote": 1.47,
-    "chance": 68.0,
-    "texte": "plus de 9,5 points",
-    "reel": [
-     13,
-     20
-    ],
-    "forme": [
-     [
-      3,
-      5
-     ],
-     [
-      5,
-      10
-     ],
-     [
-      13,
-      20
-     ]
-    ],
-    "minutes": 24,
-    "pourquoi": "Il tourne à 11,2 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 24 minutes.",
-    "details": [
-     "Moyenne : 11 points sur ses 5 derniers matchs, 11,2 sur 10.",
-     "Défense de Panathinaikos sur les points des arrières : 4e sur 21, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "contre": [
-     "chance de 68 % (il en faut 70)",
-     "sous la ligne dans ses 3 derniers matchs",
-     "défense adverse fermée à son poste"
-    ],
-    "absence": "Si Larkin ne joue toujours pas (9,6 points et 20 minutes par match), il devrait prendre plus de tirs."
-   },
-   {
-    "ligue": "EL",
-    "match": "PAO@FEN",
-    "equipes": [
-     "Panathinaikos",
-     "Fenerbahçe"
-    ],
-    "tipoff_utc": "2026-12-29T17:45Z",
-    "doutes": [],
-    "type": "joueur",
     "cible": "Kendrick Nunn",
     "equipe": "Panathinaikos",
     "stat": "pts",
@@ -466,7 +353,7 @@
     "sens": "plus",
     "ligne": 14.5,
     "cote": 1.47,
-    "chance": 65.5,
+    "chance": 65.6,
     "texte": "plus de 14,5 points",
     "reel": [
      12,
@@ -523,7 +410,7 @@
     "sens": "plus",
     "ligne": 9.5,
     "cote": 1.46,
-    "chance": 56.6,
+    "chance": 60.8,
     "texte": "plus de 9,5 points",
     "reel": [
      10,
@@ -544,7 +431,7 @@
      ]
     ],
     "minutes": 23,
-    "pourquoi": "Il tourne à 10,3 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 24 minutes.",
+    "pourquoi": "Il tourne à 10,3 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 25 minutes.",
     "details": [
      "Moyenne : 10,6 points sur ses 5 derniers matchs, 10,3 sur 10.",
      "Défense de Fenerbahçe sur les points des pivots : 10e sur 21, moyenne.",
@@ -557,10 +444,121 @@
     "froid": 0,
     "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
     "contre": [
-     "chance de 56 % (il en faut 70)",
+     "chance de 60 % (il en faut 70)",
      "plus d'une fois sous la ligne sur ses 10 derniers matchs"
     ],
     "absence": "Sans Francisco (13,8 points et 24 minutes par match), il devrait prendre plus de tirs."
+   },
+   {
+    "ligue": "EL",
+    "match": "PAO@FEN",
+    "equipes": [
+     "Panathinaikos",
+     "Fenerbahçe"
+    ],
+    "tipoff_utc": "2026-12-29T17:45Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Talen Horton-Tucker",
+    "equipe": "Fenerbahçe",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.22,
+    "chance": 80.2,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     14,
+     20
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "minutes": 22,
+    "pourquoi": "Il tourne à 16,1 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 18 minutes.",
+    "details": [
+     "Moyenne : 14,2 points sur ses 5 derniers matchs, 16,1 sur 10.",
+     "Défense de Panathinaikos sur les points des arrières : 4e sur 21, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "ligue": "EL",
+    "match": "PAO@FEN",
+    "equipes": [
+     "Panathinaikos",
+     "Fenerbahçe"
+    ],
+    "tipoff_utc": "2026-12-29T17:45Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Wade Baldwin IV",
+    "equipe": "Fenerbahçe",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.47,
+    "chance": 66.3,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     13,
+     20
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      13,
+      20
+     ]
+    ],
+    "minutes": 24,
+    "pourquoi": "Il tourne à 11,2 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 24 minutes.",
+    "details": [
+     "Moyenne : 11 points sur ses 5 derniers matchs, 11,2 sur 10.",
+     "Défense de Panathinaikos sur les points des arrières : 4e sur 21, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 66 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
    },
    {
     "ligue": "EC",
@@ -1282,8 +1280,509 @@
     "contre": [
      "plus d'une fois sous la ligne sur ses 10 derniers matchs"
     ]
+   },
+   {
+    "ligue": "EL",
+    "match": "MTA@HTA",
+    "equipes": [
+     "Maccabi Tel Aviv",
+     "Hapoel Tel Aviv"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Vasilije Micic",
+    "equipe": "Hapoel Tel Aviv",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.5,
+    "chance": 69.3,
+    "texte": "plus de 4,5 passes",
+    "reel": [
+     8,
+     20
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      20
+     ]
+    ],
+    "minutes": 27,
+    "pourquoi": "Il tourne à 6,2 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 26 minutes.",
+    "details": [
+     "Moyenne : 7 passes sur ses 5 derniers matchs, 6,2 sur 10.",
+     "Défense de Maccabi Tel Aviv sur les passes des arrières : 19e sur 21, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 8 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 69 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ],
+    "absence": "Sans Satoransky (4,2 passes et 22 minutes par match), il devrait avoir plus souvent le ballon."
+   },
+   {
+    "ligue": "EL",
+    "match": "MTA@HTA",
+    "equipes": [
+     "Maccabi Tel Aviv",
+     "Hapoel Tel Aviv"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Daniel Oturu",
+    "equipe": "Hapoel Tel Aviv",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.39,
+    "chance": 69.8,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     13,
+     20
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      13,
+      20
+     ]
+    ],
+    "minutes": 23,
+    "pourquoi": "Il tourne à 12,1 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 22 minutes.",
+    "details": [
+     "Moyenne : 14,6 points sur ses 5 derniers matchs, 12,1 sur 10.",
+     "Défense de Maccabi Tel Aviv sur les points des pivots : 7e sur 21, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 69 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "ligue": "EC",
+    "match": "TEN@VEN",
+    "equipes": [
+     "La Laguna Tenerife",
+     "Reyer Venezia"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Glynn Watson",
+    "equipe": "Reyer Venezia",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.21,
+    "chance": 71.5,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     9,
+     11
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ]
+    ],
+    "minutes": 25,
+    "pourquoi": "Il tourne à 15,3 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 23 minutes.",
+    "details": [
+     "Moyenne : 16,4 points sur ses 5 derniers matchs, 15,3 sur 10.",
+     "Défense de La Laguna Tenerife sur les points des arrières : 10e sur 35, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 11 derniers matchs, il ne l'a fait que 9 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "défense adverse fermée à son poste"
+    ],
+    "absence": "Si Candi ne joue toujours pas (9,0 points et 22 minutes par match), il devrait prendre plus de tirs."
+   },
+   {
+    "ligue": "EC",
+    "match": "TEN@VEN",
+    "equipes": [
+     "La Laguna Tenerife",
+     "Reyer Venezia"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Kyran Ky Bowman",
+    "equipe": "Reyer Venezia",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.27,
+    "chance": 71.0,
+    "texte": "plus de 4,5 points",
+    "reel": [
+     9,
+     12
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      9,
+      12
+     ]
+    ],
+    "minutes": 23,
+    "pourquoi": "Il tourne à 6,5 points par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 23 minutes.",
+    "details": [
+     "Moyenne : 7,6 points sur ses 5 derniers matchs, 6,5 sur 10.",
+     "Défense de La Laguna Tenerife sur les points des arrières : 10e sur 35, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 12 derniers matchs, il ne l'a fait que 9 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "défense adverse fermée à son poste"
+    ],
+    "absence": "Si Candi ne joue toujours pas (9,0 points et 22 minutes par match), il devrait prendre plus de tirs."
+   },
+   {
+    "ligue": "EC",
+    "match": "TEN@VEN",
+    "equipes": [
+     "La Laguna Tenerife",
+     "Reyer Venezia"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Bruno Fitipaldo",
+    "equipe": "La Laguna Tenerife",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.34,
+    "chance": 67.6,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     6,
+     9
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      6,
+      9
+     ]
+    ],
+    "minutes": 20,
+    "pourquoi": "Sans Huertas, le meneur, il devrait avoir plus souvent le ballon. Il est prévu à environ 18 minutes.",
+    "details": [
+     "Moyenne : 3,4 passes sur ses 5 derniers matchs, 4,1 sur 10. Il lui en faut 3.",
+     "Défense de Reyer Venezia sur les passes des arrières : 8e sur 35, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 67 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "défense adverse fermée à son poste"
+    ],
+    "absence": "Sans Huertas (5,0 passes et 18 minutes par match), il devrait avoir plus souvent le ballon."
+   },
+   {
+    "ligue": "EC",
+    "match": "TEN@VEN",
+    "equipes": [
+     "La Laguna Tenerife",
+     "Reyer Venezia"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Louis Olinde",
+    "equipe": "Reyer Venezia",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.52,
+    "chance": 65.0,
+    "texte": "plus de 4,5 points",
+    "reel": [
+     12,
+     14
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      12,
+      14
+     ]
+    ],
+    "minutes": 19,
+    "pourquoi": "Il tourne à 8,1 points par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 14 minutes.",
+    "peu": true,
+    "details": [
+     "Moyenne : 5,8 points sur ses 5 derniers matchs, 8,1 sur 10.",
+     "Défense de La Laguna Tenerife sur les points des ailiers : 8e sur 35, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     1,
+     3
+    ],
+    "froid": 1,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 65 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ],
+    "absence": "Si Candi ne joue toujours pas (9,0 points et 22 minutes par match), il devrait prendre plus de tirs.",
+    "demarre": true
+   },
+   {
+    "ligue": "EC",
+    "match": "TOR@ROS",
+    "equipes": [
+     "Derthona Basket Tortona",
+     "Rostock Seawolves"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Justin Gorham",
+    "equipe": "Derthona Basket Tortona",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.23,
+    "chance": 68.6,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     7,
+     11
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      7,
+      11
+     ]
+    ],
+    "minutes": 25,
+    "pourquoi": "Il tourne à 3,5 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 25 minutes.",
+    "details": [
+     "Moyenne : 2,8 rebonds sur ses 5 derniers matchs, 3,5 sur 10.",
+     "Défense de Rostock Seawolves sur les rebonds des ailiers : 32e sur 35, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 11 derniers matchs, il ne l'a fait que 7 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 68 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "ligue": "EC",
+    "match": "TOR@ROS",
+    "equipes": [
+     "Derthona Basket Tortona",
+     "Rostock Seawolves"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Artur Konontsuk",
+    "equipe": "Rostock Seawolves",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.42,
+    "chance": 67.8,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     8,
+     11
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      8,
+      11
+     ]
+    ],
+    "minutes": 24,
+    "pourquoi": "Il tourne à 3,5 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 23 minutes.",
+    "details": [
+     "Moyenne : 3,4 rebonds sur ses 5 derniers matchs, 3,5 sur 10.",
+     "Défense de Derthona Basket Tortona sur les rebonds des ailiers : 33e sur 35, ouverte, c'est bon pour lui."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 67 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ]
+   },
+   {
+    "ligue": "EC",
+    "match": "TOR@ROS",
+    "equipes": [
+     "Derthona Basket Tortona",
+     "Rostock Seawolves"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "T.J. Crockett",
+    "equipe": "Rostock Seawolves",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.38,
+    "chance": 66.7,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     8,
+     11
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      8,
+      11
+     ]
+    ],
+    "minutes": 27,
+    "pourquoi": "Il tourne à 3,8 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 27 minutes.",
+    "details": [
+     "Moyenne : 4 rebonds sur ses 5 derniers matchs, 3,8 sur 10.",
+     "Défense de Derthona Basket Tortona sur les rebonds des arrières : 14e sur 35, moyenne."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 66 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ]
    }
   ]
  },
- "maj": "2026-12-29T13:36Z"
+ "maj": "2026-12-29T13:40Z"
 }
