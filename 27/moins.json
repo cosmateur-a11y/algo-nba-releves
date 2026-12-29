@@ -1068,7 +1068,7 @@
     "sens": "plus",
     "ligne": 2.5,
     "cote": 1.23,
-    "chance": 70.8,
+    "chance": 73.6,
     "texte": "plus de 2,5 rebonds",
     "reel": [
      7,
@@ -1396,7 +1396,7 @@
     "sens": "plus",
     "ligne": 9.5,
     "cote": 1.21,
-    "chance": 71.5,
+    "chance": 73.9,
     "texte": "plus de 9,5 points",
     "reel": [
      9,
@@ -1451,7 +1451,7 @@
     "sens": "plus",
     "ligne": 4.5,
     "cote": 1.27,
-    "chance": 71.0,
+    "chance": 70.9,
     "texte": "plus de 4,5 points",
     "reel": [
      9,
@@ -1506,7 +1506,7 @@
     "sens": "plus",
     "ligne": 4.5,
     "cote": 1.5,
-    "chance": 69.3,
+    "chance": 70.0,
     "texte": "plus de 4,5 passes",
     "reel": [
      8,
@@ -1540,7 +1540,6 @@
     "froid": 0,
     "bas": "sous la ligne dans ses 3 derniers matchs",
     "contre": [
-     "chance de 69 % (il en faut 70)",
      "sous la ligne dans ses 3 derniers matchs"
     ],
     "absence": "Sans Satoransky (arrière), il devrait avoir plus souvent le ballon."
@@ -1562,7 +1561,7 @@
     "sens": "plus",
     "ligne": 9.5,
     "cote": 1.39,
-    "chance": 69.8,
+    "chance": 72.7,
     "texte": "plus de 9,5 points",
     "reel": [
      13,
@@ -1583,7 +1582,7 @@
      ]
     ],
     "minutes": 23,
-    "pourquoi": "Il tourne à 12,1 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 22 minutes.",
+    "pourquoi": "Il tourne à 12,1 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 23 minutes.",
     "details": [
      "Moyenne : 14,6 points sur ses 5 derniers matchs, 12,1 sur 10.",
      "Défense de Maccabi Tel Aviv sur les points des pivots : 7e sur 21, fermée, ça ne l'aide pas.",
@@ -1596,7 +1595,6 @@
     "froid": 0,
     "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
     "contre": [
-     "chance de 69 % (il en faut 70)",
      "plus d'une fois sous la ligne sur ses 10 derniers matchs",
      "défense adverse fermée à son poste"
     ]
@@ -1787,7 +1785,7 @@
     "sens": "plus",
     "ligne": 2.5,
     "cote": 1.3,
-    "chance": 76.1,
+    "chance": 71.9,
     "texte": "plus de 2,5 rebonds",
     "reel": [
      15,
@@ -1841,7 +1839,7 @@
     "sens": "plus",
     "ligne": 4.5,
     "cote": 1.22,
-    "chance": 69.9,
+    "chance": 70.2,
     "texte": "plus de 4,5 points",
     "reel": [
      8,
@@ -1875,7 +1873,6 @@
     "froid": 0,
     "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
     "contre": [
-     "chance de 69 % (il en faut 70)",
      "plus d'une fois sous la ligne sur ses 10 derniers matchs",
      "défense adverse fermée à son poste"
     ]
@@ -1994,5 +1991,5 @@
    }
   ]
  },
- "maj": "2026-12-29T18:41Z"
+ "maj": "2026-12-29T18:46Z"
 }
