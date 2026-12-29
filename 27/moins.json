@@ -944,113 +944,6 @@
     ]
    },
    {
-    "ligue": "BBL",
-    "match": "JEN@WUR",
-    "equipes": [
-     "Science City Jena",
-     "Wurzburg Baskets"
-    ],
-    "tipoff_utc": "2026-12-29T19:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Brandon Tischler",
-    "equipe": "Wurzburg Baskets",
-    "stat": "reb",
-    "cat": 1,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.22,
-    "chance": 74.5,
-    "texte": "plus de 2,5 rebonds",
-    "reel": [
-     15,
-     20
-    ],
-    "forme": [
-     [
-      3,
-      5
-     ],
-     [
-      6,
-      10
-     ],
-     [
-      15,
-      20
-     ]
-    ],
-    "minutes": 23,
-    "pourquoi": "Il tourne à 4 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 22 minutes.",
-    "details": [
-     "Moyenne : 4,2 rebonds sur ses 5 derniers matchs, 4 sur 10.",
-     "Défense de Science City Jena sur les rebonds des ailiers : 14e sur 19, ouverte, c'est bon pour lui.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "contre": [
-     "sous la ligne dans ses 3 derniers matchs"
-    ]
-   },
-   {
-    "ligue": "BBL",
-    "match": "JEN@WUR",
-    "equipes": [
-     "Science City Jena",
-     "Wurzburg Baskets"
-    ],
-    "tipoff_utc": "2026-12-29T19:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Ira Lee",
-    "equipe": "Science City Jena",
-    "stat": "reb",
-    "cat": 1,
-    "sens": "plus",
-    "ligne": 4.5,
-    "cote": 1.28,
-    "chance": 73.6,
-    "texte": "plus de 4,5 rebonds",
-    "reel": [
-     9,
-     11
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      8,
-      10
-     ],
-     [
-      9,
-      11
-     ]
-    ],
-    "minutes": 22,
-    "pourquoi": "Il tourne à 6,4 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 20 minutes.",
-    "details": [
-     "Moyenne : 8,6 rebonds sur ses 5 derniers matchs, 6,4 sur 10.",
-     "Défense de Wurzburg Baskets sur les rebonds des ailiers : 15e sur 19, ouverte, c'est bon pour lui."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-    "contre": [
-     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
-    ]
-   },
-   {
     "ligue": "EC",
     "match": "TEN@VEN",
     "equipes": [
@@ -1550,6 +1443,113 @@
     ]
    },
    {
+    "ligue": "BBL",
+    "match": "JEN@WUR",
+    "equipes": [
+     "Science City Jena",
+     "Wurzburg Baskets"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Brandon Tischler",
+    "equipe": "Wurzburg Baskets",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.22,
+    "chance": 74.5,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     15,
+     20
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "minutes": 23,
+    "pourquoi": "Il tourne à 4 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 22 minutes.",
+    "details": [
+     "Moyenne : 4,2 rebonds sur ses 5 derniers matchs, 4 sur 10.",
+     "Défense de Science City Jena sur les rebonds des ailiers : 14e sur 19, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "ligue": "BBL",
+    "match": "JEN@WUR",
+    "equipes": [
+     "Science City Jena",
+     "Wurzburg Baskets"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Ira Lee",
+    "equipe": "Science City Jena",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.28,
+    "chance": 73.6,
+    "texte": "plus de 4,5 rebonds",
+    "reel": [
+     9,
+     11
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      11
+     ]
+    ],
+    "minutes": 22,
+    "pourquoi": "Il tourne à 6,4 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 20 minutes.",
+    "details": [
+     "Moyenne : 8,6 rebonds sur ses 5 derniers matchs, 6,4 sur 10.",
+     "Défense de Wurzburg Baskets sur les rebonds des ailiers : 15e sur 19, ouverte, c'est bon pour lui."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ]
+   },
+   {
     "ligue": "EC",
     "match": "BLK@MAN",
     "equipes": [
@@ -1942,5 +1942,5 @@
    }
   ]
  },
- "maj": "2026-12-29T15:28Z"
+ "maj": "2026-12-29T17:11Z"
 }

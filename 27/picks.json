@@ -4945,60 +4945,6 @@
    "2026-12-29": [
     {
      "ligue": "EC",
-     "match": "TEN@VEN",
-     "equipes": [
-      "La Laguna Tenerife",
-      "Reyer Venezia"
-     ],
-     "tipoff_utc": "2026-12-29T19:00Z",
-     "doutes": [],
-     "type": "joueur",
-     "cible": "Bamba Cisse",
-     "equipe": "La Laguna Tenerife",
-     "stat": "pts",
-     "cat": 0,
-     "sens": "plus",
-     "ligne": 4.5,
-     "cote": 1.22,
-     "chance": 81.9,
-     "texte": "plus de 4,5 points",
-     "reel": [
-      10,
-      11
-     ],
-     "forme": [
-      [
-       5,
-       5
-      ],
-      [
-       9,
-       10
-      ],
-      [
-       10,
-       11
-      ]
-     ],
-     "minutes": 21,
-     "pourquoi": "Il tourne à 9,2 points par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 20 minutes.",
-     "details": [
-      "Moyenne : 10,2 points sur ses 5 derniers matchs, 9,2 sur 10.",
-      "Défense de Reyer Venezia sur les points des ailiers : 12e sur 35, moyenne."
-     ],
-     "forme3": [
-      3,
-      3
-     ],
-     "froid": 0,
-     "bas": null,
-     "repeche": false,
-     "etoiles": 3,
-     "gain": -0.1,
-     "cote_mini": 1.23
-    },
-    {
-     "ligue": "EC",
      "match": "LON@TTK",
      "equipes": [
       "London Lions",
@@ -5051,6 +4997,60 @@
      "etoiles": 2,
      "gain": -10.8,
      "cote_mini": 1.38
+    },
+    {
+     "ligue": "EC",
+     "match": "TEN@VEN",
+     "equipes": [
+      "La Laguna Tenerife",
+      "Reyer Venezia"
+     ],
+     "tipoff_utc": "2026-12-29T19:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Bamba Cisse",
+     "equipe": "La Laguna Tenerife",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 4.5,
+     "cote": 1.22,
+     "chance": 81.9,
+     "texte": "plus de 4,5 points",
+     "reel": [
+      10,
+      11
+     ],
+     "forme": [
+      [
+       5,
+       5
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       10,
+       11
+      ]
+     ],
+     "minutes": 21,
+     "pourquoi": "Il tourne à 9,2 points par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 20 minutes.",
+     "details": [
+      "Moyenne : 10,2 points sur ses 5 derniers matchs, 9,2 sur 10.",
+      "Défense de Reyer Venezia sur les points des ailiers : 12e sur 35, moyenne."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "bas": null,
+     "repeche": false,
+     "etoiles": 3,
+     "gain": -0.1,
+     "cote_mini": 1.23
     },
     {
      "ligue": "EC",
