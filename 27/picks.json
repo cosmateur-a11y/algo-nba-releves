@@ -4988,6 +4988,60 @@
      "etoiles": 2,
      "gain": -10.8,
      "cote_mini": 1.38
+    },
+    {
+     "ligue": "EC",
+     "match": "BAH@PAK",
+     "equipes": [
+      "Bahçeşehir Koleji",
+      "PAOK"
+     ],
+     "tipoff_utc": "2026-12-29T18:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Marcquise Reed",
+     "equipe": "Bahçeşehir Koleji",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 9.5,
+     "cote": 1.24,
+     "chance": 71.3,
+     "texte": "plus de 9,5 points",
+     "reel": [
+      8,
+      10
+     ],
+     "forme": [
+      [
+       3,
+       5
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       8,
+       10
+      ]
+     ],
+     "minutes": 22,
+     "pourquoi": "Il tourne à 14,3 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 18 minutes.",
+     "details": [
+      "Moyenne : 11,8 points sur ses 5 derniers matchs, 14,3 sur 10.",
+      "Défense de PAOK sur les points des arrières : 18e sur 35, moyenne."
+     ],
+     "forme3": [
+      2,
+      3
+     ],
+     "froid": 0,
+     "bas": "sous la ligne dans ses 3 derniers matchs",
+     "repeche": true,
+     "etoiles": 2,
+     "gain": -11.6,
+     "cote_mini": 1.41
     }
    ]
   },
