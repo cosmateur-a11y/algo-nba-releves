@@ -12,6 +12,29 @@ cle = lambda m: f"{m.get('ligue') or 'NBA'}:{m['match']}:{m['tipoff_utc'][:16]}"
 lire = lambda f, v: json.loads(f.read_text()) if f.exists() else v
 
 
+def prevus(m, d, date, memo):
+    """{joueur: [équipe, points, rebonds, passes, 3 points]} dans le calcul publié en ce moment"""
+    lg = m.get("ligue") or "NBA"; f = f"{date}.json" if lg == "NBA" else f"{lg.lower()}.json"
+    if f not in memo: memo[f] = lire(d / f, {"matchs": []})["matchs"]
+    for x in memo[f]:
+        if x["tipoff_utc"][:16] == m["tipoff_utc"][:16] and (x.get("match") == m["match"] if lg != "NBA" else x.get("teams") == m["equipes"]):
+            return {j["nom"]: [j["equipe"], *[round(float(v), 1) for v in (j.get("prevu") or j.get("moyennes") or [])[:4]]] for j in x["joueurs"] if sum((j.get("prevu") or j.get("moyennes") or [0])[:3]) > 0}
+    return {}
+
+
+def effets(E, k, infos, cur):
+    """29/12 20h (SA DEMANDE : « avec le calcul de l'algo, ce que ça donne pour les joueurs ») : quand un joueur sort du calcul ou y revient, garder ce que l'algo donne en plus ou en moins à ses coéquipiers (avant -> après)."""
+    e = E.setdefault(k, {"prevus": {}, "effets": {}}); vieux = e["prevus"]; pris = set()
+    if vieux and cur:
+        for y in infos:
+            nom = next((n for n in {**vieux, **cur} if profite.simple(n) == profite.simple(y["joueur"])), None); av, ap = nom in vieux, nom in cur
+            if not nom or av == ap or y["equipe"] in pris: continue
+            L = [[n, s, vieux[n][i], v[i]] for n, v in cur.items() if n != nom and n in vieux and v[0] == y["equipe"] for i, (s, mini) in enumerate((("pts", .4), ("reb", .3), ("pas", .3)), 1) if len(v) > i and len(vieux[n]) > i and (v[i] - vieux[n][i]) * (1 if av else -1) >= mini and max(v[i], vieux[n][i]) >= profite.BAS[s]]      # au moins le premier palier Winamax
+            pris.add(y["equipe"]); e["effets"][profite.simple(nom)] = {"sens": "plus" if av else "moins", "L": sorted(L, key=lambda t: -abs(t[3] - t[2]) * (1 if t[1] == "pts" else 2))[:5]}
+    if cur: e["prevus"] = cur
+    return e["effets"]
+
+
 def eviter(m, prof, nom, equipe):
     f = profite.fiche(prof, nom, equipe)
     if not f or not f["g"]: return []
@@ -23,7 +46,7 @@ def eviter(m, prof, nom, equipe):
 
 
 def poser(b, depot):
-    d = Path(depot) / "27"; I = lire(d / "infos_match.json", {}); V = {}; P = {}
+    d = Path(depot) / "27"; I = lire(d / "infos_match.json", {}); V = {}; P = {}; E = lire(d / "effets_match.json", {}); memo = {}; hier = (utc() - timedelta(hours=30)).strftime("%Y-%m-%dT%H:%M"); E = {c: v for c, v in E.items() if c.split(":", 2)[2] > hier}
     for q, lg, mt, tip, eq, nom, avant, apres, src, _ in lire(d / "veille.json", {"changements": []})["changements"]:
         V.setdefault(f"{lg}:{mt}:{tip[:16]}", []).append({"joueur": nom, "equipe": eq, "etat": {"présent": "revient"}.get(apres, apres), "motif": "", "source": src, "quand": q})
     for m in b["matchs"]:
@@ -34,11 +57,17 @@ def poser(b, depot):
             if not y["motif"]: y["motif"] = next((s["statut"].split("(", 1)[1].rstrip(")") for s in m.get("absents") or [] if s["joueur"] == x["joueur"] and "(" in s["statut"]), "")
             y["motif"] = FR.get(y["motif"].strip().lower(), y["motif"])
             R[profite.simple(x["joueur"])] = y
+        F = effets(E, k, R.values(), prevus(m, d, b.get("date"), memo))
         if not R: continue
         lg = m.get("ligue") or "NBA"; f = d / f"{profite.FIC.get(lg)}.json"; prof = P.get(lg) or P.setdefault(lg, lire(f, {"joueurs": [], "equipes": [], "matchs": []}))
         for y in R.values():
             if y["etat"] in ("incertain", "diminue"): y["eviter"] = eviter(m, prof, y["joueur"], y["equipe"])
+            z = profite.simple(y["joueur"])
+            if z in F: y["effets"] = F[z]
+            vus = [[n, *p[:4]] for n, L in (m.get("profite") or {}).items() for p in L if profite.simple(p[4]) == z]
+            if vus and y["etat"] == "absent": y["vus"] = sorted(vus, key=lambda t: t[2] - t[3])[:4]
         m["infos"] = sorted(R.values(), key=lambda y: (ETATS.index(y["etat"]), y["joueur"]))
+    (d / "effets_match.json").write_text(json.dumps(E, ensure_ascii=False, separators=(",", ":")))
     return b
 
 

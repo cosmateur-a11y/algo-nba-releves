@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T18:50Z",
- "lu_paris": "29/12 19h50",
+ "lu_utc": "2026-12-29T19:14Z",
+ "lu_paris": "29/12 20h14",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 01:00 PM ET + ESPN",
  "matchs": [
@@ -11513,7 +11513,42 @@
      "etat": "absent",
      "motif": "",
      "source": "365Scores",
-     "quand": "2026-12-29T17:29Z"
+     "quand": "2026-12-29T17:29Z",
+     "effets": {
+      "sens": "plus",
+      "L": [
+       [
+        "Sertac Sanli",
+        "pts",
+        3.0,
+        3.6
+       ],
+       [
+        "Ignas Sargiunas",
+        "pts",
+        4.1,
+        4.8
+       ],
+       [
+        "Onuralp Bitim",
+        "reb",
+        0.8,
+        1.1
+       ],
+       [
+        "Sertac Sanli",
+        "reb",
+        1.5,
+        1.8
+       ],
+       [
+        "Johnny Juzang",
+        "pts",
+        6.0,
+        6.6
+       ]
+      ]
+     }
     }
    ]
   },
@@ -21752,7 +21787,11 @@
      "etat": "absent",
      "motif": "indisponible",
      "hors": false,
-     "quand": "2026-12-29T18:33Z"
+     "quand": "2026-12-29T18:33Z",
+     "effets": {
+      "sens": "plus",
+      "L": []
+     }
     },
     {
      "joueur": "Aljami Durham",
@@ -25889,7 +25928,42 @@
      "etat": "absent",
      "motif": "sorti de l'effectif d'Euroligue",
      "hors": true,
-     "quand": "2026-12-29T18:47Z"
+     "quand": "2026-12-29T18:47Z",
+     "effets": {
+      "sens": "plus",
+      "L": [
+       [
+        "T.J. Leaf",
+        "pts",
+        3.9,
+        5.3
+       ],
+       [
+        "Keaton Wallace",
+        "pts",
+        6.0,
+        7.3
+       ],
+       [
+        "Armando Bacot",
+        "pts",
+        2.9,
+        3.8
+       ],
+       [
+        "John Dibartolomeo",
+        "pas",
+        0.9,
+        1.4
+       ],
+       [
+        "Keaton Wallace",
+        "reb",
+        1.4,
+        1.9
+       ]
+      ]
+     }
     },
     {
      "joueur": "Gabriel Lundberg",
@@ -25921,7 +25995,30 @@
      "etat": "absent",
      "motif": "a quitté le club",
      "hors": true,
-     "quand": "2026-12-29T18:33Z"
+     "quand": "2026-12-29T18:33Z",
+     "effets": {
+      "sens": "plus",
+      "L": [
+       [
+        "Vasilije Micic",
+        "pas",
+        5.1,
+        5.8
+       ],
+       [
+        "Elijah Bryant",
+        "pas",
+        3.8,
+        4.4
+       ],
+       [
+        "Tai Odiase",
+        "pts",
+        5.6,
+        6.2
+       ]
+      ]
+     }
     },
     {
      "joueur": "Tyler Ennis",
@@ -25938,7 +26035,42 @@
      "motif": "cheville, 2 matchs manqués",
      "hors": false,
      "quand": "2026-12-29T18:47Z",
-     "eviter": []
+     "eviter": [],
+     "effets": {
+      "sens": "moins",
+      "L": [
+       [
+        "T.J. Leaf",
+        "pts",
+        5.3,
+        4.6
+       ],
+       [
+        "Keaton Wallace",
+        "pts",
+        7.3,
+        6.5
+       ],
+       [
+        "Jimmy Clark",
+        "pts",
+        13.7,
+        12.7
+       ],
+       [
+        "Armando Bacot",
+        "reb",
+        2.7,
+        2.4
+       ],
+       [
+        "Jimmy Clark",
+        "pas",
+        4.2,
+        3.9
+       ]
+      ]
+     }
     },
     {
      "joueur": "Jared Butler",
@@ -36647,7 +36779,33 @@
      "etat": "absent",
      "motif": "cheville",
      "source": "365Scores",
-     "quand": "2026-12-29T14:05Z"
+     "quand": "2026-12-29T14:05Z",
+     "effets": {
+      "sens": "plus",
+      "L": [
+       [
+        "Sergio Llull",
+        "pts",
+        4.4,
+        5.0
+       ],
+       [
+        "Theo Maledon",
+        "pts",
+        14.4,
+        15.0
+       ]
+      ]
+     },
+     "vus": [
+      [
+       "Gabriele Procida",
+       "pts",
+       6.3,
+       15.3,
+       3
+      ]
+     ]
     }
    ]
   },
@@ -38140,7 +38298,42 @@
      "etat": "absent",
      "motif": "",
      "source": "rapport NBA",
-     "quand": "2026-12-29T17:49Z"
+     "quand": "2026-12-29T17:49Z",
+     "effets": {
+      "sens": "plus",
+      "L": [
+       [
+        "Cam Christie",
+        "pts",
+        3.2,
+        4.6
+       ],
+       [
+        "Jalen Pickett",
+        "pts",
+        4.0,
+        5.3
+       ],
+       [
+        "Gradey Dick",
+        "pts",
+        5.7,
+        7.1
+       ],
+       [
+        "Cam Christie",
+        "reb",
+        0.9,
+        1.4
+       ],
+       [
+        "Kobe Sanders",
+        "pts",
+        6.8,
+        8.1
+       ]
+      ]
+     }
     }
    ]
   },
@@ -41821,7 +42014,42 @@
      "etat": "absent",
      "motif": "",
      "source": "rapport NBA, RotoWire",
-     "quand": "2026-12-29T18:09Z"
+     "quand": "2026-12-29T18:09Z",
+     "effets": {
+      "sens": "plus",
+      "L": [
+       [
+        "Bogoljub Markovic",
+        "pts",
+        1.1,
+        1.9
+       ],
+       [
+        "Cormac Ryan",
+        "pts",
+        3.1,
+        4.2
+       ],
+       [
+        "Kasparas Jakucionis",
+        "pts",
+        8.4,
+        10.1
+       ],
+       [
+        "Jericho Sims",
+        "pts",
+        2.3,
+        3.1
+       ],
+       [
+        "AJ Green",
+        "pts",
+        8.3,
+        9.7
+       ]
+      ]
+     }
     }
    ]
   },
