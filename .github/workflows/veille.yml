@@ -2,7 +2,10 @@ name: Veille des effectifs
 # 29/12/2026 : lit les sites d'effectifs, retire tout de suite les lignes d'un joueur absent, demande le recalcul (copie de algo-nba-app/engine/veille)
 on:
   schedule:
-    - cron: "3-59/10 * * * *"
+    - cron: "*/10 * * * *"
+  push:      # chaque publication de prévisions relance un contrôle
+    branches: [main]
+    paths: ["27/betclic.json"]
   workflow_dispatch:
 permissions:
   contents: write
