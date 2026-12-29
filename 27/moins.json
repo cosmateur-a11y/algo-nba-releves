@@ -2218,40 +2218,219 @@
     ]
    },
    {
-    "match": "LAC@IND",
+    "match": "CHI@ATL",
     "equipes": [
-     "LA Clippers",
-     "Indiana Pacers"
+     "Chicago Bulls",
+     "Atlanta Hawks"
     ],
     "tipoff_utc": "2026-12-30T00:00:00Z",
     "doutes": [
-     "Pascal Siakam"
+     "CJ McCollum"
     ],
     "type": "joueur",
-    "cible": "Ivica Zubac",
-    "equipe": "Indiana Pacers",
-    "stat": "reb",
-    "cat": 1,
+    "cible": "Kingston Flemings",
+    "equipe": "Atlanta Hawks",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.33,
+    "chance": 55.1,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     13,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      13,
+      20
+     ]
+    ],
+    "pourquoi": "Sans Wiggins (arrière), il passe de 8,4 à 12,4 points (en 5 matchs). Il est prévu à environ 28 minutes.",
+    "details": [
+     "Moyenne : 12,4 points sur ses 5 derniers matchs, 12,4 sur 10. Il lui en faut 10.",
+     "Défense de Chicago Bulls sur les points des arrières : 20e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "chance de 55 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ],
+    "absence": "Sans Wiggins (arrière), il passe de 8,4 à 12,4 points (en 5 matchs)."
+   },
+   {
+    "match": "CHI@ATL",
+    "equipes": [
+     "Chicago Bulls",
+     "Atlanta Hawks"
+    ],
+    "tipoff_utc": "2026-12-30T00:00:00Z",
+    "doutes": [
+     "CJ McCollum"
+    ],
+    "type": "joueur",
+    "cible": "Josh Giddey",
+    "equipe": "Chicago Bulls",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 6.5,
+    "cote": 1.28,
+    "chance": 73.2,
+    "texte": "plus de 6,5 passes",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     6,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 7,9 passes par match sur ses 10 derniers, et il lui en faut 7. Il est prévu à environ 30 minutes.",
+    "details": [
+     "Moyenne : 9,2 passes sur ses 5 derniers matchs, 7,9 sur 10.",
+     "Défense de Atlanta Hawks sur les passes des arrières : 12e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ]
+   },
+   {
+    "match": "CHI@ATL",
+    "equipes": [
+     "Chicago Bulls",
+     "Atlanta Hawks"
+    ],
+    "tipoff_utc": "2026-12-30T00:00:00Z",
+    "doutes": [
+     "CJ McCollum"
+    ],
+    "type": "joueur",
+    "cible": "Tre Jones",
+    "equipe": "Chicago Bulls",
+    "stat": "pts",
+    "cat": 0,
     "sens": "plus",
     "ligne": 9.5,
     "cote": 1.36,
-    "chance": 65.1,
-    "texte": "plus de 9,5 rebonds",
+    "chance": 69.9,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     19,
+     20
+    ],
+    "dix": [
+     10,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      19,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 14,4 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 21 minutes.",
+    "details": [
+     "Moyenne : 16 points sur ses 5 derniers matchs, 14,4 sur 10.",
+     "Défense de Atlanta Hawks sur les points des arrières : 9e sur 30, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "ligue": "NBA",
+    "contre": [
+     "chance de 69 % (il en faut 70)",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "match": "CHI@ATL",
+    "equipes": [
+     "Chicago Bulls",
+     "Atlanta Hawks"
+    ],
+    "tipoff_utc": "2026-12-30T00:00:00Z",
+    "doutes": [
+     "CJ McCollum"
+    ],
+    "type": "joueur",
+    "cible": "Isaac Okoro",
+    "equipe": "Chicago Bulls",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.31,
+    "chance": 69.8,
+    "texte": "plus de 4,5 points",
     "reel": [
      14,
      20
     ],
     "dix": [
-     7,
+     6,
      10
     ],
     "forme": [
      [
-      3,
+      2,
       5
      ],
      [
-      7,
+      6,
       10
      ],
      [
@@ -2259,22 +2438,23 @@
       20
      ]
     ],
-    "pourquoi": "Il tourne à 11,4 rebonds par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 28 minutes.",
+    "pourquoi": "Il tourne à 8,9 points par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 26 minutes.",
     "details": [
-     "Moyenne : 11 rebonds sur ses 5 derniers matchs, 11,4 sur 10.",
-     "Défense de LA Clippers sur les rebonds des pivots : 12e sur 30, moyenne.",
+     "Moyenne : 6,8 points sur ses 5 derniers matchs, 8,9 sur 10.",
+     "Défense de Atlanta Hawks sur les points des ailiers : 7e sur 30, fermée, ça ne l'aide pas.",
      "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
     ],
     "forme3": [
-     2,
+     1,
      3
     ],
     "froid": 0,
     "bas": "sous la ligne dans ses 3 derniers matchs",
     "ligue": "NBA",
     "contre": [
-     "chance de 65 % (il en faut 70)",
-     "sous la ligne dans ses 3 derniers matchs"
+     "chance de 69 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
     ]
    },
    {
@@ -2456,8 +2636,1249 @@
      "sous la ligne dans ses 3 derniers matchs",
      "défense adverse fermée à son poste"
     ]
+   },
+   {
+    "match": "MIL@OKC",
+    "equipes": [
+     "Milwaukee Bucks",
+     "Oklahoma City Thunder"
+    ],
+    "tipoff_utc": "2026-12-30T01:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "AJ Green",
+    "equipe": "Milwaukee Bucks",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.58,
+    "chance": 60.0,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     7,
+     20
+    ],
+    "dix": [
+     4,
+     10
+    ],
+    "forme": [
+     [
+      2,
+      5
+     ],
+     [
+      4,
+      10
+     ],
+     [
+      7,
+      20
+     ]
+    ],
+    "pourquoi": "Sans Rollins (arrière), il devrait prendre plus de tirs. Il est prévu à environ 29 minutes.",
+    "details": [
+     "Moyenne : 8 points sur ses 5 derniers matchs, 8,2 sur 10. Il lui en faut 10.",
+     "Défense de Oklahoma City Thunder sur les points des arrières : 8e sur 30, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 7 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "chance de 60 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ],
+    "absence": "Sans Rollins (arrière), il devrait prendre plus de tirs."
+   },
+   {
+    "match": "MIL@OKC",
+    "equipes": [
+     "Milwaukee Bucks",
+     "Oklahoma City Thunder"
+    ],
+    "tipoff_utc": "2026-12-30T01:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Shai Gilgeous-Alexander",
+    "equipe": "Oklahoma City Thunder",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.23,
+    "chance": 79.4,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,5 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 36 minutes.",
+    "details": [
+     "Moyenne : 3,6 rebonds sur ses 5 derniers matchs, 4,5 sur 10.",
+     "Défense de Milwaukee Bucks sur les rebonds des arrières : 26e sur 30, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "match": "MIL@OKC",
+    "equipes": [
+     "Milwaukee Bucks",
+     "Oklahoma City Thunder"
+    ],
+    "tipoff_utc": "2026-12-30T01:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Tyler Herro",
+    "equipe": "Milwaukee Bucks",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.3,
+    "chance": 74.7,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     12,
+     20
+    ],
+    "dix": [
+     6,
+     10
+    ],
+    "forme": [
+     [
+      2,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      12,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 3,4 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 31 minutes.",
+    "details": [
+     "Moyenne : 3,4 rebonds sur ses 5 derniers matchs, 3,4 sur 10.",
+     "Défense de Oklahoma City Thunder sur les rebonds des arrières : 7e sur 30, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 12 fois."
+    ],
+    "forme3": [
+     1,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "match": "MIL@OKC",
+    "equipes": [
+     "Milwaukee Bucks",
+     "Oklahoma City Thunder"
+    ],
+    "tipoff_utc": "2026-12-30T01:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Isaiah Hartenstein",
+    "equipe": "Oklahoma City Thunder",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.34,
+    "chance": 70.7,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     5,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 2,7 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 30 minutes.",
+    "details": [
+     "Moyenne : 3,4 passes sur ses 5 derniers matchs, 2,7 sur 10.",
+     "Défense de Milwaukee Bucks sur les passes des pivots : 28e sur 30, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     1,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "match": "MIA@DAL",
+    "equipes": [
+     "Miami Heat",
+     "Dallas Mavericks"
+    ],
+    "tipoff_utc": "2026-12-30T01:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Caleb Martin",
+    "equipe": "Dallas Mavericks",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.21,
+    "chance": 75.8,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 3,4 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 30 minutes.",
+    "details": [
+     "Moyenne : 3,6 rebonds sur ses 5 derniers matchs, 3,4 sur 10.",
+     "Défense de Miami Heat sur les rebonds des ailiers : 15e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "match": "MIA@DAL",
+    "equipes": [
+     "Miami Heat",
+     "Dallas Mavericks"
+    ],
+    "tipoff_utc": "2026-12-30T01:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Bam Adebayo",
+    "equipe": "Miami Heat",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 14.5,
+    "cote": 1.22,
+    "chance": 72.8,
+    "texte": "plus de 14,5 points",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 20,3 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 33 minutes.",
+    "details": [
+     "Moyenne : 18,8 points sur ses 5 derniers matchs, 20,3 sur 10.",
+     "Défense de Dallas Mavericks sur les points des pivots : 2e sur 30, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     1,
+     3
+    ],
+    "froid": 1,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "match": "MIA@DAL",
+    "equipes": [
+     "Miami Heat",
+     "Dallas Mavericks"
+    ],
+    "tipoff_utc": "2026-12-30T01:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Davion Mitchell",
+    "equipe": "Miami Heat",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.31,
+    "chance": 71.7,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     17,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      17,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 10,9 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 34 minutes.",
+    "details": [
+     "Moyenne : 10 points sur ses 5 derniers matchs, 10,9 sur 10.",
+     "Défense de Dallas Mavericks sur les points des arrières : 24e sur 30, ouverte, c'est bon pour lui."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 1,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "match": "SAS@MEM",
+    "equipes": [
+     "San Antonio Spurs",
+     "Memphis Grizzlies"
+    ],
+    "tipoff_utc": "2026-12-30T01:00:00Z",
+    "doutes": [
+     "Victor Wembanyama"
+    ],
+    "type": "joueur",
+    "cible": "Devin Vassell",
+    "equipe": "San Antonio Spurs",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.21,
+    "chance": 66.5,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,3 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 32 minutes.",
+    "details": [
+     "Moyenne : 5 rebonds sur ses 5 derniers matchs, 4,3 sur 10.",
+     "Défense de Memphis Grizzlies sur les rebonds des arrières : 5e sur 30, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "chance de 66 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "match": "SAS@MEM",
+    "equipes": [
+     "San Antonio Spurs",
+     "Memphis Grizzlies"
+    ],
+    "tipoff_utc": "2026-12-30T01:00:00Z",
+    "doutes": [
+     "Victor Wembanyama"
+    ],
+    "type": "joueur",
+    "cible": "Cedric Coward",
+    "equipe": "Memphis Grizzlies",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 14.5,
+    "cote": 1.39,
+    "chance": 66.1,
+    "texte": "plus de 14,5 points",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 22,8 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 32 minutes.",
+    "details": [
+     "Moyenne : 20,8 points sur ses 5 derniers matchs, 22,8 sur 10.",
+     "Défense de San Antonio Spurs sur les points des ailiers : 3e sur 30, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "ligue": "NBA",
+    "contre": [
+     "chance de 66 % (il en faut 70)",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "match": "BKN@POR",
+    "equipes": [
+     "Brooklyn Nets",
+     "Portland Trail Blazers"
+    ],
+    "tipoff_utc": "2026-12-30T03:00:00Z",
+    "doutes": [
+     "Donovan Clingan"
+    ],
+    "type": "joueur",
+    "cible": "Ja Morant",
+    "equipe": "Portland Trail Blazers",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.26,
+    "chance": 77.1,
+    "texte": "plus de 4,5 passes",
+    "reel": [
+     13,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      13,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 5,7 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 33 minutes.",
+    "details": [
+     "Moyenne : 8 passes sur ses 5 derniers matchs, 5,7 sur 10.",
+     "Défense de Brooklyn Nets sur les passes des arrières : 22e sur 30, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ]
+   },
+   {
+    "match": "BKN@POR",
+    "equipes": [
+     "Brooklyn Nets",
+     "Portland Trail Blazers"
+    ],
+    "tipoff_utc": "2026-12-30T03:00:00Z",
+    "doutes": [
+     "Donovan Clingan"
+    ],
+    "type": "joueur",
+    "cible": "Mikel Brown Jr.",
+    "equipe": "Brooklyn Nets",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.21,
+    "chance": 69.8,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,3 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 30 minutes.",
+    "details": [
+     "Moyenne : 4,4 passes sur ses 5 derniers matchs, 4,3 sur 10.",
+     "Défense de Portland Trail Blazers sur les passes des arrières : 1re sur 30, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "ligue": "NBA",
+    "contre": [
+     "chance de 69 % (il en faut 70)",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "match": "BKN@POR",
+    "equipes": [
+     "Brooklyn Nets",
+     "Portland Trail Blazers"
+    ],
+    "tipoff_utc": "2026-12-30T03:00:00Z",
+    "doutes": [
+     "Donovan Clingan"
+    ],
+    "type": "joueur",
+    "cible": "Julius Randle",
+    "equipe": "Brooklyn Nets",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.23,
+    "chance": 69.0,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 3,4 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 35 minutes.",
+    "details": [
+     "Moyenne : 3,8 passes sur ses 5 derniers matchs, 3,4 sur 10.",
+     "Défense de Portland Trail Blazers sur les passes des ailiers : 14e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 16 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "chance de 69 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "match": "BKN@POR",
+    "equipes": [
+     "Brooklyn Nets",
+     "Portland Trail Blazers"
+    ],
+    "tipoff_utc": "2026-12-30T03:00:00Z",
+    "doutes": [
+     "Donovan Clingan"
+    ],
+    "type": "joueur",
+    "cible": "Deni Avdija",
+    "equipe": "Portland Trail Blazers",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.36,
+    "chance": 68.6,
+    "texte": "plus de 4,5 passes",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 6,6 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 35 minutes.",
+    "details": [
+     "Moyenne : 6,6 passes sur ses 5 derniers matchs, 6,6 sur 10.",
+     "Défense de Brooklyn Nets sur les passes des ailiers : 16e sur 30, moyenne."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "chance de 68 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "match": "PHI@SAC",
+    "equipes": [
+     "Philadelphia 76ers",
+     "Sacramento Kings"
+    ],
+    "tipoff_utc": "2026-12-30T03:00:00Z",
+    "doutes": [
+     "Joel Embiid",
+     "LeBron James"
+    ],
+    "type": "joueur",
+    "cible": "Domantas Sabonis",
+    "equipe": "Sacramento Kings",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.21,
+    "chance": 81.2,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     13,
+     20
+    ],
+    "dix": [
+     5,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      13,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 3,1 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 32 minutes.",
+    "details": [
+     "Moyenne : 3,4 passes sur ses 5 derniers matchs, 3,1 sur 10.",
+     "Défense de Philadelphia 76ers sur les passes des ailiers : 7e sur 30, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
+    ],
+    "forme3": [
+     1,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "match": "PHI@SAC",
+    "equipes": [
+     "Philadelphia 76ers",
+     "Sacramento Kings"
+    ],
+    "tipoff_utc": "2026-12-30T03:00:00Z",
+    "doutes": [
+     "Joel Embiid",
+     "LeBron James"
+    ],
+    "type": "joueur",
+    "cible": "Darius Acuff Jr.",
+    "equipe": "Sacramento Kings",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 19.5,
+    "cote": 1.3,
+    "chance": 78.4,
+    "texte": "plus de 19,5 points",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 24,7 points par match sur ses 10 derniers, et il lui en faut 20. Il est prévu à environ 37 minutes.",
+    "details": [
+     "Moyenne : 25,4 points sur ses 5 derniers matchs, 24,7 sur 10.",
+     "Défense de Philadelphia 76ers sur les points des arrières : 10e sur 30, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "match": "PHI@SAC",
+    "equipes": [
+     "Philadelphia 76ers",
+     "Sacramento Kings"
+    ],
+    "tipoff_utc": "2026-12-30T03:00:00Z",
+    "doutes": [
+     "Joel Embiid",
+     "LeBron James"
+    ],
+    "type": "joueur",
+    "cible": "Zach LaVine",
+    "equipe": "Sacramento Kings",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.38,
+    "chance": 75.4,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      2,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,1 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 33 minutes.",
+    "details": [
+     "Moyenne : 2,8 rebonds sur ses 5 derniers matchs, 4,1 sur 10.",
+     "Défense de Philadelphia 76ers sur les rebonds des arrières : 30e sur 30, ouverte, c'est bon pour lui."
+    ],
+    "forme3": [
+     1,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "match": "PHI@SAC",
+    "equipes": [
+     "Philadelphia 76ers",
+     "Sacramento Kings"
+    ],
+    "tipoff_utc": "2026-12-30T03:00:00Z",
+    "doutes": [
+     "Joel Embiid",
+     "LeBron James"
+    ],
+    "type": "joueur",
+    "cible": "De'Andre Hunter",
+    "equipe": "Sacramento Kings",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.25,
+    "chance": 74.6,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 15 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 34 minutes.",
+    "details": [
+     "Moyenne : 12,4 points sur ses 5 derniers matchs, 15 sur 10.",
+     "Défense de Philadelphia 76ers sur les points des ailiers : 15e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     1,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "match": "HOU@LAL",
+    "equipes": [
+     "Houston Rockets",
+     "Los Angeles Lakers"
+    ],
+    "tipoff_utc": "2026-12-30T03:30:00Z",
+    "doutes": [
+     "Luka Doncic"
+    ],
+    "type": "joueur",
+    "cible": "Amen Thompson",
+    "equipe": "Houston Rockets",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.23,
+    "chance": 74.5,
+    "texte": "plus de 4,5 rebonds",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 7,2 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 32 minutes.",
+    "details": [
+     "Moyenne : 6,2 rebonds sur ses 5 derniers matchs, 7,2 sur 10.",
+     "Défense de Los Angeles Lakers sur les rebonds des arrières : 20e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 16 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "match": "HOU@LAL",
+    "equipes": [
+     "Houston Rockets",
+     "Los Angeles Lakers"
+    ],
+    "tipoff_utc": "2026-12-30T03:30:00Z",
+    "doutes": [
+     "Luka Doncic"
+    ],
+    "type": "joueur",
+    "cible": "Jabari Smith Jr.",
+    "equipe": "Houston Rockets",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.23,
+    "chance": 71.3,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 14,1 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 29 minutes.",
+    "details": [
+     "Moyenne : 12,6 points sur ses 5 derniers matchs, 14,1 sur 10.",
+     "Défense de Los Angeles Lakers sur les points des ailiers : 13e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 16 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "match": "HOU@LAL",
+    "equipes": [
+     "Houston Rockets",
+     "Los Angeles Lakers"
+    ],
+    "tipoff_utc": "2026-12-30T03:30:00Z",
+    "doutes": [
+     "Luka Doncic"
+    ],
+    "type": "joueur",
+    "cible": "Alperen Sengun",
+    "equipe": "Houston Rockets",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 19.5,
+    "cote": 1.46,
+    "chance": 68.5,
+    "texte": "plus de 19,5 points",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 24,9 points par match sur ses 10 derniers, et il lui en faut 20. Il est prévu à environ 34 minutes.",
+    "details": [
+     "Moyenne : 25,8 points sur ses 5 derniers matchs, 24,9 sur 10.",
+     "Défense de Los Angeles Lakers sur les points des pivots : 3e sur 30, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "chance de 68 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "match": "HOU@LAL",
+    "equipes": [
+     "Houston Rockets",
+     "Los Angeles Lakers"
+    ],
+    "tipoff_utc": "2026-12-30T03:30:00Z",
+    "doutes": [
+     "Luka Doncic"
+    ],
+    "type": "joueur",
+    "cible": "Jake LaRavia",
+    "equipe": "Los Angeles Lakers",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.26,
+    "chance": 65.3,
+    "texte": "plus de 4,5 points",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 8,4 points par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 25 minutes.",
+    "details": [
+     "Moyenne : 7,8 points sur ses 5 derniers matchs, 8,4 sur 10.",
+     "Défense de Houston Rockets sur les points des ailiers : 5e sur 30, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "chance de 65 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
    }
   ]
  },
- "maj": "2026-12-29T21:24Z"
+ "maj": "2026-12-29T21:28Z"
 }
