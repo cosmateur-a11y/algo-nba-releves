@@ -132,7 +132,9 @@ def main(depot, essai=False):
     for x in neufs: print(f"{x[0]} {x[1]} : {x[4]} ({x[3]}, {x[8]} min) {x[5]} -> {x[6]} [{x[7]}]")
     print("SOURCES :", etat, "|", len(venir), "matchs suivis | changements :", len(neufs))
     if essai or not (neufs or panne): return bool(neufs)
+    J.update(maj=f"{NOW:%Y-%m-%dT%H:%MZ}", sources=etat); J["changements"] = ([[J["maj"], *x] for x in neufs] + J["changements"])[:200]; (d / "veille.json").write_text(json.dumps(J, ensure_ascii=False, indent=1))
     if neufs:
+        import infos_match; infos_match.poser(B, depot)
         P = {n: lit(n) for n in ("picks.json", "moins.json", "paliers.json", "intctr.json") if (d / n).exists()}; garde = lambda L: [x for x in L if (x["tipoff_utc"], x.get("cible")) not in retirer]
         for D in [P.get("picks.json", {}).get("jours", {}), P.get("moins.json", {}).get("jours", {}), *P.get("picks.json", {}).get("ligues", {}).values()]:
             for k in D: D[k] = garde(D[k])
@@ -140,7 +142,6 @@ def main(depot, essai=False):
             m["lignes"] = [l for l in m["lignes"] if (m["tipoff_utc"], l.get("joueur") if isinstance(l, dict) else l[0]) not in retirer]
         for n, v in P.items(): (d / n).write_text(json.dumps(v, ensure_ascii=False, **({"separators": (",", ":")} if n in ("paliers.json", "intctr.json") else {"indent": 1})))
         B["lu_utc"], B["lu_paris"] = f"{NOW:%Y-%m-%dT%H:%MZ}", f"{NOW.astimezone(ZoneInfo('Europe/Paris')):%d/%m %Hh%M}"; (d / "betclic.json").write_text(json.dumps(B, ensure_ascii=False, indent=1))
-    J.update(maj=f"{NOW:%Y-%m-%dT%H:%MZ}", sources=etat); J["changements"] = ([[J["maj"], *x] for x in neufs] + J["changements"])[:200]; (d / "veille.json").write_text(json.dumps(J, ensure_ascii=False, indent=1))
     return bool(neufs)
 
 
