@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T20:28Z",
- "lu_paris": "29/12 21h28",
+ "lu_utc": "2026-12-29T20:32Z",
+ "lu_paris": "29/12 21h32",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 01:00 PM ET + ESPN",
  "matchs": [
@@ -49366,6 +49366,26 @@
      ],
      "manques": 2,
      "important": true
+    },
+    {
+     "joueur": "Tari Eason",
+     "equipe": "Houston Rockets",
+     "moy": [
+      12.4,
+      6.3,
+      1.6,
+      25.5
+     ],
+     "manques": 0,
+     "important": false,
+     "statut": "incertain",
+     "source": "rapport NBA",
+     "detail": "rapport de 29/12 03:30 PM ET",
+     "veille": "2026-12-29T20:32Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-29T20:32Z"
+     }
     }
    ],
    "score_m20": [
@@ -49530,20 +49550,6 @@
      "stat": "trois-points",
      "ligne": 0.5,
      "chance": 79.4
-    },
-    {
-     "joueur": "Tari Eason",
-     "equipe": "Houston Rockets",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 83.4
-    },
-    {
-     "joueur": "Tari Eason",
-     "equipe": "Houston Rockets",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 87.0
     },
     {
      "joueur": "Amen Thompson",
@@ -50067,6 +50073,15 @@
        "pas"
       ]
      ]
+    },
+    {
+     "joueur": "Tari Eason",
+     "equipe": "Houston Rockets",
+     "etat": "incertain",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-29T20:32Z",
+     "eviter": []
     }
    ]
   },
