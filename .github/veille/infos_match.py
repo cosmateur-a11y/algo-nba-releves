@@ -22,6 +22,41 @@ def prevus(m, d, date, memo):
     return {}
 
 
+def cinqs(m, d, date, memo):
+    """{nom simple: 1 dans le cinq annoncé, 0 non} pour les clubs dont le cinq est annoncé (Europe : champ cinq de releve_nbl ; NBA : five « confirme »)"""
+    prevus(m, d, date, memo); lg = m.get("ligue") or "NBA"; f = f"{date}.json" if lg == "NBA" else f"{lg.lower()}.json"
+    x = next((x for x in memo[f] if x["tipoff_utc"][:16] == m["tipoff_utc"][:16] and (x.get("match") == m["match"] if lg != "NBA" else x.get("teams") == m["equipes"])), {"joueurs": []}); sur = {j["equipe"] for j in x["joueurs"] if j.get("five") == "confirme"}
+    return {profite.simple(j["nom"]): j["cinq"] if "cinq" in j else int(j.get("five") == "confirme") for j in x["joueurs"] if "cinq" in j or j["equipe"] in sur}
+
+
+MINI = (("pts", .4), ("reb", .3), ("pas", .3))
+
+
+def cumuler(e, equipe, cur, nom=None):
+    """2.37 (29/12 20h47, SA DEMANDE : « marquer en gros les lignes des joueurs qui ont été redistribués ») : e["gains"] = {joueur: [équipe, {stat: [avant toutes les nouvelles du match, maintenant]}]} ; avant = None pour un joueur qui revient dans le calcul"""
+    G = e.setdefault("gains", {}); vieux = e["prevus"]
+    for n, v in cur.items():
+        if v[0] != equipe: continue
+        a = vieux.get(n)
+        if a is None and n != nom: continue
+        for i, (s, _) in enumerate(MINI, 1): G.setdefault(n, [equipe, {}])[1].setdefault(s, [a[i] if a else None, v[i]])
+
+
+def gagnants(e, m, R, cur):
+    """[[joueur, équipe, {stat: [avant, maintenant]}, [[stat, avec, sans, matchs, absent]]]] : seulement ceux qui y gagnent, les plus gros gains d'abord"""
+    O = {}
+    for n, (eq, S) in (e.get("gains") or {}).items():
+        if n not in cur: continue
+        T = {s: [S[s][0], cur[n][i]] for i, (s, mini) in enumerate(MINI, 1) if s in S and cur[n][i] >= profite.BAS[s] and (S[s][0] is None or cur[n][i] - S[s][0] >= mini)}
+        if T: O[n] = [n, eq, T, []]
+    dehors = {profite.simple(y["joueur"]) for y in R.values() if y["etat"] == "absent"}
+    for n, L in (m.get("profite") or {}).items():
+        V = [list(p[:5]) for p in L if profite.simple(p[4]) in dehors and p[5]]
+        if V and (n in O or n in cur): O.setdefault(n, [n, cur[n][0], {}, []])[3] = V
+    poids = lambda o: sum((b - (a or 0)) * (1 if s == "pts" else 2) for s, (a, b) in o[2].items()) + sum((v[2] - v[1]) * (1 if v[0] == "pts" else 2) / 3 for v in o[3])
+    return sorted(O.values(), key=lambda o: -poids(o))[:6]
+
+
 def effets(E, k, infos, cur):
     """29/12 20h (SA DEMANDE : « avec le calcul de l'algo, ce que ça donne pour les joueurs ») : quand un joueur sort du calcul ou y revient, garder ce que l'algo donne en plus ou en moins à ses coéquipiers (avant -> après)."""
     e = E.setdefault(k, {"prevus": {}, "effets": {}}); vieux = e["prevus"]; pris = set()
@@ -30,6 +65,7 @@ def effets(E, k, infos, cur):
             nom = next((n for n in {**vieux, **cur} if profite.simple(n) == profite.simple(y["joueur"])), None); av, ap = nom in vieux, nom in cur
             if not nom or av == ap or y["equipe"] in pris: continue
             L = [[n, s, vieux[n][i], v[i]] for n, v in cur.items() if n != nom and n in vieux and v[0] == y["equipe"] for i, (s, mini) in enumerate((("pts", .4), ("reb", .3), ("pas", .3)), 1) if len(v) > i and len(vieux[n]) > i and (v[i] - vieux[n][i]) * (1 if av else -1) >= mini and max(v[i], vieux[n][i]) >= profite.BAS[s]]      # au moins le premier palier Winamax
+            if y["equipe"] not in pris: cumuler(e, y["equipe"], cur, None if av else nom)
             pris.add(y["equipe"]); e["effets"][profite.simple(nom)] = {"sens": "plus" if av else "moins", "L": sorted(L, key=lambda t: -abs(t[3] - t[2]) * (1 if t[1] == "pts" else 2))[:5]}
     if cur: e["prevus"] = cur
     return e["effets"]
@@ -67,8 +103,17 @@ def poser(b, depot):
                 mot = a["statut"].split("(", 1)[1].rstrip(")") if "(" in a["statut"] else ""; etat = "verifier" if s.startswith("absent au dernier") else "absent" if s.startswith(("out", "douteux", "doubtful", "absent", "forfait")) else "incertain"
                 if deja.get(n, ["", ""])[1] != etat: deja[n] = [utc().strftime("%Y-%m-%dT%H:%MZ"), etat]
                 R[n] = {"joueur": a["joueur"], "equipe": a["equipe"], "etat": etat, "motif": "absent au dernier match" if etat == "verifier" else FR.get(mot.strip().lower(), mot), "connu": True, "quand": deja[n][0]}
-        F = effets(E, k, R.values(), prevus(m, d, b.get("date"), memo))
+        cur = prevus(m, d, b.get("date"), memo); m.pop("gains", None)
+        F = effets(E, k, R.values(), cur)
         if not R: continue
+        C = cinqs(m, d, b.get("date"), memo); vu5 = E[k].setdefault("cinqs", {})      # 2.37 : un incertain annoncé dans le cinq = nouvelle, « titulaire »
+        for n, y in R.items():
+            if n not in C or y["etat"] == "absent": continue
+            if C[n]:
+                if y["etat"] != "revient": y["quand"] = vu5.setdefault(n, utc().strftime("%Y-%m-%dT%H:%MZ")); y["etat"] = "revient"; y.pop("connu", None)
+                y["cinq"] = 1
+            elif y["etat"] == "revient": y["cinq"] = 0
+        if g := gagnants(E[k], m, R, cur): m["gains"] = g
         lg = m.get("ligue") or "NBA"; f = d / f"{profite.FIC.get(lg)}.json"; prof = P.get(lg) or P.setdefault(lg, lire(f, {"joueurs": [], "equipes": [], "matchs": []}))
         for y in R.values():
             if y["etat"] in ("incertain", "diminue"): y["eviter"] = eviter(m, prof, y["joueur"], y["equipe"])
