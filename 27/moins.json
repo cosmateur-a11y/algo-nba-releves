@@ -2099,6 +2099,237 @@
     ]
    },
    {
+    "match": "CHI@ATL",
+    "equipes": [
+     "Chicago Bulls",
+     "Atlanta Hawks"
+    ],
+    "tipoff_utc": "2026-12-30T00:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "CJ McCollum",
+    "equipe": "Atlanta Hawks",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.4,
+    "chance": 66.8,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Sans Wiggins (arrière), il devrait prendre plus de tirs. Il est prévu à environ 23 minutes.",
+    "details": [
+     "Moyenne : 14,8 points sur ses 5 derniers matchs, 13,4 sur 10. Il lui en faut 10.",
+     "Défense de Chicago Bulls sur les points des arrières : 20e sur 30, moyenne."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "chance de 66 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ],
+    "absence": "Sans Wiggins (arrière), il devrait prendre plus de tirs."
+   },
+   {
+    "match": "CHI@ATL",
+    "equipes": [
+     "Chicago Bulls",
+     "Atlanta Hawks"
+    ],
+    "tipoff_utc": "2026-12-30T00:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Kingston Flemings",
+    "equipe": "Atlanta Hawks",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.33,
+    "chance": 55.1,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     13,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      13,
+      20
+     ]
+    ],
+    "pourquoi": "Sans Wiggins (arrière), il passe de 8,4 à 12,4 points (en 5 matchs). Il est prévu à environ 28 minutes.",
+    "details": [
+     "Moyenne : 12,4 points sur ses 5 derniers matchs, 12,4 sur 10. Il lui en faut 10.",
+     "Défense de Chicago Bulls sur les points des arrières : 20e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "chance de 55 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ],
+    "absence": "Sans Wiggins (arrière), il passe de 8,4 à 12,4 points (en 5 matchs)."
+   },
+   {
+    "match": "CHI@ATL",
+    "equipes": [
+     "Chicago Bulls",
+     "Atlanta Hawks"
+    ],
+    "tipoff_utc": "2026-12-30T00:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Josh Giddey",
+    "equipe": "Chicago Bulls",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 6.5,
+    "cote": 1.28,
+    "chance": 73.2,
+    "texte": "plus de 6,5 passes",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     6,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 7,9 passes par match sur ses 10 derniers, et il lui en faut 7. Il est prévu à environ 30 minutes.",
+    "details": [
+     "Moyenne : 9,2 passes sur ses 5 derniers matchs, 7,9 sur 10.",
+     "Défense de Atlanta Hawks sur les passes des arrières : 12e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ]
+   },
+   {
+    "match": "CHI@ATL",
+    "equipes": [
+     "Chicago Bulls",
+     "Atlanta Hawks"
+    ],
+    "tipoff_utc": "2026-12-30T00:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Tre Jones",
+    "equipe": "Chicago Bulls",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.36,
+    "chance": 69.9,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     19,
+     20
+    ],
+    "dix": [
+     10,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      19,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 14,4 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 21 minutes.",
+    "details": [
+     "Moyenne : 16 points sur ses 5 derniers matchs, 14,4 sur 10.",
+     "Défense de Atlanta Hawks sur les points des arrières : 9e sur 30, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "ligue": "NBA",
+    "contre": [
+     "chance de 69 % (il en faut 70)",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
     "match": "LAC@IND",
     "equipes": [
      "LA Clippers",
@@ -2215,246 +2446,6 @@
     "contre": [
      "chance de 66 % (il en faut 70)",
      "plus d'une fois sous la ligne sur ses 10 derniers matchs"
-    ]
-   },
-   {
-    "match": "CHI@ATL",
-    "equipes": [
-     "Chicago Bulls",
-     "Atlanta Hawks"
-    ],
-    "tipoff_utc": "2026-12-30T00:00:00Z",
-    "doutes": [
-     "CJ McCollum"
-    ],
-    "type": "joueur",
-    "cible": "Kingston Flemings",
-    "equipe": "Atlanta Hawks",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 9.5,
-    "cote": 1.33,
-    "chance": 55.1,
-    "texte": "plus de 9,5 points",
-    "reel": [
-     13,
-     20
-    ],
-    "dix": [
-     8,
-     10
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      8,
-      10
-     ],
-     [
-      13,
-      20
-     ]
-    ],
-    "pourquoi": "Sans Wiggins (arrière), il passe de 8,4 à 12,4 points (en 5 matchs). Il est prévu à environ 28 minutes.",
-    "details": [
-     "Moyenne : 12,4 points sur ses 5 derniers matchs, 12,4 sur 10. Il lui en faut 10.",
-     "Défense de Chicago Bulls sur les points des arrières : 20e sur 30, moyenne.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "chance de 55 % (il en faut 70)",
-     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
-    ],
-    "absence": "Sans Wiggins (arrière), il passe de 8,4 à 12,4 points (en 5 matchs)."
-   },
-   {
-    "match": "CHI@ATL",
-    "equipes": [
-     "Chicago Bulls",
-     "Atlanta Hawks"
-    ],
-    "tipoff_utc": "2026-12-30T00:00:00Z",
-    "doutes": [
-     "CJ McCollum"
-    ],
-    "type": "joueur",
-    "cible": "Josh Giddey",
-    "equipe": "Chicago Bulls",
-    "stat": "pas",
-    "cat": 2,
-    "sens": "plus",
-    "ligne": 6.5,
-    "cote": 1.28,
-    "chance": 73.2,
-    "texte": "plus de 6,5 passes",
-    "reel": [
-     15,
-     20
-    ],
-    "dix": [
-     6,
-     10
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      6,
-      10
-     ],
-     [
-      15,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 7,9 passes par match sur ses 10 derniers, et il lui en faut 7. Il est prévu à environ 30 minutes.",
-    "details": [
-     "Moyenne : 9,2 passes sur ses 5 derniers matchs, 7,9 sur 10.",
-     "Défense de Atlanta Hawks sur les passes des arrières : 12e sur 30, moyenne.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
-    ]
-   },
-   {
-    "match": "CHI@ATL",
-    "equipes": [
-     "Chicago Bulls",
-     "Atlanta Hawks"
-    ],
-    "tipoff_utc": "2026-12-30T00:00:00Z",
-    "doutes": [
-     "CJ McCollum"
-    ],
-    "type": "joueur",
-    "cible": "Tre Jones",
-    "equipe": "Chicago Bulls",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 9.5,
-    "cote": 1.36,
-    "chance": 69.9,
-    "texte": "plus de 9,5 points",
-    "reel": [
-     19,
-     20
-    ],
-    "dix": [
-     10,
-     10
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      10,
-      10
-     ],
-     [
-      19,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 14,4 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 21 minutes.",
-    "details": [
-     "Moyenne : 16 points sur ses 5 derniers matchs, 14,4 sur 10.",
-     "Défense de Atlanta Hawks sur les points des arrières : 9e sur 30, fermée, ça ne l'aide pas."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": null,
-    "ligue": "NBA",
-    "contre": [
-     "chance de 69 % (il en faut 70)",
-     "défense adverse fermée à son poste"
-    ]
-   },
-   {
-    "match": "CHI@ATL",
-    "equipes": [
-     "Chicago Bulls",
-     "Atlanta Hawks"
-    ],
-    "tipoff_utc": "2026-12-30T00:00:00Z",
-    "doutes": [
-     "CJ McCollum"
-    ],
-    "type": "joueur",
-    "cible": "Isaac Okoro",
-    "equipe": "Chicago Bulls",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 4.5,
-    "cote": 1.31,
-    "chance": 69.8,
-    "texte": "plus de 4,5 points",
-    "reel": [
-     14,
-     20
-    ],
-    "dix": [
-     6,
-     10
-    ],
-    "forme": [
-     [
-      2,
-      5
-     ],
-     [
-      6,
-      10
-     ],
-     [
-      14,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 8,9 points par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 26 minutes.",
-    "details": [
-     "Moyenne : 6,8 points sur ses 5 derniers matchs, 8,9 sur 10.",
-     "Défense de Atlanta Hawks sur les points des ailiers : 7e sur 30, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
-    ],
-    "forme3": [
-     1,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "chance de 69 % (il en faut 70)",
-     "sous la ligne dans ses 3 derniers matchs",
-     "défense adverse fermée à son poste"
     ]
    },
    {
@@ -3880,5 +3871,5 @@
    }
   ]
  },
- "maj": "2026-12-29T21:30Z"
+ "maj": "2026-12-29T22:28Z"
 }

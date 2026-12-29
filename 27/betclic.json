@@ -1,9 +1,9 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T22:23Z",
- "lu_paris": "29/12 23h23",
+ "lu_utc": "2026-12-29T22:28Z",
+ "lu_paris": "29/12 23h28",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 29/12 04:15 PM ET + ESPN",
+ "espn": "rapport NBA 29/12 05:15 PM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -37411,6 +37411,1981 @@
    ]
   },
   {
+   "match": "CHI@ATL",
+   "lignes": [],
+   "sures": [
+    {
+     "joueur": "Nic Claxton",
+     "equipe": "Chicago Bulls",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 92.2,
+     "cote_mini": 1.08,
+     "ev": null,
+     "moyenne": 6.31,
+     "minutes": 23.8,
+     "correction": "rebonds corrigés des absents adverses (Aaron Wiggins) : x0.979",
+     "poste": "C",
+     "rang_poste": 30,
+     "postes_ok": false,
+     "defense": [
+      6,
+      10,
+      30
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 8.2,
+     "moy20": 5.45,
+     "min20": 22.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 74.9,
+      "cote_mini": 1.34,
+      "tout_vert": false,
+      "cw": 1.12,
+      "vraie": true
+     },
+     "cinq": "probable",
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "CJ McCollum",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 91.7,
+     "cote_mini": 1.09,
+     "ev": null,
+     "moyenne": 13.22,
+     "minutes": 26.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 20,
+     "postes_ok": true,
+     "defense": [
+      20,
+      25,
+      25
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "forme5": 14.8,
+     "moy20": 15.9,
+     "min20": 28.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 66.8,
+      "cote_mini": 1.5,
+      "tout_vert": false,
+      "cw": 1.4,
+      "vraie": true
+     },
+     "cw": 1.02,
+     "vraie": true
+    },
+    {
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 86.9,
+     "cote_mini": 1.15,
+     "ev": null,
+     "moyenne": 5.69,
+     "minutes": 32.4,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 21,
+     "postes_ok": true,
+     "defense": [
+      21,
+      28,
+      15
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 6.4,
+     "moy20": 5.4,
+     "min20": 28.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 60.6,
+      "cote_mini": 1.65,
+      "tout_vert": false,
+      "cw": 1.31,
+      "vraie": true
+     },
+     "cinq": "probable",
+     "cw": 1.02,
+     "vraie": true
+    },
+    {
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 86.1,
+     "cote_mini": 1.16,
+     "ev": null,
+     "moyenne": 10.4,
+     "minutes": 32.4,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 20,
+     "postes_ok": true,
+     "defense": [
+      20,
+      25,
+      25
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "forme5": 12.4,
+     "moy20": 9.8,
+     "min20": 28.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 55.1,
+      "cote_mini": 1.81,
+      "tout_vert": false,
+      "cw": 1.33,
+      "vraie": true
+     },
+     "cinq": "probable",
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 85.9,
+     "cote_mini": 1.16,
+     "ev": null,
+     "moyenne": 5.56,
+     "minutes": 32.5,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 21,
+     "postes_ok": true,
+     "defense": [
+      21,
+      28,
+      15
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 5.4,
+     "moy20": 5.85,
+     "min20": 33.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 58.1,
+      "cote_mini": 1.72,
+      "tout_vert": false,
+      "cw": 1.24,
+      "vraie": true
+     },
+     "cinq": "probable",
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Nic Claxton",
+     "equipe": "Chicago Bulls",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 85.7,
+     "cote_mini": 1.17,
+     "ev": null,
+     "moyenne": 9.48,
+     "minutes": 23.8,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 29,
+     "postes_ok": false,
+     "defense": [
+      9,
+      7,
+      29
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 11.6,
+     "moy20": 9.2,
+     "min20": 22.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 54.1,
+      "cote_mini": 1.85,
+      "tout_vert": false,
+      "cw": 1.64,
+      "vraie": true
+     },
+     "cinq": "probable",
+     "cw": 1.05,
+     "vraie": true
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 85.3,
+     "cote_mini": 1.17,
+     "ev": null,
+     "moyenne": 10.39,
+     "minutes": 32.5,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 20,
+     "postes_ok": true,
+     "defense": [
+      20,
+      25,
+      25
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "forme5": 10.2,
+     "moy20": 9.45,
+     "min20": 33.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 49.8,
+      "cote_mini": 2.01,
+      "tout_vert": false,
+      "cw": 1.46,
+      "vraie": true
+     },
+     "cinq": "probable",
+     "cw": 1.02,
+     "vraie": true
+    },
+    {
+     "joueur": "Matas Buzelis",
+     "equipe": "Chicago Bulls",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 83.3,
+     "cote_mini": 1.2,
+     "ev": null,
+     "moyenne": 2.01,
+     "minutes": 26.4,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 24,
+     "postes_ok": false,
+     "defense": [
+      3,
+      24,
+      24
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "vert"
+     ],
+     "forme5": 2.2,
+     "moy20": 2.3,
+     "min20": 28.8,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 57.6,
+      "cote_mini": 1.74,
+      "tout_vert": false,
+      "cw": 1.49,
+      "vraie": true
+     },
+     "cinq": "probable",
+     "cw": 1.07,
+     "vraie": true
+    },
+    {
+     "joueur": "Luguentz Dort",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 82.5,
+     "cote_mini": 1.21,
+     "ev": null,
+     "moyenne": 10.69,
+     "minutes": 27.0,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 20,
+     "postes_ok": true,
+     "defense": [
+      20,
+      25,
+      25
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "forme5": 13.8,
+     "moy20": 11.05,
+     "min20": 26.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 50.2,
+      "cote_mini": 1.99,
+      "tout_vert": false,
+      "cw": 1.39,
+      "vraie": true
+     },
+     "cinq": "probable",
+     "cw": 1.02,
+     "vraie": true
+    },
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 78.0,
+     "cote_mini": 1.28,
+     "ev": null,
+     "moyenne": 7.48,
+     "minutes": 29.3,
+     "correction": "rebonds corrigés des absents adverses (Jalen Smith) : x1.011",
+     "poste": "F",
+     "rang_poste": 22,
+     "postes_ok": true,
+     "defense": [
+      12,
+      22,
+      22
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "forme5": 8.0,
+     "moy20": 7.85,
+     "min20": 30.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 51.4,
+      "cote_mini": 1.95,
+      "tout_vert": false,
+      "cw": 1.35,
+      "vraie": true
+     },
+     "cinq": "probable",
+     "cw": 1.06,
+     "vraie": true
+    },
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 77.9,
+     "cote_mini": 1.28,
+     "ev": null,
+     "moyenne": 15.94,
+     "minutes": 29.3,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 25,
+     "postes_ok": true,
+     "defense": [
+      20,
+      25,
+      25
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "forme5": 19.8,
+     "moy20": 16.25,
+     "min20": 30.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 47.4,
+      "cote_mini": 2.11,
+      "tout_vert": false,
+      "cw": 1.49,
+      "vraie": true
+     },
+     "cinq": "probable",
+     "cw": 1.07,
+     "vraie": true
+    },
+    {
+     "joueur": "Zuby Ejiofor",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 75.0,
+     "cote_mini": 1.33,
+     "ev": null,
+     "moyenne": 4.54,
+     "minutes": 20.3,
+     "correction": "rebonds corrigés des absents adverses (Jalen Smith) : x1.011",
+     "poste": "F",
+     "rang_poste": 22,
+     "postes_ok": true,
+     "defense": [
+      12,
+      22,
+      22
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "forme5": 5.2,
+     "moy20": 4.25,
+     "min20": 17.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 45.2,
+      "cote_mini": 2.21,
+      "tout_vert": false,
+      "cw": 1.7,
+      "vraie": true
+     },
+     "cw": 1.12,
+     "vraie": true
+    }
+   ],
+   "toutes": [],
+   "ecartees": [
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
+    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées"
+   ],
+   "tipoff_utc": "2026-12-30T00:00:00Z",
+   "equipes": [
+    "Chicago Bulls",
+    "Atlanta Hawks"
+   ],
+   "absents": [
+    {
+     "joueur": "Aaron Wiggins",
+     "equipe": "Atlanta Hawks",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per Brad",
+     "moy": [
+      13.2,
+      3.0,
+      2.2,
+      25.6
+     ],
+     "manques": 5,
+     "important": false
+    },
+    {
+     "joueur": "Asa Newell",
+     "equipe": "Atlanta Hawks",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, B",
+     "moy": [
+      4.7,
+      2.4,
+      0.7,
+      11.8
+     ],
+     "manques": 22,
+     "important": false
+    },
+    {
+     "joueur": "Henri Veesaar",
+     "equipe": "Atlanta Hawks",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
+    },
+    {
+     "joueur": "Jalen Johnson",
+     "equipe": "Atlanta Hawks",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network ",
+     "moy": [
+      19.6,
+      8.6,
+      6.2,
+      33.3
+     ],
+     "manques": 7,
+     "important": true
+    },
+    {
+     "joueur": "Mouhamed Gueye",
+     "equipe": "Atlanta Hawks",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Gueye (foot) will be re-evaluated in approximately two weeks, Brad Rowland of the Locked On Podcast Network reports."
+    },
+    {
+     "joueur": "Rafael Castro",
+     "equipe": "Atlanta Hawks",
+     "statut": "douteux",
+     "source": "rapport NBA",
+     "detail": "",
+     "moy": [
+      2.0,
+      1.0,
+      0.0,
+      4.0
+     ],
+     "manques": 0,
+     "important": false,
+     "change": {
+      "avant": "out",
+      "quand": "2026-12-29T17:50Z"
+     }
+    },
+    {
+     "joueur": "Dailyn Swain",
+     "equipe": "Chicago Bulls",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "",
+     "moy": [
+      3.3,
+      1.1,
+      1.6,
+      9.5
+     ],
+     "manques": 1,
+     "important": false,
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-29T16:18Z"
+     }
+    },
+    {
+     "joueur": "Jalen Smith",
+     "equipe": "Chicago Bulls",
+     "statut": "out",
+     "source": "ESPN + rapport NBA",
+     "detail": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
+     "moy": [
+      12.9,
+      7.5,
+      2.6,
+      26.3
+     ],
+     "manques": 4,
+     "important": true
+    },
+    {
+     "joueur": "Jaylin Sellers",
+     "equipe": "Chicago Bulls",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "",
+     "moy": [
+      6.6,
+      0.9,
+      2.0,
+      12.9
+     ],
+     "manques": 1,
+     "important": false
+    },
+    {
+     "joueur": "Tobe Awaka",
+     "equipe": "Chicago Bulls",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "",
+     "moy": [
+      2.8,
+      4.6,
+      0.6,
+      9.4
+     ],
+     "manques": 1,
+     "important": false
+    }
+   ],
+   "score_m20": [
+    110.6,
+    115.7
+   ],
+   "releve": {
+    "home_win": 0.553,
+    "prevues": {
+     "Norman Powell": 30.4,
+     "Buddy Hield": 17.0,
+     "Zach Collins": 11.2,
+     "Nic Claxton": 26.2,
+     "Tre Jones": 20.9,
+     "Patrick Williams": 17.8,
+     "Isaac Okoro": 25.7,
+     "Jordan Hawkins": 8.1,
+     "Matas Buzelis": 27.3,
+     "Josh Giddey": 30.0,
+     "Leonard Miller": 9.1,
+     "Caleb Wilson": 24.5,
+     "Noa Essengue": 12.2,
+     "CJ McCollum": 23.0,
+     "Dorian Finney-Smith": 7.3,
+     "Jock Landale": 15.6,
+     "Nickeil Alexander-Walker": 29.4,
+     "Corey Kispert": 19.0,
+     "Luguentz Dort": 25.8,
+     "Onyeka Okongwu": 27.2,
+     "Jalen Wilson": 13.7,
+     "RayJ Dennis": 14.9,
+     "Dyson Daniels": 30.7,
+     "Zuby Ejiofor": 19.8,
+     "Kingston Flemings": 28.0
+    }
+   },
+   "handicap": "ATL -5.5",
+   "fun2": [
+    {
+     "joueur": "Norman Powell",
+     "equipe": "Chicago Bulls",
+     "stat": "pts",
+     "ligne": 14.5,
+     "chance": 76.5,
+     "cw": 1.1,
+     "vraie": true
+    },
+    {
+     "joueur": "Norman Powell",
+     "equipe": "Chicago Bulls",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 87.5,
+     "cw": 1.02,
+     "vraie": true
+    },
+    {
+     "joueur": "Nic Claxton",
+     "equipe": "Chicago Bulls",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 85.7,
+     "cw": 1.05,
+     "vraie": true
+    },
+    {
+     "joueur": "Nic Claxton",
+     "equipe": "Chicago Bulls",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 92.2,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Tre Jones",
+     "equipe": "Chicago Bulls",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 92.2,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Matas Buzelis",
+     "equipe": "Chicago Bulls",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 79.4,
+     "cw": 1.11,
+     "vraie": true
+    },
+    {
+     "joueur": "Matas Buzelis",
+     "equipe": "Chicago Bulls",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 82.0,
+     "cw": 1.07,
+     "vraie": true
+    },
+    {
+     "joueur": "Matas Buzelis",
+     "equipe": "Chicago Bulls",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 83.3,
+     "cw": 1.07,
+     "vraie": true
+    },
+    {
+     "joueur": "Josh Giddey",
+     "equipe": "Chicago Bulls",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 88.6,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Josh Giddey",
+     "equipe": "Chicago Bulls",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 81.3,
+     "cw": 1.09,
+     "vraie": true
+    },
+    {
+     "joueur": "Josh Giddey",
+     "equipe": "Chicago Bulls",
+     "stat": "passes",
+     "ligne": 4.5,
+     "chance": 89.9,
+     "cw": 1.03,
+     "vraie": true
+    },
+    {
+     "joueur": "CJ McCollum",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 91.7,
+     "cw": 1.02,
+     "vraie": true
+    },
+    {
+     "joueur": "Nickeil Alexander-Walker",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 90.1,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Luguentz Dort",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 82.5,
+     "cw": 1.02,
+     "vraie": true
+    },
+    {
+     "joueur": "Luguentz Dort",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 76.5,
+     "cw": 1.07,
+     "vraie": true
+    },
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 77.9,
+     "cw": 1.07,
+     "vraie": true
+    },
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 78.0,
+     "cw": 1.06,
+     "vraie": true
+    },
+    {
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 77.9,
+     "cw": 1.05,
+     "vraie": true
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 85.3,
+     "cw": 1.02,
+     "vraie": true
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 86.3,
+     "cw": 1.05,
+     "vraie": true
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 85.9,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 86.1,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 86.9,
+     "cw": 1.02,
+     "vraie": true
+    }
+   ],
+   "fun": [
+    {
+     "joueur": "CJ McCollum",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 91.7,
+     "cw": 1.02,
+     "vraie": true
+    },
+    {
+     "joueur": "Nickeil Alexander-Walker",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 90.1,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Josh Giddey",
+     "equipe": "Chicago Bulls",
+     "stat": "passes",
+     "ligne": 4.5,
+     "chance": 89.9,
+     "cw": 1.03,
+     "vraie": true
+    },
+    {
+     "joueur": "Josh Giddey",
+     "equipe": "Chicago Bulls",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 88.6,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Norman Powell",
+     "equipe": "Chicago Bulls",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 87.5,
+     "cw": 1.02,
+     "vraie": true
+    },
+    {
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 86.9,
+     "cw": 1.02,
+     "vraie": true
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 86.3,
+     "cw": 1.05,
+     "vraie": true
+    },
+    {
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 86.1,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 85.9,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Nic Claxton",
+     "equipe": "Chicago Bulls",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 85.7,
+     "cw": 1.05,
+     "vraie": true
+    }
+   ],
+   "pm": [
+    {
+     "sens": "plus de",
+     "ligne_moy": 14.5,
+     "chance_moy": 34.5,
+     "ligne70": 4.5,
+     "chance70": 91.7,
+     "joueur": "CJ McCollum",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 13.22,
+     "minutes": 26.2,
+     "defense": [
+      20,
+      25,
+      25
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 1.5,
+     "chance_moy": 61.2,
+     "ligne70": 2.5,
+     "chance70": 82.5,
+     "joueur": "CJ McCollum",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "poste": "G",
+     "moyenne": 1.45,
+     "minutes": 26.2,
+     "defense": [
+      13,
+      7,
+      8
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 9.5,
+     "chance_moy": 41.9,
+     "ligne70": 4.5,
+     "chance70": 73.0,
+     "joueur": "Corey Kispert",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "poste": "F",
+     "moyenne": 8.67,
+     "minutes": 22.1,
+     "defense": [
+      20,
+      25,
+      25
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 1.5,
+     "chance_moy": 59.2,
+     "ligne70": 2.5,
+     "chance70": 80.9,
+     "joueur": "Corey Kispert",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "poste": "F",
+     "moyenne": 1.56,
+     "minutes": 22.1,
+     "defense": [
+      13,
+      7,
+      8
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 9.5,
+     "chance_moy": 49.8,
+     "ligne70": 4.5,
+     "chance70": 85.3,
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 10.39,
+     "minutes": 32.5,
+     "defense": [
+      20,
+      25,
+      25
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 9.5,
+     "chance_moy": 35.2,
+     "ligne70": 4.5,
+     "chance70": 86.0,
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "poste": "G",
+     "moyenne": 8.54,
+     "minutes": 32.5,
+     "defense": [
+      12,
+      22,
+      22
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 6.5,
+     "chance_moy": 28.3,
+     "ligne70": 2.5,
+     "chance70": 85.9,
+     "joueur": "Dyson Daniels",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 5.56,
+     "minutes": 32.5,
+     "defense": [
+      21,
+      28,
+      15
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 9.5,
+     "chance_moy": 55.1,
+     "ligne70": 4.5,
+     "chance70": 86.1,
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 10.4,
+     "minutes": 32.4,
+     "defense": [
+      20,
+      25,
+      25
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 6.5,
+     "chance_moy": 28.7,
+     "ligne70": 2.5,
+     "chance70": 86.9,
+     "joueur": "Kingston Flemings",
+     "equipe": "Atlanta Hawks",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 5.69,
+     "minutes": 32.4,
+     "defense": [
+      21,
+      28,
+      15
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 9.5,
+     "chance_moy": 50.2,
+     "ligne70": 4.5,
+     "chance70": 82.5,
+     "joueur": "Luguentz Dort",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 10.69,
+     "minutes": 27.0,
+     "defense": [
+      20,
+      25,
+      25
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 1.5,
+     "chance_moy": 53.9,
+     "ligne70": 2.5,
+     "chance70": 75.8,
+     "joueur": "Luguentz Dort",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "poste": "G",
+     "moyenne": 1.73,
+     "minutes": 27.0,
+     "defense": [
+      13,
+      7,
+      8
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 2.5,
+     "chance_moy": 52.6,
+     "ligne70": 4.5,
+     "chance70": 83.3,
+     "joueur": "Nickeil Alexander-Walker",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "poste": "G",
+     "moyenne": 2.62,
+     "minutes": 32.2,
+     "defense": [
+      13,
+      7,
+      8
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 14.5,
+     "chance_moy": 47.4,
+     "ligne70": 9.5,
+     "chance70": 77.9,
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "pts",
+     "poste": "F",
+     "moyenne": 15.94,
+     "minutes": 29.3,
+     "defense": [
+      20,
+      25,
+      25
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 6.5,
+     "chance_moy": 50.3,
+     "ligne70": 4.5,
+     "chance70": 77.6,
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "poste": "F",
+     "moyenne": 7.48,
+     "minutes": 29.3,
+     "defense": [
+      12,
+      22,
+      22
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 2.5,
+     "chance_moy": 73.4,
+     "ligne70": 2.5,
+     "chance70": 73.4,
+     "joueur": "Onyeka Okongwu",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "poste": "F",
+     "moyenne": 2.22,
+     "minutes": 29.3,
+     "defense": [
+      13,
+      7,
+      8
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 4.5,
+     "chance_moy": 44.4,
+     "ligne70": 2.5,
+     "chance70": 74.7,
+     "joueur": "Zuby Ejiofor",
+     "equipe": "Atlanta Hawks",
+     "stat": "rebonds",
+     "poste": "F",
+     "moyenne": 4.54,
+     "minutes": 20.3,
+     "defense": [
+      12,
+      22,
+      22
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 0.5,
+     "chance_moy": 50.9,
+     "ligne70": 1.5,
+     "chance70": 81.8,
+     "joueur": "Zuby Ejiofor",
+     "equipe": "Atlanta Hawks",
+     "stat": "trois-points",
+     "poste": "F",
+     "moyenne": 0.84,
+     "minutes": 20.3,
+     "defense": [
+      13,
+      7,
+      8
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ]
+    }
+   ],
+   "aide": {
+    "star": {
+     "Chicago Bulls": "Norman Powell",
+     "Atlanta Hawks": "Jalen Johnson"
+    },
+    "min5": {
+     "Matas Buzelis": -2.8,
+     "Caleb Wilson": -4.9,
+     "Leonard Miller": -2.2,
+     "Buddy Hield": -3.8,
+     "Jaylin Sellers": 4.1,
+     "Jordan Hawkins": -3.1,
+     "Dailyn Swain": 1.7,
+     "Patrick Williams": 2.8,
+     "Nic Claxton": 3.4,
+     "Drew Peterson": -3.0,
+     "Onyeka Okongwu": -1.7,
+     "Jalen Johnson": -3.1,
+     "Dyson Daniels": -1.6,
+     "Luguentz Dort": 3.6,
+     "Aaron Wiggins": 2.2,
+     "Kingston Flemings": 3.6,
+     "Dorian Finney-Smith": -2.5,
+     "Corey Kispert": 6.0,
+     "Zuby Ejiofor": 3.8,
+     "RayJ Dennis": 6.2,
+     "Jalen Wilson": -4.8
+    },
+    "cran": {
+     "zachcollins": [
+      -4.6,
+      3.6,
+      1.04
+     ],
+     "patrickwilliams": [
+      -10.5,
+      5.4,
+      1.24
+     ],
+     "buddyhield": [
+      -10.2,
+      8.9,
+      1.4
+     ],
+     "leonardmiller": [
+      0.3,
+      4.9,
+      1.24
+     ],
+     "calebwilson": [
+      5.3,
+      15.5,
+      1.16
+     ],
+     "matasbuzelis": [
+      -10.2,
+      11.9,
+      1.42
+     ],
+     "joshgiddey": [
+      -8.7,
+      10.3,
+      1.01
+     ],
+     "isaacokoro": [
+      -10.2,
+      6.5,
+      1.36
+     ],
+     "trejones": [
+      -10.2,
+      9.7,
+      1.45
+     ],
+     "jordanhawkins": [
+      -8.4,
+      5.8,
+      1.15
+     ],
+     "noaessengue": [
+      -11.7,
+      5.0,
+      1.31
+     ],
+     "normanpowell": [
+      1.2,
+      15.7,
+      1.38
+     ],
+     "nicclaxton": [
+      -8.9,
+      5.6,
+      1.64
+     ],
+     "rayjdennis": [
+      3.3,
+      4.7,
+      1.02
+     ],
+     "zubyejiofor": [
+      8.8,
+      4.9,
+      1.33
+     ],
+     "dorianfinneysmith": [
+      10.2,
+      1.1,
+      0.64
+     ],
+     "coreykispert": [
+      7.4,
+      8.1,
+      1.26
+     ],
+     "nickeilalexanderwalker": [
+      9.1,
+      16.6,
+      1.14
+     ],
+     "dysondaniels": [
+      9.1,
+      8.0,
+      1.18
+     ],
+     "onyekaokongwu": [
+      9.1,
+      12.2,
+      1.33
+     ],
+     "cjmccollum": [
+      21.1,
+      12.2,
+      1.19
+     ],
+     "luguentzdort": [
+      9.2,
+      8.8,
+      1.25
+     ],
+     "kingstonflemings": [
+      9.7,
+      8.5,
+      1.15
+     ],
+     "jocklandale": [
+      16.4,
+      5.1,
+      1.42
+     ]
+    }
+   },
+   "physio": {
+    "total": 226,
+    "moyenne": 225,
+    "ecart": [
+     "Atlanta Hawks",
+     5.1
+    ],
+    "marche": [
+     "Atlanta Hawks",
+     5.5
+    ],
+    "q1": [
+     "Atlanta Hawks",
+     53
+    ],
+    "plie": 18,
+    "profite": {
+     "Chicago Bulls": [
+      "Caleb Wilson"
+     ],
+     "Atlanta Hawks": [
+      "CJ McCollum",
+      "Kingston Flemings"
+     ]
+    }
+   },
+   "retours": [
+    {
+     "joueur": "CJ McCollum",
+     "equipe": "Atlanta Hawks",
+     "moy": [
+      15.9,
+      3.0,
+      3.3,
+      28.1
+     ],
+     "quand": "2026-12-29T22:28Z"
+    }
+   ],
+   "risque": {
+    "Corey Kispert": [
+     14,
+     "a manqué le match d'avant"
+    ]
+   },
+   "profite": {
+    "Luguentz Dort": [
+     [
+      "pts",
+      9.7,
+      13.8,
+      5,
+      "Aaron Wiggins",
+      true,
+      "G"
+     ]
+    ],
+    "Kingston Flemings": [
+     [
+      "pts",
+      8.4,
+      12.4,
+      5,
+      "Aaron Wiggins",
+      true,
+      "G"
+     ]
+    ],
+    "Matas Buzelis": [
+     [
+      "reb",
+      4.5,
+      5.9,
+      7,
+      "Jalen Smith",
+      true,
+      "F"
+     ]
+    ],
+    "Zach Collins": [
+     [
+      "pts",
+      2.8,
+      5.6,
+      7,
+      "Jalen Smith",
+      true,
+      "F"
+     ]
+    ],
+    "Isaac Okoro": [
+     [
+      "reb",
+      2.5,
+      3.7,
+      7,
+      "Jalen Smith",
+      true,
+      "F"
+     ]
+    ],
+    "Patrick Williams": [
+     [
+      "pts",
+      5.7,
+      9.6,
+      5,
+      "Jalen Smith",
+      true,
+      "F"
+     ],
+     [
+      "reb",
+      2.7,
+      3.8,
+      5,
+      "Jalen Smith",
+      true,
+      "F"
+     ]
+    ],
+    "Nic Claxton": [
+     [
+      "pts",
+      7.8,
+      11.8,
+      6,
+      "Jalen Smith",
+      true,
+      "F"
+     ],
+     [
+      "reb",
+      4.5,
+      7.7,
+      6,
+      "Jalen Smith",
+      true,
+      "F"
+     ]
+    ]
+   },
+   "gains": [
+    [
+     "Nic Claxton",
+     "Chicago Bulls",
+     {},
+     [
+      [
+       "pts",
+       7.8,
+       11.8,
+       6,
+       "Jalen Smith"
+      ],
+      [
+       "reb",
+       4.5,
+       7.7,
+       6,
+       "Jalen Smith"
+      ]
+     ],
+     0
+    ],
+    [
+     "Luguentz Dort",
+     "Atlanta Hawks",
+     {},
+     [
+      [
+       "pts",
+       9.7,
+       13.8,
+       5,
+       "Aaron Wiggins"
+      ]
+     ],
+     0
+    ],
+    [
+     "Kingston Flemings",
+     "Atlanta Hawks",
+     {},
+     [
+      [
+       "pts",
+       8.4,
+       12.4,
+       5,
+       "Aaron Wiggins"
+      ]
+     ],
+     0
+    ],
+    [
+     "Matas Buzelis",
+     "Chicago Bulls",
+     {},
+     [
+      [
+       "reb",
+       4.5,
+       5.9,
+       7,
+       "Jalen Smith"
+      ]
+     ],
+     0
+    ],
+    [
+     "Isaac Okoro",
+     "Chicago Bulls",
+     {},
+     [
+      [
+       "reb",
+       2.5,
+       3.7,
+       7,
+       "Jalen Smith"
+      ]
+     ],
+     0
+    ],
+    [
+     "Patrick Williams",
+     "Chicago Bulls",
+     {},
+     [
+      [
+       "pts",
+       5.7,
+       9.6,
+       5,
+       "Jalen Smith"
+      ],
+      [
+       "reb",
+       2.7,
+       3.8,
+       5,
+       "Jalen Smith"
+      ]
+     ],
+     1
+    ]
+   ],
+   "infos": [
+    {
+     "joueur": "Aaron Wiggins",
+     "equipe": "Atlanta Hawks",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:35Z",
+     "vus": [
+      [
+       "Luguentz Dort",
+       "pts",
+       9.7,
+       13.8,
+       5
+      ],
+      [
+       "Kingston Flemings",
+       "pts",
+       8.4,
+       12.4,
+       5
+      ]
+     ]
+    },
+    {
+     "joueur": "Dailyn Swain",
+     "equipe": "Chicago Bulls",
+     "etat": "absent",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-29T16:18Z",
+     "effets": {
+      "sens": "plus",
+      "L": []
+     }
+    },
+    {
+     "joueur": "Jalen Smith",
+     "equipe": "Chicago Bulls",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:35Z",
+     "vus": [
+      [
+       "Nic Claxton",
+       "pts",
+       7.8,
+       11.8,
+       6
+      ],
+      [
+       "Patrick Williams",
+       "pts",
+       5.7,
+       9.6,
+       5
+      ],
+      [
+       "Nic Claxton",
+       "reb",
+       4.5,
+       7.7,
+       6
+      ],
+      [
+       "Zach Collins",
+       "pts",
+       2.8,
+       5.6,
+       7
+      ]
+     ]
+    },
+    {
+     "joueur": "Jaylin Sellers",
+     "equipe": "Chicago Bulls",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-29T19:35Z"
+    },
+    {
+     "joueur": "Rafael Castro",
+     "equipe": "Atlanta Hawks",
+     "etat": "absent",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-29T17:09Z"
+    },
+    {
+     "joueur": "CJ McCollum",
+     "equipe": "Atlanta Hawks",
+     "etat": "revient",
+     "motif": "probable, mollet, 6 semaines d'absence, environ 22 min prévues",
+     "source": "rapport NBA",
+     "quand": "2026-12-29T21:28Z"
+    },
+    {
+     "joueur": "Corey Kispert",
+     "equipe": "Atlanta Hawks",
+     "etat": "revient",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-29T22:23Z"
+    },
+    {
+     "joueur": "Nic Claxton",
+     "equipe": "Chicago Bulls",
+     "etat": "revient",
+     "motif": "",
+     "source": "rapport NBA, RotoWire",
+     "quand": "2026-12-29T22:23Z"
+    },
+    {
+     "joueur": "Zach Collins",
+     "equipe": "Chicago Bulls",
+     "etat": "revient",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-29T22:23Z"
+    }
+   ]
+  },
+  {
    "match": "LAC@IND",
    "lignes": [],
    "sures": [
@@ -38707,50 +40682,50 @@
      "Johnny Furphy": -8.8
     },
     "cran": {
+     "yanickonanniederhauser": [
+      4.1,
+      4.2,
+      1.4
+     ],
      "maxstrus": [
       6.1,
       7.5,
       1.11
      ],
-     "aarongordon": [
-      10.1,
-      8.8,
-      1.14
-     ],
-     "gradeydick": [
-      6.8,
-      5.3,
-      1.2
-     ],
-     "yanickonanniederhauser": [
-      4.1,
-      4.2,
-      1.4
+     "kobesanders": [
+      6.7,
+      5.0,
+      1.11
      ],
      "babamiller": [
       7.1,
       4.0,
       1.54
      ],
+     "gradeydick": [
+      6.8,
+      5.3,
+      1.2
+     ],
      "brooklopez": [
       6.1,
       9.0,
       1.42
      ],
+     "aarongordon": [
+      10.1,
+      8.8,
+      1.14
+     ],
+     "zekennaji": [
+      4.2,
+      1.2,
+      1.7
+     ],
      "keatonwagler": [
       6.6,
       9.2,
       1.18
-     ],
-     "jalenpickett": [
-      5.4,
-      3.9,
-      0.98
-     ],
-     "kobesanders": [
-      6.7,
-      5.0,
-      1.11
      ],
      "brandoningram": [
       6.7,
@@ -38762,85 +40737,85 @@
       2.9,
       0.98
      ],
-     "zekennaji": [
-      4.2,
-      1.2,
-      1.7
+     "jalenpickett": [
+      5.4,
+      3.9,
+      0.98
      ],
      "isaiahjackson": [
       8.3,
       4.8,
       1.44
      ],
-     "jayhuff": [
-      -3.3,
+     "obitoppin": [
+      -3.7,
+      7.8,
+      1.42
+     ],
+     "jaracewalker": [
+      -0.1,
       4.7,
-      1.41
+      1.16
      ],
      "kellyoubre": [
       -3.7,
       10.2,
       1.47
      ],
-     "obitoppin": [
-      -3.7,
-      7.8,
-      1.42
-     ],
-     "jalenslawson": [
-      -3.4,
-      3.1,
-      1.56
-     ],
-     "pascalsiakam": [
+     "aaronnesmith": [
       -1.8,
-      16.4,
-      1.32
-     ],
-     "bradensmith": [
-      -0.7,
-      3.8,
-      1.06
-     ],
-     "tjmcconnell": [
-      -3.7,
-      7.2,
-      1.02
-     ],
-     "ivicazubac": [
-      -3.7,
-      8.9,
-      1.4
-     ],
-     "larrynance": [
-      -2.7,
-      2.9,
-      1.53
+      9.9,
+      1.43
      ],
      "andrewnembhard": [
       -3.2,
       10.8,
       0.97
      ],
-     "aaronnesmith": [
-      -1.8,
-      9.9,
-      1.43
+     "jayhuff": [
+      -3.3,
+      4.7,
+      1.41
      ],
-     "blakewesley": [
-      -9.4,
-      3.3,
-      0.91
+     "pascalsiakam": [
+      -1.8,
+      16.4,
+      1.32
+     ],
+     "larrynance": [
+      -2.7,
+      2.9,
+      1.53
+     ],
+     "ivicazubac": [
+      -3.7,
+      8.9,
+      1.4
      ],
      "kobebrown": [
       -5.9,
       3.0,
       1.37
      ],
-     "jaracewalker": [
-      -0.1,
-      4.7,
-      1.16
+     "bradensmith": [
+      -0.7,
+      3.8,
+      1.06
+     ],
+     "jalenslawson": [
+      -3.4,
+      3.1,
+      1.56
+     ],
+     "blakewesley": [
+      -9.4,
+      3.3,
+      0.91
+     ],
+     "tjmcconnell": [
+      -3.7,
+      7.2,
+      1.02
      ]
     }
    },
@@ -38983,1831 +40958,6 @@
      "connu": true,
      "quand": "2026-12-29T19:35Z",
      "eviter": []
-    }
-   ]
-  },
-  {
-   "match": "CHI@ATL",
-   "lignes": [],
-   "sures": [
-    {
-     "joueur": "Kingston Flemings",
-     "equipe": "Atlanta Hawks",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 86.9,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 5.69,
-     "minutes": 32.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 21,
-     "postes_ok": true,
-     "defense": [
-      21,
-      28,
-      15
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "forme5": 6.4,
-     "moy20": 5.4,
-     "min20": 28.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 60.6,
-      "cote_mini": 1.65,
-      "tout_vert": false,
-      "cw": 1.31,
-      "vraie": true
-     },
-     "cinq": "probable",
-     "cw": 1.02,
-     "vraie": true
-    },
-    {
-     "joueur": "Kingston Flemings",
-     "equipe": "Atlanta Hawks",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 86.1,
-     "cote_mini": 1.16,
-     "ev": null,
-     "moyenne": 10.4,
-     "minutes": 32.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 20,
-     "postes_ok": true,
-     "defense": [
-      20,
-      25,
-      25
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "forme5": 12.4,
-     "moy20": 9.8,
-     "min20": 28.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 55.1,
-      "cote_mini": 1.81,
-      "tout_vert": false,
-      "cw": 1.33,
-      "vraie": true
-     },
-     "cinq": "probable",
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Dyson Daniels",
-     "equipe": "Atlanta Hawks",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 85.9,
-     "cote_mini": 1.16,
-     "ev": null,
-     "moyenne": 5.56,
-     "minutes": 32.5,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 21,
-     "postes_ok": true,
-     "defense": [
-      21,
-      28,
-      15
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "forme5": 5.4,
-     "moy20": 5.85,
-     "min20": 33.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 58.1,
-      "cote_mini": 1.72,
-      "tout_vert": false,
-      "cw": 1.24,
-      "vraie": true
-     },
-     "cinq": "probable",
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Dyson Daniels",
-     "equipe": "Atlanta Hawks",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 85.3,
-     "cote_mini": 1.17,
-     "ev": null,
-     "moyenne": 10.39,
-     "minutes": 32.5,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 20,
-     "postes_ok": true,
-     "defense": [
-      20,
-      25,
-      25
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "forme5": 10.2,
-     "moy20": 9.45,
-     "min20": 33.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 49.8,
-      "cote_mini": 2.01,
-      "tout_vert": false,
-      "cw": 1.46,
-      "vraie": true
-     },
-     "cinq": "probable",
-     "cw": 1.02,
-     "vraie": true
-    },
-    {
-     "joueur": "Matas Buzelis",
-     "equipe": "Chicago Bulls",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 83.3,
-     "cote_mini": 1.2,
-     "ev": null,
-     "moyenne": 2.01,
-     "minutes": 26.4,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 24,
-     "postes_ok": false,
-     "defense": [
-      3,
-      24,
-      24
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "vert"
-     ],
-     "forme5": 2.2,
-     "moy20": 2.3,
-     "min20": 28.8,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 57.6,
-      "cote_mini": 1.74,
-      "tout_vert": false,
-      "cw": 1.49,
-      "vraie": true
-     },
-     "cinq": "probable",
-     "cw": 1.07,
-     "vraie": true
-    },
-    {
-     "joueur": "Luguentz Dort",
-     "equipe": "Atlanta Hawks",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 82.5,
-     "cote_mini": 1.21,
-     "ev": null,
-     "moyenne": 10.69,
-     "minutes": 27.0,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 20,
-     "postes_ok": true,
-     "defense": [
-      20,
-      25,
-      25
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "forme5": 13.8,
-     "moy20": 11.05,
-     "min20": 26.0,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 50.2,
-      "cote_mini": 1.99,
-      "tout_vert": false,
-      "cw": 1.39,
-      "vraie": true
-     },
-     "cinq": "probable",
-     "cw": 1.02,
-     "vraie": true
-    },
-    {
-     "joueur": "Onyeka Okongwu",
-     "equipe": "Atlanta Hawks",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 78.0,
-     "cote_mini": 1.28,
-     "ev": null,
-     "moyenne": 7.48,
-     "minutes": 29.3,
-     "correction": "rebonds corrigés des absents adverses (Jalen Smith) : x1.011",
-     "poste": "F",
-     "rang_poste": 22,
-     "postes_ok": true,
-     "defense": [
-      12,
-      22,
-      22
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "forme5": 8.0,
-     "moy20": 7.85,
-     "min20": 30.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 51.4,
-      "cote_mini": 1.95,
-      "tout_vert": false,
-      "cw": 1.35,
-      "vraie": true
-     },
-     "cinq": "probable",
-     "cw": 1.06,
-     "vraie": true
-    },
-    {
-     "joueur": "Onyeka Okongwu",
-     "equipe": "Atlanta Hawks",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 77.9,
-     "cote_mini": 1.28,
-     "ev": null,
-     "moyenne": 15.94,
-     "minutes": 29.3,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 25,
-     "postes_ok": true,
-     "defense": [
-      20,
-      25,
-      25
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "forme5": 19.8,
-     "moy20": 16.25,
-     "min20": 30.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 47.4,
-      "cote_mini": 2.11,
-      "tout_vert": false,
-      "cw": 1.49,
-      "vraie": true
-     },
-     "cinq": "probable",
-     "cw": 1.07,
-     "vraie": true
-    },
-    {
-     "joueur": "Zuby Ejiofor",
-     "equipe": "Atlanta Hawks",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 75.0,
-     "cote_mini": 1.33,
-     "ev": null,
-     "moyenne": 4.54,
-     "minutes": 20.3,
-     "correction": "rebonds corrigés des absents adverses (Jalen Smith) : x1.011",
-     "poste": "F",
-     "rang_poste": 22,
-     "postes_ok": true,
-     "defense": [
-      12,
-      22,
-      22
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "forme5": 5.2,
-     "moy20": 4.25,
-     "min20": 17.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 45.2,
-      "cote_mini": 2.21,
-      "tout_vert": false,
-      "cw": 1.7,
-      "vraie": true
-     },
-     "cw": 1.12,
-     "vraie": true
-    }
-   ],
-   "toutes": [],
-   "ecartees": [
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Nic Claxton : Day-To-Day (ESPN)",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "Caleb Wilson : revient de blessure, 22 minutes jouées, 30 comptées",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "CJ McCollum : Out (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)",
-    "Corey Kispert : Day-To-Day (ESPN)"
-   ],
-   "tipoff_utc": "2026-12-30T00:00:00Z",
-   "equipes": [
-    "Chicago Bulls",
-    "Atlanta Hawks"
-   ],
-   "absents": [
-    {
-     "joueur": "Aaron Wiggins",
-     "equipe": "Atlanta Hawks",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Wiggins (left Achilles tendinitis) is progressing in his rehabilitation and will be re-evaluated in approximately seven to 10 days, per Brad",
-     "moy": [
-      13.2,
-      3.0,
-      2.2,
-      25.6
-     ],
-     "manques": 5,
-     "important": false
-    },
-    {
-     "joueur": "Asa Newell",
-     "equipe": "Atlanta Hawks",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Newell underwent surgery Tuesday for a plantar plate tear in his left great toe, and he will be re-evaluated in approximately four months, B",
-     "moy": [
-      4.7,
-      2.4,
-      0.7,
-      11.8
-     ],
-     "manques": 22,
-     "important": false
-    },
-    {
-     "joueur": "Henri Veesaar",
-     "equipe": "Atlanta Hawks",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Veesaar was diagnosed with a torn right ACL and is expected to miss the 2026-27 season, the Hawks announced Monday."
-    },
-    {
-     "joueur": "Jalen Johnson",
-     "equipe": "Atlanta Hawks",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Johnson (ankle) has progressed to on-court activities and he'll be re-evaluated in 7-10 days, Brad Rowland of the Locked On Podcast Network ",
-     "moy": [
-      19.6,
-      8.6,
-      6.2,
-      33.3
-     ],
-     "manques": 7,
-     "important": true
-    },
-    {
-     "joueur": "Mouhamed Gueye",
-     "equipe": "Atlanta Hawks",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Gueye (foot) will be re-evaluated in approximately two weeks, Brad Rowland of the Locked On Podcast Network reports."
-    },
-    {
-     "joueur": "Rafael Castro",
-     "equipe": "Atlanta Hawks",
-     "statut": "douteux",
-     "source": "rapport NBA",
-     "detail": "",
-     "moy": [
-      2.0,
-      1.0,
-      0.0,
-      4.0
-     ],
-     "manques": 0,
-     "important": false,
-     "change": {
-      "avant": "out",
-      "quand": "2026-12-29T17:50Z"
-     }
-    },
-    {
-     "joueur": "CJ McCollum",
-     "equipe": "Atlanta Hawks",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "McCollum (calf) has been upgraded to probable for Tuesday's game against the Bulls, Kevin Chouinard of the Hawks' official site reports.",
-     "moy": [
-      15.9,
-      3.0,
-      3.3,
-      28.1
-     ],
-     "manques": 17,
-     "important": true
-    },
-    {
-     "joueur": "Corey Kispert",
-     "equipe": "Atlanta Hawks",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Kispert (personal) is listed as questionable for Tuesday's game against Chicago.",
-     "moy": [
-      10.2,
-      3.3,
-      1.4,
-      18.8
-     ],
-     "manques": 1,
-     "important": false
-    },
-    {
-     "joueur": "Dailyn Swain",
-     "equipe": "Chicago Bulls",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": "",
-     "moy": [
-      3.3,
-      1.1,
-      1.6,
-      9.5
-     ],
-     "manques": 1,
-     "important": false,
-     "change": {
-      "avant": "présent",
-      "quand": "2026-12-29T16:18Z"
-     }
-    },
-    {
-     "joueur": "Jalen Smith",
-     "equipe": "Chicago Bulls",
-     "statut": "out",
-     "source": "ESPN + rapport NBA",
-     "detail": "Smith (calf) will be re-evaluated in one week, K.C. Johnson of Chicago Sports Network reports.",
-     "moy": [
-      12.9,
-      7.5,
-      2.6,
-      26.3
-     ],
-     "manques": 4,
-     "important": true
-    },
-    {
-     "joueur": "Jaylin Sellers",
-     "equipe": "Chicago Bulls",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": "",
-     "moy": [
-      6.6,
-      0.9,
-      2.0,
-      12.9
-     ],
-     "manques": 1,
-     "important": false
-    },
-    {
-     "joueur": "Tobe Awaka",
-     "equipe": "Chicago Bulls",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": "",
-     "moy": [
-      2.8,
-      4.6,
-      0.6,
-      9.4
-     ],
-     "manques": 1,
-     "important": false
-    },
-    {
-     "joueur": "Nic Claxton",
-     "equipe": "Chicago Bulls",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Claxton (foot) has been upgraded to probable for Tuesday's game at Atlanta.",
-     "moy": [
-      9.2,
-      5.5,
-      1.2,
-      22.4
-     ],
-     "manques": 0,
-     "important": false
-    },
-    {
-     "joueur": "Zach Collins",
-     "equipe": "Chicago Bulls",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Collins (illness) has been downgraded to questionable for Tuesday's game at Atlanta.",
-     "moy": [
-      4.1,
-      2.9,
-      1.2,
-      12.2
-     ],
-     "manques": 0,
-     "important": false,
-     "change": {
-      "avant": "présent",
-      "quand": "2026-12-29T16:18Z"
-     }
-    }
-   ],
-   "score_m20": [
-    110.6,
-    115.7
-   ],
-   "releve": {
-    "home_win": 0.553,
-    "prevues": {
-     "Norman Powell": 30.4,
-     "Buddy Hield": 17.0,
-     "Zach Collins": 11.2,
-     "Nic Claxton": 26.2,
-     "Tre Jones": 20.9,
-     "Patrick Williams": 17.8,
-     "Isaac Okoro": 25.7,
-     "Jordan Hawkins": 8.1,
-     "Matas Buzelis": 27.3,
-     "Josh Giddey": 30.0,
-     "Leonard Miller": 9.1,
-     "Caleb Wilson": 24.5,
-     "Noa Essengue": 12.2,
-     "CJ McCollum": 23.0,
-     "Dorian Finney-Smith": 7.3,
-     "Jock Landale": 15.6,
-     "Nickeil Alexander-Walker": 29.4,
-     "Corey Kispert": 19.0,
-     "Luguentz Dort": 25.8,
-     "Onyeka Okongwu": 27.2,
-     "Jalen Wilson": 13.7,
-     "RayJ Dennis": 14.9,
-     "Dyson Daniels": 30.7,
-     "Zuby Ejiofor": 19.8,
-     "Kingston Flemings": 28.0
-    }
-   },
-   "handicap": "ATL -5.5",
-   "fun2": [
-    {
-     "joueur": "Norman Powell",
-     "equipe": "Chicago Bulls",
-     "stat": "pts",
-     "ligne": 14.5,
-     "chance": 76.5,
-     "cw": 1.1,
-     "vraie": true
-    },
-    {
-     "joueur": "Norman Powell",
-     "equipe": "Chicago Bulls",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 87.5,
-     "cw": 1.02,
-     "vraie": true
-    },
-    {
-     "joueur": "Tre Jones",
-     "equipe": "Chicago Bulls",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 92.2,
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Matas Buzelis",
-     "equipe": "Chicago Bulls",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 79.4,
-     "cw": 1.11,
-     "vraie": true
-    },
-    {
-     "joueur": "Matas Buzelis",
-     "equipe": "Chicago Bulls",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 82.0,
-     "cw": 1.07,
-     "vraie": true
-    },
-    {
-     "joueur": "Matas Buzelis",
-     "equipe": "Chicago Bulls",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 83.3,
-     "cw": 1.07,
-     "vraie": true
-    },
-    {
-     "joueur": "Josh Giddey",
-     "equipe": "Chicago Bulls",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 88.6,
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Josh Giddey",
-     "equipe": "Chicago Bulls",
-     "stat": "rebonds",
-     "ligne": 4.5,
-     "chance": 81.3,
-     "cw": 1.09,
-     "vraie": true
-    },
-    {
-     "joueur": "Josh Giddey",
-     "equipe": "Chicago Bulls",
-     "stat": "passes",
-     "ligne": 4.5,
-     "chance": 89.9,
-     "cw": 1.03,
-     "vraie": true
-    },
-    {
-     "joueur": "Nickeil Alexander-Walker",
-     "equipe": "Atlanta Hawks",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 90.1,
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Luguentz Dort",
-     "equipe": "Atlanta Hawks",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 82.5,
-     "cw": 1.02,
-     "vraie": true
-    },
-    {
-     "joueur": "Luguentz Dort",
-     "equipe": "Atlanta Hawks",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 76.5,
-     "cw": 1.07,
-     "vraie": true
-    },
-    {
-     "joueur": "Onyeka Okongwu",
-     "equipe": "Atlanta Hawks",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 77.9,
-     "cw": 1.07,
-     "vraie": true
-    },
-    {
-     "joueur": "Onyeka Okongwu",
-     "equipe": "Atlanta Hawks",
-     "stat": "rebonds",
-     "ligne": 4.5,
-     "chance": 78.0,
-     "cw": 1.06,
-     "vraie": true
-    },
-    {
-     "joueur": "Onyeka Okongwu",
-     "equipe": "Atlanta Hawks",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 77.9,
-     "cw": 1.05,
-     "vraie": true
-    },
-    {
-     "joueur": "Dyson Daniels",
-     "equipe": "Atlanta Hawks",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 85.3,
-     "cw": 1.02,
-     "vraie": true
-    },
-    {
-     "joueur": "Dyson Daniels",
-     "equipe": "Atlanta Hawks",
-     "stat": "rebonds",
-     "ligne": 4.5,
-     "chance": 86.3,
-     "cw": 1.05,
-     "vraie": true
-    },
-    {
-     "joueur": "Dyson Daniels",
-     "equipe": "Atlanta Hawks",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 85.9,
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Kingston Flemings",
-     "equipe": "Atlanta Hawks",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 86.1,
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Kingston Flemings",
-     "equipe": "Atlanta Hawks",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 86.9,
-     "cw": 1.02,
-     "vraie": true
-    }
-   ],
-   "fun": [
-    {
-     "joueur": "Nickeil Alexander-Walker",
-     "equipe": "Atlanta Hawks",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 90.1,
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Josh Giddey",
-     "equipe": "Chicago Bulls",
-     "stat": "passes",
-     "ligne": 4.5,
-     "chance": 89.9,
-     "cw": 1.03,
-     "vraie": true
-    },
-    {
-     "joueur": "Josh Giddey",
-     "equipe": "Chicago Bulls",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 88.6,
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Norman Powell",
-     "equipe": "Chicago Bulls",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 87.5,
-     "cw": 1.02,
-     "vraie": true
-    },
-    {
-     "joueur": "Kingston Flemings",
-     "equipe": "Atlanta Hawks",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 86.9,
-     "cw": 1.02,
-     "vraie": true
-    },
-    {
-     "joueur": "Dyson Daniels",
-     "equipe": "Atlanta Hawks",
-     "stat": "rebonds",
-     "ligne": 4.5,
-     "chance": 86.3,
-     "cw": 1.05,
-     "vraie": true
-    },
-    {
-     "joueur": "Kingston Flemings",
-     "equipe": "Atlanta Hawks",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 86.1,
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Dyson Daniels",
-     "equipe": "Atlanta Hawks",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 85.9,
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Matas Buzelis",
-     "equipe": "Chicago Bulls",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 83.3,
-     "cw": 1.07,
-     "vraie": true
-    },
-    {
-     "joueur": "Luguentz Dort",
-     "equipe": "Atlanta Hawks",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 82.5,
-     "cw": 1.02,
-     "vraie": true
-    }
-   ],
-   "pm": [
-    {
-     "sens": "plus de",
-     "ligne_moy": 9.5,
-     "chance_moy": 49.8,
-     "ligne70": 4.5,
-     "chance70": 85.3,
-     "joueur": "Dyson Daniels",
-     "equipe": "Atlanta Hawks",
-     "stat": "pts",
-     "poste": "G",
-     "moyenne": 10.39,
-     "minutes": 32.5,
-     "defense": [
-      20,
-      25,
-      25
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 9.5,
-     "chance_moy": 35.2,
-     "ligne70": 4.5,
-     "chance70": 86.0,
-     "joueur": "Dyson Daniels",
-     "equipe": "Atlanta Hawks",
-     "stat": "rebonds",
-     "poste": "G",
-     "moyenne": 8.54,
-     "minutes": 32.5,
-     "defense": [
-      12,
-      22,
-      22
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 6.5,
-     "chance_moy": 28.3,
-     "ligne70": 2.5,
-     "chance70": 85.9,
-     "joueur": "Dyson Daniels",
-     "equipe": "Atlanta Hawks",
-     "stat": "passes",
-     "poste": "G",
-     "moyenne": 5.56,
-     "minutes": 32.5,
-     "defense": [
-      21,
-      28,
-      15
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 9.5,
-     "chance_moy": 55.1,
-     "ligne70": 4.5,
-     "chance70": 86.1,
-     "joueur": "Kingston Flemings",
-     "equipe": "Atlanta Hawks",
-     "stat": "pts",
-     "poste": "G",
-     "moyenne": 10.4,
-     "minutes": 32.4,
-     "defense": [
-      20,
-      25,
-      25
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 6.5,
-     "chance_moy": 28.7,
-     "ligne70": 2.5,
-     "chance70": 86.9,
-     "joueur": "Kingston Flemings",
-     "equipe": "Atlanta Hawks",
-     "stat": "passes",
-     "poste": "G",
-     "moyenne": 5.69,
-     "minutes": 32.4,
-     "defense": [
-      21,
-      28,
-      15
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 9.5,
-     "chance_moy": 50.2,
-     "ligne70": 4.5,
-     "chance70": 82.5,
-     "joueur": "Luguentz Dort",
-     "equipe": "Atlanta Hawks",
-     "stat": "pts",
-     "poste": "G",
-     "moyenne": 10.69,
-     "minutes": 27.0,
-     "defense": [
-      20,
-      25,
-      25
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 1.5,
-     "chance_moy": 53.9,
-     "ligne70": 2.5,
-     "chance70": 75.8,
-     "joueur": "Luguentz Dort",
-     "equipe": "Atlanta Hawks",
-     "stat": "trois-points",
-     "poste": "G",
-     "moyenne": 1.73,
-     "minutes": 27.0,
-     "defense": [
-      13,
-      7,
-      8
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 52.6,
-     "ligne70": 4.5,
-     "chance70": 83.3,
-     "joueur": "Nickeil Alexander-Walker",
-     "equipe": "Atlanta Hawks",
-     "stat": "trois-points",
-     "poste": "G",
-     "moyenne": 2.62,
-     "minutes": 32.2,
-     "defense": [
-      13,
-      7,
-      8
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 14.5,
-     "chance_moy": 47.4,
-     "ligne70": 9.5,
-     "chance70": 77.9,
-     "joueur": "Onyeka Okongwu",
-     "equipe": "Atlanta Hawks",
-     "stat": "pts",
-     "poste": "F",
-     "moyenne": 15.94,
-     "minutes": 29.3,
-     "defense": [
-      20,
-      25,
-      25
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 6.5,
-     "chance_moy": 50.3,
-     "ligne70": 4.5,
-     "chance70": 77.6,
-     "joueur": "Onyeka Okongwu",
-     "equipe": "Atlanta Hawks",
-     "stat": "rebonds",
-     "poste": "F",
-     "moyenne": 7.48,
-     "minutes": 29.3,
-     "defense": [
-      12,
-      22,
-      22
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 73.4,
-     "ligne70": 2.5,
-     "chance70": 73.4,
-     "joueur": "Onyeka Okongwu",
-     "equipe": "Atlanta Hawks",
-     "stat": "trois-points",
-     "poste": "F",
-     "moyenne": 2.22,
-     "minutes": 29.3,
-     "defense": [
-      13,
-      7,
-      8
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 4.5,
-     "chance_moy": 44.4,
-     "ligne70": 2.5,
-     "chance70": 74.7,
-     "joueur": "Zuby Ejiofor",
-     "equipe": "Atlanta Hawks",
-     "stat": "rebonds",
-     "poste": "F",
-     "moyenne": 4.54,
-     "minutes": 20.3,
-     "defense": [
-      12,
-      22,
-      22
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 0.5,
-     "chance_moy": 50.9,
-     "ligne70": 1.5,
-     "chance70": 81.8,
-     "joueur": "Zuby Ejiofor",
-     "equipe": "Atlanta Hawks",
-     "stat": "trois-points",
-     "poste": "F",
-     "moyenne": 0.84,
-     "minutes": 20.3,
-     "defense": [
-      13,
-      7,
-      8
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "rouge"
-     ]
-    }
-   ],
-   "aide": {
-    "star": {
-     "Chicago Bulls": "Norman Powell",
-     "Atlanta Hawks": "Jalen Johnson"
-    },
-    "min5": {
-     "Matas Buzelis": -2.8,
-     "Caleb Wilson": -4.9,
-     "Leonard Miller": -2.2,
-     "Buddy Hield": -3.8,
-     "Jaylin Sellers": 4.1,
-     "Jordan Hawkins": -3.1,
-     "Dailyn Swain": 1.7,
-     "Patrick Williams": 2.8,
-     "Nic Claxton": 3.4,
-     "Drew Peterson": -3.0,
-     "Onyeka Okongwu": -1.7,
-     "Jalen Johnson": -3.1,
-     "Dyson Daniels": -1.6,
-     "Luguentz Dort": 3.6,
-     "Aaron Wiggins": 2.2,
-     "Kingston Flemings": 3.6,
-     "Dorian Finney-Smith": -2.5,
-     "Corey Kispert": 6.0,
-     "Zuby Ejiofor": 3.8,
-     "RayJ Dennis": 6.2,
-     "Jalen Wilson": -4.8
-    },
-    "cran": {
-     "jordanhawkins": [
-      -8.4,
-      5.8,
-      1.15
-     ],
-     "buddyhield": [
-      -10.2,
-      8.9,
-      1.4
-     ],
-     "nicclaxton": [
-      -8.9,
-      5.6,
-      1.64
-     ],
-     "noaessengue": [
-      -11.7,
-      5.0,
-      1.31
-     ],
-     "matasbuzelis": [
-      -10.2,
-      11.9,
-      1.42
-     ],
-     "zachcollins": [
-      -4.6,
-      3.6,
-      1.04
-     ],
-     "leonardmiller": [
-      0.3,
-      4.9,
-      1.24
-     ],
-     "normanpowell": [
-      1.2,
-      15.7,
-      1.38
-     ],
-     "joshgiddey": [
-      -8.7,
-      10.3,
-      1.01
-     ],
-     "calebwilson": [
-      5.3,
-      15.5,
-      1.16
-     ],
-     "isaacokoro": [
-      -10.2,
-      6.5,
-      1.36
-     ],
-     "trejones": [
-      -10.2,
-      9.7,
-      1.45
-     ],
-     "patrickwilliams": [
-      -10.5,
-      5.4,
-      1.24
-     ],
-     "jocklandale": [
-      16.4,
-      5.1,
-      1.42
-     ],
-     "dysondaniels": [
-      9.1,
-      8.0,
-      1.18
-     ],
-     "zubyejiofor": [
-      8.8,
-      4.9,
-      1.33
-     ],
-     "cjmccollum": [
-      21.1,
-      12.2,
-      1.19
-     ],
-     "coreykispert": [
-      7.4,
-      8.1,
-      1.26
-     ],
-     "dorianfinneysmith": [
-      10.2,
-      1.1,
-      0.64
-     ],
-     "luguentzdort": [
-      9.2,
-      8.8,
-      1.25
-     ],
-     "rayjdennis": [
-      3.3,
-      4.7,
-      1.02
-     ],
-     "onyekaokongwu": [
-      9.1,
-      12.2,
-      1.33
-     ],
-     "nickeilalexanderwalker": [
-      9.1,
-      16.6,
-      1.14
-     ],
-     "kingstonflemings": [
-      9.7,
-      8.5,
-      1.15
-     ]
-    }
-   },
-   "physio": {
-    "total": 226,
-    "moyenne": 225,
-    "ecart": [
-     "Atlanta Hawks",
-     5.1
-    ],
-    "marche": [
-     "Atlanta Hawks",
-     5.5
-    ],
-    "q1": [
-     "Atlanta Hawks",
-     53
-    ],
-    "plie": 18,
-    "profite": {
-     "Chicago Bulls": [
-      "Caleb Wilson"
-     ],
-     "Atlanta Hawks": [
-      "Kingston Flemings",
-      "Luguentz Dort"
-     ]
-    }
-   },
-   "risque": {
-    "Corey Kispert": [
-     14,
-     "a manqué le match d'avant"
-    ]
-   },
-   "profite": {
-    "Luguentz Dort": [
-     [
-      "pts",
-      9.7,
-      13.8,
-      5,
-      "Aaron Wiggins",
-      true,
-      "G"
-     ]
-    ],
-    "Kingston Flemings": [
-     [
-      "pts",
-      8.4,
-      12.4,
-      5,
-      "Aaron Wiggins",
-      true,
-      "G"
-     ]
-    ],
-    "Matas Buzelis": [
-     [
-      "reb",
-      4.5,
-      5.9,
-      7,
-      "Jalen Smith",
-      true,
-      "F"
-     ]
-    ],
-    "Isaac Okoro": [
-     [
-      "reb",
-      2.5,
-      3.7,
-      7,
-      "Jalen Smith",
-      true,
-      "F"
-     ]
-    ],
-    "Patrick Williams": [
-     [
-      "pts",
-      5.7,
-      9.6,
-      5,
-      "Jalen Smith",
-      true,
-      "F"
-     ],
-     [
-      "reb",
-      2.7,
-      3.8,
-      5,
-      "Jalen Smith",
-      true,
-      "F"
-     ]
-    ]
-   },
-   "a_recalculer": {
-    "Zach Collins": [
-     "Chicago Bulls",
-     "revient"
-    ],
-    "Nic Claxton": [
-     "Chicago Bulls",
-     "revient"
-    ],
-    "CJ McCollum": [
-     "Atlanta Hawks",
-     "revient"
-    ],
-    "Corey Kispert": [
-     "Atlanta Hawks",
-     "revient"
-    ]
-   },
-   "gains": [
-    [
-     "Luguentz Dort",
-     "Atlanta Hawks",
-     {},
-     [
-      [
-       "pts",
-       9.7,
-       13.8,
-       5,
-       "Aaron Wiggins"
-      ]
-     ],
-     0
-    ],
-    [
-     "Kingston Flemings",
-     "Atlanta Hawks",
-     {},
-     [
-      [
-       "pts",
-       8.4,
-       12.4,
-       5,
-       "Aaron Wiggins"
-      ]
-     ],
-     0
-    ],
-    [
-     "Matas Buzelis",
-     "Chicago Bulls",
-     {},
-     [
-      [
-       "reb",
-       4.5,
-       5.9,
-       7,
-       "Jalen Smith"
-      ]
-     ],
-     0
-    ],
-    [
-     "Isaac Okoro",
-     "Chicago Bulls",
-     {},
-     [
-      [
-       "reb",
-       2.5,
-       3.7,
-       7,
-       "Jalen Smith"
-      ]
-     ],
-     0
-    ],
-    [
-     "Patrick Williams",
-     "Chicago Bulls",
-     {},
-     [
-      [
-       "pts",
-       5.7,
-       9.6,
-       5,
-       "Jalen Smith"
-      ],
-      [
-       "reb",
-       2.7,
-       3.8,
-       5,
-       "Jalen Smith"
-      ]
-     ],
-     1
-    ]
-   ],
-   "infos": [
-    {
-     "joueur": "Aaron Wiggins",
-     "equipe": "Atlanta Hawks",
-     "etat": "absent",
-     "motif": "",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z",
-     "vus": [
-      [
-       "Luguentz Dort",
-       "pts",
-       9.7,
-       13.8,
-       5
-      ],
-      [
-       "Kingston Flemings",
-       "pts",
-       8.4,
-       12.4,
-       5
-      ]
-     ]
-    },
-    {
-     "joueur": "Dailyn Swain",
-     "equipe": "Chicago Bulls",
-     "etat": "absent",
-     "motif": "",
-     "source": "rapport NBA",
-     "quand": "2026-12-29T16:18Z",
-     "effets": {
-      "sens": "plus",
-      "L": []
-     }
-    },
-    {
-     "joueur": "Jalen Smith",
-     "equipe": "Chicago Bulls",
-     "etat": "absent",
-     "motif": "",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z",
-     "vus": [
-      [
-       "Patrick Williams",
-       "pts",
-       5.7,
-       9.6,
-       5
-      ],
-      [
-       "Matas Buzelis",
-       "reb",
-       4.5,
-       5.9,
-       7
-      ],
-      [
-       "Isaac Okoro",
-       "reb",
-       2.5,
-       3.7,
-       7
-      ],
-      [
-       "Patrick Williams",
-       "reb",
-       2.7,
-       3.8,
-       5
-      ]
-     ]
-    },
-    {
-     "joueur": "Jaylin Sellers",
-     "equipe": "Chicago Bulls",
-     "etat": "absent",
-     "motif": "",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z"
-    },
-    {
-     "joueur": "Rafael Castro",
-     "equipe": "Atlanta Hawks",
-     "etat": "absent",
-     "motif": "",
-     "source": "rapport NBA",
-     "quand": "2026-12-29T17:09Z"
-    },
-    {
-     "joueur": "CJ McCollum",
-     "equipe": "Atlanta Hawks",
-     "etat": "revient",
-     "motif": "probable, mollet, 6 semaines d'absence, environ 22 min prévues",
-     "source": "rapport NBA",
-     "quand": "2026-12-29T21:28Z"
-    },
-    {
-     "joueur": "Corey Kispert",
-     "equipe": "Atlanta Hawks",
-     "etat": "revient",
-     "motif": "",
-     "source": "rapport NBA",
-     "quand": "2026-12-29T22:23Z"
-    },
-    {
-     "joueur": "Nic Claxton",
-     "equipe": "Chicago Bulls",
-     "etat": "revient",
-     "motif": "",
-     "source": "rapport NBA, RotoWire",
-     "quand": "2026-12-29T22:23Z"
-    },
-    {
-     "joueur": "Zach Collins",
-     "equipe": "Chicago Bulls",
-     "etat": "revient",
-     "motif": "",
-     "source": "rapport NBA",
-     "quand": "2026-12-29T22:23Z"
     }
    ]
   },
@@ -42018,70 +42168,75 @@
      "Hannes Steinbach": 2.0
     },
     "cran": {
-     "jaserichardson": [
-      17.3,
-      4.8,
-      0.9
-     ],
-     "jevoncarter": [
-      11.7,
-      3.6,
-      1.19
+     "jalensuggs": [
+      12.7,
+      11.2,
+      1.2
      ],
      "anthonyblack": [
       11.8,
       10.3,
       1.24
      ],
-     "jalensuggs": [
-      12.7,
-      11.2,
-      1.2
+     "tristandasilva": [
+      12.0,
+      10.7,
+      1.29
      ],
-     "kevinporter": [
-      8.4,
-      8.5,
-      1.43
-     ],
-     "jamalcain": [
-      15.1,
-      3.1,
-      1.3
-     ],
-     "desmondbane": [
-      11.8,
-      13.9,
-      1.47
-     ],
-     "nikolavucevic": [
-      11.2,
-      5.5,
-      1.05
+     "jaserichardson": [
+      17.3,
+      4.8,
+      0.9
      ],
      "wendellcarter": [
       12.5,
       8.2,
       1.32
      ],
-     "alexmorales": [
-      13.2,
-      1.4,
-      1.14
+     "jevoncarter": [
+      11.7,
+      3.6,
+      1.19
      ],
      "colincastleton": [
       9.4,
       1.3,
       1.67
      ],
-     "tristandasilva": [
-      12.0,
-      10.7,
-      1.29
+     "desmondbane": [
+      11.8,
+      13.9,
+      1.47
      ],
-     "christiananderson": [
-      -0.0,
-      6.1,
-      1.38
+     "jamalcain": [
+      15.1,
+      3.1,
+      1.3
+     ],
+     "nikolavucevic": [
+      11.2,
+      5.5,
+      1.05
+     ],
+     "kevinporter": [
+      8.4,
+      8.5,
+      1.43
+     ],
+     "alexmorales": [
+      13.2,
+      1.4,
+      1.14
+     ],
+     "dennisschroder": [
+      8.7,
+      8.1,
+      1.19
+     ],
+     "moussadiabate": [
+      6.3,
+      6.5,
+      1.57
      ],
      "graysonallen": [
       4.7,
@@ -42093,30 +42248,15 @@
       3.5,
       1.52
      ],
+     "nazreid": [
+      1.1,
+      16.8,
+      1.09
+     ],
      "liammcneeley": [
       3.9,
       3.1,
       0.9
-     ],
-     "sionjames": [
-      -0.4,
-      4.4,
-      1.1
-     ],
-     "hannessteinbach": [
-      -2.1,
-      3.1,
-      1.35
-     ],
-     "moussadiabate": [
-      6.3,
-      6.5,
-      1.57
-     ],
-     "ryankalkbrenner": [
-      0.3,
-      3.0,
-      1.61
      ],
      "royceoneale": [
       1.8,
@@ -42128,20 +42268,30 @@
       16.9,
       1.14
      ],
-     "dennisschroder": [
-      8.7,
-      8.1,
-      1.19
+     "ryankalkbrenner": [
+      0.3,
+      3.0,
+      1.61
      ],
-     "nazreid": [
-      1.1,
-      16.8,
-      1.09
+     "sionjames": [
+      -0.4,
+      4.4,
+      1.1
+     ],
+     "hannessteinbach": [
+      -2.1,
+      3.1,
+      1.35
      ],
      "grantwilliams": [
       1.8,
       6.7,
       1.2
+     ],
+     "christiananderson": [
+      -0.0,
+      6.1,
+      1.38
      ]
     }
    },
@@ -43016,20 +43166,55 @@
      "Nikola Topic": 7.4
     },
     "cran": {
-     "cormacryan": [
-      -1.7,
-      2.4,
-      1.5
+     "ajgreen": [
+      12.6,
+      5.5,
+      1.25
+     ],
+     "bogoljubmarkovic": [
+      10.1,
+      0.7,
+      1.0
+     ],
+     "carislevert": [
+      19.1,
+      2.5,
+      1.07
      ],
      "braydenburries": [
       11.9,
       11.6,
       1.26
      ],
-     "carislevert": [
-      19.1,
-      2.5,
-      1.07
+     "kasparasjakucionis": [
+      25.5,
+      6.0,
+      1.33
+     ],
+     "jerichosims": [
+      18.3,
+      1.3,
+      1.33
+     ],
+     "cormacryan": [
+      -1.7,
+      2.4,
+      1.5
+     ],
+     "kelelware": [
+      11.9,
+      10.8,
+      1.27
+     ],
+     "nateament": [
+      18.7,
+      5.5,
+      1.28
+     ],
+     "ousmanedieng": [
+      14.4,
+      5.1,
+      1.2
      ],
      "tylerherro": [
       22.3,
@@ -43041,45 +43226,45 @@
       4.6,
       1.22
      ],
-     "kelelware": [
-      11.9,
-      10.8,
-      1.27
+     "nikolatopic": [
+      -2.2,
+      4.8,
+      1.19
      ],
-     "kasparasjakucionis": [
-      25.5,
-      6.0,
-      1.33
+     "bennettstirtz": [
+      -0.4,
+      7.4,
+      1.26
      ],
-     "ousmanedieng": [
-      14.4,
-      5.1,
-      1.2
+     "micahpeavy": [
+      3.7,
+      4.0,
+      0.9
      ],
-     "nateament": [
-      18.7,
-      5.5,
-      1.28
+     "adaymara": [
+      2.4,
+      9.5,
+      1.44
      ],
-     "ajgreen": [
-      12.6,
-      5.5,
-      1.25
-     ],
-     "jerichosims": [
-      18.3,
-      1.3,
-      1.33
-     ],
-     "bogoljubmarkovic": [
-      10.1,
-      0.7,
-      1.0
+     "kenrichwilliams": [
+      -0.4,
+      8.2,
+      1.19
      ],
      "jaredmccain": [
       -0.4,
       13.8,
       1.35
+     ],
+     "shaigilgeousalexander": [
+      2.8,
+      23.5,
+      1.33
+     ],
+     "alexcaruso": [
+      8.1,
+      6.2,
+      1.4
      ],
      "isaiahhartenstein": [
       1.9,
@@ -43091,31 +43276,6 @@
       3.5,
       0.77
      ],
-     "micahpeavy": [
-      3.7,
-      4.0,
-      0.9
-     ],
-     "shaigilgeousalexander": [
-      2.8,
-      23.5,
-      1.33
-     ],
-     "nikolatopic": [
-      -2.2,
-      4.8,
-      1.19
-     ],
-     "kenrichwilliams": [
-      -0.4,
-      8.2,
-      1.19
-     ],
-     "bennettstirtz": [
-      -0.4,
-      7.4,
-      1.26
-     ],
      "brooksbarnhizer": [
       4.8,
       1.2,
@@ -43125,16 +43285,6 @@
       -1.1,
       3.9,
       1.14
-     ],
-     "alexcaruso": [
-      8.1,
-      6.2,
-      1.4
-     ],
-     "adaymara": [
-      2.4,
-      9.5,
-      1.44
      ]
     }
    },
@@ -44611,6 +44761,66 @@
      "Santi Aldama": 9.0
     },
     "cran": {
+     "davionmitchell": [
+      -4.1,
+      10.6,
+      1.31
+     ],
+     "nickrichards": [
+      -3.5,
+      1.0,
+      1.58
+     ],
+     "drusmith": [
+      -3.8,
+      2.3,
+      0.95
+     ],
+     "bamadebayo": [
+      -4.0,
+      12.5,
+      1.56
+     ],
+     "nikolajovic": [
+      -3.7,
+      4.0,
+      1.46
+     ],
+     "bobbyportis": [
+      -4.0,
+      7.3,
+      1.05
+     ],
+     "myrongardner": [
+      -4.6,
+      2.7,
+      1.28
+     ],
+     "klaythompson": [
+      -4.0,
+      11.2,
+      1.22
+     ],
+     "andrewwiggins": [
+      -3.7,
+      6.2,
+      1.33
+     ],
+     "simonefontecchio": [
+      -5.3,
+      2.9,
+      1.19
+     ],
+     "giannisantetokounmpo": [
+      -3.2,
+      16.8,
+      1.61
+     ],
+     "timhardaway": [
+      -2.7,
+      5.5,
+      0.93
+     ],
      "ryanconwell": [
       -4.0,
       7.5,
@@ -44621,125 +44831,65 @@
       7.3,
       1.5
      ],
-     "andrewwiggins": [
-      -3.7,
-      6.2,
-      1.33
-     ],
-     "nickrichards": [
-      -3.5,
-      1.0,
-      1.58
-     ],
-     "giannisantetokounmpo": [
-      -3.2,
-      16.8,
-      1.61
-     ],
-     "klaythompson": [
-      -4.0,
-      11.2,
-      1.22
-     ],
-     "simonefontecchio": [
-      -5.3,
-      2.9,
-      1.19
-     ],
-     "bobbyportis": [
-      -4.0,
-      7.3,
-      1.05
-     ],
-     "davionmitchell": [
-      -4.1,
-      10.6,
-      1.31
-     ],
-     "nikolajovic": [
-      -3.7,
-      4.0,
-      1.46
-     ],
-     "drusmith": [
-      -3.8,
-      2.3,
-      0.95
-     ],
-     "timhardaway": [
-      -2.7,
-      5.5,
-      0.93
-     ],
-     "bamadebayo": [
-      -4.0,
-      12.5,
-      1.56
-     ],
-     "myrongardner": [
-      -4.6,
-      2.7,
-      1.28
-     ],
      "zaccharierisacher": [
       15.3,
       8.6,
       1.28
      ],
-     "santialdama": [
-      15.3,
-      5.7,
-      1.34
-     ],
-     "maxchristie": [
-      15.3,
-      4.5,
-      1.46
-     ],
-     "walterclayton": [
-      15.3,
-      5.2,
-      1.32
+     "moussacisse": [
+      17.3,
+      0.8,
+      1.33
      ],
      "cooperflagg": [
       15.3,
       18.8,
       1.58
      ],
-     "calebmartin": [
-      14.6,
-      6.3,
-      1.2
+     "marcussasser": [
+      19.2,
+      3.5,
+      1.03
      ],
-     "danielgafford": [
+     "santialdama": [
       15.3,
-      6.7,
-      1.69
-     ],
-     "najimarshall": [
-      16.8,
-      7.3,
-      1.26
+      5.7,
+      1.34
      ],
      "morezjohnson": [
       15.6,
       7.0,
       1.08
      ],
+     "najimarshall": [
+      16.8,
+      7.3,
+      1.26
+     ],
+     "calebmartin": [
+      14.6,
+      6.3,
+      1.2
+     ],
+     "maxchristie": [
+      15.3,
+      4.5,
+      1.46
+     ],
      "sergiodelarrea": [
       17.0,
       3.5,
       1.14
      ],
-     "marcussasser": [
-      19.2,
-      3.5,
-      1.03
+     "walterclayton": [
+      15.3,
+      5.2,
+      1.32
      ],
-     "moussacisse": [
-      17.3,
-      0.8,
-      1.33
+     "danielgafford": [
+      15.3,
+      6.7,
+      1.69
      ]
     }
    },
@@ -46407,60 +46557,25 @@
      "Javon Small": -2.1
     },
     "cran": {
-     "stephoncastle": [
-      -2.7,
-      14.4,
-      1.31
-     ],
-     "tobiasharris": [
-      -11.8,
-      8.0,
-      1.2
-     ],
      "devinvassell": [
       -1.0,
       10.5,
       1.21
-     ],
-     "lukekornet": [
-      -1.5,
-      2.4,
-      1.62
      ],
      "carterbryant": [
       -3.4,
       5.2,
       1.27
      ],
-     "harrisonbarnes": [
-      -2.3,
-      3.5,
-      0.97
-     ],
-     "julianchampagnie": [
-      -3.4,
-      9.1,
-      1.19
-     ],
-     "victorwembanyama": [
-      3.9,
-      22.6,
-      1.45
-     ],
-     "dylanharper": [
-      4.6,
-      15.1,
-      1.25
+     "stephoncastle": [
+      -2.7,
+      14.4,
+      1.31
      ],
      "davidjonesgarcia": [
       -2.4,
       1.7,
       0.74
-     ],
-     "tarrisreed": [
-      -1.1,
-      1.9,
-      1.26
      ],
      "jakobigillespie": [
       -7.7,
@@ -46472,20 +46587,55 @@
       2.4,
       1.21
      ],
-     "krismurray": [
-      -11.0,
-      4.7,
-      1.27
+     "julianchampagnie": [
+      -3.4,
+      9.1,
+      1.19
+     ],
+     "lukekornet": [
+      -1.5,
+      2.4,
+      1.62
+     ],
+     "tarrisreed": [
+      -1.1,
+      1.9,
+      1.26
+     ],
+     "tobiasharris": [
+      -11.8,
+      8.0,
+      1.2
+     ],
+     "victorwembanyama": [
+      3.9,
+      22.6,
+      1.45
+     ],
+     "dylanharper": [
+      4.6,
+      15.1,
+      1.25
+     ],
+     "harrisonbarnes": [
+      -2.3,
+      3.5,
+      0.97
      ],
      "lawsonlovering": [
       -4.2,
       1.0,
       1.0
      ],
-     "jahmaimashack": [
-      -11.8,
-      1.4,
-      0.81
+     "camspencer": [
+      -10.3,
+      11.8,
+      1.44
+     ],
+     "jeramigrant": [
+      -1.8,
+      7.4,
+      1.43
      ],
      "cameronboozer": [
       2.1,
@@ -46497,50 +46647,50 @@
       5.8,
       1.59
      ],
-     "javonsmall": [
-      -10.1,
-      6.7,
-      1.18
-     ],
-     "cedriccoward": [
-      -10.3,
-      15.6,
-      1.3
-     ],
-     "jaylenwells": [
-      -10.3,
-      7.4,
-      1.22
+     "krismurray": [
+      -11.0,
+      4.7,
+      1.27
      ],
      "taylorhendricks": [
       -10.3,
       6.8,
       1.33
      ],
-     "jeramigrant": [
-      -1.8,
-      7.4,
-      1.43
-     ],
-     "camspencer": [
-      -10.3,
-      11.8,
-      1.44
+     "jahmaimashack": [
+      -11.8,
+      1.4,
+      0.81
      ],
      "isaiahstewart": [
       -9.1,
       8.1,
       1.25
      ],
-     "oliviermaxenceprosper": [
+     "javonsmall": [
+      -10.1,
+      6.7,
+      1.18
+     ],
+     "jaylenwells": [
       -10.3,
-      3.9,
-      1.27
+      7.4,
+      1.22
      ],
      "scottypippen": [
       2.0,
       6.3,
       1.24
+     ],
+     "cedriccoward": [
+      -10.3,
+      15.6,
+      1.3
+     ],
+     "oliviermaxenceprosper": [
+      -10.3,
+      3.9,
+      1.27
      ]
     }
    },
@@ -48001,50 +48151,15 @@
      "Chris Youngblood": -1.8
     },
     "cran": {
-     "keonellis": [
-      -13.7,
-      3.9,
-      1.23
-     ],
-     "grantnelson": [
-      -13.2,
-      2.1,
-      1.41
-     ],
      "juliusrandle": [
       -12.5,
       16.9,
       1.42
      ],
-     "moritzwagner": [
-      -6.7,
-      5.0,
-      1.58
-     ],
-     "egordemin": [
-      -13.1,
-      10.1,
-      1.21
-     ],
-     "joshuajefferson": [
-      -7.8,
-      2.4,
-      1.0
-     ],
      "tylerbilodeau": [
       -15.2,
       4.1,
       1.55
-     ],
-     "dayronsharpe": [
-      -12.0,
-      6.7,
-      1.46
-     ],
-     "treymurphy": [
-      -9.1,
-      11.9,
-      1.45
      ],
      "jordanpoole": [
       -19.2,
@@ -48056,95 +48171,130 @@
       12.8,
       1.22
      ],
+     "keonellis": [
+      -13.7,
+      3.9,
+      1.23
+     ],
      "dannywolf": [
       -12.5,
       7.3,
       1.16
      ],
-     "joshminott": [
-      -9.6,
-      3.0,
-      1.13
+     "moritzwagner": [
+      -6.7,
+      5.0,
+      1.58
      ],
      "noahclowney": [
       -12.5,
       7.0,
       1.21
      ],
-     "yanghansen": [
-      -2.1,
-      1.9,
+     "joshuajefferson": [
+      -7.8,
+      2.4,
+      1.0
+     ],
+     "treymurphy": [
+      -9.1,
+      11.9,
+      1.45
+     ],
+     "dayronsharpe": [
+      -12.0,
+      6.7,
       1.46
      ],
-     "garytrent": [
-      -18.4,
-      6.4,
-      1.04
+     "egordemin": [
+      -13.1,
+      10.1,
+      1.21
      ],
-     "micahpotter": [
-      -10.8,
-      2.5,
-      1.14
+     "joshminott": [
+      -9.6,
+      3.0,
+      1.13
      ],
-     "damianlillard": [
-      -2.3,
-      15.1,
-      1.39
-     ],
-     "sidycissoko": [
-      -13.6,
-      5.9,
-      1.15
-     ],
-     "jamorant": [
-      -12.9,
-      15.2,
-      1.24
-     ],
-     "donovanclingan": [
-      -13.6,
-      8.4,
-      1.36
-     ],
-     "brandencarlson": [
-      -9.1,
-      2.0,
-      1.03
-     ],
-     "deniavdija": [
-      -11.8,
-      16.6,
-      1.36
+     "grantnelson": [
+      -13.2,
+      2.1,
+      1.41
      ],
      "jaysonkent": [
       -11.9,
       4.5,
       1.03
      ],
-     "toumanicamara": [
-      -13.6,
-      13.1,
-      1.13
-     ],
-     "jrueholiday": [
-      -7.3,
-      11.6,
-      1.19
-     ],
-     "scoothenderson": [
-      -13.6,
-      11.6,
-      1.17
+     "robertwilliams": [
+      -9.5,
+      3.6,
+      1.47
      ],
      "johntonje": [
       -14.1,
       2.4,
       1.0
      ],
-     "robertwilliams": [
-      -9.5,
-      3.6,
-      1.47
+     "damianlillard": [
+      -2.3,
+      15.1,
+      1.39
+     ],
+     "jamorant": [
+      -12.9,
+      15.2,
+      1.24
+     ],
+     "micahpotter": [
+      -10.8,
+      2.5,
+      1.14
+     ],
+     "toumanicamara": [
+      -13.6,
+      13.1,
+      1.13
+     ],
+     "deniavdija": [
+      -11.8,
+      16.6,
+      1.36
+     ],
+     "yanghansen": [
+      -2.1,
+      1.9,
+      1.46
+     ],
+     "jrueholiday": [
+      -7.3,
+      11.6,
+      1.19
+     ],
+     "brandencarlson": [
+      -9.1,
+      2.0,
+      1.03
+     ],
+     "donovanclingan": [
+      -13.6,
+      8.4,
+      1.36
+     ],
+     "scoothenderson": [
+      -13.6,
+      11.6,
+      1.17
+     ],
+     "sidycissoko": [
+      -13.6,
+      5.9,
+      1.15
+     ],
+     "garytrent": [
+      -18.4,
+      6.4,
+      1.04
      ]
     }
    },
@@ -49368,140 +49518,140 @@
      "Maxime Raynaud": -9.4
     },
     "cran": {
+     "vjedgecombe": [
+      -6.1,
+      11.8,
+      1.16
+     ],
      "dominickbarlow": [
       -2.3,
       5.8,
       1.4
-     ],
-     "kentaviouscaldwellpope": [
-      -6.1,
-      5.3,
-      1.19
-     ],
-     "labaronphilon": [
-      -4.1,
-      3.3,
-      1.06
-     ],
-     "anferneesimons": [
-      -6.1,
-      8.1,
-      1.19
-     ],
-     "lebronjames": [
-      1.9,
-      13.2,
-      1.41
-     ],
-     "caleblove": [
-      -13.7,
-      2.0,
-      0.67
-     ],
-     "joelembiid": [
-      3.5,
-      14.9,
-      1.35
-     ],
-     "tyresemaxey": [
-      -4.2,
-      16.6,
-      1.42
-     ],
-     "deanwade": [
-      5.8,
-      3.6,
-      1.3
-     ],
-     "jabariwalker": [
-      -5.0,
-      4.6,
-      1.23
      ],
      "tackofall": [
       -8.8,
       1.2,
       2.0
      ],
-     "vjedgecombe": [
-      -6.1,
-      11.8,
-      1.16
+     "tyresemaxey": [
+      -4.2,
+      16.6,
+      1.42
      ],
-     "justinedwards": [
-      -4.6,
-      2.4,
-      1.18
+     "lebronjames": [
+      1.9,
+      13.2,
+      1.41
+     ],
+     "deanwade": [
+      5.8,
+      3.6,
+      1.3
      ],
      "rayanrupert": [
       -10.9,
       2.8,
       1.0
      ],
+     "jabariwalker": [
+      -5.0,
+      4.6,
+      1.23
+     ],
+     "labaronphilon": [
+      -4.1,
+      3.3,
+      1.06
+     ],
+     "caleblove": [
+      -13.7,
+      2.0,
+      0.67
+     ],
      "adembona": [
       -3.5,
       2.8,
       1.16
      ],
-     "gabevincent": [
-      1.5,
-      4.8,
-      0.87
+     "joelembiid": [
+      3.5,
+      14.9,
+      1.35
      ],
-     "alexkaraban": [
-      8.2,
-      1.1,
-      0.64
+     "anferneesimons": [
+      -6.1,
+      8.1,
+      1.19
      ],
-     "daeqwonplowden": [
+     "kentaviouscaldwellpope": [
+      -6.1,
       5.3,
-      2.5,
-      1.14
+      1.19
      ],
-     "domantassabonis": [
-      2.7,
-      9.4,
-      1.5
-     ],
-     "dariusacuff": [
-      2.7,
-      22.6,
-      1.08
-     ],
-     "deandrehunter": [
-      3.9,
-      11.1,
-      1.36
-     ],
-     "preciousachiuwa": [
-      4.2,
-      7.7,
-      1.25
-     ],
-     "dylancardwell": [
-      3.6,
-      2.5,
-      1.31
-     ],
-     "emanuelsharp": [
-      2.7,
-      4.8,
-      1.04
+     "justinedwards": [
+      -4.6,
+      2.4,
+      1.18
      ],
      "zachlavine": [
       8.7,
       12.7,
       1.44
      ],
-     "malikmonk": [
-      4.9,
-      6.3,
-      1.27
+     "preciousachiuwa": [
+      4.2,
+      7.7,
+      1.25
+     ],
+     "dariusacuff": [
+      2.7,
+      22.6,
+      1.08
+     ],
+     "alexkaraban": [
+      8.2,
+      1.1,
+      0.64
      ],
      "maximeraynaud": [
       1.3,
       5.4,
       1.41
+     ],
+     "gabevincent": [
+      1.5,
+      4.8,
+      0.87
+     ],
+     "deandrehunter": [
+      3.9,
+      11.1,
+      1.36
+     ],
+     "domantassabonis": [
+      2.7,
+      9.4,
+      1.5
+     ],
+     "emanuelsharp": [
+      2.7,
+      4.8,
+      1.04
+     ],
+     "malikmonk": [
+      4.9,
+      6.3,
+      1.27
+     ],
+     "dylancardwell": [
+      3.6,
+      2.5,
+      1.31
+     ],
+     "daeqwonplowden": [
+      5.3,
+      2.5,
+      1.14
      ]
     }
    },
@@ -51066,105 +51216,110 @@
      "Adou Thiero": 4.4
     },
     "cran": {
-     "isaiahcrawford": [
-      -4.3,
-      1.2,
-      1.35
-     ],
-     "reedsheppard": [
+     "kevindurant": [
       -4.4,
-      7.2,
-      1.15
-     ],
-     "stevenadams": [
-      -5.0,
-      2.5,
-      1.42
+      14.5,
+      1.5
      ],
      "jabarismith": [
       -3.9,
       10.8,
       1.29
      ],
-     "tarieason": [
-      -4.4,
-      8.2,
-      1.39
+     "stevenadams": [
+      -5.0,
+      2.5,
+      1.42
+     ],
+     "isaiahcrawford": [
+      -4.3,
+      1.2,
+      1.35
      ],
      "jaeseantate": [
       -3.2,
       1.1,
       0.74
      ],
-     "bogdanbogdanovic": [
-      -4.4,
-      2.8,
-      1.2
-     ],
-     "alperensengun": [
-      -3.1,
-      15.6,
-      1.51
-     ],
-     "kevindurant": [
-      -4.4,
-      14.5,
-      1.5
+     "amenthompson": [
+      -3.6,
+      10.8,
+      1.59
      ],
      "oscartshiebwe": [
       -4.0,
       1.5,
       1.55
      ],
-     "amenthompson": [
-      -3.6,
-      10.8,
-      1.59
+     "tarieason": [
+      -4.4,
+      8.2,
+      1.39
      ],
-     "marcussmart": [
-      -2.4,
-      6.3,
-      1.01
+     "alperensengun": [
+      -3.1,
+      15.6,
+      1.51
      ],
      "fredvanvleet": [
       -1.7,
       10.2,
       1.19
      ],
+     "bogdanbogdanovic": [
+      -4.4,
+      2.8,
+      1.2
+     ],
+     "marcussmart": [
+      -2.4,
+      6.3,
+      1.01
+     ],
      "clintcapela": [
       -0.9,
       2.1,
       1.22
      ],
-     "sandromamukelashvili": [
-      -11.4,
-      6.3,
-      1.06
-     ],
-     "carsoncooper": [
-      -24.0,
-      1.0,
-      2.0
-     ],
-     "walkerkessler": [
-      -11.2,
-      7.0,
-      1.55
+     "reedsheppard": [
+      -4.4,
+      7.2,
+      1.15
      ],
      "jakelaravia": [
       -11.4,
       6.5,
       1.14
      ],
+     "collinsexton": [
+      -11.4,
+      8.3,
+      1.22
+     ],
+     "bronnyjames": [
+      -5.3,
+      0.8,
+      2.14
+     ],
      "matissethybulle": [
       -10.9,
       5.2,
       1.19
      ],
-     "jarredvanderbilt": [
-      -11.1,
-      1.1,
-      1.38
+     "quentingrimes": [
+      -12.3,
+      10.6,
+      1.48
+     ],
+     "walkerkessler": [
+      -11.2,
+      7.0,
+      1.55
+     ],
+     "sandromamukelashvili": [
+      -11.4,
+      6.3,
+      1.06
      ],
      "ziairewilliams": [
       -11.4,
@@ -51176,16 +51331,6 @@
       18.9,
       1.39
      ],
-     "lukadoncic": [
-      -5.8,
-      25.7,
-      1.4
-     ],
-     "bronnyjames": [
-      -5.3,
-      0.8,
-      2.14
-     ],
      "jadenhardy": [
       -4.7,
       1.9,
@@ -51196,20 +51341,25 @@
       1.4,
       1.4
      ],
-     "collinsexton": [
-      -11.4,
-      8.3,
-      1.22
-     ],
      "adouthiero": [
       -13.1,
       2.1,
       1.12
      ],
-     "quentingrimes": [
-      -12.3,
-      10.6,
-      1.48
+     "lukadoncic": [
+      -5.8,
+      25.7,
+      1.4
+     ],
+     "jarredvanderbilt": [
+      -11.1,
+      1.1,
+      1.38
+     ],
+     "carsoncooper": [
+      -24.0,
+      1.0,
+      2.0
      ]
     }
    },
