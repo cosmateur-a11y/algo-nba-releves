@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T17:30Z",
- "lu_paris": "29/12 18h30",
+ "lu_utc": "2026-12-29T17:49Z",
+ "lu_paris": "29/12 18h49",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 10:00 AM ET + ESPN",
  "matchs": [
@@ -40158,9 +40158,9 @@
     {
      "joueur": "Darius Garland",
      "equipe": "LA Clippers",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Garland (ankle) is questionable for Tuesday's game against Indiana, per Tomer Azarly of ClutchPoints.com.",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "rapport de 29/12 12:45 PM ET",
      "moy": [
       18.1,
       2.2,
@@ -40168,7 +40168,12 @@
       30.4
      ],
      "manques": 2,
-     "important": true
+     "important": true,
+     "veille": "2026-12-29T17:49Z",
+     "change": {
+      "avant": "incertain",
+      "quand": "2026-12-29T17:49Z"
+     }
     },
     {
      "joueur": "Isaiah Jackson",
@@ -40766,6 +40771,12 @@
      "passes": 7.1,
      "sur": false
     }
+   },
+   "a_recalculer": {
+    "Darius Garland": [
+     "LA Clippers",
+     "absent"
+    ]
    }
   },
   {
