@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T20:00Z",
- "lu_paris": "29/12 21h00",
+ "lu_utc": "2026-12-29T20:28Z",
+ "lu_paris": "29/12 21h28",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 01:00 PM ET + ESPN",
  "matchs": [
@@ -11562,7 +11562,8 @@
        6.6
       ]
      },
-     []
+     [],
+     1
     ]
    ],
    "infos": [
@@ -13799,7 +13800,8 @@
        3,
        "Darius Brown II"
       ]
-     ]
+     ],
+     0
     ],
     [
      "Quincy Olivari",
@@ -13813,7 +13815,8 @@
        3,
        "Darius Brown II"
       ]
-     ]
+     ],
+     0
     ]
    ],
    "infos": [
@@ -15859,7 +15862,8 @@
        5,
        "Cedi Osman"
       ]
-     ]
+     ],
+     1
     ],
     [
      "Kyle Alexander",
@@ -15873,7 +15877,8 @@
        5,
        "Cedi Osman"
       ]
-     ]
+     ],
+     1
     ]
    ],
    "infos": [
@@ -24150,7 +24155,8 @@
        4,
        "Marcelinho Huertas"
       ]
-     ]
+     ],
+     0
     ],
     [
      "Bruno Fitipaldo",
@@ -24164,7 +24170,8 @@
        3,
        "Marcelinho Huertas"
       ]
-     ]
+     ],
+     0
     ]
    ],
    "infos": [
@@ -26210,7 +26217,8 @@
        5.8
       ]
      },
-     []
+     [],
+     0
     ],
     [
      "Elijah Bryant",
@@ -26221,7 +26229,8 @@
        4.4
       ]
      },
-     []
+     [],
+     0
     ],
     [
      "Tai Odiase",
@@ -26232,7 +26241,8 @@
        6.2
       ]
      },
-     []
+     [],
+     1
     ],
     [
      "Keaton Wallace",
@@ -26243,7 +26253,8 @@
        6.5
       ]
      },
-     []
+     [],
+     1
     ]
    ],
    "infos": [
@@ -34889,6 +34900,30 @@
    },
    "gains": [
     [
+     "Alessandro Pajola",
+     "KK Partizan",
+     {
+      "pts": [
+       5.9,
+       6.4
+      ]
+     },
+     [],
+     0
+    ],
+    [
+     "Kevarrius Hayes",
+     "KK Partizan",
+     {
+      "pts": [
+       8.0,
+       8.4
+      ]
+     },
+     [],
+     0
+    ],
+    [
      "Tonye Jekiri",
      "KK Partizan",
      {
@@ -34909,59 +34944,8 @@
        7,
        "Lamar Stevens"
       ]
-     ]
-    ],
-    [
-     "Alessandro Pajola",
-     "KK Partizan",
-     {
-      "pts": [
-       5.9,
-       6.4
-      ],
-      "reb": [
-       2.3,
-       2.6
-      ]
-     },
-     []
-    ],
-    [
-     "Ethan Thompson",
-     "KK Partizan",
-     {
-      "pts": [
-       7.9,
-       8.4
-      ],
-      "reb": [
-       2.3,
-       2.6
-      ]
-     },
-     []
-    ],
-    [
-     "Nikola Tanaskovic",
-     "KK Partizan",
-     {
-      "reb": [
-       2.7,
-       3.2
-      ]
-     },
-     []
-    ],
-    [
-     "Derek Willis",
-     "KK Partizan",
-     {
-      "reb": [
-       2.4,
-       2.8
-      ]
-     },
-     []
+     ],
+     1
     ],
     [
      "Kyle Allman",
@@ -34972,7 +34956,20 @@
        10.1
       ]
      },
-     []
+     [],
+     1
+    ],
+    [
+     "Ethan Thompson",
+     "KK Partizan",
+     {
+      "pts": [
+       7.9,
+       8.4
+      ]
+     },
+     [],
+     1
     ]
    ],
    "infos": [
@@ -37270,34 +37267,6 @@
    },
    "gains": [
     [
-     "Gabriele Procida",
-     "Real Madrid",
-     {},
-     [
-      [
-       "pts",
-       6.3,
-       15.3,
-       3,
-       "Timothe Luwawu"
-      ]
-     ]
-    ],
-    [
-     "Sergio Llull",
-     "Real Madrid",
-     {},
-     [
-      [
-       "pas",
-       1.4,
-       3.0,
-       4,
-       "Facundo Campazzo"
-      ]
-     ]
-    ],
-    [
      "Andres Feliz",
      "Real Madrid",
      {},
@@ -37309,7 +37278,8 @@
        5,
        "Facundo Campazzo"
       ]
-     ]
+     ],
+     0
     ],
     [
      "Theo Maledon",
@@ -37320,7 +37290,23 @@
        15.0
       ]
      },
-     []
+     [],
+     0
+    ],
+    [
+     "Gabriele Procida",
+     "Real Madrid",
+     {},
+     [
+      [
+       "pts",
+       6.3,
+       15.3,
+       3,
+       "Timothe Luwawu"
+      ]
+     ],
+     1
     ]
    ],
    "infos": [
@@ -38908,17 +38894,6 @@
    },
    "gains": [
     [
-     "Gradey Dick",
-     "LA Clippers",
-     {
-      "pts": [
-       5.7,
-       7.1
-      ]
-     },
-     []
-    ],
-    [
      "Kobe Sanders",
      "LA Clippers",
      {
@@ -38927,7 +38902,20 @@
        8.1
       ]
      },
-     []
+     [],
+     0
+    ],
+    [
+     "Gradey Dick",
+     "LA Clippers",
+     {
+      "pts": [
+       5.7,
+       7.1
+      ]
+     },
+     [],
+     1
     ]
    ],
    "infos": [
@@ -40537,6 +40525,66 @@
    },
    "gains": [
     [
+     "Luguentz Dort",
+     "Atlanta Hawks",
+     {},
+     [
+      [
+       "pts",
+       9.7,
+       13.8,
+       5,
+       "Aaron Wiggins"
+      ]
+     ],
+     0
+    ],
+    [
+     "Kingston Flemings",
+     "Atlanta Hawks",
+     {},
+     [
+      [
+       "pts",
+       8.4,
+       12.4,
+       5,
+       "Aaron Wiggins"
+      ]
+     ],
+     0
+    ],
+    [
+     "Matas Buzelis",
+     "Chicago Bulls",
+     {},
+     [
+      [
+       "reb",
+       4.5,
+       5.9,
+       7,
+       "Jalen Smith"
+      ]
+     ],
+     0
+    ],
+    [
+     "Isaac Okoro",
+     "Chicago Bulls",
+     {},
+     [
+      [
+       "reb",
+       2.5,
+       3.7,
+       7,
+       "Jalen Smith"
+      ]
+     ],
+     0
+    ],
+    [
      "Patrick Williams",
      "Chicago Bulls",
      {},
@@ -40555,63 +40603,8 @@
        5,
        "Jalen Smith"
       ]
-     ]
-    ],
-    [
-     "Luguentz Dort",
-     "Atlanta Hawks",
-     {},
-     [
-      [
-       "pts",
-       9.7,
-       13.8,
-       5,
-       "Aaron Wiggins"
-      ]
-     ]
-    ],
-    [
-     "Kingston Flemings",
-     "Atlanta Hawks",
-     {},
-     [
-      [
-       "pts",
-       8.4,
-       12.4,
-       5,
-       "Aaron Wiggins"
-      ]
-     ]
-    ],
-    [
-     "Matas Buzelis",
-     "Chicago Bulls",
-     {},
-     [
-      [
-       "reb",
-       4.5,
-       5.9,
-       7,
-       "Jalen Smith"
-      ]
-     ]
-    ],
-    [
-     "Isaac Okoro",
-     "Chicago Bulls",
-     {},
-     [
-      [
-       "reb",
-       2.5,
-       3.7,
-       7,
-       "Jalen Smith"
-      ]
-     ]
+     ],
+     1
     ]
    ],
    "infos": [
@@ -42088,7 +42081,8 @@
        3,
        "Coby White"
       ]
-     ]
+     ],
+     0
     ],
     [
      "Nikola Vucevic",
@@ -42102,7 +42096,8 @@
        6,
        "Goga Bitadze"
       ]
-     ]
+     ],
+     0
     ],
     [
      "Christian Anderson",
@@ -42116,7 +42111,8 @@
        3,
        "Coby White"
       ]
-     ]
+     ],
+     1
     ]
    ],
    "infos": [
@@ -43014,18 +43010,8 @@
        7,
        "Ajay Mitchell"
       ]
-     ]
-    ],
-    [
-     "Kasparas Jakucionis",
-     "Milwaukee Bucks",
-     {
-      "pts": [
-       8.4,
-       10.1
-      ]
-     },
-     []
+     ],
+     0
     ],
     [
      "AJ Green",
@@ -43036,21 +43022,8 @@
        9.7
       ]
      },
-     []
-    ],
-    [
-     "Nikola Topic",
-     "Oklahoma City Thunder",
-     {},
-     [
-      [
-       "pas",
-       0.8,
-       2.7,
-       6,
-       "Ajay Mitchell"
-      ]
-     ]
+     [],
+     0
     ],
     [
      "Ousmane Dieng",
@@ -43064,7 +43037,8 @@
        5,
        "Kyle Kuzma"
       ]
-     ]
+     ],
+     0
     ],
     [
      "Kel'el Ware",
@@ -43078,7 +43052,38 @@
        7,
        "Kyle Kuzma"
       ]
-     ]
+     ],
+     0
+    ],
+    [
+     "Shai Gilgeous-Alexander",
+     "Oklahoma City Thunder",
+     {},
+     [
+      [
+       "pts",
+       30.3,
+       32.3,
+       6,
+       "Ajay Mitchell"
+      ]
+     ],
+     0
+    ],
+    [
+     "Alex Caruso",
+     "Oklahoma City Thunder",
+     {},
+     [
+      [
+       "pas",
+       2.8,
+       3.7,
+       3,
+       "Ajay Mitchell"
+      ]
+     ],
+     0
     ]
    ],
    "infos": [
@@ -44462,7 +44467,8 @@
        10,
        "Kyrie Irving"
       ]
-     ]
+     ],
+     1
     ],
     [
      "Max Christie",
@@ -44476,7 +44482,8 @@
        9,
        "Kyrie Irving"
       ]
-     ]
+     ],
+     1
     ]
    ],
    "infos": [

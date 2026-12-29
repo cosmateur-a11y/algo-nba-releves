@@ -30,8 +30,8 @@ def cinqs(m, d, date, memo):
 
 
 MINI = (("pts", .4), ("reb", .3), ("pas", .3))
-# 29/12 21h (SA DEMANDE, cas Llull 5,0 points) : 1re ligne Winamax = 4,5 points ; 6 ou moins = trop juste, pas montré dans « Ils en profitent »
-MONTRE = lambda s, v: v > 6 if s == "pts" else v >= profite.BAS[s]
+# 29/12 21h (SA DEMANDE, cas Llull 5,0 points et 3,0 passes ; SON OUI de 21h27) : 1res lignes Winamax 4,5 points, 2,5 rebonds et passes ; 6 points ou moins, moins de 3,5 rebonds ou passes = trop juste, pas montré. Preuve et minutes : engine/etudes/etude_qui_montrer.py
+MONTRE = lambda s, v: v > 6 if s == "pts" else v >= 3.5
 
 
 def cumuler(e, equipe, cur, nom=None):
@@ -44,8 +44,8 @@ def cumuler(e, equipe, cur, nom=None):
         for i, (s, _) in enumerate(MINI, 1): G.setdefault(n, [equipe, {}])[1].setdefault(s, [a[i] if a else None, v[i]])
 
 
-def gagnants(e, m, R, cur):
-    """[[joueur, équipe, {stat: [avant, maintenant]}, [[stat, avec, sans, matchs, absent]]]] : seulement ceux qui y gagnent, les plus gros gains d'abord"""
+def gagnants(e, m, R, cur, prof=None, cinq=None):
+    """[[joueur, équipe, {stat: [avant, maintenant]}, [[stat, avec, sans, matchs, absent]], peu]] : seulement ceux qui y gagnent, les plus gros gains d'abord ; peu = 1 : moins de 20 min de moyenne sur 10 matchs et pas annoncé titulaire, rangé en dernier"""
     O = {}
     for n, (eq, S) in (e.get("gains") or {}).items():
         if n not in cur: continue
@@ -56,7 +56,10 @@ def gagnants(e, m, R, cur):
         V = [list(p[:5]) for p in L if profite.simple(p[4]) in dehors and p[5] and MONTRE(p[0], p[2])]
         if V and (n in O or n in cur): O.setdefault(n, [n, cur[n][0], {}, []])[3] = V
     poids = lambda o: sum((b - (a or 0)) * (1 if s == "pts" else 2) for s, (a, b) in o[2].items()) + sum((v[2] - v[1]) * (1 if v[0] == "pts" else 2) / 3 for v in o[3])
-    return sorted(O.values(), key=lambda o: -poids(o))[:6]
+    for o in O.values():
+        f = profite.fiche(prof or {}, o[0], o[1]); g = [x[2] for x in (f or {}).get("g", []) if x[2] > 0][-10:]
+        o.append(int(not (cinq or {}).get(profite.simple(o[0])) and (not g or sum(g) / len(g) < 20)))
+    return sorted(O.values(), key=lambda o: (o[4], -poids(o)))[:6]
 
 
 def effets(E, k, infos, cur):
@@ -115,8 +118,8 @@ def poser(b, depot):
                 if y["etat"] != "revient": y["quand"] = vu5.setdefault(n, utc().strftime("%Y-%m-%dT%H:%MZ")); y["etat"] = "revient"; y.pop("connu", None)
                 y["cinq"] = 1
             elif y["etat"] == "revient": y["cinq"] = 0
-        if g := gagnants(E[k], m, R, cur): m["gains"] = g
         lg = m.get("ligue") or "NBA"; f = d / f"{profite.FIC.get(lg)}.json"; prof = P.get(lg) or P.setdefault(lg, lire(f, {"joueurs": [], "equipes": [], "matchs": []}))
+        if g := gagnants(E[k], m, R, cur, prof, C): m["gains"] = g
         for y in R.values():
             if y["etat"] in ("incertain", "diminue"): y["eviter"] = eviter(m, prof, y["joueur"], y["equipe"])
             z = profite.simple(y["joueur"])
