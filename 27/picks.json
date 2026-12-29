@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T18:11Z",
+ "maj": "2026-12-29T20:43Z",
  "jours": {
   "2026-12-25": [
    {
@@ -4996,7 +4996,16 @@
      "repeche": true,
      "etoiles": 2,
      "gain": -10.8,
-     "cote_mini": 1.38
+     "cote_mini": 1.38,
+     "fait": 9,
+     "joue": 27,
+     "score": [
+      92,
+      69
+     ],
+     "passe": true,
+     "bilan": "Il a fait 9 rebonds en 27 minutes, 6 de plus que prévu : 6 de plus qu'il n'en fallait.",
+     "relais": 1
     },
     {
      "ligue": "EC",
@@ -5050,7 +5059,16 @@
      "repeche": true,
      "etoiles": 2,
      "gain": -11.6,
-     "cote_mini": 1.41
+     "cote_mini": 1.41,
+     "fait": 6,
+     "joue": 12,
+     "score": [
+      72,
+      83
+     ],
+     "passe": false,
+     "bilan": "Trop peu de temps de jeu : 12 minutes au lieu de 22 prévues, 6 points. Il a rentré 2 tirs sur 5. Aucun coéquipier n'a fait nettement plus que prévu.",
+     "relais": 1
     },
     {
      "ligue": "EC",
