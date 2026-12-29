@@ -346,63 +346,6 @@
     "tipoff_utc": "2026-12-29T17:45Z",
     "doutes": [],
     "type": "joueur",
-    "cible": "Kendrick Nunn",
-    "equipe": "Panathinaikos",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 14.5,
-    "cote": 1.47,
-    "chance": 65.6,
-    "texte": "plus de 14,5 points",
-    "reel": [
-     12,
-     20
-    ],
-    "forme": [
-     [
-      2,
-      5
-     ],
-     [
-      6,
-      10
-     ],
-     [
-      12,
-      20
-     ]
-    ],
-    "minutes": 25,
-    "pourquoi": "Il tourne à 17,5 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 27 minutes.",
-    "details": [
-     "Moyenne : 14,2 points sur ses 5 derniers matchs, 17,5 sur 10.",
-     "Défense de Fenerbahçe sur les points des arrières : 2e sur 21, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 12 fois."
-    ],
-    "forme3": [
-     1,
-     3
-    ],
-    "froid": 1,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "contre": [
-     "chance de 65 % (il en faut 70)",
-     "sous la ligne dans ses 3 derniers matchs",
-     "défense adverse fermée à son poste"
-    ],
-    "absence": "Sans Francisco (13,8 points et 24 minutes par match), il devrait prendre plus de tirs."
-   },
-   {
-    "ligue": "EL",
-    "match": "PAO@FEN",
-    "equipes": [
-     "Panathinaikos",
-     "Fenerbahçe"
-    ],
-    "tipoff_utc": "2026-12-29T17:45Z",
-    "doutes": [],
-    "type": "joueur",
     "cible": "Mathias Lessort",
     "equipe": "Panathinaikos",
     "stat": "pts",
@@ -410,7 +353,7 @@
     "sens": "plus",
     "ligne": 9.5,
     "cote": 1.46,
-    "chance": 60.8,
+    "chance": 64.7,
     "texte": "plus de 9,5 points",
     "reel": [
      10,
@@ -431,7 +374,7 @@
      ]
     ],
     "minutes": 23,
-    "pourquoi": "Il tourne à 10,3 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 25 minutes.",
+    "pourquoi": "Il tourne à 10,3 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 27 minutes.",
     "details": [
      "Moyenne : 10,6 points sur ses 5 derniers matchs, 10,3 sur 10.",
      "Défense de Fenerbahçe sur les points des pivots : 10e sur 21, moyenne.",
@@ -444,8 +387,65 @@
     "froid": 0,
     "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
     "contre": [
-     "chance de 60 % (il en faut 70)",
+     "chance de 64 % (il en faut 70)",
      "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ],
+    "absence": "Sans Francisco (13,8 points et 24 minutes par match), il devrait prendre plus de tirs."
+   },
+   {
+    "ligue": "EL",
+    "match": "PAO@FEN",
+    "equipes": [
+     "Panathinaikos",
+     "Fenerbahçe"
+    ],
+    "tipoff_utc": "2026-12-29T17:45Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Kendrick Nunn",
+    "equipe": "Panathinaikos",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 14.5,
+    "cote": 1.47,
+    "chance": 63.1,
+    "texte": "plus de 14,5 points",
+    "reel": [
+     12,
+     20
+    ],
+    "forme": [
+     [
+      2,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      12,
+      20
+     ]
+    ],
+    "minutes": 25,
+    "pourquoi": "Il tourne à 17,5 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 28 minutes.",
+    "details": [
+     "Moyenne : 14,2 points sur ses 5 derniers matchs, 17,5 sur 10.",
+     "Défense de Fenerbahçe sur les points des arrières : 2e sur 21, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 12 fois."
+    ],
+    "forme3": [
+     1,
+     3
+    ],
+    "froid": 1,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 63 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
     ],
     "absence": "Sans Francisco (13,8 points et 24 minutes par match), il devrait prendre plus de tirs."
    },
@@ -466,7 +466,7 @@
     "sens": "plus",
     "ligne": 9.5,
     "cote": 1.22,
-    "chance": 80.2,
+    "chance": 81.5,
     "texte": "plus de 9,5 points",
     "reel": [
      14,
@@ -1282,118 +1282,6 @@
     ]
    },
    {
-    "ligue": "EL",
-    "match": "MTA@HTA",
-    "equipes": [
-     "Maccabi Tel Aviv",
-     "Hapoel Tel Aviv"
-    ],
-    "tipoff_utc": "2026-12-29T19:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Vasilije Micic",
-    "equipe": "Hapoel Tel Aviv",
-    "stat": "pas",
-    "cat": 2,
-    "sens": "plus",
-    "ligne": 4.5,
-    "cote": 1.5,
-    "chance": 69.3,
-    "texte": "plus de 4,5 passes",
-    "reel": [
-     8,
-     20
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      7,
-      10
-     ],
-     [
-      8,
-      20
-     ]
-    ],
-    "minutes": 27,
-    "pourquoi": "Il tourne à 6,2 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 26 minutes.",
-    "details": [
-     "Moyenne : 7 passes sur ses 5 derniers matchs, 6,2 sur 10.",
-     "Défense de Maccabi Tel Aviv sur les passes des arrières : 19e sur 21, ouverte, c'est bon pour lui.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 8 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "contre": [
-     "chance de 69 % (il en faut 70)",
-     "sous la ligne dans ses 3 derniers matchs"
-    ],
-    "absence": "Sans Satoransky (4,2 passes et 22 minutes par match), il devrait avoir plus souvent le ballon."
-   },
-   {
-    "ligue": "EL",
-    "match": "MTA@HTA",
-    "equipes": [
-     "Maccabi Tel Aviv",
-     "Hapoel Tel Aviv"
-    ],
-    "tipoff_utc": "2026-12-29T19:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Daniel Oturu",
-    "equipe": "Hapoel Tel Aviv",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 9.5,
-    "cote": 1.39,
-    "chance": 69.8,
-    "texte": "plus de 9,5 points",
-    "reel": [
-     13,
-     20
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      8,
-      10
-     ],
-     [
-      13,
-      20
-     ]
-    ],
-    "minutes": 23,
-    "pourquoi": "Il tourne à 12,1 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 22 minutes.",
-    "details": [
-     "Moyenne : 14,6 points sur ses 5 derniers matchs, 12,1 sur 10.",
-     "Défense de Maccabi Tel Aviv sur les points des pivots : 7e sur 21, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-    "contre": [
-     "chance de 69 % (il en faut 70)",
-     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-     "défense adverse fermée à son poste"
-    ]
-   },
-   {
     "ligue": "EC",
     "match": "TEN@VEN",
     "equipes": [
@@ -1781,8 +1669,120 @@
      "chance de 66 % (il en faut 70)",
      "plus d'une fois sous la ligne sur ses 10 derniers matchs"
     ]
+   },
+   {
+    "ligue": "EL",
+    "match": "MTA@HTA",
+    "equipes": [
+     "Maccabi Tel Aviv",
+     "Hapoel Tel Aviv"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Vasilije Micic",
+    "equipe": "Hapoel Tel Aviv",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.5,
+    "chance": 69.3,
+    "texte": "plus de 4,5 passes",
+    "reel": [
+     8,
+     20
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      20
+     ]
+    ],
+    "minutes": 27,
+    "pourquoi": "Il tourne à 6,2 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 26 minutes.",
+    "details": [
+     "Moyenne : 7 passes sur ses 5 derniers matchs, 6,2 sur 10.",
+     "Défense de Maccabi Tel Aviv sur les passes des arrières : 19e sur 21, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 8 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 69 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ],
+    "absence": "Sans Satoransky (4,2 passes et 22 minutes par match), il devrait avoir plus souvent le ballon."
+   },
+   {
+    "ligue": "EL",
+    "match": "MTA@HTA",
+    "equipes": [
+     "Maccabi Tel Aviv",
+     "Hapoel Tel Aviv"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Daniel Oturu",
+    "equipe": "Hapoel Tel Aviv",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.39,
+    "chance": 69.8,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     13,
+     20
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      13,
+      20
+     ]
+    ],
+    "minutes": 23,
+    "pourquoi": "Il tourne à 12,1 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 22 minutes.",
+    "details": [
+     "Moyenne : 14,6 points sur ses 5 derniers matchs, 12,1 sur 10.",
+     "Défense de Maccabi Tel Aviv sur les points des pivots : 7e sur 21, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 69 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
    }
   ]
  },
- "maj": "2026-12-29T13:40Z"
+ "maj": "2026-12-29T13:41Z"
 }
