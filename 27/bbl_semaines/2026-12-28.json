@@ -1,5 +1,5 @@
 {
- "calcule_utc": "2026-12-29T11:23Z",
+ "calcule_utc": "2026-12-29T13:28Z",
  "semaine": "2026-12-28",
  "matchs": [
   {
@@ -5437,7 +5437,9 @@
      }
     }
    ],
-   "ecartees": [],
+   "ecartees": [
+    "London Perrantes : Incertain (diminué, présence pas sûre) (Bundesliga (Allemagne))"
+   ],
    "note": "Absents : un joueur régulier qui a manqué le dernier match est retiré (pas de liste officielle).",
    "joueurs": [
     {
@@ -5445,7 +5447,7 @@
      "equipe": "Science City Jena",
      "code": "JEN",
      "poste": "G",
-     "statut": "",
+     "statut": "Incertain (diminué, présence pas sûre)",
      "jouer": 99,
      "minutes": 31.4,
      "prevu": [
@@ -6609,7 +6611,7 @@
      "equipe": "Science City Jena",
      "code": "JEN",
      "poste": "C",
-     "statut": "",
+     "statut": "Incertain (diminué, présence pas sûre)",
      "jouer": 92,
      "minutes": 12.8,
      "prevu": [
@@ -6913,7 +6915,7 @@
      "equipe": "Science City Jena",
      "code": "JEN",
      "poste": "G",
-     "statut": "Absent au dernier match",
+     "statut": "Incertain (grippe, absent le 27/12)",
      "jouer": 64,
      "minutes": 11.6,
      "prevu": [
@@ -9063,99 +9065,6 @@
     ],
     "joueurs": [
      {
-      "nom": "London Perrantes",
-      "equipe": "Science City Jena",
-      "moyennes": [
-       14.31,
-       3.22,
-       6.09,
-       2.02
-      ],
-      "paliers": [
-       [
-        15,
-        51.91
-       ],
-       [
-        3,
-        63.07
-       ],
-       [
-        5,
-        70.21
-       ],
-       [
-        2,
-        60.23
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        94.5,
-        77.9,
-        51.9,
-        27.0,
-        9.1,
-        1.8
-       ],
-       [
-        63.1,
-        30.3,
-        9.4,
-        2.2
-       ],
-       [
-        90.0,
-        70.2,
-        43.5,
-        24.2,
-        11.7,
-        3.3
-       ],
-       [
-        85.0,
-        60.2,
-        39.1,
-        20.5,
-        9.8,
-        3.1
-       ]
-      ],
-      "minutes": [
-       30.3,
-       32.0,
-       7,
-       5
-      ],
-      "intervalles": [
-       [
-        9,
-        20,
-        9,
-        18
-       ],
-       [
-        2,
-        7,
-        2,
-        7
-       ],
-       [
-        4,
-        10,
-        4,
-        10
-       ],
-       [
-        1,
-        3,
-        1,
-        3
-       ]
-      ]
-     },
-     {
       "nom": "Sacar Anim",
       "equipe": "Science City Jena",
       "moyennes": [
@@ -9657,82 +9566,6 @@
         2,
         0,
         1
-       ]
-      ]
-     },
-     {
-      "nom": "Alex Herrera",
-      "equipe": "Science City Jena",
-      "moyennes": [
-       4.14,
-       3.46,
-       0.16,
-       0.0
-      ],
-      "paliers": [
-       [
-        5,
-        40.78
-       ],
-       [
-        3,
-        61.99
-       ],
-       [
-        3,
-        0
-       ],
-       [
-        1,
-        0
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        40.8,
-        3.1
-       ],
-       [
-        62.0,
-        35.3,
-        18.3,
-        5.4,
-        1.6
-       ],
-       [],
-       []
-      ],
-      "minutes": [
-       17.2,
-       12.9,
-       10,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        13,
-        0,
-        9
-       ],
-       [
-        0,
-        9,
-        0,
-        6
-       ],
-       [
-        0,
-        1,
-        0,
-        1
-       ],
-       [
-        0,
-        0,
-        0,
-        0
        ]
       ]
      },
@@ -10739,42 +10572,31 @@
       ]
      }
     ],
-    "published": "2026-12-29T11:23:04Z"
+    "published": "2026-12-29T13:28:05Z"
    },
    "absents": [
     {
      "equipe": "Science City Jena",
      "joueur": "Jemarl Baker Jr.",
-     "statut": "Absent au dernier match"
+     "statut": "Incertain (grippe, absent le 27/12)"
     },
     {
      "equipe": "Science City Jena",
      "joueur": "Isaiah Moses",
      "statut": "Absent au dernier match"
+    },
+    {
+     "equipe": "Science City Jena",
+     "joueur": "London Perrantes",
+     "statut": "Incertain (diminué, présence pas sûre)"
+    },
+    {
+     "equipe": "Science City Jena",
+     "joueur": "Alex Herrera",
+     "statut": "Incertain (diminué, présence pas sûre)"
     }
    ],
    "fun2": [
-    {
-     "joueur": "London Perrantes",
-     "equipe": "Science City Jena",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 77.9
-    },
-    {
-     "joueur": "London Perrantes",
-     "equipe": "Science City Jena",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 90.0
-    },
-    {
-     "joueur": "London Perrantes",
-     "equipe": "Science City Jena",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 85.0
-    },
     {
      "joueur": "Sacar Anim",
      "equipe": "Science City Jena",
@@ -45013,7 +44835,7 @@
       ]
      }
     ],
-    "published": "2026-12-29T11:23:04Z"
+    "published": "2026-12-29T13:28:05Z"
    },
    "absents": [
     {
@@ -78647,7 +78469,9 @@
      }
     }
    ],
-   "ecartees": [],
+   "ecartees": [
+    "London Perrantes : Incertain (diminué, présence pas sûre) (Bundesliga (Allemagne))"
+   ],
    "note": "Absents : un joueur régulier qui a manqué le dernier match est retiré (pas de liste officielle).",
    "joueurs": [
     {
@@ -80544,7 +80368,7 @@
      "equipe": "Science City Jena",
      "code": "JEN",
      "poste": "G",
-     "statut": "",
+     "statut": "Incertain (diminué, présence pas sûre)",
      "jouer": 98,
      "minutes": 31.3,
      "prevu": [
@@ -81564,7 +81388,7 @@
      "equipe": "Science City Jena",
      "code": "JEN",
      "poste": "C",
-     "statut": "",
+     "statut": "Incertain (diminué, présence pas sûre)",
      "jouer": 91,
      "minutes": 12.6,
      "prevu": [
@@ -82024,7 +81848,7 @@
      "equipe": "Science City Jena",
      "code": "JEN",
      "poste": "G",
-     "statut": "Absent au dernier match",
+     "statut": "Incertain (grippe, absent le 27/12)",
      "jouer": 55,
      "minutes": 10.4,
      "prevu": [
@@ -83282,100 +83106,6 @@
       ]
      },
      {
-      "nom": "London Perrantes",
-      "equipe": "Science City Jena",
-      "moyennes": [
-       14.45,
-       3.15,
-       6.09,
-       2.02
-      ],
-      "paliers": [
-       [
-        15,
-        51.54
-       ],
-       [
-        3,
-        61.6
-       ],
-       [
-        5,
-        68.66
-       ],
-       [
-        2,
-        59.56
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        95.3,
-        77.7,
-        51.5,
-        25.8,
-        9.0,
-        2.4
-       ],
-       [
-        61.6,
-        29.6,
-        10.3,
-        2.2
-       ],
-       [
-        89.7,
-        68.7,
-        44.3,
-        23.4,
-        12.6,
-        5.1,
-        1.6
-       ],
-       [
-        84.1,
-        59.6,
-        41.1,
-        20.9,
-        8.6,
-        4.4
-       ]
-      ],
-      "minutes": [
-       30.3,
-       32.0,
-       7,
-       5
-      ],
-      "intervalles": [
-       [
-        9,
-        20,
-        9,
-        18
-       ],
-       [
-        2,
-        7,
-        2,
-        7
-       ],
-       [
-        4,
-        10,
-        4,
-        10
-       ],
-       [
-        1,
-        3,
-        1,
-        3
-       ]
-      ]
-     },
-     {
       "nom": "Sacar Anim",
       "equipe": "Science City Jena",
       "moyennes": [
@@ -83880,82 +83610,6 @@
       ]
      },
      {
-      "nom": "Alex Herrera",
-      "equipe": "Science City Jena",
-      "moyennes": [
-       4.23,
-       3.36,
-       0.12,
-       0.0
-      ],
-      "paliers": [
-       [
-        5,
-        43.0
-       ],
-       [
-        3,
-        61.05
-       ],
-       [
-        3,
-        0
-       ],
-       [
-        1,
-        0
-       ]
-      ],
-      "five": "probable",
-      "echelle": [
-       [
-        43.0,
-        6.8
-       ],
-       [
-        61.0,
-        32.8,
-        13.8,
-        5.1,
-        2.6
-       ],
-       [],
-       []
-      ],
-      "minutes": [
-       17.2,
-       12.9,
-       10,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        13,
-        0,
-        9
-       ],
-       [
-        0,
-        9,
-        0,
-        6
-       ],
-       [
-        0,
-        1,
-        0,
-        1
-       ],
-       [
-        0,
-        0,
-        0,
-        0
-       ]
-      ]
-     },
-     {
       "nom": "Raphael Falkenthal",
       "equipe": "Science City Jena",
       "moyennes": [
@@ -84117,7 +83771,7 @@
       ]
      }
     ],
-    "published": "2026-12-29T11:23:04Z"
+    "published": "2026-12-29T13:28:05Z"
    },
    "absents": [
     {
@@ -84133,12 +83787,22 @@
     {
      "equipe": "Science City Jena",
      "joueur": "Jemarl Baker Jr.",
-     "statut": "Absent au dernier match"
+     "statut": "Incertain (grippe, absent le 27/12)"
     },
     {
      "equipe": "Science City Jena",
      "joueur": "Isaiah Moses",
      "statut": "Absent au dernier match"
+    },
+    {
+     "equipe": "Science City Jena",
+     "joueur": "London Perrantes",
+     "statut": "Incertain (diminué, présence pas sûre)"
+    },
+    {
+     "equipe": "Science City Jena",
+     "joueur": "Alex Herrera",
+     "statut": "Incertain (diminué, présence pas sûre)"
     }
    ],
    "fun2": [
@@ -84190,27 +83854,6 @@
      "stat": "trois-points",
      "ligne": 0.5,
      "chance": 81.2
-    },
-    {
-     "joueur": "London Perrantes",
-     "equipe": "Science City Jena",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 77.7
-    },
-    {
-     "joueur": "London Perrantes",
-     "equipe": "Science City Jena",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 89.7
-    },
-    {
-     "joueur": "London Perrantes",
-     "equipe": "Science City Jena",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 84.1
     },
     {
      "joueur": "Sacar Anim",
