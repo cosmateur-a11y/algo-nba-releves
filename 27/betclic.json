@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T19:38Z",
- "lu_paris": "29/12 20h38",
+ "lu_utc": "2026-12-29T19:40Z",
+ "lu_paris": "29/12 20h40",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 01:00 PM ET + ESPN",
  "matchs": [
@@ -32688,12 +32688,12 @@
    "match": "ZAL@PAR",
    "tipoff_utc": "2026-12-29T19:45Z",
    "score_m20": [
-    86.2,
-    87.1
+    85.8,
+    87.3
    ],
    "score_moteur": [
-    87.5,
-    85.8
+    86.5,
+    86.6
    ],
    "force": 1.9,
    "lignes": [],
@@ -32706,11 +32706,11 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 92.5,
-     "cote_mini": 1.08,
+     "chance": 94.5,
+     "cote_mini": 1.06,
      "ev": null,
-     "moyenne": 7.19,
-     "minutes": 18.2,
+     "moyenne": 7.06,
+     "minutes": 18.3,
      "poste": "C",
      "rang_poste": 14,
      "sur": 20,
@@ -32730,45 +32730,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 79.8,
-      "cote_mini": 1.25,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Jonas Valanciunas",
-     "equipe": "Zalgiris Kaunas",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 90.7,
-     "cote_mini": 1.1,
-     "ev": null,
-     "moyenne": 10.89,
-     "minutes": 18.2,
-     "poste": "C",
-     "rang_poste": 17,
-     "sur": 20,
-     "forme5": 14.0,
-     "moy20": 12.32,
-     "min20": 20.3,
-     "defense": [
-      1,
-      3,
-      17
-     ],
-     "couleurs": [
-      "rouge",
-      "rouge",
-      "vert"
-     ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 62.7,
-      "cote_mini": 1.6,
+      "chance": 75.7,
+      "cote_mini": 1.32,
       "tout_vert": false
      }
     },
@@ -32780,11 +32743,11 @@
      "bookmaker": "Winamax",
      "ligne": 9.5,
      "cote": null,
-     "chance": 87.7,
-     "cote_mini": 1.14,
+     "chance": 89.4,
+     "cote_mini": 1.12,
      "ev": null,
-     "moyenne": 16.91,
-     "minutes": 28.9,
+     "moyenne": 17.24,
+     "minutes": 29.2,
      "poste": "G",
      "rang_poste": 12,
      "sur": 20,
@@ -32804,89 +32767,87 @@
      "monter": {
       "ligne": 14.5,
       "cote": null,
-      "chance": 65.8,
-      "cote_mini": 1.52,
+      "chance": 66.4,
+      "cote_mini": 1.51,
       "tout_vert": false
      }
     },
     {
-     "joueur": "Carlik Jones",
-     "equipe": "KK Partizan",
-     "stat": "passes",
+     "joueur": "Jonas Valanciunas",
+     "equipe": "Zalgiris Kaunas",
+     "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 2.5,
+     "ligne": 4.5,
      "cote": null,
-     "chance": 87.7,
+     "chance": 87.8,
      "cote_mini": 1.14,
      "ev": null,
-     "moyenne": 5.38,
-     "minutes": 28.9,
-     "poste": "G",
-     "rang_poste": 12,
+     "moyenne": 10.75,
+     "minutes": 18.3,
+     "poste": "C",
+     "rang_poste": 17,
      "sur": 20,
-     "forme5": 6.8,
-     "moy20": 6.05,
-     "min20": 28.5,
+     "forme5": 14.0,
+     "moy20": 12.32,
+     "min20": 20.3,
      "defense": [
-      12,
-      5,
-      18
+      1,
+      3,
+      17
      ],
      "couleurs": [
-      "orange",
+      "rouge",
       "rouge",
       "vert"
      ],
      "monter": {
-      "ligne": 4.5,
+      "ligne": 9.5,
       "cote": null,
-      "chance": 62.9,
-      "cote_mini": 1.59,
+      "chance": 60.2,
+      "cote_mini": 1.66,
       "tout_vert": false
      }
     },
     {
-     "joueur": "Azuolas Tubelis",
-     "equipe": "Zalgiris Kaunas",
-     "stat": "rebonds",
+     "joueur": "Kyle Allman",
+     "equipe": "KK Partizan",
+     "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 2.5,
+     "ligne": 4.5,
      "cote": null,
-     "chance": 87.3,
+     "chance": 87.2,
      "cote_mini": 1.15,
      "ev": null,
-     "moyenne": 5.04,
-     "minutes": 23.9,
-     "poste": "F",
+     "moyenne": 10.06,
+     "minutes": 19.3,
+     "poste": "G",
      "rang_poste": 12,
      "sur": 20,
-     "forme5": 6.8,
-     "moy20": 6.0,
-     "min20": 24.3,
+     "forme5": 13.6,
+     "moy20": 9.07,
+     "min20": 19.7,
      "defense": [
-      17,
       12,
-      14
+      11,
+      18
      ],
      "couleurs": [
-      "vert",
+      "orange",
       "orange",
       "vert"
      ],
      "monter": {
-      "ligne": 4.5,
+      "ligne": 9.5,
       "cote": null,
-      "chance": 58.5,
-      "cote_mini": 1.71,
+      "chance": 55.5,
+      "cote_mini": 1.8,
       "tout_vert": false
      }
     }
    ],
-   "ecartees": [
-    "Lamar Stevens : Incertain (décidé au dernier moment) (Euroligue)"
-   ],
+   "ecartees": [],
    "note": "Absents : un joueur régulier qui a manqué le dernier match est retiré (pas de liste officielle).",
    "releve": {
     "ligue": "EL",
@@ -32896,62 +32857,64 @@
     ],
     "tipoff_utc": "2026-12-29T19:45Z",
     "M20": [
-     86.2,
-     87.1
+     85.8,
+     87.3
     ],
     "attaque_defense": [
-     86.2,
-     87.1
+     85.8,
+     87.3
     ],
     "joueurs": [
      {
       "nom": "Dustin Sleva",
       "equipe": "Zalgiris Kaunas",
       "moyennes": [
-       5.77,
-       3.44,
+       5.71,
+       3.37,
        0.78,
-       0.92
+       0.88
       ],
       "paliers": [
        [
         5,
-        62.41
+        59.48
        ],
        [
         3,
-        62.61
+        63.62
        ],
        [
         3,
-        7.55
+        9.57
        ],
        [
         1,
-        59.91
+        58.88
        ]
       ],
       "five": "",
       "echelle": [
        [
-        62.4,
-        19.6,
-        3.7
+        59.5,
+        21.2,
+        6.1,
+        1.8
        ],
        [
-        62.6,
-        38.3,
-        14.0,
-        2.9
-       ],
-       [
-        7.5
-       ],
-       [
-        59.9,
-        31.4,
-        12.8,
+        63.6,
+        33.8,
+        15.6,
         4.6
+       ],
+       [
+        9.6
+       ],
+       [
+        58.9,
+        29.4,
+        12.5,
+        5.7,
+        1.9
        ]
       ],
       "minutes": [
@@ -32991,50 +32954,48 @@
       "nom": "Edgaras Ulanovas",
       "equipe": "Zalgiris Kaunas",
       "moyennes": [
-       3.29,
-       1.6,
-       0.73,
-       0.28
+       3.39,
+       1.62,
+       0.66,
+       0.31
       ],
       "paliers": [
        [
         5,
-        32.63
+        37.42
        ],
        [
         3,
-        30.64
+        29.11
        ],
        [
         3,
-        6.28
+        7.58
        ],
        [
         1,
-        26.76
+        32.39
        ]
       ],
       "five": "",
       "echelle": [
        [
-        32.6,
-        6.3,
-        1.6
+        37.4,
+        5.4
        ],
        [
-        30.6,
-        11.8,
-        3.9
+        29.1,
+        11.5,
+        5.4,
+        2.8
        ],
        [
-        6.3,
-        1.6
+        7.6
        ],
        [
-        26.8,
-        10.7,
-        5.8,
-        1.6
+        32.4,
+        9.2,
+        2.8
        ]
       ],
       "minutes": [
@@ -33074,55 +33035,55 @@
       "nom": "Sterling Brown",
       "equipe": "Zalgiris Kaunas",
       "moyennes": [
-       7.52,
-       2.66,
-       1.7,
-       1.32
+       7.54,
+       2.59,
+       1.69,
+       1.34
       ],
       "paliers": [
        [
         5,
-        72.58
+        72.19
        ],
        [
         3,
-        54.09
+        52.33
        ],
        [
         3,
-        31.38
+        30.85
        ],
        [
         1,
-        68.71
+        66.52
        ]
       ],
       "five": "probable",
       "echelle": [
        [
-        72.6,
-        38.3,
-        15.6,
-        5.7,
+        72.2,
+        36.1,
+        16.2,
+        6.9,
         1.6
        ],
        [
-        54.1,
-        20.6,
-        5.7,
+        52.3,
+        20.5,
+        5.8
+       ],
+       [
+        30.8,
+        7.2,
         1.6
        ],
        [
-        31.4,
-        8.0,
+        66.5,
+        44.5,
+        24.7,
+        12.7,
+        6.1,
         1.6
-       ],
-       [
-        68.7,
-        43.2,
-        23.8,
-        11.0,
-        4.5
        ]
       ],
       "minutes": [
@@ -33162,54 +33123,55 @@
       "nom": "Jonas Valanciunas",
       "equipe": "Zalgiris Kaunas",
       "moyennes": [
-       10.89,
-       7.19,
-       1.03,
-       0.08
+       10.75,
+       7.06,
+       1.04,
+       0.1
       ],
       "paliers": [
        [
         10,
-        62.66
+        60.19
        ],
        [
         7,
-        59.04
+        55.28
        ],
        [
         3,
-        13.98
+        14.41
        ],
        [
         1,
-        12.13
+        11.22
        ]
       ],
       "five": "probable",
       "echelle": [
        [
-        90.7,
-        62.7,
-        27.2,
-        8.3,
+        87.8,
+        60.2,
+        29.3,
+        10.1,
+        1.9
+       ],
+       [
+        94.5,
+        75.7,
+        55.3,
+        36.3,
+        21.8,
+        12.8,
+        5.3
+       ],
+       [
+        14.4,
         1.6
        ],
        [
-        92.5,
-        79.8,
-        59.0,
-        36.8,
-        21.6,
-        9.6,
-        4.9
-       ],
-       [
-        14.0,
-        1.6
-       ],
-       [
-        12.1,
-        3.3
+        11.2,
+        6.0,
+        2.3
        ]
       ],
       "minutes": [
@@ -33249,49 +33211,49 @@
       "nom": "Keenan Evans",
       "equipe": "Zalgiris Kaunas",
       "moyennes": [
-       5.56,
-       1.21,
-       3.14,
-       0.54
+       5.59,
+       1.17,
+       3.11,
+       0.51
       ],
       "paliers": [
        [
         5,
-        57.22
+        59.64
        ],
        [
         3,
-        19.74
+        18.45
        ],
        [
         3,
-        61.69
+        61.57
        ],
        [
         1,
-        47.22
+        46.85
        ]
       ],
       "five": "",
       "echelle": [
        [
-        57.2,
-        20.9,
+        59.6,
+        21.6,
         2.2
        ],
        [
-        19.7,
-        1.6
+        18.4,
+        2.0
        ],
        [
-        61.7,
-        28.1,
-        8.4,
-        2.9
+        61.6,
+        29.1,
+        7.4,
+        1.9
        ],
        [
-        47.2,
-        17.4,
+        46.9,
+        14.6,
         3.4
        ]
       ],
@@ -33332,53 +33294,53 @@
       "nom": "Nigel Williams-Goss",
       "equipe": "Zalgiris Kaunas",
       "moyennes": [
-       6.07,
-       1.28,
-       3.78,
-       0.66
+       6.02,
+       1.26,
+       3.76,
+       0.69
       ],
       "paliers": [
        [
         5,
-        63.52
+        62.41
        ],
        [
         3,
-        24.88
+        25.95
        ],
        [
         3,
-        71.1
+        71.41
        ],
        [
         1,
-        50.3
+        50.89
        ]
       ],
       "five": "probable",
       "echelle": [
        [
-        63.5,
-        29.0,
+        62.4,
+        28.1,
         10.2,
         2.2
        ],
        [
-        24.9,
-        7.0,
-        1.6
+        25.9,
+        8.6,
+        3.1
        ],
        [
-        71.1,
+        71.4,
         39.8,
-        14.3,
-        4.7
+        13.7,
+        3.5
        ],
        [
-        50.3,
-        22.7,
-        6.3,
-        2.6
+        50.9,
+        21.0,
+        11.3,
+        3.0
        ]
       ],
       "minutes": [
@@ -33418,50 +33380,52 @@
       "nom": "Marius Grigonis",
       "equipe": "Zalgiris Kaunas",
       "moyennes": [
-       7.92,
-       1.53,
-       1.35,
-       1.18
+       7.93,
+       1.49,
+       1.37,
+       1.16
       ],
       "paliers": [
        [
         5,
-        74.61
+        74.59
        ],
        [
         3,
-        26.98
+        26.03
        ],
        [
         3,
-        23.76
+        20.61
        ],
        [
         1,
-        68.61
+        68.43
        ]
       ],
       "five": "probable",
       "echelle": [
        [
         74.6,
-        36.3,
-        9.8,
+        37.3,
+        11.8,
         2.3
        ],
        [
-        27.0,
-        6.0
+        26.0,
+        5.7,
+        1.7
        ],
        [
-        23.8,
-        3.9
+        20.6,
+        3.5
        ],
        [
-        68.6,
-        40.9,
-        19.2,
-        4.0
+        68.4,
+        38.0,
+        18.2,
+        8.0,
+        2.8
        ]
       ],
       "minutes": [
@@ -33501,46 +33465,47 @@
       "nom": "Deividas Sirvydis",
       "equipe": "Zalgiris Kaunas",
       "moyennes": [
-       2.63,
-       1.27,
-       0.41,
-       0.59
+       2.52,
+       1.16,
+       0.43,
+       0.55
       ],
       "paliers": [
        [
         5,
-        27.07
+        26.16
        ],
        [
         3,
-        19.01
+        17.96
        ],
        [
         3,
-        3.12
+        2.49
        ],
        [
         1,
-        48.9
+        44.2
        ]
       ],
       "five": "",
       "echelle": [
        [
-        27.1,
+        26.2,
         3.1
        ],
        [
-        19.0,
+        18.0,
+        1.8
+       ],
+       [
         2.5
        ],
        [
-        3.1
-       ],
-       [
-        48.9,
-        19.0,
-        6.4
+        44.2,
+        20.0,
+        6.4,
+        1.8
        ]
       ],
       "minutes": [
@@ -33580,19 +33545,19 @@
       "nom": "Marek Blaževič",
       "equipe": "Zalgiris Kaunas",
       "moyennes": [
-       3.04,
-       2.54,
-       0.35,
+       2.98,
+       2.44,
+       0.36,
        0.0
       ],
       "paliers": [
        [
         5,
-        26.08
+        25.03
        ],
        [
         3,
-        51.72
+        47.8
        ],
        [
         3,
@@ -33606,13 +33571,13 @@
       "five": "",
       "echelle": [
        [
-        26.1,
-        2.0
+        25.0,
+        2.1
        ],
        [
-        51.7,
-        18.9,
-        4.3
+        47.8,
+        18.0,
+        5.2
        ],
        [
         1.6
@@ -33656,56 +33621,56 @@
       "nom": "Carsen Edwards",
       "equipe": "Zalgiris Kaunas",
       "moyennes": [
-       15.68,
-       1.36,
+       15.6,
+       1.29,
        2.55,
-       2.14
+       2.15
       ],
       "paliers": [
        [
         15,
-        58.1
+        57.44
        ],
        [
         3,
-        22.04
+        23.71
        ],
        [
         3,
-        51.15
+        50.46
        ],
        [
         2,
-        65.0
+        68.01
        ]
       ],
       "five": "",
       "echelle": [
        [
-        96.6,
-        84.1,
-        58.1,
-        31.5,
-        12.8,
-        2.1
+        96.4,
+        81.5,
+        57.4,
+        30.7,
+        14.8,
+        4.5
        ],
        [
-        22.0,
-        2.9
-       ],
-       [
-        51.2,
-        20.6,
-        6.6,
+        23.7,
+        5.1,
         1.7
        ],
        [
-        88.1,
-        65.0,
-        43.5,
-        24.0,
-        10.1,
-        4.7
+        50.5,
+        21.1,
+        5.5
+       ],
+       [
+        86.4,
+        68.0,
+        46.4,
+        19.8,
+        9.7,
+        3.3
        ]
       ],
       "minutes": [
@@ -33745,53 +33710,52 @@
       "nom": "Azuolas Tubelis",
       "equipe": "Zalgiris Kaunas",
       "moyennes": [
-       12.93,
-       5.04,
-       0.81,
-       0.5
+       12.98,
+       4.9,
+       0.76,
+       0.49
       ],
       "paliers": [
        [
         10,
-        73.78
+        72.5
        ],
        [
         5,
-        58.46
+        57.1
        ],
        [
         3,
-        9.61
+        8.39
        ],
        [
         1,
-        43.57
+        41.23
        ]
       ],
       "five": "probable",
       "echelle": [
        [
-        94.1,
-        73.8,
-        41.1,
-        19.0,
-        3.5
+        96.0,
+        72.5,
+        42.7,
+        17.0,
+        4.2
        ],
        [
-        87.3,
-        58.5,
-        31.2,
-        13.9,
-        3.9
+        81.8,
+        57.1,
+        30.9,
+        13.8,
+        1.8
        ],
        [
-        9.6,
-        1.6
+        8.4
        ],
        [
-        43.6,
-        16.6,
-        2.9
+        41.2,
+        17.8,
+        4.8
        ]
       ],
       "minutes": [
@@ -33831,60 +33795,61 @@
       "nom": "Carlik Jones",
       "equipe": "KK Partizan",
       "moyennes": [
-       16.91,
-       3.56,
-       5.38,
-       1.19
+       17.24,
+       3.81,
+       5.29,
+       1.23
       ],
       "paliers": [
        [
         15,
-        65.8
+        66.42
        ],
        [
         3,
-        67.28
+        67.5
        ],
        [
         5,
-        62.9
+        59.02
        ],
        [
         1,
-        68.79
+        69.62
        ]
       ],
       "five": "probable",
       "echelle": [
        [
-        97.0,
-        87.7,
-        65.8,
-        38.3,
-        18.1,
-        4.9
+        98.7,
+        89.4,
+        66.4,
+        39.5,
+        19.3,
+        6.3,
+        1.6
        ],
        [
-        67.3,
-        35.1,
-        13.7,
+        67.5,
+        40.0,
+        21.2,
         6.7,
-        1.6
-       ],
-       [
-        87.7,
-        62.9,
-        36.2,
-        17.5,
-        7.7,
-        1.6
-       ],
-       [
-        68.8,
-        40.4,
-        18.6,
-        6.4,
         2.1
+       ],
+       [
+        82.8,
+        59.0,
+        34.6,
+        20.3,
+        8.8,
+        3.6
+       ],
+       [
+        69.6,
+        39.7,
+        20.4,
+        8.1,
+        2.9
        ]
       ],
       "minutes": [
@@ -33921,135 +33886,53 @@
       ]
      },
      {
-      "nom": "Antonio Reeves",
-      "equipe": "KK Partizan",
-      "moyennes": [
-       3.8,
-       0.76,
-       0.4,
-       0.64
-      ],
-      "paliers": [
-       [
-        5,
-        42.82
-       ],
-       [
-        3,
-        12.63
-       ],
-       [
-        3,
-        2.57
-       ],
-       [
-        1,
-        50.38
-       ]
-      ],
-      "five": "",
-      "echelle": [
-       [
-        42.8,
-        8.1,
-        2.0
-       ],
-       [
-        12.6,
-        1.8
-       ],
-       [
-        2.6
-       ],
-       [
-        50.4,
-        21.6,
-        6.4,
-        1.8
-       ]
-      ],
-      "minutes": [
-       15.3,
-       12.7,
-       8,
-       5
-      ],
-      "intervalles": [
-       [
-        0,
-        13,
-        0,
-        7
-       ],
-       [
-        0,
-        3,
-        0,
-        1
-       ],
-       [
-        0,
-        4,
-        0,
-        0
-       ],
-       [
-        0,
-        2,
-        0,
-        1
-       ]
-      ]
-     },
-     {
       "nom": "Tonye Jekiri",
       "equipe": "KK Partizan",
       "moyennes": [
-       6.42,
-       3.48,
-       1.02,
-       0.04
+       7.02,
+       3.86,
+       1.18,
+       0.02
       ],
       "paliers": [
        [
         5,
-        63.88
+        69.66
        ],
        [
         3,
-        61.76
+        66.74
        ],
        [
         3,
-        15.63
+        19.73
        ],
        [
         1,
-        7.99
+        5.31
        ]
       ],
       "five": "",
       "echelle": [
        [
-        63.9,
-        28.0,
-        9.2,
-        2.9
+        69.7,
+        35.2,
+        11.9,
+        1.7
        ],
        [
-        61.8,
-        36.4,
-        18.7,
-        8.0,
-        3.8
+        66.7,
+        42.1,
+        21.7,
+        9.1,
+        4.1
        ],
        [
-        15.6,
-        2.5
+        19.7,
+        3.2
        ],
        [
-        8.0,
-        1.6
+        5.3
        ]
       ],
       "minutes": [
@@ -34089,52 +33972,56 @@
       "nom": "Alessandro Pajola",
       "equipe": "KK Partizan",
       "moyennes": [
-       5.88,
-       2.28,
-       3.63,
-       1.12
+       6.44,
+       2.57,
+       3.78,
+       1.19
       ],
       "paliers": [
        [
         5,
-        63.06
+        64.9
        ],
        [
         3,
-        44.63
+        49.27
        ],
        [
         3,
-        70.17
+        70.09
        ],
        [
         1,
-        69.53
+        70.96
        ]
       ],
       "five": "",
       "echelle": [
        [
-        63.1,
-        22.2,
-        3.7
+        64.9,
+        29.1,
+        8.2,
+        1.9
        ],
        [
-        44.6,
-        17.9,
-        4.9
+        49.3,
+        22.3,
+        9.0,
+        1.6
        ],
        [
-        70.2,
-        37.3,
-        12.1,
-        3.6
+        70.1,
+        39.5,
+        17.3,
+        5.7,
+        1.6
        ],
        [
-        69.5,
-        38.0,
-        15.4,
-        4.9
+        71.0,
+        40.9,
+        17.3,
+        5.2,
+        1.6
        ]
       ],
       "minutes": [
@@ -34174,51 +34061,53 @@
       "nom": "Derek Willis",
       "equipe": "KK Partizan",
       "moyennes": [
-       4.53,
-       2.43,
-       0.99,
+       5.16,
+       2.78,
+       1.09,
        0.96
       ],
       "paliers": [
        [
         5,
-        49.48
+        51.93
        ],
        [
         3,
-        48.17
+        52.03
        ],
        [
         3,
-        19.38
+        23.22
        ],
        [
         1,
-        63.75
+        63.48
        ]
       ],
       "five": "",
       "echelle": [
        [
-        49.5,
-        15.9,
-        3.0
+        51.9,
+        23.4,
+        6.6,
+        1.8
        ],
        [
-        48.2,
-        19.7,
-        6.0,
-        1.6
+        52.0,
+        29.3,
+        13.1,
+        3.1
        ],
        [
-        19.4,
-        3.2
+        23.2,
+        7.0,
+        1.7
        ],
        [
-        63.7,
-        31.7,
-        13.7,
-        3.8
+        63.5,
+        32.4,
+        13.5,
+        3.1
        ]
       ],
       "minutes": [
@@ -34258,51 +34147,52 @@
       "nom": "Robert Franks",
       "equipe": "KK Partizan",
       "moyennes": [
-       5.37,
-       3.32,
-       1.0,
-       0.66
+       5.74,
+       3.52,
+       1.13,
+       0.74
       ],
       "paliers": [
        [
         5,
-        57.56
+        59.56
        ],
        [
         3,
-        62.15
+        67.42
        ],
        [
         3,
-        14.83
+        19.78
        ],
        [
         1,
-        50.69
+        54.68
        ]
       ],
       "five": "probable",
       "echelle": [
        [
-        57.6,
-        20.2,
-        5.6
-       ],
-       [
-        62.1,
-        33.3,
-        14.1,
-        3.2
-       ],
-       [
-        14.8,
+        59.6,
+        27.0,
+        7.3,
         1.9
        ],
        [
-        50.7,
-        20.9,
+        67.4,
+        36.1,
+        16.3,
+        4.4
+       ],
+       [
+        19.8,
+        2.0
+       ],
+       [
+        54.7,
+        25.1,
         8.1,
-        4.0
+        2.6
        ]
       ],
       "minutes": [
@@ -34342,49 +34232,50 @@
       "nom": "Kevarrius Hayes",
       "equipe": "KK Partizan",
       "moyennes": [
-       8.01,
-       3.57,
-       0.75,
+       8.43,
+       3.64,
+       0.83,
        0.02
       ],
       "paliers": [
        [
         5,
-        80.27
+        79.72
        ],
        [
         3,
-        67.97
+        65.6
        ],
        [
         3,
-        8.19
+        11.99
        ],
        [
         1,
-        5.24
+        4.87
        ]
       ],
       "five": "probable",
       "echelle": [
        [
-        80.3,
-        40.6,
-        11.6,
-        2.7
+        79.7,
+        47.2,
+        15.6,
+        3.3
        ],
        [
-        68.0,
-        34.9,
-        15.1,
-        6.3,
-        2.5
+        65.6,
+        37.3,
+        18.5,
+        9.3,
+        3.0
        ],
        [
-        8.2
+        12.0,
+        1.9
        ],
        [
-        5.2
+        4.9
        ]
       ],
       "minutes": [
@@ -34424,53 +34315,55 @@
       "nom": "Kyle Allman",
       "equipe": "KK Partizan",
       "moyennes": [
-       9.6,
-       1.74,
-       2.48,
-       1.02
+       10.06,
+       2.12,
+       2.59,
+       1.1
       ],
       "paliers": [
        [
         10,
-        50.97
+        55.52
        ],
        [
         3,
-        34.59
+        41.82
        ],
        [
         3,
-        50.07
+        50.67
        ],
        [
         1,
-        63.79
+        68.72
        ]
       ],
       "five": "",
       "echelle": [
        [
-        84.6,
-        51.0,
-        22.1,
-        4.8
+        87.2,
+        55.5,
+        23.7,
+        6.3
        ],
        [
-        34.6,
-        8.7,
-        2.4
-       ],
-       [
-        50.1,
-        16.3,
-        3.7
-       ],
-       [
-        63.8,
-        34.0,
-        15.1,
+        41.8,
+        16.4,
         5.3,
-        3.3
+        1.6
+       ],
+       [
+        50.7,
+        20.7,
+        6.6,
+        1.6
+       ],
+       [
+        68.7,
+        37.0,
+        14.0,
+        6.5,
+        2.4
        ]
       ],
       "minutes": [
@@ -34510,52 +34403,54 @@
       "nom": "Ethan Thompson",
       "equipe": "KK Partizan",
       "moyennes": [
-       7.88,
-       2.31,
-       1.26,
-       1.15
+       8.43,
+       2.55,
+       1.44,
+       1.22
       ],
       "paliers": [
        [
         5,
-        74.67
+        74.5
        ],
        [
         3,
-        45.01
+        48.76
        ],
        [
         3,
-        19.0
+        24.8
        ],
        [
         1,
-        67.52
+        66.64
        ]
       ],
       "five": "probable",
       "echelle": [
        [
-        74.7,
-        39.4,
-        13.1,
-        2.2
-       ],
-       [
-        45.0,
-        18.4,
-        7.3
-       ],
-       [
-        19.0,
-        3.1
-       ],
-       [
-        67.5,
-        39.8,
-        17.6,
+        74.5,
+        41.9,
+        20.0,
         6.4,
-        1.6
+        1.9
+       ],
+       [
+        48.8,
+        23.8,
+        9.0,
+        2.3
+       ],
+       [
+        24.8,
+        4.5
+       ],
+       [
+        66.6,
+        40.7,
+        20.4,
+        10.4,
+        4.4
        ]
       ],
       "minutes": [
@@ -34592,7 +34487,7 @@
       ]
      }
     ],
-    "published": "2026-12-29T19:26:04Z"
+    "published": "2026-12-29T19:40:20Z"
    },
    "absents": [
     {
@@ -34673,6 +34568,23 @@
      }
     },
     {
+     "equipe": "Zalgiris Kaunas",
+     "joueur": "Kaodirichi Akobundu",
+     "statut": "Out (non convoqué)",
+     "moy": [
+      1.5,
+      1.5,
+      0.0,
+      5.8
+     ],
+     "manques": 5,
+     "important": false,
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-29T19:26Z"
+     }
+    },
+    {
      "equipe": "KK Partizan",
      "joueur": "Lamar Stevens",
      "statut": "Out (genou)",
@@ -34690,20 +34602,20 @@
      }
     },
     {
-     "equipe": "Zalgiris Kaunas",
-     "joueur": "Kaodirichi Akobundu",
-     "statut": "Out (non convoqué)",
+     "equipe": "KK Partizan",
+     "joueur": "Antonio Reeves",
+     "statut": "Out (pas dans les 12)",
      "moy": [
-      1.5,
-      1.5,
-      0.0,
-      5.8
+      4.1,
+      0.9,
+      0.5,
+      15.2
      ],
-     "manques": 5,
+     "manques": 0,
      "important": false,
      "change": {
       "avant": "présent",
-      "quand": "2026-12-29T19:26Z"
+      "quand": "2026-12-29T19:40Z"
      }
     }
    ],
@@ -34713,70 +34625,70 @@
      "equipe": "Zalgiris Kaunas",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 90.7
+     "chance": 87.8
     },
     {
      "joueur": "Jonas Valanciunas",
      "equipe": "Zalgiris Kaunas",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 92.5
+     "chance": 94.5
     },
     {
      "joueur": "Jonas Valanciunas",
      "equipe": "Zalgiris Kaunas",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 79.8
+     "chance": 75.7
     },
     {
      "joueur": "Carsen Edwards",
      "equipe": "Zalgiris Kaunas",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 84.1
+     "chance": 81.5
     },
     {
      "joueur": "Carsen Edwards",
      "equipe": "Zalgiris Kaunas",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 88.1
+     "chance": 86.4
     },
     {
      "joueur": "Azuolas Tubelis",
      "equipe": "Zalgiris Kaunas",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 87.3
+     "chance": 81.8
     },
     {
      "joueur": "Carlik Jones",
      "equipe": "KK Partizan",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 87.7
+     "chance": 89.4
     },
     {
      "joueur": "Carlik Jones",
      "equipe": "KK Partizan",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 87.7
+     "chance": 82.8
     },
     {
      "joueur": "Kevarrius Hayes",
      "equipe": "KK Partizan",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 80.3
+     "chance": 79.7
     },
     {
      "joueur": "Kyle Allman",
      "equipe": "KK Partizan",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 84.6
+     "chance": 87.2
     }
    ],
    "aide": {
@@ -34806,6 +34718,19 @@
      "Antonio Reeves": -2.7
     }
    },
+   "profite": {
+    "Tonye Jekiri": [
+     [
+      "pts",
+      6.1,
+      10.9,
+      7,
+      "Lamar Stevens",
+      true,
+      "F"
+     ]
+    ]
+   },
    "infos": [
     {
      "joueur": "Antonio Reeves",
@@ -34821,7 +34746,51 @@
      "etat": "absent",
      "motif": "genou, confirmé",
      "hors": false,
-     "quand": "2026-12-29T19:38Z"
+     "quand": "2026-12-29T19:38Z",
+     "effets": {
+      "sens": "plus",
+      "L": [
+       [
+        "Nikola Tanaskovic",
+        "reb",
+        2.7,
+        3.2
+       ],
+       [
+        "Tonye Jekiri",
+        "reb",
+        3.5,
+        3.9
+       ],
+       [
+        "Derek Willis",
+        "reb",
+        2.4,
+        2.8
+       ],
+       [
+        "Nikola Tanaskovic",
+        "pts",
+        4.8,
+        5.6
+       ],
+       [
+        "Derek Willis",
+        "pts",
+        4.5,
+        5.2
+       ]
+      ]
+     },
+     "vus": [
+      [
+       "Tonye Jekiri",
+       "pts",
+       6.1,
+       10.9,
+       7
+      ]
+     ]
     },
     {
      "joueur": "Luca Vildoza",
@@ -38431,110 +38400,115 @@
      "Johnny Furphy": -8.8
     },
     "cran": {
-     "brandoningram": [
-      6.7,
-      13.4,
-      1.2
-     ],
-     "jalenpickett": [
-      5.4,
-      3.9,
-      0.98
-     ],
-     "aarongordon": [
-      10.1,
-      8.8,
-      1.14
-     ],
      "zekennaji": [
       4.2,
       1.2,
       1.7
-     ],
-     "keatonwagler": [
-      6.6,
-      9.2,
-      1.18
-     ],
-     "brooklopez": [
-      6.1,
-      9.0,
-      1.42
-     ],
-     "isaiahjackson": [
-      8.3,
-      4.8,
-      1.44
-     ],
-     "maxstrus": [
-      6.1,
-      7.5,
-      1.11
-     ],
-     "babamiller": [
-      7.1,
-      4.0,
-      1.54
      ],
      "gradeydick": [
       6.8,
       5.3,
       1.2
      ],
+     "babamiller": [
+      7.1,
+      4.0,
+      1.54
+     ],
      "camchristie": [
       7.2,
       2.9,
       0.98
      ],
-     "kobesanders": [
+     "keatonwagler": [
+      6.6,
+      9.2,
+      1.18
+     ],
+     "jalenpickett": [
+      5.4,
+      3.9,
+      0.98
+     ],
+     "isaiahjackson": [
+      8.3,
+      4.8,
+      1.44
+     ],
+     "brandoningram": [
       6.7,
-      5.0,
-      1.11
+      13.4,
+      1.2
+     ],
+     "brooklopez": [
+      6.1,
+      9.0,
+      1.42
+     ],
+     "aarongordon": [
+      10.1,
+      8.8,
+      1.14
      ],
      "yanickonanniederhauser": [
       4.1,
       4.2,
       1.4
      ],
-     "blakewesley": [
-      -9.4,
-      3.3,
-      0.91
+     "maxstrus": [
+      6.1,
+      7.5,
+      1.11
      ],
-     "kellyoubre": [
-      -3.7,
-      10.2,
-      1.47
+     "kobesanders": [
+      6.7,
+      5.0,
+      1.11
      ],
-     "andrewnembhard": [
-      -3.2,
-      10.8,
-      0.97
-     ],
-     "jaracewalker": [
-      -0.1,
+     "jayhuff": [
+      -3.3,
       4.7,
-      1.16
+      1.41
      ],
-     "larrynance": [
-      -2.7,
-      2.9,
-      1.53
+     "bradensmith": [
+      -0.7,
+      3.8,
+      1.06
      ],
-     "jalenslawson": [
-      -3.4,
-      3.1,
-      1.56
+     "obitoppin": [
+      -3.7,
+      7.8,
+      1.42
      ],
      "pascalsiakam": [
       -1.8,
       16.4,
       1.32
      ],
-     "jayhuff": [
-      -3.3,
+     "tjmcconnell": [
+      -3.7,
+      7.2,
+      1.02
+     ],
+     "jaracewalker": [
+      -0.1,
       4.7,
-      1.41
+      1.16
+     ],
+     "kellyoubre": [
+      -3.7,
+      10.2,
+      1.47
+     ],
+     "blakewesley": [
+      -9.4,
+      3.3,
+      0.91
+     ],
+     "larrynance": [
+      -2.7,
+      2.9,
+      1.53
      ],
      "kobebrown": [
       -5.9,
@@ -38546,25 +38520,20 @@
       8.9,
       1.4
      ],
-     "bradensmith": [
-      -0.7,
-      3.8,
-      1.06
-     ],
-     "tjmcconnell": [
-      -3.7,
-      7.2,
-      1.02
-     ],
-     "obitoppin": [
-      -3.7,
-      7.8,
-      1.42
+     "andrewnembhard": [
+      -3.2,
+      10.8,
+      0.97
      ],
      "aaronnesmith": [
       -1.8,
       9.9,
       1.43
+     ],
+     "jalenslawson": [
+      -3.4,
+      3.1,
+      1.56
      ]
     }
    },
@@ -39984,10 +39953,15 @@
      "Jalen Wilson": -4.8
     },
     "cran": {
-     "buddyhield": [
-      -10.2,
-      8.9,
-      1.4
+     "calebwilson": [
+      5.3,
+      15.5,
+      1.16
+     ],
+     "joshgiddey": [
+      -8.7,
+      10.3,
+      1.01
      ],
      "zachcollins": [
       -4.6,
@@ -39999,90 +39973,55 @@
       5.0,
       1.31
      ],
-     "matasbuzelis": [
-      -10.2,
-      11.9,
-      1.42
-     ],
-     "trejones": [
-      -10.2,
-      9.7,
-      1.45
-     ],
-     "isaacokoro": [
-      -10.2,
-      6.5,
-      1.36
-     ],
-     "patrickwilliams": [
-      -10.5,
-      5.4,
-      1.24
-     ],
-     "nicclaxton": [
-      -8.9,
-      5.6,
-      1.64
-     ],
-     "joshgiddey": [
-      -8.7,
-      10.3,
-      1.01
+     "jordanhawkins": [
+      -8.4,
+      5.8,
+      1.15
      ],
      "leonardmiller": [
       0.3,
       4.9,
       1.24
      ],
-     "calebwilson": [
-      5.3,
-      15.5,
-      1.16
+     "matasbuzelis": [
+      -10.2,
+      11.9,
+      1.42
      ],
-     "jordanhawkins": [
-      -8.4,
-      5.8,
-      1.15
+     "patrickwilliams": [
+      -10.5,
+      5.4,
+      1.24
+     ],
+     "trejones": [
+      -10.2,
+      9.7,
+      1.45
      ],
      "normanpowell": [
       1.2,
       15.7,
       1.38
      ],
-     "nickeilalexanderwalker": [
-      9.1,
-      16.6,
-      1.14
+     "buddyhield": [
+      -10.2,
+      8.9,
+      1.4
      ],
-     "luguentzdort": [
-      9.2,
-      8.8,
-      1.25
+     "isaacokoro": [
+      -10.2,
+      6.5,
+      1.36
      ],
-     "rayjdennis": [
-      3.3,
-      4.7,
-      1.02
-     ],
-     "zubyejiofor": [
-      8.8,
-      4.9,
-      1.33
+     "nicclaxton": [
+      -8.9,
+      5.6,
+      1.64
      ],
      "onyekaokongwu": [
       9.1,
       12.2,
       1.33
-     ],
-     "dysondaniels": [
-      9.1,
-      8.0,
-      1.18
-     ],
-     "kingstonflemings": [
-      9.7,
-      8.5,
-      1.15
      ],
      "jocklandale": [
       16.4,
@@ -40094,15 +40033,45 @@
       8.1,
       1.26
      ],
-     "dorianfinneysmith": [
-      10.2,
-      1.1,
-      0.64
+     "rayjdennis": [
+      3.3,
+      4.7,
+      1.02
+     ],
+     "zubyejiofor": [
+      8.8,
+      4.9,
+      1.33
+     ],
+     "nickeilalexanderwalker": [
+      9.1,
+      16.6,
+      1.14
      ],
      "cjmccollum": [
       21.1,
       12.2,
       1.19
+     ],
+     "dysondaniels": [
+      9.1,
+      8.0,
+      1.18
+     ],
+     "luguentzdort": [
+      9.2,
+      8.8,
+      1.25
+     ],
+     "kingstonflemings": [
+      9.7,
+      8.5,
+      1.15
+     ],
+     "dorianfinneysmith": [
+      10.2,
+      1.1,
+      0.64
      ]
     }
    },
@@ -41422,55 +41391,40 @@
      "Hannes Steinbach": 2.0
     },
     "cran": {
-     "jevoncarter": [
-      11.7,
-      3.6,
-      1.19
-     ],
-     "jaserichardson": [
-      17.3,
-      4.8,
-      0.9
-     ],
-     "jalensuggs": [
-      12.7,
-      11.2,
-      1.2
-     ],
-     "anthonyblack": [
-      11.8,
-      10.3,
-      1.24
-     ],
-     "alexmorales": [
-      13.2,
-      1.4,
-      1.14
-     ],
-     "wendellcarter": [
-      12.5,
-      8.2,
-      1.32
+     "colincastleton": [
+      9.4,
+      1.3,
+      1.67
      ],
      "jamalcain": [
       15.1,
       3.1,
       1.3
      ],
+     "wendellcarter": [
+      12.5,
+      8.2,
+      1.32
+     ],
+     "alexmorales": [
+      13.2,
+      1.4,
+      1.14
+     ],
+     "jaserichardson": [
+      17.3,
+      4.8,
+      0.9
+     ],
+     "anthonyblack": [
+      11.8,
+      10.3,
+      1.24
+     ],
      "desmondbane": [
       11.8,
       13.9,
       1.47
-     ],
-     "kevinporter": [
-      8.4,
-      8.5,
-      1.43
-     ],
-     "colincastleton": [
-      9.4,
-      1.3,
-      1.67
      ],
      "nikolavucevic": [
       11.2,
@@ -41482,35 +41436,75 @@
       10.7,
       1.29
      ],
-     "brandonmiller": [
-      2.5,
-      16.9,
-      1.14
+     "jevoncarter": [
+      11.7,
+      3.6,
+      1.19
      ],
-     "nazreid": [
-      1.1,
-      16.8,
-      1.09
+     "kevinporter": [
+      8.4,
+      8.5,
+      1.43
+     ],
+     "jalensuggs": [
+      12.7,
+      11.2,
+      1.2
      ],
      "graysonallen": [
       4.7,
       9.7,
       1.39
      ],
-     "christiananderson": [
-      -0.0,
-      6.1,
-      1.38
+     "hannessteinbach": [
+      -2.1,
+      3.1,
+      1.35
      ],
      "grantwilliams": [
       1.8,
       6.7,
       1.2
      ],
+     "nazreid": [
+      1.1,
+      16.8,
+      1.09
+     ],
+     "christiananderson": [
+      -0.0,
+      6.1,
+      1.38
+     ],
+     "brandonmiller": [
+      2.5,
+      16.9,
+      1.14
+     ],
+     "liammcneeley": [
+      3.9,
+      3.1,
+      0.9
+     ],
      "tidjanesalaun": [
       0.4,
       3.5,
       1.52
+     ],
+     "moussadiabate": [
+      6.3,
+      6.5,
+      1.57
+     ],
+     "sionjames": [
+      -0.4,
+      4.4,
+      1.1
+     ],
+     "dennisschroder": [
+      8.7,
+      8.1,
+      1.19
      ],
      "royceoneale": [
       1.8,
@@ -41521,31 +41515,6 @@
       0.3,
       3.0,
       1.61
-     ],
-     "dennisschroder": [
-      8.7,
-      8.1,
-      1.19
-     ],
-     "sionjames": [
-      -0.4,
-      4.4,
-      1.1
-     ],
-     "liammcneeley": [
-      3.9,
-      3.1,
-      0.9
-     ],
-     "hannessteinbach": [
-      -2.1,
-      3.1,
-      1.35
-     ],
-     "moussadiabate": [
-      6.3,
-      6.5,
-      1.57
      ]
     }
    },
@@ -42277,21 +42246,6 @@
      "Nikola Topic": 7.4
     },
     "cran": {
-     "tylerherro": [
-      22.3,
-      15.9,
-      1.27
-     ],
-     "kelelware": [
-      11.9,
-      10.8,
-      1.27
-     ],
-     "ajgreen": [
-      12.6,
-      5.5,
-      1.25
-     ],
      "petenance": [
       7.2,
       4.6,
@@ -42302,60 +42256,90 @@
       1.3,
       1.33
      ],
-     "ousmanedieng": [
-      14.4,
-      5.1,
-      1.2
+     "braydenburries": [
+      11.9,
+      11.6,
+      1.26
      ],
-     "bogoljubmarkovic": [
-      10.1,
-      0.7,
-      1.0
+     "tylerherro": [
+      22.3,
+      15.9,
+      1.27
+     ],
+     "kelelware": [
+      11.9,
+      10.8,
+      1.27
      ],
      "carislevert": [
       19.1,
       2.5,
       1.07
      ],
-     "braydenburries": [
-      11.9,
-      11.6,
-      1.26
-     ],
-     "nateament": [
-      18.7,
-      5.5,
-      1.28
-     ],
      "cormacryan": [
       -1.7,
       2.4,
       1.5
+     ],
+     "ousmanedieng": [
+      14.4,
+      5.1,
+      1.2
      ],
      "kasparasjakucionis": [
       25.5,
       6.0,
       1.33
      ],
-     "kenrichwilliams": [
-      -0.4,
-      8.2,
-      1.19
+     "nateament": [
+      18.7,
+      5.5,
+      1.28
+     ],
+     "ajgreen": [
+      12.6,
+      5.5,
+      1.25
+     ],
+     "bogoljubmarkovic": [
+      10.1,
+      0.7,
+      1.0
      ],
      "alexcaruso": [
       8.1,
       6.2,
       1.4
      ],
+     "adaymara": [
+      2.4,
+      9.5,
+      1.44
+     ],
+     "kenrichwilliams": [
+      -0.4,
+      8.2,
+      1.19
+     ],
      "brooksbarnhizer": [
       4.8,
       1.2,
       1.61
      ],
-     "adaymara": [
-      2.4,
-      9.5,
-      1.44
+     "joshdix": [
+      1.6,
+      3.5,
+      0.77
+     ],
+     "jaredmccain": [
+      -0.4,
+      13.8,
+      1.35
+     ],
+     "micahpeavy": [
+      3.7,
+      4.0,
+      0.9
      ],
      "niqueclifford": [
       -1.1,
@@ -42367,35 +42351,20 @@
       6.9,
       1.31
      ],
+     "nikolatopic": [
+      -2.2,
+      4.8,
+      1.19
+     ],
      "bennettstirtz": [
       -0.4,
       7.4,
       1.26
      ],
-     "micahpeavy": [
-      3.7,
-      4.0,
-      0.9
-     ],
-     "jaredmccain": [
-      -0.4,
-      13.8,
-      1.35
-     ],
      "shaigilgeousalexander": [
       2.8,
       23.5,
       1.33
-     ],
-     "joshdix": [
-      1.6,
-      3.5,
-      0.77
-     ],
-     "nikolatopic": [
-      -2.2,
-      4.8,
-      1.19
      ]
     }
    },
@@ -43708,85 +43677,90 @@
      "Santi Aldama": 9.0
     },
     "cran": {
-     "bobbyportis": [
-      -4.0,
-      7.3,
-      1.05
-     ],
-     "nikolajovic": [
-      -3.7,
-      4.0,
-      1.46
-     ],
-     "nickrichards": [
-      -3.5,
-      1.0,
-      1.58
-     ],
-     "klaythompson": [
-      -4.0,
-      11.2,
-      1.22
-     ],
-     "bamadebayo": [
-      -4.0,
-      12.5,
-      1.56
-     ],
-     "pellelarsson": [
-      -3.0,
-      7.3,
-      1.5
-     ],
-     "davionmitchell": [
-      -4.1,
-      10.6,
-      1.31
-     ],
-     "timhardaway": [
-      -2.7,
-      5.5,
-      0.93
-     ],
-     "ryanconwell": [
-      -4.0,
-      7.5,
-      1.24
-     ],
-     "simonefontecchio": [
-      -5.3,
-      2.9,
-      1.19
-     ],
      "myrongardner": [
       -4.6,
       2.7,
       1.28
-     ],
-     "andrewwiggins": [
-      -3.7,
-      6.2,
-      1.33
-     ],
-     "drusmith": [
-      -3.8,
-      2.3,
-      0.95
      ],
      "giannisantetokounmpo": [
       -3.2,
       16.8,
       1.61
      ],
+     "klaythompson": [
+      -4.0,
+      11.2,
+      1.22
+     ],
+     "nickrichards": [
+      -3.5,
+      1.0,
+      1.58
+     ],
+     "timhardaway": [
+      -2.7,
+      5.5,
+      0.93
+     ],
+     "simonefontecchio": [
+      -5.3,
+      2.9,
+      1.19
+     ],
+     "davionmitchell": [
+      -4.1,
+      10.6,
+      1.31
+     ],
+     "bamadebayo": [
+      -4.0,
+      12.5,
+      1.56
+     ],
+     "nikolajovic": [
+      -3.7,
+      4.0,
+      1.46
+     ],
+     "pellelarsson": [
+      -3.0,
+      7.3,
+      1.5
+     ],
+     "bobbyportis": [
+      -4.0,
+      7.3,
+      1.05
+     ],
+     "drusmith": [
+      -3.8,
+      2.3,
+      0.95
+     ],
+     "ryanconwell": [
+      -4.0,
+      7.5,
+      1.24
+     ],
+     "andrewwiggins": [
+      -3.7,
+      6.2,
+      1.33
+     ],
+     "cooperflagg": [
+      15.3,
+      18.8,
+      1.58
+     ],
      "moussacisse": [
       17.3,
       0.8,
       1.33
      ],
-     "najimarshall": [
-      16.8,
-      7.3,
-      1.26
+     "calebmartin": [
+      14.6,
+      6.3,
+      1.2
      ],
      "maxchristie": [
       15.3,
@@ -43798,45 +43772,40 @@
       3.5,
       1.14
      ],
-     "cooperflagg": [
+     "marcussasser": [
+      19.2,
+      3.5,
+      1.03
+     ],
+     "najimarshall": [
+      16.8,
+      7.3,
+      1.26
+     ],
+     "zaccharierisacher": [
       15.3,
-      18.8,
-      1.58
+      8.6,
+      1.28
      ],
      "walterclayton": [
       15.3,
       5.2,
       1.32
      ],
-     "calebmartin": [
-      14.6,
-      6.3,
-      1.2
-     ],
-     "santialdama": [
-      15.3,
-      5.7,
-      1.34
-     ],
-     "marcussasser": [
-      19.2,
-      3.5,
-      1.03
+     "morezjohnson": [
+      15.6,
+      7.0,
+      1.08
      ],
      "danielgafford": [
       15.3,
       6.7,
       1.69
      ],
-     "morezjohnson": [
-      15.6,
-      7.0,
-      1.08
-     ],
-     "zaccharierisacher": [
+     "santialdama": [
       15.3,
-      8.6,
-      1.28
+      5.7,
+      1.34
      ]
     }
    },
@@ -45378,89 +45347,109 @@
      "Javon Small": -2.1
     },
     "cran": {
-     "stephoncastle": [
-      -2.7,
-      14.4,
-      1.31
+     "jakobigillespie": [
+      -7.7,
+      2.6,
+      1.22
      ],
      "tobiasharris": [
       -11.8,
       8.0,
       1.2
      ],
-     "devinvassell": [
-      -1.0,
-      10.5,
-      1.21
-     ],
-     "victorwembanyama": [
-      3.9,
-      22.6,
-      1.45
-     ],
-     "carterbryant": [
-      -3.4,
-      5.2,
-      1.27
-     ],
-     "julianchampagnie": [
-      -3.4,
-      9.1,
-      1.19
-     ],
-     "jordanmclaughlin": [
-      -2.2,
-      2.4,
-      1.21
-     ],
-     "dylanharper": [
-      4.6,
-      15.1,
-      1.25
-     ],
-     "harrisonbarnes": [
-      -2.3,
-      3.5,
-      0.97
+     "tarrisreed": [
+      -1.1,
+      1.9,
+      1.26
      ],
      "davidjonesgarcia": [
       -2.4,
       1.7,
       0.74
      ],
+     "victorwembanyama": [
+      3.9,
+      22.6,
+      1.45
+     ],
+     "harrisonbarnes": [
+      -2.3,
+      3.5,
+      0.97
+     ],
+     "devinvassell": [
+      -1.0,
+      10.5,
+      1.21
+     ],
+     "jordanmclaughlin": [
+      -2.2,
+      2.4,
+      1.21
+     ],
+     "carterbryant": [
+      -3.4,
+      5.2,
+      1.27
+     ],
+     "stephoncastle": [
+      -2.7,
+      14.4,
+      1.31
+     ],
+     "julianchampagnie": [
+      -3.4,
+      9.1,
+      1.19
+     ],
      "lukekornet": [
       -1.5,
       2.4,
       1.62
      ],
-     "tarrisreed": [
-      -1.1,
-      1.9,
-      1.26
+     "dylanharper": [
+      4.6,
+      15.1,
+      1.25
      ],
-     "jakobigillespie": [
-      -7.7,
-      2.6,
-      1.22
+     "cameronboozer": [
+      2.1,
+      12.2,
+      1.27
+     ],
+     "lawsonlovering": [
+      -4.2,
+      1.0,
+      1.0
+     ],
+     "camspencer": [
+      -10.3,
+      11.8,
+      1.44
      ],
      "isaiahstewart": [
       -9.1,
       8.1,
       1.25
      ],
-     "javonsmall": [
-      -10.1,
-      6.7,
-      1.18
+     "scottypippen": [
+      2.0,
+      6.3,
+      1.24
+     ],
+     "taylorhendricks": [
+      -10.3,
+      6.8,
+      1.33
+     ],
+     "jahmaimashack": [
+      -11.8,
+      1.4,
+      0.81
      ],
      "krismurray": [
       -11.0,
       4.7,
-      1.27
-     ],
-     "oliviermaxenceprosper": [
-      -10.3,
-      3.9,
       1.27
      ],
      "jaylenwells": [
@@ -45468,50 +45457,30 @@
       7.4,
       1.22
      ],
-     "jeramigrant": [
-      -1.8,
-      7.4,
-      1.43
-     ],
-     "cameronboozer": [
-      2.1,
-      12.2,
-      1.27
-     ],
      "zachedey": [
       -7.9,
       5.8,
       1.59
+     ],
+     "jeramigrant": [
+      -1.8,
+      7.4,
+      1.43
      ],
      "cedriccoward": [
       -10.3,
       15.6,
       1.3
      ],
-     "scottypippen": [
-      2.0,
-      6.3,
-      1.24
-     ],
-     "camspencer": [
+     "oliviermaxenceprosper": [
       -10.3,
-      11.8,
-      1.44
+      3.9,
+      1.27
      ],
-     "jahmaimashack": [
-      -11.8,
-      1.4,
-      0.81
-     ],
-     "taylorhendricks": [
-      -10.3,
-      6.8,
-      1.33
-     ],
-     "lawsonlovering": [
-      -4.2,
-      1.0,
-      1.0
+     "javonsmall": [
+      -10.1,
+      6.7,
+      1.18
      ]
     }
    },
@@ -46803,80 +46772,140 @@
      "Chris Youngblood": -1.8
     },
     "cran": {
-     "keonellis": [
-      -13.7,
-      3.9,
-      1.23
-     ],
-     "grantnelson": [
-      -13.2,
-      2.1,
-      1.41
-     ],
-     "noahclowney": [
-      -12.5,
-      7.0,
-      1.21
-     ],
-     "egordemin": [
-      -13.1,
-      10.1,
-      1.21
-     ],
-     "mikelbrown": [
-      -11.2,
-      12.8,
-      1.22
-     ],
-     "moritzwagner": [
-      -6.7,
-      5.0,
-      1.58
-     ],
-     "juliusrandle": [
-      -12.5,
-      16.9,
-      1.42
-     ],
-     "dannywolf": [
-      -12.5,
-      7.3,
-      1.16
-     ],
-     "treymurphy": [
-      -9.1,
-      11.9,
-      1.45
-     ],
-     "joshuajefferson": [
-      -7.8,
-      2.4,
-      1.0
-     ],
-     "jordanpoole": [
-      -19.2,
-      7.4,
-      1.51
-     ],
      "joshminott": [
       -9.6,
       3.0,
       1.13
-     ],
-     "dayronsharpe": [
-      -12.0,
-      6.7,
-      1.46
      ],
      "tylerbilodeau": [
       -15.2,
       4.1,
       1.55
      ],
+     "keonellis": [
+      -13.7,
+      3.9,
+      1.23
+     ],
+     "jordanpoole": [
+      -19.2,
+      7.4,
+      1.51
+     ],
+     "joshuajefferson": [
+      -7.8,
+      2.4,
+      1.0
+     ],
+     "mikelbrown": [
+      -11.2,
+      12.8,
+      1.22
+     ],
+     "noahclowney": [
+      -12.5,
+      7.0,
+      1.21
+     ],
+     "dayronsharpe": [
+      -12.0,
+      6.7,
+      1.46
+     ],
+     "egordemin": [
+      -13.1,
+      10.1,
+      1.21
+     ],
+     "grantnelson": [
+      -13.2,
+      2.1,
+      1.41
+     ],
+     "moritzwagner": [
+      -6.7,
+      5.0,
+      1.58
+     ],
+     "dannywolf": [
+      -12.5,
+      7.3,
+      1.16
+     ],
+     "juliusrandle": [
+      -12.5,
+      16.9,
+      1.42
+     ],
+     "treymurphy": [
+      -9.1,
+      11.9,
+      1.45
+     ],
+     "jamorant": [
+      -12.9,
+      15.2,
+      1.24
+     ],
+     "jaysonkent": [
+      -11.9,
+      4.5,
+      1.03
+     ],
+     "garytrent": [
+      -18.4,
+      6.4,
+      1.04
+     ],
+     "robertwilliams": [
+      -9.5,
+      3.6,
+      1.47
+     ],
+     "donovanclingan": [
+      -13.6,
+      8.4,
+      1.36
+     ],
      "toumanicamara": [
       -13.6,
       13.1,
       1.13
+     ],
+     "jrueholiday": [
+      -7.3,
+      11.6,
+      1.19
+     ],
+     "brandencarlson": [
+      -9.1,
+      2.0,
+      1.03
+     ],
+     "damianlillard": [
+      -2.3,
+      15.1,
+      1.39
+     ],
+     "sidycissoko": [
+      -13.6,
+      5.9,
+      1.15
+     ],
+     "johntonje": [
+      -14.1,
+      2.4,
+      1.0
+     ],
+     "scoothenderson": [
+      -13.6,
+      11.6,
+      1.17
+     ],
+     "yanghansen": [
+      -2.1,
+      1.9,
+      1.46
      ],
      "deniavdija": [
       -11.8,
@@ -46887,66 +46916,6 @@
       -10.8,
       2.5,
       1.14
-     ],
-     "damianlillard": [
-      -2.3,
-      15.1,
-      1.39
-     ],
-     "jrueholiday": [
-      -7.3,
-      11.6,
-      1.19
-     ],
-     "jamorant": [
-      -12.9,
-      15.2,
-      1.24
-     ],
-     "yanghansen": [
-      -2.1,
-      1.9,
-      1.46
-     ],
-     "jaysonkent": [
-      -11.9,
-      4.5,
-      1.03
-     ],
-     "sidycissoko": [
-      -13.6,
-      5.9,
-      1.15
-     ],
-     "donovanclingan": [
-      -13.6,
-      8.4,
-      1.36
-     ],
-     "brandencarlson": [
-      -9.1,
-      2.0,
-      1.03
-     ],
-     "robertwilliams": [
-      -9.5,
-      3.6,
-      1.47
-     ],
-     "garytrent": [
-      -18.4,
-      6.4,
-      1.04
-     ],
-     "scoothenderson": [
-      -13.6,
-      11.6,
-      1.17
-     ],
-     "johntonje": [
-      -14.1,
-      2.4,
-      1.0
      ]
     }
    },
@@ -47925,115 +47894,110 @@
      "Maxime Raynaud": -9.4
     },
     "cran": {
-     "jaylenbrown": [
-      -9.1,
-      15.8,
-      1.26
-     ],
-     "adembona": [
-      -19.3,
-      2.8,
-      1.16
+     "kentaviouscaldwellpope": [
+      -21.9,
+      5.3,
+      1.19
      ],
      "tackofall": [
       -24.6,
       1.2,
       2.0
      ],
-     "lebronjames": [
-      -13.9,
-      13.2,
-      1.41
-     ],
-     "kentaviouscaldwellpope": [
-      -21.9,
-      5.3,
-      1.19
-     ],
-     "rayanrupert": [
-      -26.7,
-      2.8,
-      1.0
-     ],
-     "justinedwards": [
-      -20.4,
-      2.4,
-      1.18
-     ],
-     "labaronphilon": [
-      -19.9,
-      3.3,
-      1.06
+     "joelembiid": [
+      -12.3,
+      14.9,
+      1.35
      ],
      "caleblove": [
       -29.5,
       2.0,
       0.67
      ],
-     "joelembiid": [
-      -12.3,
-      14.9,
-      1.35
+     "adembona": [
+      -19.3,
+      2.8,
+      1.16
+     ],
+     "rayanrupert": [
+      -26.7,
+      2.8,
+      1.0
      ],
      "tyresemaxey": [
       -20.0,
       16.6,
       1.42
      ],
-     "dominickbarlow": [
-      -18.1,
-      5.8,
-      1.4
+     "deanwade": [
+      -10.0,
+      3.6,
+      1.3
+     ],
+     "jaylenbrown": [
+      -9.1,
+      15.8,
+      1.26
+     ],
+     "justinedwards": [
+      -20.4,
+      2.4,
+      1.18
      ],
      "jabariwalker": [
       -20.8,
       4.6,
       1.23
      ],
-     "deanwade": [
-      -10.0,
-      3.6,
-      1.3
-     ],
      "vjedgecombe": [
       -21.9,
       11.8,
       1.16
+     ],
+     "labaronphilon": [
+      -19.9,
+      3.3,
+      1.06
      ],
      "anferneesimons": [
       -21.9,
       8.1,
       1.19
      ],
-     "domantassabonis": [
-      2.7,
-      9.4,
-      1.5
+     "lebronjames": [
+      -13.9,
+      13.2,
+      1.41
      ],
-     "dylancardwell": [
-      3.6,
-      2.5,
-      1.31
-     ],
-     "alexkaraban": [
-      8.2,
-      1.1,
-      0.64
+     "dominickbarlow": [
+      -18.1,
+      5.8,
+      1.4
      ],
      "preciousachiuwa": [
       4.2,
       7.7,
       1.25
      ],
-     "daeqwonplowden": [
-      5.3,
+     "dylancardwell": [
+      3.6,
       2.5,
-      1.14
+      1.31
      ],
-     "dariusacuff": [
-      2.7,
-      22.6,
-      1.08
+     "zachlavine": [
+      8.7,
+      12.7,
+      1.44
+     ],
+     "gabevincent": [
+      1.5,
+      4.8,
+      0.87
+     ],
+     "malikmonk": [
+      4.9,
+      6.3,
+      1.27
      ],
      "maximeraynaud": [
       1.3,
@@ -48045,25 +48009,30 @@
       11.1,
       1.36
      ],
-     "gabevincent": [
-      1.5,
-      4.8,
-      0.87
+     "daeqwonplowden": [
+      5.3,
+      2.5,
+      1.14
+     ],
+     "dariusacuff": [
+      2.7,
+      22.6,
+      1.08
+     ],
+     "domantassabonis": [
+      2.7,
+      9.4,
+      1.5
      ],
      "emanuelsharp": [
       2.7,
       4.8,
       1.04
      ],
-     "malikmonk": [
-      4.9,
-      6.3,
-      1.27
-     ],
-     "zachlavine": [
-      8.7,
-      12.7,
-      1.44
+     "alexkaraban": [
+      8.2,
+      1.1,
+      0.64
      ]
     }
    },
@@ -49287,65 +49256,25 @@
      "Adou Thiero": 4.4
     },
     "cran": {
-     "clintcapela": [
-      -0.9,
-      2.1,
-      1.22
-     ],
      "amenthompson": [
       -3.6,
       10.8,
       1.59
-     ],
-     "jaeseantate": [
-      -3.2,
-      1.1,
-      0.74
-     ],
-     "stevenadams": [
-      -5.0,
-      2.5,
-      1.42
-     ],
-     "isaiahcrawford": [
-      -4.3,
-      1.2,
-      1.35
      ],
      "fredvanvleet": [
       -1.7,
       10.2,
       1.19
      ],
-     "jabarismith": [
-      -3.9,
-      10.8,
-      1.29
-     ],
-     "reedsheppard": [
-      -4.4,
-      7.2,
-      1.15
-     ],
-     "kevindurant": [
-      -4.4,
-      14.5,
-      1.5
-     ],
      "tarieason": [
       -4.4,
       8.2,
       1.39
      ],
-     "oscartshiebwe": [
-      -4.0,
-      1.5,
-      1.55
-     ],
-     "marcussmart": [
-      -2.4,
-      6.3,
-      1.01
+     "kevindurant": [
+      -4.4,
+      14.5,
+      1.5
      ],
      "alperensengun": [
       -3.1,
@@ -49357,45 +49286,110 @@
       2.8,
       1.2
      ],
+     "oscartshiebwe": [
+      -4.0,
+      1.5,
+      1.55
+     ],
+     "isaiahcrawford": [
+      -4.3,
+      1.2,
+      1.35
+     ],
+     "clintcapela": [
+      -0.9,
+      2.1,
+      1.22
+     ],
+     "jabarismith": [
+      -3.9,
+      10.8,
+      1.29
+     ],
+     "marcussmart": [
+      -2.4,
+      6.3,
+      1.01
+     ],
+     "stevenadams": [
+      -5.0,
+      2.5,
+      1.42
+     ],
+     "reedsheppard": [
+      -4.4,
+      7.2,
+      1.15
+     ],
+     "jaeseantate": [
+      -3.2,
+      1.1,
+      0.74
+     ],
+     "quentingrimes": [
+      -12.3,
+      10.6,
+      1.48
+     ],
      "lukadoncic": [
       -5.8,
       25.7,
       1.4
      ],
-     "matissethybulle": [
-      -10.9,
-      5.2,
-      1.19
+     "collinsexton": [
+      -11.4,
+      8.3,
+      1.22
      ],
-     "carsoncooper": [
-      -24.0,
-      1.0,
-      2.0
+     "ziairewilliams": [
+      -11.4,
+      5.4,
+      1.38
      ],
      "bronnyjames": [
       -5.3,
       0.8,
       2.14
      ],
-     "adouthiero": [
-      -13.1,
-      2.1,
-      1.12
+     "carsoncooper": [
+      -24.0,
+      1.0,
+      2.0
      ],
      "jakelaravia": [
       -11.4,
       6.5,
       1.14
      ],
-     "kevonlooney": [
-      -4.4,
-      1.4,
-      1.4
+     "adouthiero": [
+      -13.1,
+      2.1,
+      1.12
+     ],
+     "jarredvanderbilt": [
+      -11.1,
+      1.1,
+      1.38
+     ],
+     "matissethybulle": [
+      -10.9,
+      5.2,
+      1.19
+     ],
+     "sandromamukelashvili": [
+      -11.4,
+      6.3,
+      1.06
      ],
      "jadenhardy": [
       -4.7,
       1.9,
       0.89
+     ],
+     "kevonlooney": [
+      -4.4,
+      1.4,
+      1.4
      ],
      "walkerkessler": [
       -11.2,
@@ -49406,31 +49400,6 @@
       -8.2,
       18.9,
       1.39
-     ],
-     "ziairewilliams": [
-      -11.4,
-      5.4,
-      1.38
-     ],
-     "sandromamukelashvili": [
-      -11.4,
-      6.3,
-      1.06
-     ],
-     "jarredvanderbilt": [
-      -11.1,
-      1.1,
-      1.38
-     ],
-     "collinsexton": [
-      -11.4,
-      8.3,
-      1.22
-     ],
-     "quentingrimes": [
-      -12.3,
-      10.6,
-      1.48
      ]
     }
    },
