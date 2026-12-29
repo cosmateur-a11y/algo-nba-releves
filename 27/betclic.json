@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T18:47Z",
- "lu_paris": "29/12 19h47",
+ "lu_utc": "2026-12-29T18:50Z",
+ "lu_paris": "29/12 19h50",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 01:00 PM ET + ESPN",
  "matchs": [
@@ -82986,6 +82986,26 @@
      ],
      "manques": 7,
      "important": false
+    },
+    {
+     "joueur": "Bastien Grasshoff",
+     "equipe": "Le Mans",
+     "moy": [
+      8.3,
+      2.6,
+      2.2,
+      19.2
+     ],
+     "manques": 0,
+     "important": false,
+     "statut": "Incertain (Autre motif)",
+     "source": "basketguru.fr",
+     "detail": "Autre motif",
+     "veille": "2026-12-29T18:50Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-29T18:50Z"
+     }
     }
    ],
    "fun2": [
@@ -83202,7 +83222,7 @@
      "etat": "incertain",
      "motif": "",
      "source": "basketguru.fr",
-     "quand": "2026-12-29T18:30Z",
+     "quand": "2026-12-29T18:50Z",
      "eviter": []
     }
    ]
