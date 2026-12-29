@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T19:40Z",
- "lu_paris": "29/12 20h40",
+ "lu_utc": "2026-12-29T19:51Z",
+ "lu_paris": "29/12 20h51",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 01:00 PM ET + ESPN",
  "matchs": [
@@ -11552,6 +11552,30 @@
     }
    },
    "pm": [],
+   "gains": [
+    [
+     "Ignas Sargiunas",
+     "Fenerbahçe",
+     {
+      "pts": [
+       4.1,
+       4.8
+      ]
+     },
+     []
+    ],
+    [
+     "Johnny Juzang",
+     "Fenerbahçe",
+     {
+      "pts": [
+       6.0,
+       6.6
+      ]
+     },
+     []
+    ]
+   ],
    "infos": [
     {
      "joueur": "Braxton Key",
@@ -13766,6 +13790,43 @@
      ]
     ]
    },
+   "gains": [
+    [
+     "Charlie Brown Jr.",
+     "Dolomiti Energia Trento",
+     {},
+     [
+      [
+       "pts",
+       11.1,
+       24.7,
+       3,
+       "Darius Brown II"
+      ],
+      [
+       "pas",
+       2.4,
+       7.3,
+       3,
+       "Darius Brown II"
+      ]
+     ]
+    ],
+    [
+     "Quincy Olivari",
+     "Dolomiti Energia Trento",
+     {},
+     [
+      [
+       "pts",
+       15.0,
+       19.7,
+       3,
+       "Darius Brown II"
+      ]
+     ]
+    ]
+   ],
    "infos": [
     {
      "joueur": "Darius Brown II",
@@ -15796,6 +15857,36 @@
      ]
     ]
    },
+   "gains": [
+    [
+     "Nikos Chougkaz",
+     "PAOK",
+     {},
+     [
+      [
+       "pts",
+       1.5,
+       6.8,
+       5,
+       "Cedi Osman"
+      ]
+     ]
+    ],
+    [
+     "Kyle Alexander",
+     "PAOK",
+     {},
+     [
+      [
+       "pts",
+       7.0,
+       11.6,
+       5,
+       "Cedi Osman"
+      ]
+     ]
+    ]
+   ],
    "infos": [
     {
      "joueur": "Cedi Osman",
@@ -24057,6 +24148,36 @@
      ]
     ]
    },
+   "gains": [
+    [
+     "Jaime Fernández",
+     "La Laguna Tenerife",
+     {},
+     [
+      [
+       "pas",
+       1.7,
+       4.8,
+       4,
+       "Marcelinho Huertas"
+      ]
+     ]
+    ],
+    [
+     "Bruno Fitipaldo",
+     "La Laguna Tenerife",
+     {},
+     [
+      [
+       "pas",
+       3.8,
+       4.7,
+       3,
+       "Marcelinho Huertas"
+      ]
+     ]
+    ]
+   ],
    "infos": [
     {
      "joueur": "Marcelinho Huertas",
@@ -26090,6 +26211,63 @@
     }
    },
    "pm": [],
+   "gains": [
+    [
+     "Vasilije Micic",
+     "Hapoel Tel Aviv",
+     {
+      "pas": [
+       5.1,
+       5.8
+      ]
+     },
+     []
+    ],
+    [
+     "Elijah Bryant",
+     "Hapoel Tel Aviv",
+     {
+      "pas": [
+       3.8,
+       4.4
+      ]
+     },
+     []
+    ],
+    [
+     "T.J. Leaf",
+     "Maccabi Tel Aviv",
+     {
+      "pts": [
+       3.9,
+       4.6
+      ]
+     },
+     []
+    ],
+    [
+     "Tai Odiase",
+     "Hapoel Tel Aviv",
+     {
+      "pts": [
+       5.6,
+       6.2
+      ]
+     },
+     []
+    ],
+    [
+     "Keaton Wallace",
+     "Maccabi Tel Aviv",
+     {
+      "pts": [
+       6.0,
+       6.5
+      ]
+     },
+     []
+    ]
+   ],
    "infos": [
     {
      "joueur": "Bruno Caboclo",
@@ -34731,6 +34909,102 @@
      ]
     ]
    },
+   "gains": [
+    [
+     "Tonye Jekiri",
+     "KK Partizan",
+     {
+      "pts": [
+       6.4,
+       7.0
+      ],
+      "reb": [
+       3.5,
+       3.9
+      ]
+     },
+     [
+      [
+       "pts",
+       6.1,
+       10.9,
+       7,
+       "Lamar Stevens"
+      ]
+     ]
+    ],
+    [
+     "Nikola Tanaskovic",
+     "KK Partizan",
+     {
+      "pts": [
+       4.8,
+       5.6
+      ],
+      "reb": [
+       2.7,
+       3.2
+      ]
+     },
+     []
+    ],
+    [
+     "Derek Willis",
+     "KK Partizan",
+     {
+      "pts": [
+       4.5,
+       5.2
+      ],
+      "reb": [
+       2.4,
+       2.8
+      ]
+     },
+     []
+    ],
+    [
+     "Alessandro Pajola",
+     "KK Partizan",
+     {
+      "pts": [
+       5.9,
+       6.4
+      ],
+      "reb": [
+       2.3,
+       2.6
+      ]
+     },
+     []
+    ],
+    [
+     "Ethan Thompson",
+     "KK Partizan",
+     {
+      "pts": [
+       7.9,
+       8.4
+      ],
+      "reb": [
+       2.3,
+       2.6
+      ]
+     },
+     []
+    ],
+    [
+     "Kyle Allman",
+     "KK Partizan",
+     {
+      "pts": [
+       9.6,
+       10.1
+      ]
+     },
+     []
+    ]
+   ],
    "infos": [
     {
      "joueur": "Antonio Reeves",
@@ -34895,8 +35169,12 @@
       "cote": null,
       "chance": 57.6,
       "cote_mini": 1.74,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.5,
+      "vraie": true
+     },
+     "cw": 1.02,
+     "vraie": true
     }
    ],
    "ecartees": [],
@@ -36811,42 +37089,54 @@
      "equipe": "BC Dubai",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 82.5
+     "chance": 82.5,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Tornike Shengelia",
      "equipe": "BC Dubai",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 80.5
+     "chance": 80.5,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Dwayne Bacon",
      "equipe": "BC Dubai",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 92.6
+     "chance": 92.6,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Dzanan Musa",
      "equipe": "BC Dubai",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 90.2
+     "chance": 90.2,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Jaron Blossomgame",
      "equipe": "BC Dubai",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 86.0
+     "chance": 86.0,
+     "cw": 1.28,
+     "vraie": true
     },
     {
      "joueur": "Elie Okobo",
      "equipe": "BC Dubai",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.2
+     "chance": 89.2,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Elie Okobo",
@@ -36860,63 +37150,81 @@
      "equipe": "BC Dubai",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.7
+     "chance": 89.7,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Mfiondu Kabengele",
      "equipe": "BC Dubai",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 94.0
+     "chance": 94.0,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Mfiondu Kabengele",
      "equipe": "BC Dubai",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 75.7
+     "chance": 75.7,
+     "cw": 1.14,
+     "vraie": true
     },
     {
      "joueur": "Andres Feliz",
      "equipe": "Real Madrid",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 93.8
+     "chance": 93.8,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Mikael Jantunen",
      "equipe": "Real Madrid",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 78.2
+     "chance": 78.2,
+     "cw": 1.13,
+     "vraie": true
     },
     {
      "joueur": "Gabriele Procida",
      "equipe": "Real Madrid",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 76.5
+     "chance": 76.5,
+     "cw": 1.13,
+     "vraie": true
     },
     {
      "joueur": "Edy Tavares",
      "equipe": "Real Madrid",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 80.5
+     "chance": 80.5,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Edy Tavares",
      "equipe": "Real Madrid",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 88.1
+     "chance": 88.1,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Theo Maledon",
      "equipe": "Real Madrid",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 83.4
+     "chance": 83.4,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Theo Maledon",
@@ -36950,6 +37258,7 @@
      "Nick Smith Jr.": -2.8
     }
    },
+   "pm": [],
    "profite": {
     "Gabriele Procida": [
      [
@@ -36985,6 +37294,66 @@
      ]
     ]
    },
+   "gains": [
+    [
+     "Gabriele Procida",
+     "Real Madrid",
+     {},
+     [
+      [
+       "pts",
+       6.3,
+       15.3,
+       3,
+       "Timothe Luwawu"
+      ]
+     ]
+    ],
+    [
+     "Sergio Llull",
+     "Real Madrid",
+     {
+      "pts": [
+       4.4,
+       5.0
+      ]
+     },
+     [
+      [
+       "pas",
+       1.4,
+       3.0,
+       4,
+       "Facundo Campazzo"
+      ]
+     ]
+    ],
+    [
+     "Andres Feliz",
+     "Real Madrid",
+     {},
+     [
+      [
+       "pts",
+       12.6,
+       15.4,
+       5,
+       "Facundo Campazzo"
+      ]
+     ]
+    ],
+    [
+     "Theo Maledon",
+     "Real Madrid",
+     {
+      "pts": [
+       14.4,
+       15.0
+      ]
+     },
+     []
+    ]
+   ],
    "infos": [
     {
      "joueur": "Davion Mintz",
@@ -38568,6 +38937,52 @@
      "sur": true
     }
    },
+   "gains": [
+    [
+     "Cam Christie",
+     "LA Clippers",
+     {
+      "pts": [
+       3.2,
+       4.6
+      ]
+     },
+     []
+    ],
+    [
+     "Gradey Dick",
+     "LA Clippers",
+     {
+      "pts": [
+       5.7,
+       7.1
+      ]
+     },
+     []
+    ],
+    [
+     "Jalen Pickett",
+     "LA Clippers",
+     {
+      "pts": [
+       4.0,
+       5.3
+      ]
+     },
+     []
+    ],
+    [
+     "Kobe Sanders",
+     "LA Clippers",
+     {
+      "pts": [
+       6.8,
+       8.1
+      ]
+     },
+     []
+    ]
+   ],
    "infos": [
     {
      "joueur": "Darius Garland",
@@ -40173,6 +40588,85 @@
      ]
     ]
    },
+   "gains": [
+    [
+     "Patrick Williams",
+     "Chicago Bulls",
+     {},
+     [
+      [
+       "pts",
+       5.7,
+       9.6,
+       5,
+       "Jalen Smith"
+      ],
+      [
+       "reb",
+       2.7,
+       3.8,
+       5,
+       "Jalen Smith"
+      ]
+     ]
+    ],
+    [
+     "Luguentz Dort",
+     "Atlanta Hawks",
+     {},
+     [
+      [
+       "pts",
+       9.7,
+       13.8,
+       5,
+       "Aaron Wiggins"
+      ]
+     ]
+    ],
+    [
+     "Kingston Flemings",
+     "Atlanta Hawks",
+     {},
+     [
+      [
+       "pts",
+       8.4,
+       12.4,
+       5,
+       "Aaron Wiggins"
+      ]
+     ]
+    ],
+    [
+     "Matas Buzelis",
+     "Chicago Bulls",
+     {},
+     [
+      [
+       "reb",
+       4.5,
+       5.9,
+       7,
+       "Jalen Smith"
+      ]
+     ]
+    ],
+    [
+     "Isaac Okoro",
+     "Chicago Bulls",
+     {},
+     [
+      [
+       "reb",
+       2.5,
+       3.7,
+       7,
+       "Jalen Smith"
+      ]
+     ]
+    ]
+   ],
    "infos": [
     {
      "joueur": "Aaron Wiggins",
@@ -41627,6 +42121,57 @@
      ]
     ]
    },
+   "gains": [
+    [
+     "Dennis Schroder",
+     "Charlotte Hornets",
+     {},
+     [
+      [
+       "pts",
+       6.5,
+       14.3,
+       3,
+       "Coby White"
+      ],
+      [
+       "pas",
+       2.7,
+       6.0,
+       3,
+       "Coby White"
+      ]
+     ]
+    ],
+    [
+     "Nikola Vucevic",
+     "Orlando Magic",
+     {},
+     [
+      [
+       "reb",
+       4.1,
+       7.2,
+       6,
+       "Goga Bitadze"
+      ]
+     ]
+    ],
+    [
+     "Christian Anderson",
+     "Charlotte Hornets",
+     {},
+     [
+      [
+       "pas",
+       2.8,
+       3.7,
+       3,
+       "Coby White"
+      ]
+     ]
+    ]
+   ],
    "infos": [
     {
      "joueur": "Coby White",
@@ -42509,6 +43054,86 @@
      ]
     ]
    },
+   "gains": [
+    [
+     "Jared McCain",
+     "Oklahoma City Thunder",
+     {},
+     [
+      [
+       "pts",
+       14.8,
+       22.1,
+       7,
+       "Ajay Mitchell"
+      ]
+     ]
+    ],
+    [
+     "Kasparas Jakucionis",
+     "Milwaukee Bucks",
+     {
+      "pts": [
+       8.4,
+       10.1
+      ]
+     },
+     []
+    ],
+    [
+     "AJ Green",
+     "Milwaukee Bucks",
+     {
+      "pts": [
+       8.3,
+       9.7
+      ]
+     },
+     []
+    ],
+    [
+     "Nikola Topic",
+     "Oklahoma City Thunder",
+     {},
+     [
+      [
+       "pas",
+       0.8,
+       2.7,
+       6,
+       "Ajay Mitchell"
+      ]
+     ]
+    ],
+    [
+     "Ousmane Dieng",
+     "Milwaukee Bucks",
+     {},
+     [
+      [
+       "pts",
+       5.1,
+       8.6,
+       5,
+       "Kyle Kuzma"
+      ]
+     ]
+    ],
+    [
+     "Kel'el Ware",
+     "Milwaukee Bucks",
+     {},
+     [
+      [
+       "pts",
+       11.0,
+       14.4,
+       7,
+       "Kyle Kuzma"
+      ]
+     ]
+    ]
+   ],
    "infos": [
     {
      "joueur": "Ajay Mitchell",
@@ -43877,6 +44502,36 @@
      ]
     ]
    },
+   "gains": [
+    [
+     "Walter Clayton Jr.",
+     "Dallas Mavericks",
+     {},
+     [
+      [
+       "pts",
+       5.8,
+       8.9,
+       10,
+       "Kyrie Irving"
+      ]
+     ]
+    ],
+    [
+     "Max Christie",
+     "Dallas Mavericks",
+     {},
+     [
+      [
+       "pts",
+       5.9,
+       8.3,
+       9,
+       "Kyrie Irving"
+      ]
+     ]
+    ]
+   ],
    "infos": [
     {
      "joueur": "Kyrie Irving",

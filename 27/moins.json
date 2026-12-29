@@ -1988,8 +1988,64 @@
      "défense adverse fermée à son poste"
     ],
     "absence": "Si Perrin (pivot) ne joue toujours pas, il devrait prendre plus de tirs."
+   },
+   {
+    "ligue": "EL",
+    "match": "DUB@RMA",
+    "equipes": [
+     "BC Dubai",
+     "Real Madrid"
+    ],
+    "tipoff_utc": "2026-12-29T20:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Andres Feliz",
+    "equipe": "Real Madrid",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.31,
+    "chance": 69.6,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     13,
+     20
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      13,
+      20
+     ]
+    ],
+    "minutes": 25,
+    "pourquoi": "Sans Campazzo (arrière), il passe de 12,6 à 15,4 points (en 5 matchs). Il est prévu à environ 24 minutes.",
+    "details": [
+     "Moyenne : 13,4 points sur ses 5 derniers matchs, 14,4 sur 10. Il lui en faut 10.",
+     "Défense de BC Dubai sur les points des arrières : 8e sur 21, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 69 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ],
+    "absence": "Sans Campazzo (arrière), il passe de 12,6 à 15,4 points (en 5 matchs)."
    }
   ]
  },
- "maj": "2026-12-29T19:40Z"
+ "maj": "2026-12-29T19:51Z"
 }
