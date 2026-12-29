@@ -1051,118 +1051,6 @@
     ]
    },
    {
-    "ligue": "EL",
-    "match": "MTA@HTA",
-    "equipes": [
-     "Maccabi Tel Aviv",
-     "Hapoel Tel Aviv"
-    ],
-    "tipoff_utc": "2026-12-29T19:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Vasilije Micic",
-    "equipe": "Hapoel Tel Aviv",
-    "stat": "pas",
-    "cat": 2,
-    "sens": "plus",
-    "ligne": 4.5,
-    "cote": 1.5,
-    "chance": 69.3,
-    "texte": "plus de 4,5 passes",
-    "reel": [
-     8,
-     20
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      7,
-      10
-     ],
-     [
-      8,
-      20
-     ]
-    ],
-    "minutes": 27,
-    "pourquoi": "Sans Satoransky (arrière), il devrait avoir plus souvent le ballon. Il est prévu à environ 26 minutes.",
-    "details": [
-     "Moyenne : 7 passes sur ses 5 derniers matchs, 6,2 sur 10. Il lui en faut 5.",
-     "Défense de Maccabi Tel Aviv sur les passes des arrières : 19e sur 21, ouverte, c'est bon pour lui.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 8 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "contre": [
-     "chance de 69 % (il en faut 70)",
-     "sous la ligne dans ses 3 derniers matchs"
-    ],
-    "absence": "Sans Satoransky (arrière), il devrait avoir plus souvent le ballon."
-   },
-   {
-    "ligue": "EL",
-    "match": "MTA@HTA",
-    "equipes": [
-     "Maccabi Tel Aviv",
-     "Hapoel Tel Aviv"
-    ],
-    "tipoff_utc": "2026-12-29T19:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Daniel Oturu",
-    "equipe": "Hapoel Tel Aviv",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 9.5,
-    "cote": 1.39,
-    "chance": 69.8,
-    "texte": "plus de 9,5 points",
-    "reel": [
-     13,
-     20
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      8,
-      10
-     ],
-     [
-      13,
-      20
-     ]
-    ],
-    "minutes": 23,
-    "pourquoi": "Il tourne à 12,1 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 22 minutes.",
-    "details": [
-     "Moyenne : 14,6 points sur ses 5 derniers matchs, 12,1 sur 10.",
-     "Défense de Maccabi Tel Aviv sur les points des pivots : 7e sur 21, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-    "contre": [
-     "chance de 69 % (il en faut 70)",
-     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-     "défense adverse fermée à son poste"
-    ]
-   },
-   {
     "ligue": "EC",
     "match": "TEN@VEN",
     "equipes": [
@@ -1551,48 +1439,47 @@
    },
    {
     "ligue": "EL",
-    "match": "VAL@BAS",
+    "match": "MTA@HTA",
     "equipes": [
-     "Valencia Basket",
-     "Baskonia Vitoria"
+     "Maccabi Tel Aviv",
+     "Hapoel Tel Aviv"
     ],
-    "tipoff_utc": "2026-12-29T19:30Z",
+    "tipoff_utc": "2026-12-29T19:00Z",
     "doutes": [],
     "type": "joueur",
-    "cible": "Kenan Kamenjas",
-    "equipe": "Baskonia Vitoria",
-    "stat": "pts",
-    "cat": 0,
+    "cible": "Vasilije Micic",
+    "equipe": "Hapoel Tel Aviv",
+    "stat": "pas",
+    "cat": 2,
     "sens": "plus",
     "ligne": 4.5,
-    "cote": 1.37,
-    "chance": 67.8,
-    "texte": "plus de 4,5 points",
+    "cote": 1.5,
+    "chance": 69.3,
+    "texte": "plus de 4,5 passes",
     "reel": [
-     10,
+     8,
      20
     ],
     "forme": [
      [
-      3,
+      4,
       5
      ],
      [
-      6,
+      7,
       10
      ],
      [
-      10,
+      8,
       20
      ]
     ],
-    "minutes": 18,
-    "pourquoi": "Si Perrin (pivot) ne joue toujours pas, il devrait prendre plus de tirs. Il est prévu à environ 15 minutes.",
-    "peu": true,
+    "minutes": 27,
+    "pourquoi": "Sans Satoransky (arrière), il devrait avoir plus souvent le ballon. Il est prévu à environ 26 minutes.",
     "details": [
-     "Moyenne : 5,6 points sur ses 5 derniers matchs, 6,8 sur 10. Il lui en faut 5.",
-     "Défense de Valencia Basket sur les points des pivots : 5e sur 21, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 10 fois."
+     "Moyenne : 7 passes sur ses 5 derniers matchs, 6,2 sur 10. Il lui en faut 5.",
+     "Défense de Maccabi Tel Aviv sur les passes des arrières : 19e sur 21, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 8 fois."
     ],
     "forme3": [
      2,
@@ -1601,11 +1488,66 @@
     "froid": 0,
     "bas": "sous la ligne dans ses 3 derniers matchs",
     "contre": [
-     "chance de 67 % (il en faut 70)",
-     "sous la ligne dans ses 3 derniers matchs",
-     "défense adverse fermée à son poste"
+     "chance de 69 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
     ],
-    "absence": "Si Perrin (pivot) ne joue toujours pas, il devrait prendre plus de tirs."
+    "absence": "Sans Satoransky (arrière), il devrait avoir plus souvent le ballon."
+   },
+   {
+    "ligue": "EL",
+    "match": "MTA@HTA",
+    "equipes": [
+     "Maccabi Tel Aviv",
+     "Hapoel Tel Aviv"
+    ],
+    "tipoff_utc": "2026-12-29T19:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Daniel Oturu",
+    "equipe": "Hapoel Tel Aviv",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.39,
+    "chance": 69.8,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     13,
+     20
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      13,
+      20
+     ]
+    ],
+    "minutes": 23,
+    "pourquoi": "Il tourne à 12,1 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 22 minutes.",
+    "details": [
+     "Moyenne : 14,6 points sur ses 5 derniers matchs, 12,1 sur 10.",
+     "Défense de Maccabi Tel Aviv sur les points des pivots : 7e sur 21, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 69 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
    },
    {
     "ligue": "EC",
@@ -1939,8 +1881,66 @@
      "chance de 67 % (il en faut 70)",
      "sous la ligne dans ses 3 derniers matchs"
     ]
+   },
+   {
+    "ligue": "EL",
+    "match": "VAL@BAS",
+    "equipes": [
+     "Valencia Basket",
+     "Baskonia Vitoria"
+    ],
+    "tipoff_utc": "2026-12-29T19:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Kenan Kamenjas",
+    "equipe": "Baskonia Vitoria",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.37,
+    "chance": 67.8,
+    "texte": "plus de 4,5 points",
+    "reel": [
+     10,
+     20
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      10,
+      20
+     ]
+    ],
+    "minutes": 18,
+    "pourquoi": "Si Perrin (pivot) ne joue toujours pas, il devrait prendre plus de tirs. Il est prévu à environ 15 minutes.",
+    "peu": true,
+    "details": [
+     "Moyenne : 5,6 points sur ses 5 derniers matchs, 6,8 sur 10. Il lui en faut 5.",
+     "Défense de Valencia Basket sur les points des pivots : 5e sur 21, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 10 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 67 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ],
+    "absence": "Si Perrin (pivot) ne joue toujours pas, il devrait prendre plus de tirs."
    }
   ]
  },
- "maj": "2026-12-29T13:56Z"
+ "maj": "2026-12-29T14:06Z"
 }

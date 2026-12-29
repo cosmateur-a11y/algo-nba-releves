@@ -1,0 +1,46 @@
+name: Veille des effectifs
+# 29/12/2026 : lit les sites d'effectifs, retire tout de suite les lignes d'un joueur absent, demande le recalcul (copie de algo-nba-app/engine/veille)
+on:
+  schedule:
+    - cron: "3-59/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: veille
+  cancel-in-progress: false
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            27
+            .github
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: .github/veille/requirements.txt
+      - run: pip install -q -r .github/veille/requirements.txt
+      - name: Lire les effectifs et publier
+        run: |
+          git config user.name "veille"; git config user.email "veille@users.noreply.github.com"
+          for i in 1 2 3; do
+            python3 .github/veille/veille.py .
+            git add 27
+            git diff --cached --quiet && { echo "rien à publier"; break; }
+            git commit -q -m "Veille : effectifs $(date -u +%H:%M)"
+            git push -q && break
+            # quelqu'un a publié entre-temps : repartir de sa version et relire
+            git fetch -q origin main && git reset -q --hard origin/main
+          done
+      - name: Demander le recalcul complet
+        env:
+          CLE: ${{ secrets.CLE_VEILLE }}
+        run: |
+          python3 .github/veille/demander.py 27/betclic.json || { echo "aucun recalcul à demander"; exit 0; }
+          if [ -z "$CLE" ]; then echo "pas de clé CLE_VEILLE : recalcul fait par la tâche avant le match"; exit 0; fi
+          curl -sS -f -X POST -H "Authorization: Bearer $CLE" -H "Accept: application/vnd.github+json" https://api.github.com/repos/cosmateur-a11y/algo-nba-app/actions/workflows/recalcul.yml/dispatches -d '{"ref":"main"}' && echo "recalcul demandé"
