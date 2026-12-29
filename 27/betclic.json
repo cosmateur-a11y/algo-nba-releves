@@ -1,9 +1,9 @@
 {
  "date": "2026-12-28",
- "lu_utc": "2026-12-29T00:23Z",
- "lu_paris": "29/12 01h23",
+ "lu_utc": "2026-12-29T01:41Z",
+ "lu_paris": "29/12 02h41",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 28/12 07:15 PM ET + ESPN",
+ "espn": "rapport NBA 28/12 08:30 PM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -46740,7 +46740,6 @@
      "Allen Graves": 24.1
     }
    },
-   "handicap": "TOR -4.5",
    "fun": [
     {
      "joueur": "Michael Porter Jr.",
@@ -47145,60 +47144,25 @@
      "Malachi Smith": -7.6
     },
     "cran": {
-     "trendonwatford": [
-      -9.8,
-      3.2,
-      1.75
-     ],
      "karlomatkovic": [
       -16.5,
       4.3,
       1.29
-     ],
-     "terancemann": [
-      -9.0,
-      1.5,
-      0.76
-     ],
-     "bennedictmathurin": [
-      -7.7,
-      5.0,
-      1.02
      ],
      "jalengreen": [
       -3.5,
       13.3,
       1.13
      ],
-     "michaelporter": [
-      -10.8,
-      14.5,
-      1.27
-     ],
-     "derikqueen": [
+     "saddiqbey": [
       -18.1,
-      8.0,
-      1.31
-     ],
-     "herbertjones": [
-      -17.5,
-      6.1,
-      0.87
-     ],
-     "yvesmissi": [
-      -16.3,
-      4.9,
-      1.04
+      11.5,
+      1.1
      ],
      "jeremiahfears": [
       -18.1,
       13.8,
       1.09
-     ],
-     "saddiqbey": [
-      -18.1,
-      11.5,
-      1.1
      ],
      "deandrejordan": [
       -15.8,
@@ -47210,75 +47174,110 @@
       15.3,
       1.54
      ],
+     "herbertjones": [
+      -17.5,
+      6.1,
+      0.87
+     ],
+     "bennedictmathurin": [
+      -7.7,
+      5.0,
+      1.02
+     ],
+     "terancemann": [
+      -9.0,
+      1.5,
+      0.76
+     ],
+     "trendonwatford": [
+      -9.8,
+      3.2,
+      1.75
+     ],
+     "derikqueen": [
+      -18.1,
+      8.0,
+      1.31
+     ],
+     "yvesmissi": [
+      -16.3,
+      4.9,
+      1.04
+     ],
      "brycemcgowens": [
       -11.5,
       4.1,
       1.54
      ],
-     "collinmurrayboyles": [
-      4.0,
-      8.9,
-      1.37
+     "michaelporter": [
+      -10.8,
+      14.5,
+      1.27
      ],
      "jamisonbattle": [
       1.3,
       7.6,
       1.36
      ],
-     "malachismith": [
-      -9.8,
-      2.5,
-      1.1
-     ],
      "allengraves": [
       0.4,
       6.2,
       1.1
-     ],
-     "jakobpoeltl": [
-      0.6,
-      8.8,
-      1.35
-     ],
-     "jakobewalter": [
-      0.4,
-      9.1,
-      1.16
-     ],
-     "immanuelquickley": [
-      2.5,
-      14.8,
-      1.22
-     ],
-     "jadenbradley": [
-      5.4,
-      0.8,
-      2.0
-     ],
-     "kyleanderson": [
-      2.5,
-      1.8,
-      0.67
      ],
      "jamalshead": [
       0.4,
       7.2,
       1.12
      ],
-     "rjbarrett": [
-      6.9,
-      16.6,
-      1.17
+     "jakobewalter": [
+      0.4,
+      9.1,
+      1.16
+     ],
+     "jadenbradley": [
+      5.4,
+      0.8,
+      2.0
      ],
      "alijahmartin": [
       0.3,
       3.5,
       1.32
      ],
+     "rjbarrett": [
+      6.9,
+      16.6,
+      1.17
+     ],
+     "immanuelquickley": [
+      2.5,
+      14.8,
+      1.22
+     ],
+     "collinmurrayboyles": [
+      4.0,
+      8.9,
+      1.37
+     ],
+     "jakobpoeltl": [
+      0.6,
+      8.8,
+      1.35
+     ],
      "natebittle": [
       -7.6,
       3.8,
       1.23
+     ],
+     "kyleanderson": [
+      2.5,
+      1.8,
+      0.67
+     ],
+     "malachismith": [
+      -9.8,
+      2.5,
+      1.1
      ]
     }
    },
@@ -47289,42 +47288,13 @@
      "Toronto Raptors",
      4.8
     ],
-    "marche": [
-     "Toronto Raptors",
-     4.5
-    ],
-    "q1": [
-     "Toronto Raptors",
-     51
-    ],
-    "plie": 18,
     "profite": {
      "Toronto Raptors": [
       "RJ Barrett",
       "Collin Murray-Boyles"
      ]
     }
-   },
-   "jalons": [
-    {
-     "joueur": "Zion Williamson",
-     "equipe": "New Orleans Pelicans",
-     "stat": "double-doubles",
-     "total": 49,
-     "but": 50,
-     "manque": 1,
-     "moyenne": null
-    },
-    {
-     "joueur": "Jamison Battle",
-     "equipe": "Toronto Raptors",
-     "stat": "3 pts",
-     "total": 198,
-     "but": 200,
-     "manque": 2,
-     "moyenne": 2.1
-    }
-   ]
+   }
   },
   {
    "match": "CLE@BOS",
@@ -47890,7 +47860,6 @@
      "Hugo Gonzalez": 8.8
     }
    },
-   "handicap": "BOS -9.5",
    "fun": [
     {
      "joueur": "Jarrett Allen",
@@ -48420,36 +48389,6 @@
      "Devin Carter": -9.2
     },
     "cran": {
-     "jamesharden": [
-      -9.3,
-      13.5,
-      1.59
-     ],
-     "meleekthomas": [
-      -12.2,
-      9.3,
-      1.14
-     ],
-     "craigporter": [
-      -13.2,
-      2.2,
-      1.27
-     ],
-     "peytonwatson": [
-      -8.6,
-      9.3,
-      1.18
-     ],
-     "jarrettallen": [
-      -9.8,
-      7.7,
-      1.69
-     ],
-     "sammerrill": [
-      -9.9,
-      6.8,
-      1.33
-     ],
      "mariohezonja": [
       -10.5,
       6.9,
@@ -48460,90 +48399,120 @@
       11.4,
       1.43
      ],
+     "sammerrill": [
+      -9.9,
+      6.8,
+      1.33
+     ],
      "tyreseproctor": [
       -11.0,
       6.4,
       1.1
+     ],
+     "peytonwatson": [
+      -8.6,
+      9.3,
+      1.18
+     ],
+     "craigporter": [
+      -13.2,
+      2.2,
+      1.27
      ],
      "thomasbryant": [
       -13.7,
       5.0,
       1.46
      ],
+     "meleekthomas": [
+      -12.2,
+      9.3,
+      1.14
+     ],
+     "jamesharden": [
+      -9.3,
+      13.5,
+      1.59
+     ],
+     "jarrettallen": [
+      -9.8,
+      7.7,
+      1.69
+     ],
      "donovanmitchell": [
       -9.8,
       20.1,
       1.33
      ],
-     "paulgeorge": [
-      -6.0,
-      15.2,
-      1.18
-     ],
-     "jaysontatum": [
-      -7.7,
-      21.4,
-      1.28
-     ],
-     "neemiasqueta": [
-      -8.8,
-      7.8,
-      1.51
-     ],
-     "mitchellrobinson": [
-      -8.0,
-      3.0,
-      1.68
+     "hugogonzalez": [
+      -11.2,
+      3.8,
+      1.03
      ],
      "chriscenac": [
       -7.5,
       2.5,
       1.0
      ],
-     "mikeconley": [
-      -15.2,
-      3.1,
-      1.73
+     "mitchellrobinson": [
+      -8.0,
+      3.0,
+      1.68
      ],
-     "derrickwhite": [
-      -7.5,
-      12.4,
-      1.17
-     ],
-     "samhauser": [
-      -10.4,
-      6.2,
-      1.21
-     ],
-     "paytonpritchard": [
-      -5.8,
-      12.9,
-      1.07
-     ],
-     "ronharper": [
-      -11.1,
-      2.6,
-      1.16
-     ],
-     "lukagarza": [
-      -9.2,
-      4.2,
-      1.26
+     "paulgeorge": [
+      -6.0,
+      15.2,
+      1.18
      ],
      "baylorscheierman": [
       -10.9,
       6.1,
       1.33
      ],
+     "mikeconley": [
+      -15.2,
+      3.1,
+      1.73
+     ],
+     "ronharper": [
+      -11.1,
+      2.6,
+      1.16
+     ],
+     "samhauser": [
+      -10.4,
+      6.2,
+      1.21
+     ],
      "jordanwalsh": [
       -10.8,
       4.7,
       1.4
      ],
-     "hugogonzalez": [
-      -11.2,
-      3.8,
-      1.03
+     "derrickwhite": [
+      -7.5,
+      12.4,
+      1.17
+     ],
+     "lukagarza": [
+      -9.2,
+      4.2,
+      1.26
+     ],
+     "paytonpritchard": [
+      -5.8,
+      12.9,
+      1.07
+     ],
+     "neemiasqueta": [
+      -8.8,
+      7.8,
+      1.51
+     ],
+     "jaysontatum": [
+      -7.7,
+      21.4,
+      1.28
      ]
     }
    },
@@ -48553,37 +48522,8 @@
     "ecart": [
      "Boston Celtics",
      9.2
-    ],
-    "marche": [
-     "Boston Celtics",
-     9.5
-    ],
-    "q1": [
-     "Boston Celtics",
-     62
-    ],
-    "plie": 18
-   },
-   "jalons": [
-    {
-     "joueur": "Thomas Bryant",
-     "equipe": "Cleveland Cavaliers",
-     "stat": "reb",
-     "total": 1996,
-     "but": 2000,
-     "manque": 4,
-     "moyenne": 3.9
-    },
-    {
-     "joueur": "Paul George",
-     "equipe": "Boston Celtics",
-     "stat": "reb",
-     "total": 5999,
-     "but": 6000,
-     "manque": 1,
-     "moyenne": 4.8
-    }
-   ]
+    ]
+   }
   },
   {
    "match": "GSW@PHX",
@@ -48597,10 +48537,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 91.7,
+     "chance": 91.8,
      "cote_mini": 1.09,
      "ev": null,
-     "moyenne": 6.07,
+     "moyenne": 6.1,
      "minutes": 31.4,
      "correction": "rebonds corrigés des absents adverses (Draymond Green, Stephen Curry) : x0.963",
      "poste": "F",
@@ -48623,8 +48563,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 71.0,
-      "cote_mini": 1.41,
+      "chance": 71.5,
+      "cote_mini": 1.4,
       "tout_vert": false,
       "cw": 1.31,
       "vraie": true
@@ -48644,7 +48584,7 @@
      "chance": 89.4,
      "cote_mini": 1.12,
      "ev": null,
-     "moyenne": 2.74,
+     "moyenne": 2.72,
      "minutes": 34.2,
      "correction": "",
      "poste": "G",
@@ -48667,56 +48607,14 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 70.1,
-      "cote_mini": 1.43,
+      "chance": 70.2,
+      "cote_mini": 1.42,
       "tout_vert": false,
       "cw": 1.18,
       "vraie": true
      },
      "cinq": "probable",
      "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Devin Booker",
-     "equipe": "Phoenix Suns",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 88.8,
-     "cote_mini": 1.13,
-     "ev": null,
-     "moyenne": 4.3,
-     "minutes": 35.7,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 21,
-     "postes_ok": true,
-     "defense": [
-      21,
-      30,
-      18
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "forme5": 4.6,
-     "moy20": 4.9,
-     "min20": 35.8,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 63.2,
-      "cote_mini": 1.58,
-      "tout_vert": false
-     },
-     "cinq": "probable",
-     "cw": 1.06,
      "vraie": true
     },
     {
@@ -48727,10 +48625,10 @@
      "bookmaker": "Winamax",
      "ligne": 9.5,
      "cote": null,
-     "chance": 88.1,
-     "cote_mini": 1.14,
+     "chance": 88.4,
+     "cote_mini": 1.13,
      "ev": null,
-     "moyenne": 15.95,
+     "moyenne": 15.96,
      "minutes": 31.4,
      "correction": "",
      "poste": "F",
@@ -48753,8 +48651,8 @@
      "monter": {
       "ligne": 14.5,
       "cote": null,
-      "chance": 66.6,
-      "cote_mini": 1.5,
+      "chance": 67.3,
+      "cote_mini": 1.49,
       "tout_vert": false,
       "cw": 1.36,
       "vraie": true
@@ -48771,10 +48669,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 87.7,
-     "cote_mini": 1.14,
+     "chance": 88.3,
+     "cote_mini": 1.13,
      "ev": null,
-     "moyenne": 5.4,
+     "moyenne": 5.41,
      "minutes": 33.1,
      "correction": "",
      "poste": "F",
@@ -48797,12 +48695,54 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 58.5,
-      "cote_mini": 1.71,
+      "chance": 59.4,
+      "cote_mini": 1.68,
       "tout_vert": false
      },
      "cinq": "probable",
      "cw": 1.07,
+     "vraie": true
+    },
+    {
+     "joueur": "Devin Booker",
+     "equipe": "Phoenix Suns",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 87.9,
+     "cote_mini": 1.14,
+     "ev": null,
+     "moyenne": 4.28,
+     "minutes": 35.7,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 21,
+     "postes_ok": true,
+     "defense": [
+      21,
+      30,
+      18
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 4.6,
+     "moy20": 4.9,
+     "min20": 35.8,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 62.9,
+      "cote_mini": 1.59,
+      "tout_vert": false
+     },
+     "cinq": "probable",
+     "cw": 1.06,
      "vraie": true
     },
     {
@@ -48813,10 +48753,10 @@
      "bookmaker": "Winamax",
      "ligne": 9.5,
      "cote": null,
-     "chance": 86.5,
+     "chance": 86.3,
      "cote_mini": 1.16,
      "ev": null,
-     "moyenne": 17.48,
+     "moyenne": 17.35,
      "minutes": 34.2,
      "correction": "",
      "poste": "G",
@@ -48839,8 +48779,8 @@
      "monter": {
       "ligne": 14.5,
       "cote": null,
-      "chance": 64.8,
-      "cote_mini": 1.54,
+      "chance": 64.3,
+      "cote_mini": 1.56,
       "tout_vert": false,
       "cw": 1.36,
       "vraie": true
@@ -48857,8 +48797,8 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 84.7,
-     "cote_mini": 1.18,
+     "chance": 85.5,
+     "cote_mini": 1.17,
      "ev": null,
      "moyenne": 1.81,
      "minutes": 31.4,
@@ -48901,10 +48841,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 83.6,
+     "chance": 83.0,
      "cote_mini": 1.2,
      "ev": null,
-     "moyenne": 5.38,
+     "moyenne": 5.31,
      "minutes": 34.2,
      "correction": "rebonds corrigés des absents adverses (Dillon Brooks) : x0.964",
      "poste": "G",
@@ -48927,8 +48867,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 52.0,
-      "cote_mini": 1.92,
+      "chance": 51.9,
+      "cote_mini": 1.93,
       "tout_vert": false,
       "cw": 1.62,
       "vraie": true
@@ -48945,10 +48885,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 77.9,
+     "chance": 78.0,
      "cote_mini": 1.28,
      "ev": null,
-     "moyenne": 4.69,
+     "moyenne": 4.75,
      "minutes": 21.8,
      "correction": "rebonds corrigés des absents adverses (Draymond Green, Stephen Curry) : x0.963",
      "poste": "F",
@@ -48971,8 +48911,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 48.1,
-      "cote_mini": 2.08,
+      "chance": 48.6,
+      "cote_mini": 2.06,
       "tout_vert": false,
       "cw": 1.52,
       "vraie": true
@@ -48991,7 +48931,7 @@
      "chance": 76.4,
      "cote_mini": 1.31,
      "ev": null,
-     "moyenne": 4.42,
+     "moyenne": 4.39,
      "minutes": 20.4,
      "correction": "rebonds corrigés des absents adverses (Draymond Green, Stephen Curry) : x0.963",
      "poste": "F",
@@ -49014,58 +48954,14 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 45.3,
-      "cote_mini": 2.21,
+      "chance": 45.0,
+      "cote_mini": 2.22,
       "tout_vert": false,
       "cw": 1.94,
       "vraie": true
      },
      "cinq": "probable",
      "cw": 1.17,
-     "vraie": true
-    },
-    {
-     "joueur": "Collin Gillespie",
-     "equipe": "Phoenix Suns",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 75.8,
-     "cote_mini": 1.32,
-     "ev": null,
-     "moyenne": 3.91,
-     "minutes": 27.2,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 21,
-     "postes_ok": true,
-     "defense": [
-      21,
-      30,
-      18
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "forme5": 5.4,
-     "moy20": 3.75,
-     "min20": 25.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 39.6,
-      "cote_mini": 2.53,
-      "tout_vert": false,
-      "cw": 2.1,
-      "vraie": true
-     },
-     "cinq": "probable",
-     "cw": 1.23,
      "vraie": true
     }
    ],
@@ -49148,7 +49044,7 @@
      "equipe": "Golden State Warriors",
      "statut": "out",
      "source": "ESPN + rapport NBA",
-     "detail": "Curry hyperextended his right knee during Sunday's game against the Timberwolves and is out for Monday's game against the Suns, Anthony Slat",
+     "detail": "The Warriors announced Monday that Curry has been diagnosed with a right knee bone bruise and is considered day-to-day.",
      "moy": [
       27.9,
       4.1,
@@ -49174,6 +49070,44 @@
      "important": true
     },
     {
+     "joueur": "Drew Timme",
+     "equipe": "Phoenix Suns",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "",
+     "moy": [
+      3.4,
+      1.4,
+      0.8,
+      9.6
+     ],
+     "manques": 6,
+     "important": false,
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-29T01:41Z"
+     }
+    },
+    {
+     "joueur": "Duop Reath",
+     "equipe": "Phoenix Suns",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "",
+     "moy": [
+      2.0,
+      1.4,
+      0.2,
+      6.2
+     ],
+     "manques": 1,
+     "important": false,
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-29T01:41Z"
+     }
+    },
+    {
      "joueur": "Koa Peat",
      "equipe": "Phoenix Suns",
      "statut": "out",
@@ -49197,11 +49131,11 @@
     }
    ],
    "score_m20": [
-    108.2,
-    113.2
+    107.8,
+    112.8
    ],
    "releve": {
-    "home_win": 0.504,
+    "home_win": 0.528,
     "prevues": {
      "Georges Niang": 17.4,
      "Gary Payton II": 20.2,
@@ -49211,17 +49145,17 @@
      "Will Richard": 18.3,
      "Gui Santos": 28.8,
      "Yaxel Lendeborg": 33.7,
-     "Devin Booker": 36.9,
-     "Dejounte Murray": 25.6,
+     "Devin Booker": 36.7,
+     "Dejounte Murray": 25.5,
      "Luke Kennard": 14.7,
-     "Miles Bridges": 33.1,
+     "Miles Bridges": 33.2,
      "Jordan Goodwin": 23.3,
-     "Collin Gillespie": 26.8,
+     "Collin Gillespie": 26.9,
      "Jamaree Bouyea": 10.6,
-     "Oso Ighodaro": 25.5,
-     "Ryan Dunn": 22.3,
-     "Rasheer Fleming": 8.7,
-     "Khaman Maluach": 21.2
+     "Oso Ighodaro": 25.6,
+     "Ryan Dunn": 22.4,
+     "Rasheer Fleming": 8.8,
+     "Khaman Maluach": 21.3
     }
    },
    "handicap": "PHX -8.5",
@@ -49231,16 +49165,7 @@
      "equipe": "Phoenix Suns",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 91.7,
-     "cw": 1.02,
-     "vraie": true
-    },
-    {
-     "joueur": "Devin Booker",
-     "equipe": "Phoenix Suns",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 89.7,
+     "chance": 91.8,
      "cw": 1.02,
      "vraie": true
     },
@@ -49256,46 +49181,10 @@
     {
      "joueur": "Devin Booker",
      "equipe": "Phoenix Suns",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 88.8,
-     "cw": 1.06,
-     "vraie": true
-    },
-    {
-     "joueur": "Gui Santos",
-     "equipe": "Golden State Warriors",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 88.6,
-     "cw": 1.03,
-     "vraie": true
-    },
-    {
-     "joueur": "Yaxel Lendeborg",
-     "equipe": "Golden State Warriors",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 88.4,
-     "cw": 1.01,
-     "vraie": true
-    },
-    {
-     "joueur": "Miles Bridges",
-     "equipe": "Phoenix Suns",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 88.1,
-     "cw": 1.03,
-     "vraie": true
-    },
-    {
-     "joueur": "Yaxel Lendeborg",
-     "equipe": "Golden State Warriors",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 87.7,
-     "cw": 1.07,
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 89.2,
+     "cw": 1.02,
      "vraie": true
     },
     {
@@ -49303,7 +49192,52 @@
      "equipe": "Phoenix Suns",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 87.4,
+     "chance": 88.7,
+     "cw": 1.01,
+     "vraie": true
+    },
+    {
+     "joueur": "Devin Booker",
+     "equipe": "Phoenix Suns",
+     "stat": "pts",
+     "ligne": 19.5,
+     "chance": 88.5,
+     "cw": 1.02,
+     "vraie": true
+    },
+    {
+     "joueur": "Miles Bridges",
+     "equipe": "Phoenix Suns",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 88.4,
+     "cw": 1.03,
+     "vraie": true
+    },
+    {
+     "joueur": "Yaxel Lendeborg",
+     "equipe": "Golden State Warriors",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 88.3,
+     "cw": 1.07,
+     "vraie": true
+    },
+    {
+     "joueur": "Gui Santos",
+     "equipe": "Golden State Warriors",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 88.1,
+     "cw": 1.03,
+     "vraie": true
+    },
+    {
+     "joueur": "Yaxel Lendeborg",
+     "equipe": "Golden State Warriors",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 87.9,
      "cw": 1.01,
      "vraie": true
     },
@@ -49312,7 +49246,7 @@
      "equipe": "Phoenix Suns",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 86.7,
+     "chance": 86.6,
      "cw": 1.02,
      "vraie": true
     }
@@ -49323,7 +49257,7 @@
      "equipe": "Golden State Warriors",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 86.5,
+     "chance": 86.3,
      "cw": 1.03,
      "vraie": true
     },
@@ -49332,7 +49266,7 @@
      "equipe": "Golden State Warriors",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 83.6,
+     "chance": 83.0,
      "cw": 1.1,
      "vraie": true
     },
@@ -49341,7 +49275,7 @@
      "equipe": "Golden State Warriors",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 76.9,
+     "chance": 76.3,
      "cw": 1.07,
      "vraie": true
     },
@@ -49359,17 +49293,8 @@
      "equipe": "Golden State Warriors",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 88.6,
+     "chance": 88.1,
      "cw": 1.03,
-     "vraie": true
-    },
-    {
-     "joueur": "Gui Santos",
-     "equipe": "Golden State Warriors",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 76.0,
-     "cw": 1.12,
      "vraie": true
     },
     {
@@ -49377,7 +49302,7 @@
      "equipe": "Golden State Warriors",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 88.4,
+     "chance": 87.9,
      "cw": 1.01,
      "vraie": true
     },
@@ -49386,7 +49311,7 @@
      "equipe": "Golden State Warriors",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 93.9,
+     "chance": 94.1,
      "cw": 1.01,
      "vraie": true
     },
@@ -49395,7 +49320,7 @@
      "equipe": "Golden State Warriors",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 79.6,
+     "chance": 80.0,
      "cw": 1.17,
      "vraie": true
     },
@@ -49404,7 +49329,7 @@
      "equipe": "Golden State Warriors",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 87.7,
+     "chance": 88.3,
      "cw": 1.07,
      "vraie": true
     },
@@ -49413,7 +49338,7 @@
      "equipe": "Phoenix Suns",
      "stat": "pts",
      "ligne": 19.5,
-     "chance": 88.7,
+     "chance": 88.5,
      "cw": 1.02,
      "vraie": true
     },
@@ -49422,7 +49347,7 @@
      "equipe": "Phoenix Suns",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 88.8,
+     "chance": 87.9,
      "cw": 1.06,
      "vraie": true
     },
@@ -49431,7 +49356,7 @@
      "equipe": "Phoenix Suns",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 89.7,
+     "chance": 89.2,
      "cw": 1.02,
      "vraie": true
     },
@@ -49440,7 +49365,7 @@
      "equipe": "Phoenix Suns",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 94.3,
+     "chance": 93.7,
      "cw": 1.01,
      "vraie": true
     },
@@ -49449,7 +49374,7 @@
      "equipe": "Phoenix Suns",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 88.1,
+     "chance": 88.4,
      "cw": 1.03,
      "vraie": true
     },
@@ -49458,7 +49383,7 @@
      "equipe": "Phoenix Suns",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 91.7,
+     "chance": 91.8,
      "cw": 1.02,
      "vraie": true
     },
@@ -49467,7 +49392,7 @@
      "equipe": "Phoenix Suns",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 84.7,
+     "chance": 85.5,
      "cw": 1.08,
      "vraie": true
     },
@@ -49494,17 +49419,8 @@
      "equipe": "Phoenix Suns",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 80.6,
+     "chance": 80.9,
      "cw": 1.03,
-     "vraie": true
-    },
-    {
-     "joueur": "Collin Gillespie",
-     "equipe": "Phoenix Suns",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 75.8,
-     "cw": 1.23,
      "vraie": true
     },
     {
@@ -49512,7 +49428,7 @@
      "equipe": "Phoenix Suns",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 86.7,
+     "chance": 86.6,
      "cw": 1.02,
      "vraie": true
     },
@@ -49521,7 +49437,7 @@
      "equipe": "Phoenix Suns",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 77.9,
+     "chance": 78.0,
      "cw": 1.07,
      "vraie": true
     },
@@ -49539,7 +49455,7 @@
      "equipe": "Phoenix Suns",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 87.4,
+     "chance": 88.7,
      "cw": 1.01,
      "vraie": true
     }
@@ -49548,14 +49464,14 @@
     {
      "sens": "plus de",
      "ligne_moy": 4.5,
-     "chance_moy": 54.8,
+     "chance_moy": 54.7,
      "ligne70": 2.5,
-     "chance70": 85.3,
+     "chance70": 84.7,
      "joueur": "Brandin Podziemski",
      "equipe": "Golden State Warriors",
      "stat": "rebonds",
      "poste": "G",
-     "moyenne": 5.38,
+     "moyenne": 5.31,
      "minutes": 34.2,
      "defense": [
       21,
@@ -49572,14 +49488,14 @@
     {
      "sens": "plus de",
      "ligne_moy": 4.5,
-     "chance_moy": 47.6,
+     "chance_moy": 47.5,
      "ligne70": 2.5,
-     "chance70": 77.7,
+     "chance70": 76.6,
      "joueur": "Gui Santos",
      "equipe": "Golden State Warriors",
      "stat": "rebonds",
      "poste": "F",
-     "moyenne": 4.72,
+     "moyenne": 4.71,
      "minutes": 25.7,
      "defense": [
       21,
@@ -49596,14 +49512,14 @@
     {
      "sens": "plus de",
      "ligne_moy": 6.5,
-     "chance_moy": 60.5,
+     "chance_moy": 60.4,
      "ligne70": 4.5,
-     "chance70": 81.6,
+     "chance70": 82.0,
      "joueur": "Yaxel Lendeborg",
      "equipe": "Golden State Warriors",
      "stat": "rebonds",
      "poste": "F",
-     "moyenne": 7.45,
+     "moyenne": 7.42,
      "minutes": 33.1,
      "defense": [
       21,
@@ -49620,14 +49536,14 @@
     {
      "sens": "plus de",
      "ligne_moy": 4.5,
-     "chance_moy": 39.6,
+     "chance_moy": 39.8,
      "ligne70": 2.5,
-     "chance70": 75.8,
+     "chance70": 74.7,
      "joueur": "Collin Gillespie",
      "equipe": "Phoenix Suns",
      "stat": "passes",
      "poste": "G",
-     "moyenne": 3.91,
+     "moyenne": 3.88,
      "minutes": 27.2,
      "defense": [
       21,
@@ -49644,14 +49560,14 @@
     {
      "sens": "plus de",
      "ligne_moy": 2.5,
-     "chance_moy": 73.6,
+     "chance_moy": 73.4,
      "ligne70": 2.5,
-     "chance70": 73.6,
+     "chance70": 73.4,
      "joueur": "Dejounte Murray",
      "equipe": "Phoenix Suns",
      "stat": "passes",
      "poste": "G",
-     "moyenne": 3.24,
+     "moyenne": 3.21,
      "minutes": 23.8,
      "defense": [
       21,
@@ -49668,14 +49584,14 @@
     {
      "sens": "plus de",
      "ligne_moy": 4.5,
-     "chance_moy": 63.2,
+     "chance_moy": 62.9,
      "ligne70": 2.5,
-     "chance70": 88.8,
+     "chance70": 87.9,
      "joueur": "Devin Booker",
      "equipe": "Phoenix Suns",
      "stat": "passes",
      "poste": "G",
-     "moyenne": 4.3,
+     "moyenne": 4.28,
      "minutes": 35.7,
      "defense": [
       21,
@@ -49719,40 +49635,20 @@
      "Luke Kennard": -2.3
     },
     "cran": {
+     "georgesniang": [
+      18.3,
+      6.2,
+      0.84
+     ],
      "malevyleons": [
       19.8,
       1.4,
       0.95
      ],
-     "charlesbassey": [
-      18.3,
-      6.8,
-      1.46
-     ],
-     "guisantos": [
-      18.3,
-      7.5,
-      1.4
-     ],
-     "willrichard": [
-      18.6,
-      4.5,
-      1.28
-     ],
      "yaxellendeborg": [
       18.3,
       14.7,
       1.13
-     ],
-     "brandinpodziemski": [
-      18.3,
-      12.1,
-      1.41
-     ],
-     "georgesniang": [
-      18.3,
-      6.2,
-      0.84
      ],
      "garypayton": [
       18.3,
@@ -49769,75 +49665,90 @@
       5.6,
       1.18
      ],
+     "brandinpodziemski": [
+      18.3,
+      12.1,
+      1.41
+     ],
      "grahamike": [
       21.3,
       2.9,
       1.29
      ],
-     "collingillespie": [
-      10.2,
-      9.1,
-      1.29
+     "guisantos": [
+      18.3,
+      7.5,
+      1.4
      ],
-     "dejountemurray": [
-      3.6,
-      10.7,
-      1.1
-     ],
-     "osoighodaro": [
-      6.4,
-      4.0,
-      1.32
-     ],
-     "jordangoodwin": [
-      6.4,
+     "charlesbassey": [
+      18.3,
       6.8,
-      1.12
+      1.46
      ],
-     "rasheerfleming": [
-      4.1,
-      2.0,
-      0.97
-     ],
-     "lukekennard": [
-      7.7,
-      5.9,
-      1.14
-     ],
-     "ryandunn": [
-      6.4,
-      2.9,
+     "willrichard": [
+      18.6,
+      4.5,
       1.28
-     ],
-     "patspencer": [
-      5.0,
-      1.3,
-      1.0
-     ],
-     "milesbridges": [
-      6.4,
-      11.2,
-      1.38
-     ],
-     "jamareebouyea": [
-      4.7,
-      2.8,
-      1.33
      ],
      "devinbooker": [
       6.4,
       19.9,
       1.37
      ],
+     "collingillespie": [
+      10.2,
+      9.1,
+      1.29
+     ],
+     "ryandunn": [
+      6.4,
+      2.9,
+      1.28
+     ],
+     "lukekennard": [
+      7.7,
+      5.9,
+      1.14
+     ],
+     "jordangoodwin": [
+      6.4,
+      6.8,
+      1.12
+     ],
+     "milesbridges": [
+      6.4,
+      11.2,
+      1.38
+     ],
      "khamanmaluach": [
       6.4,
       4.8,
       1.59
      ],
-     "duopreath": [
-      5.9,
+     "dejountemurray": [
+      3.6,
+      10.7,
+      1.1
+     ],
+     "jamareebouyea": [
+      4.7,
+      2.8,
+      1.33
+     ],
+     "osoighodaro": [
+      6.4,
+      4.0,
+      1.32
+     ],
+     "patspencer": [
+      5.0,
+      1.3,
+      1.0
+     ],
+     "rasheerfleming": [
+      4.1,
       2.0,
-      1.05
+      0.97
      ]
     }
    },
@@ -51456,115 +51367,115 @@
      "Spencer Jones": -4.1
     },
     "cran": {
-     "isaiahevans": [
-      30.1,
-      1.6,
-      0.69
-     ],
-     "ayodosunmu": [
-      21.2,
-      14.2,
-      1.21
+     "rudygobert": [
+      22.2,
+      7.2,
+      1.48
      ],
      "lameloball": [
       26.7,
       17.6,
       1.14
      ],
-     "jadenmcdaniels": [
-      22.6,
-      13.7,
-      1.29
-     ],
-     "johnibroome": [
-      17.2,
-      1.4,
-      1.15
+     "ayodosunmu": [
+      21.2,
+      14.2,
+      1.21
      ],
      "codywilliams": [
       26.2,
       1.1,
       0.76
      ],
+     "jadenmcdaniels": [
+      22.6,
+      13.7,
+      1.29
+     ],
      "zyonpullin": [
       20.2,
       3.2,
       1.65
-     ],
-     "rudygobert": [
-      22.2,
-      7.2,
-      1.48
      ],
      "treylyles": [
       21.2,
       6.5,
       1.3
      ],
-     "christianbraun": [
-      19.5,
-      9.2,
-      1.32
+     "johnibroome": [
+      17.2,
+      1.4,
+      1.15
      ],
-     "tyusjones": [
-      19.6,
-      1.9,
-      0.87
+     "isaiahevans": [
+      30.1,
+      1.6,
+      0.69
      ],
      "ryannembhard": [
       16.6,
       3.6,
       1.06
      ],
-     "krisdunn": [
-      17.3,
-      4.7,
-      0.98
-     ],
-     "cameronjohnson": [
+     "nikolajokic": [
       17.1,
-      9.7,
-      1.23
-     ],
-     "daronholmes": [
-      14.1,
-      1.1,
-      0.56
-     ],
-     "julianstrawther": [
-      13.9,
-      8.7,
-      1.34
-     ],
-     "alphadiallo": [
-      16.0,
-      1.9,
-      0.78
-     ],
-     "marvinbagley": [
-      17.1,
-      5.0,
-      1.28
-     ],
-     "jamalmurray": [
-      19.5,
-      18.1,
-      1.48
+      15.9,
+      1.46
      ],
      "derrickjones": [
       17.3,
       7.1,
       1.48
      ],
+     "jamalmurray": [
+      19.5,
+      18.1,
+      1.48
+     ],
+     "julianstrawther": [
+      13.9,
+      8.7,
+      1.34
+     ],
      "brycehopkins": [
       15.1,
       3.2,
       1.37
      ],
-     "nikolajokic": [
+     "tyusjones": [
+      19.6,
+      1.9,
+      0.87
+     ],
+     "alphadiallo": [
+      16.0,
+      1.9,
+      0.78
+     ],
+     "krisdunn": [
+      17.3,
+      4.7,
+      0.98
+     ],
+     "marvinbagley": [
       17.1,
-      15.9,
-      1.46
+      5.0,
+      1.28
+     ],
+     "christianbraun": [
+      19.5,
+      9.2,
+      1.32
+     ],
+     "daronholmes": [
+      14.1,
+      1.1,
+      0.56
+     ],
+     "cameronjohnson": [
+      17.1,
+      9.7,
+      1.23
      ]
     }
    },
