@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T19:51Z",
- "lu_paris": "29/12 20h51",
+ "lu_utc": "2026-12-29T19:52Z",
+ "lu_paris": "29/12 20h52",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 01:00 PM ET + ESPN",
  "matchs": [
@@ -37143,7 +37143,9 @@
      "equipe": "BC Dubai",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 81.9
+     "chance": 81.9,
+     "cw": 1.37,
+     "vraie": true
     },
     {
      "joueur": "Mfiondu Kabengele",
@@ -37231,7 +37233,9 @@
      "equipe": "Real Madrid",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 78.7
+     "chance": 78.7,
+     "cw": 1.11,
+     "vraie": true
     }
    ],
    "aide": {
