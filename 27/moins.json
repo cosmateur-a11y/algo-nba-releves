@@ -2099,6 +2099,186 @@
     ]
    },
    {
+    "match": "ORL@CHA",
+    "equipes": [
+     "Orlando Magic",
+     "Charlotte Hornets"
+    ],
+    "tipoff_utc": "2026-12-30T00:00:00Z",
+    "doutes": [
+     "Moussa Diabate",
+     "Naz Reid"
+    ],
+    "type": "joueur",
+    "cible": "Tristan da Silva",
+    "equipe": "Orlando Magic",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.25,
+    "chance": 72.6,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 12,9 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 33 minutes.",
+    "details": [
+     "Moyenne : 14,6 points sur ses 5 derniers matchs, 12,9 sur 10.",
+     "Défense de Charlotte Hornets sur les points des ailiers : 14e sur 30, moyenne."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ]
+   },
+   {
+    "match": "ORL@CHA",
+    "equipes": [
+     "Orlando Magic",
+     "Charlotte Hornets"
+    ],
+    "tipoff_utc": "2026-12-30T00:00:00Z",
+    "doutes": [
+     "Moussa Diabate",
+     "Naz Reid"
+    ],
+    "type": "joueur",
+    "cible": "Grant Williams",
+    "equipe": "Charlotte Hornets",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.26,
+    "chance": 70.0,
+    "texte": "plus de 4,5 points",
+    "reel": [
+     14,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 8,5 points par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 21 minutes.",
+    "details": [
+     "Moyenne : 9,4 points sur ses 5 derniers matchs, 8,5 sur 10.",
+     "Défense de Orlando Magic sur les points des ailiers : 19e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "match": "ORL@CHA",
+    "equipes": [
+     "Orlando Magic",
+     "Charlotte Hornets"
+    ],
+    "tipoff_utc": "2026-12-30T00:00:00Z",
+    "doutes": [
+     "Moussa Diabate",
+     "Naz Reid"
+    ],
+    "type": "joueur",
+    "cible": "Wendell Carter Jr.",
+    "equipe": "Orlando Magic",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 6.5,
+    "cote": 1.38,
+    "chance": 66.4,
+    "texte": "plus de 6,5 rebonds",
+    "reel": [
+     17,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      17,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 8,5 rebonds par match sur ses 10 derniers, et il lui en faut 7. Il est prévu à environ 32 minutes.",
+    "details": [
+     "Moyenne : 8 rebonds sur ses 5 derniers matchs, 8,5 sur 10.",
+     "Défense de Charlotte Hornets sur les rebonds des pivots : 2e sur 30, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "chance de 66 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
     "match": "LAC@IND",
     "equipes": [
      "LA Clippers",
@@ -2499,186 +2679,6 @@
     "ligue": "NBA",
     "contre": [
      "chance de 69 % (il en faut 70)",
-     "défense adverse fermée à son poste"
-    ]
-   },
-   {
-    "match": "ORL@CHA",
-    "equipes": [
-     "Orlando Magic",
-     "Charlotte Hornets"
-    ],
-    "tipoff_utc": "2026-12-30T00:00:00Z",
-    "doutes": [
-     "Moussa Diabate",
-     "Naz Reid"
-    ],
-    "type": "joueur",
-    "cible": "Tristan da Silva",
-    "equipe": "Orlando Magic",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 9.5,
-    "cote": 1.25,
-    "chance": 72.6,
-    "texte": "plus de 9,5 points",
-    "reel": [
-     16,
-     20
-    ],
-    "dix": [
-     8,
-     10
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      8,
-      10
-     ],
-     [
-      16,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 12,9 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 33 minutes.",
-    "details": [
-     "Moyenne : 14,6 points sur ses 5 derniers matchs, 12,9 sur 10.",
-     "Défense de Charlotte Hornets sur les points des ailiers : 14e sur 30, moyenne."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
-    ]
-   },
-   {
-    "match": "ORL@CHA",
-    "equipes": [
-     "Orlando Magic",
-     "Charlotte Hornets"
-    ],
-    "tipoff_utc": "2026-12-30T00:00:00Z",
-    "doutes": [
-     "Moussa Diabate",
-     "Naz Reid"
-    ],
-    "type": "joueur",
-    "cible": "Grant Williams",
-    "equipe": "Charlotte Hornets",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 4.5,
-    "cote": 1.26,
-    "chance": 70.0,
-    "texte": "plus de 4,5 points",
-    "reel": [
-     14,
-     20
-    ],
-    "dix": [
-     7,
-     10
-    ],
-    "forme": [
-     [
-      3,
-      5
-     ],
-     [
-      7,
-      10
-     ],
-     [
-      14,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 8,5 points par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 21 minutes.",
-    "details": [
-     "Moyenne : 9,4 points sur ses 5 derniers matchs, 8,5 sur 10.",
-     "Défense de Orlando Magic sur les points des ailiers : 19e sur 30, moyenne.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "sous la ligne dans ses 3 derniers matchs"
-    ]
-   },
-   {
-    "match": "ORL@CHA",
-    "equipes": [
-     "Orlando Magic",
-     "Charlotte Hornets"
-    ],
-    "tipoff_utc": "2026-12-30T00:00:00Z",
-    "doutes": [
-     "Moussa Diabate",
-     "Naz Reid"
-    ],
-    "type": "joueur",
-    "cible": "Wendell Carter Jr.",
-    "equipe": "Orlando Magic",
-    "stat": "reb",
-    "cat": 1,
-    "sens": "plus",
-    "ligne": 6.5,
-    "cote": 1.38,
-    "chance": 66.4,
-    "texte": "plus de 6,5 rebonds",
-    "reel": [
-     17,
-     20
-    ],
-    "dix": [
-     9,
-     10
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      9,
-      10
-     ],
-     [
-      17,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 8,5 rebonds par match sur ses 10 derniers, et il lui en faut 7. Il est prévu à environ 32 minutes.",
-    "details": [
-     "Moyenne : 8 rebonds sur ses 5 derniers matchs, 8,5 sur 10.",
-     "Défense de Charlotte Hornets sur les rebonds des pivots : 2e sur 30, fermée, ça ne l'aide pas."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "chance de 66 % (il en faut 70)",
-     "sous la ligne dans ses 3 derniers matchs",
      "défense adverse fermée à son poste"
     ]
    },
@@ -3925,5 +3925,5 @@
    }
   ]
  },
- "maj": "2026-12-29T22:45Z"
+ "maj": "2026-12-29T22:55Z"
 }
