@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T21:30Z",
- "lu_paris": "29/12 22h30",
+ "lu_utc": "2026-12-29T22:23Z",
+ "lu_paris": "29/12 23h23",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 04:15 PM ET + ESPN",
  "matchs": [
@@ -40584,6 +40584,24 @@
      ]
     ]
    },
+   "a_recalculer": {
+    "Zach Collins": [
+     "Chicago Bulls",
+     "revient"
+    ],
+    "Nic Claxton": [
+     "Chicago Bulls",
+     "revient"
+    ],
+    "CJ McCollum": [
+     "Atlanta Hawks",
+     "revient"
+    ],
+    "Corey Kispert": [
+     "Atlanta Hawks",
+     "revient"
+    ]
+   },
    "gains": [
     [
      "Luguentz Dort",
@@ -40760,39 +40778,36 @@
      "quand": "2026-12-29T17:09Z"
     },
     {
-     "joueur": "Corey Kispert",
-     "equipe": "Atlanta Hawks",
-     "etat": "incertain",
-     "motif": "",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z",
-     "eviter": []
-    },
-    {
-     "joueur": "Nic Claxton",
-     "equipe": "Chicago Bulls",
-     "etat": "incertain",
-     "motif": "",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z",
-     "eviter": []
-    },
-    {
-     "joueur": "Zach Collins",
-     "equipe": "Chicago Bulls",
-     "etat": "incertain",
-     "motif": "",
-     "source": "rapport NBA",
-     "quand": "2026-12-29T16:18Z",
-     "eviter": []
-    },
-    {
      "joueur": "CJ McCollum",
      "equipe": "Atlanta Hawks",
      "etat": "revient",
      "motif": "probable, mollet, 6 semaines d'absence, environ 22 min prévues",
-     "hors": false,
+     "source": "rapport NBA",
      "quand": "2026-12-29T21:28Z"
+    },
+    {
+     "joueur": "Corey Kispert",
+     "equipe": "Atlanta Hawks",
+     "etat": "revient",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-29T22:23Z"
+    },
+    {
+     "joueur": "Nic Claxton",
+     "equipe": "Chicago Bulls",
+     "etat": "revient",
+     "motif": "",
+     "source": "rapport NBA, RotoWire",
+     "quand": "2026-12-29T22:23Z"
+    },
+    {
+     "joueur": "Zach Collins",
+     "equipe": "Chicago Bulls",
+     "etat": "revient",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-29T22:23Z"
     }
    ]
   },
