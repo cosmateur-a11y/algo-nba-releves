@@ -150,5 +150,97 @@
    "hors": false,
    "quand": "2026-12-29T18:33Z"
   }
+ ],
+ "EL:ZAL@PAR:2026-12-29T19:45": [
+  {
+   "joueur": "Lamar Stevens",
+   "equipe": "KK Partizan",
+   "etat": "absent",
+   "motif": "genou, confirmé",
+   "hors": false,
+   "quand": "2026-12-29T19:38Z"
+  },
+  {
+   "joueur": "Antonio Reeves",
+   "equipe": "KK Partizan",
+   "etat": "absent",
+   "motif": "pas dans les 12",
+   "hors": false,
+   "quand": "2026-12-29T19:38Z"
+  },
+  {
+   "joueur": "Mario Nakić",
+   "equipe": "KK Partizan",
+   "etat": "revient",
+   "motif": "pris dans les 12",
+   "hors": false,
+   "quand": "2026-12-29T19:38Z"
+  },
+  {
+   "joueur": "Vanja Marinkovic",
+   "equipe": "KK Partizan",
+   "etat": "absent",
+   "motif": "genou",
+   "hors": true,
+   "quand": "2026-12-29T19:38Z"
+  },
+  {
+   "joueur": "Luca Vildoza",
+   "equipe": "KK Partizan",
+   "etat": "absent",
+   "motif": "opéré de la main",
+   "hors": true,
+   "quand": "2026-12-29T19:38Z"
+  },
+  {
+   "joueur": "Maodo Lo",
+   "equipe": "Zalgiris Kaunas",
+   "etat": "absent",
+   "motif": "virus",
+   "hors": true,
+   "quand": "2026-12-29T19:38Z"
+  }
+ ],
+ "EL:DUB@RMA:2026-12-29T20:00": [
+  {
+   "joueur": "Facundo Campazzo",
+   "equipe": "Real Madrid",
+   "etat": "absent",
+   "motif": "côte cassée",
+   "hors": true,
+   "quand": "2026-12-29T19:38Z"
+  },
+  {
+   "joueur": "Gabriel Deck",
+   "equipe": "Real Madrid",
+   "etat": "absent",
+   "motif": "longue durée",
+   "hors": true,
+   "quand": "2026-12-29T19:38Z"
+  },
+  {
+   "joueur": "Usman Garuba",
+   "equipe": "Real Madrid",
+   "etat": "absent",
+   "motif": "longue durée",
+   "hors": true,
+   "quand": "2026-12-29T19:38Z"
+  },
+  {
+   "joueur": "Chuma Okeke",
+   "equipe": "Real Madrid",
+   "etat": "revient",
+   "motif": "absent au dernier match de championnat",
+   "hors": false,
+   "quand": "2026-12-29T19:38Z"
+  },
+  {
+   "joueur": "Davion Mintz",
+   "equipe": "BC Dubai",
+   "etat": "absent",
+   "motif": "",
+   "hors": true,
+   "quand": "2026-12-29T19:38Z"
+  }
  ]
 }

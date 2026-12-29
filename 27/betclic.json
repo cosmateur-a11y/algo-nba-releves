@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T19:35Z",
- "lu_paris": "29/12 20h35",
+ "lu_utc": "2026-12-29T19:38Z",
+ "lu_paris": "29/12 20h38",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 01:00 PM ET + ESPN",
  "matchs": [
@@ -34675,7 +34675,7 @@
     {
      "equipe": "KK Partizan",
      "joueur": "Lamar Stevens",
-     "statut": "Incertain (décidé au dernier moment)",
+     "statut": "Out (genou)",
      "moy": [
       9.3,
       3.7,
@@ -34808,42 +34808,44 @@
    },
    "infos": [
     {
+     "joueur": "Antonio Reeves",
+     "equipe": "KK Partizan",
+     "etat": "absent",
+     "motif": "pas dans les 12",
+     "hors": false,
+     "quand": "2026-12-29T19:38Z"
+    },
+    {
+     "joueur": "Lamar Stevens",
+     "equipe": "KK Partizan",
+     "etat": "absent",
+     "motif": "genou, confirmé",
+     "hors": false,
+     "quand": "2026-12-29T19:38Z"
+    },
+    {
      "joueur": "Luca Vildoza",
      "equipe": "KK Partizan",
      "etat": "absent",
-     "motif": "injury report",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "motif": "opéré de la main",
+     "hors": true,
+     "quand": "2026-12-29T19:38Z"
     },
     {
      "joueur": "Maodo Lo",
      "equipe": "Zalgiris Kaunas",
      "etat": "absent",
-     "motif": "pas du voyage",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "motif": "virus",
+     "hors": true,
+     "quand": "2026-12-29T19:38Z"
     },
     {
      "joueur": "Vanja Marinkovic",
      "equipe": "KK Partizan",
      "etat": "absent",
-     "motif": "injury report",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z"
-    },
-    {
-     "joueur": "Lamar Stevens",
-     "equipe": "KK Partizan",
-     "etat": "incertain",
-     "motif": "décidé au dernier moment",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z",
-     "eviter": [
-      [
-       "Tonye Jekiri",
-       "pts"
-      ]
-     ]
+     "motif": "genou",
+     "hors": true,
+     "quand": "2026-12-29T19:38Z"
     },
     {
      "joueur": "Arnas Butkevicius",
@@ -34860,6 +34862,14 @@
      "motif": "absent au dernier match",
      "connu": true,
      "quand": "2026-12-29T19:35Z"
+    },
+    {
+     "joueur": "Mario Nakić",
+     "equipe": "KK Partizan",
+     "etat": "revient",
+     "motif": "pris dans les 12",
+     "hors": false,
+     "quand": "2026-12-29T19:38Z"
     }
    ]
   },
@@ -37012,16 +37022,16 @@
      "equipe": "BC Dubai",
      "etat": "absent",
      "motif": "injury report",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "hors": true,
+     "quand": "2026-12-29T19:38Z"
     },
     {
      "joueur": "Facundo Campazzo",
      "equipe": "Real Madrid",
      "etat": "absent",
      "motif": "côte cassée",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z",
+     "hors": true,
+     "quand": "2026-12-29T19:38Z",
      "vus": [
       [
        "Andres Feliz",
@@ -37038,6 +37048,14 @@
        4
       ]
      ]
+    },
+    {
+     "joueur": "Gabriel Deck",
+     "equipe": "Real Madrid",
+     "etat": "absent",
+     "motif": "longue durée",
+     "hors": true,
+     "quand": "2026-12-29T19:38Z"
     },
     {
      "joueur": "McKinley Wright IV",
@@ -37080,6 +37098,22 @@
        3
       ]
      ]
+    },
+    {
+     "joueur": "Usman Garuba",
+     "equipe": "Real Madrid",
+     "etat": "absent",
+     "motif": "longue durée",
+     "hors": true,
+     "quand": "2026-12-29T19:38Z"
+    },
+    {
+     "joueur": "Chuma Okeke",
+     "equipe": "Real Madrid",
+     "etat": "revient",
+     "motif": "absent au dernier match de championnat",
+     "hors": false,
+     "quand": "2026-12-29T19:38Z"
     }
    ]
   },
