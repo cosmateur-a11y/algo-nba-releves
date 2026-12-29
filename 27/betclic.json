@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T11:56Z",
- "lu_paris": "29/12 12h56",
+ "lu_utc": "2026-12-29T12:42Z",
+ "lu_paris": "29/12 13h42",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 02:00 AM ET + ESPN",
  "matchs": [
@@ -37961,6 +37961,12 @@
       "Luguentz Dort"
      ]
     }
+   },
+   "risque": {
+    "Corey Kispert": [
+     14,
+     "a manqué le match d'avant"
+    ]
    }
   },
   {
@@ -39250,6 +39256,12 @@
      "passes": 4.6,
      "sur": true
     }
+   },
+   "risque": {
+    "Moussa Diabate": [
+     15,
+     "revient après 3 matchs manqués"
+    ]
    }
   },
   {
@@ -40661,6 +40673,16 @@
      "passes": 7.1,
      "sur": false
     }
+   },
+   "risque": {
+    "Darius Garland": [
+     29,
+     "revient après 2 matchs manqués"
+    ],
+    "Brandon Ingram": [
+     12,
+     "a manqué le match d'avant"
+    ]
    }
   },
   {
@@ -41892,7 +41914,8 @@
      "manque": 1,
      "moyenne": null
     }
-   ]
+   ],
+   "risque": {}
   },
   {
    "match": "SAS@MEM",
@@ -43515,7 +43538,13 @@
      "manque": 9,
      "moyenne": 8.5
     }
-   ]
+   ],
+   "risque": {
+    "Carter Bryant": [
+     13,
+     "minutes en baisse, 19 sur ses 3 derniers au lieu de 24"
+    ]
+   }
   },
   {
    "match": "MIL@OKC",
@@ -44171,7 +44200,13 @@
      "manque": 1,
      "moyenne": null
     }
-   ]
+   ],
+   "risque": {
+    "Alex Caruso": [
+     14,
+     "a manqué le match d'avant"
+    ]
+   }
   },
   {
    "match": "BKN@POR",
@@ -45554,7 +45589,13 @@
      "manque": 26,
      "moyenne": 20.9
     }
-   ]
+   ],
+   "risque": {
+    "Sidy Cissoko": [
+     13,
+     "remplaçant, temps de jeu irrégulier"
+    ]
+   }
   },
   {
    "match": "PHI@SAC",
@@ -46684,6 +46725,16 @@
      "passes": 6.2,
      "sur": false
     }
+   },
+   "risque": {
+    "Kentavious Caldwell-Pope": [
+     14,
+     "minutes en baisse, 19 sur ses 3 derniers au lieu de 23"
+    ],
+    "Dean Wade": [
+     13,
+     "minutes en baisse, 22 sur ses 3 derniers au lieu de 26"
+    ]
    }
   },
   {
@@ -47906,7 +47957,8 @@
      "passes": 8.0,
      "sur": false
     }
-   }
+   },
+   "risque": {}
   },
   {
    "ligue": "NBL",
