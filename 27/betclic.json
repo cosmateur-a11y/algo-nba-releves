@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T18:27Z",
- "lu_paris": "30/12 19h27",
+ "lu_utc": "2026-12-30T18:30Z",
+ "lu_paris": "30/12 19h30",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 01:15 PM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T18:27Z"
+     "quand": "2026-12-30T18:30Z"
     }
    ]
   },
@@ -13832,13 +13832,13 @@
      ],
      0,
      {
-      "pts": [
-       9.5,
-       81
-      ],
       "pas": [
        2.5,
        76
+      ],
+      "pts": [
+       9.5,
+       81
       ]
      }
     ],
@@ -35048,8 +35048,8 @@
      ],
      1,
      {
-      "pts": null,
-      "reb": null
+      "reb": null,
+      "pts": null
      }
     ],
     [
@@ -56477,11 +56477,11 @@
      ],
      1,
      {
-      "pts": null,
       "reb": [
        4.5,
        73
-      ]
+      ],
+      "pts": null
      }
     ]
    ],
@@ -91216,11 +91216,11 @@
      [],
      0,
      {
+      "reb": null,
       "pts": [
        4.5,
        72
-      ],
-      "reb": null
+      ]
      }
     ],
     [
@@ -91703,6 +91703,26 @@
      ],
      "manques": 5,
      "important": true
+    },
+    {
+     "joueur": "Jaylin Sellers",
+     "equipe": "Chicago Bulls",
+     "moy": [
+      6.6,
+      0.9,
+      2.0,
+      12.9
+     ],
+     "manques": 0,
+     "important": false,
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "rapport de 30/12 01:30 PM ET",
+     "veille": "2026-12-30T18:30Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T18:30Z"
+     }
     }
    ],
    "score_m20": [
@@ -92392,6 +92412,12 @@
      ]
     ]
    },
+   "a_recalculer": {
+    "Jaylin Sellers": [
+     "Chicago Bulls",
+     "absent"
+    ]
+   },
    "gains": [
     [
      "Nic Claxton",
@@ -92419,13 +92445,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       83
-      ],
       "reb": [
        2.5,
        90
+      ],
+      "pts": [
+       4.5,
+       83
       ]
      }
     ],
@@ -92519,6 +92545,14 @@
        8
       ]
      ]
+    },
+    {
+     "joueur": "Jaylin Sellers",
+     "equipe": "Chicago Bulls",
+     "etat": "absent",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-30T18:30Z"
     }
    ]
   },
@@ -94463,6 +94497,26 @@
      ],
      "manques": 2,
      "important": true
+    },
+    {
+     "joueur": "Jaxson Hayes",
+     "equipe": "Utah Jazz",
+     "moy": [
+      11.3,
+      5.3,
+      1.9,
+      22.7
+     ],
+     "manques": 0,
+     "important": false,
+     "statut": "incertain",
+     "source": "rapport NBA",
+     "detail": "rapport de 30/12 01:30 PM ET",
+     "veille": "2026-12-30T18:30Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T18:30Z"
+     }
     }
    ],
    "score_m20": [
@@ -94679,20 +94733,6 @@
      "stat": "rebonds",
      "ligne": 2.5,
      "chance": 83.1
-    },
-    {
-     "joueur": "Jaxson Hayes",
-     "equipe": "Utah Jazz",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 80.7
-    },
-    {
-     "joueur": "Jaxson Hayes",
-     "equipe": "Utah Jazz",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 92.1
     },
     {
      "joueur": "Keyonte George",
@@ -94918,29 +94958,6 @@
       "orange"
      ],
      "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 72.6,
-     "ligne70": 2.5,
-     "chance70": 72.6,
-     "joueur": "Jaxson Hayes",
-     "equipe": "Utah Jazz",
-     "stat": "passes",
-     "poste": "C",
-     "moyenne": 1.96,
-     "minutes": 22.7,
-     "defense": [
-      9,
-      10,
-      14
-     ],
-     "couleurs": [
-      "rouge",
-      "rouge",
-      "orange"
-     ]
     },
     {
      "sens": "moins de",
@@ -95405,6 +95422,32 @@
      "motif": "",
      "connu": true,
      "quand": "2026-12-30T13:00Z"
+    },
+    {
+     "joueur": "Jaxson Hayes",
+     "equipe": "Utah Jazz",
+     "etat": "incertain",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-30T18:30Z",
+     "eviter": [
+      [
+       "Brice Sensabaugh",
+       "pts"
+      ],
+      [
+       "Brice Sensabaugh",
+       "reb"
+      ],
+      [
+       "Mo Bamba",
+       "pts"
+      ],
+      [
+       "Mo Bamba",
+       "reb"
+      ]
+     ]
     },
     {
      "joueur": "Landry Shamet",
@@ -102849,13 +102892,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       83
-      ],
       "pas": [
        2.5,
        82
+      ],
+      "pts": [
+       4.5,
+       83
       ]
      }
     ],
