@@ -57,6 +57,21 @@ def tenables(m, d, date, memo):
     return O
 
 
+def a_jouer(d, m, sortis, memo):
+    """30/12 9h12 (SA DEMANDE : « les plus, les moins, et ce qu'il faut jouer ») : [[joueur, équipe, stat, ligne, vraie cote, chance, pick]] : les picks du match, puis 4 lignes au plus à 70 % ou plus et à 1,05 ou plus, une par joueur"""
+    lit = lambda n: memo.setdefault(n, json.loads((d / n).read_text()) if (d / n).exists() else {})
+    P, Q = lit("picks.json"), lit("paliers.json"); lg = m.get("ligue") or "NBA"; O = []
+    jours = [*P.get("jours", {}).values()] if lg == "NBA" else [*P.get("ligues", {}).get(lg, {}).values()]
+    for p in (p for J in jours for p in J if p.get("tipoff_utc") == m["tipoff_utc"] and p.get("equipes") == m["equipes"] and p.get("type") == "joueur" and p["cible"] not in sortis): O.append([p["cible"], p["equipe"], p["stat"], p["ligne"], p["cote"], round(p["chance"]), 1])
+    vus, R = {o[0] for o in O}, {}
+    for x in (Q.get("matchs", []) if lg == "NBA" else Q.get("ligues", {}).get(lg, [])):
+        if x["tipoff_utc"] != m["tipoff_utc"] or x["equipes"] != m["equipes"]: continue
+        for l in x["lignes"]:
+            n, eq, s, li, c, ch = l[:6]
+            if ch >= 70 and c >= 1.05 and n not in vus and n not in sortis and (n not in R or c > R[n][4]): R[n] = [n, eq, s, li, c, round(ch), 0]
+    return O + sorted(R.values(), key=lambda o: -o[5])[:4]
+
+
 def par_equipe(L, n=6):
     """6 joueurs au plus PAR ÉQUIPE (30/12 : avec 6 par match, une équipe cachait l'autre)"""
     V = {}
@@ -145,9 +160,12 @@ def poser(b, depot):
                 mot = a["statut"].split("(", 1)[1].rstrip(")") if "(" in a["statut"] else ""; etat = "verifier" if s.startswith("absent au dernier") else "absent" if s.startswith(("out", "douteux", "doubtful", "absent", "forfait")) else "incertain"
                 if deja.get(n, ["", ""])[1] != etat: deja[n] = [utc().strftime("%Y-%m-%dT%H:%MZ"), etat]
                 R[n] = {"joueur": a["joueur"], "equipe": a["equipe"], "etat": etat, "motif": "absent au dernier match" if etat == "verifier" else FR.get(mot.strip().lower(), mot), "connu": True, "quand": deja[n][0]}
-        cur = prevus(m, d, b.get("date"), memo); m.pop("gains", None); m.pop("pertes", None); m.pop("rien", None)
+        cur = prevus(m, d, b.get("date"), memo); m.pop("gains", None); m.pop("pertes", None); m.pop("rien", None); m.pop("ajouer", None)
         F = effets(E, k, R.values(), cur)
-        if not R: continue
+        horsjeu = {a["joueur"] for a in m.get("absents") or [] if not a["statut"].lower().startswith("présent")}
+        if not R:
+            if J := a_jouer(d, m, horsjeu, memo): m["ajouer"] = J
+            continue
         C = cinqs(m, d, b.get("date"), memo); vu5 = E[k].setdefault("cinqs", {})      # 2.37 : un incertain annoncé dans le cinq = nouvelle, « titulaire »
         for n, y in R.items():
             if n not in C or y["etat"] == "absent": continue
@@ -161,6 +179,7 @@ def poser(b, depot):
         U = tenables(m, d, b.get("date"), memo)
         if g := gagnants(E[k], m, R, cur, prof, C): m["gains"] = [[*o, {s: U.get(o[0], {}).get(s) for s in {*o[2], *(v[0] for v in o[3])}}] for o in g]
         if g := perdants(E[k], cur): m["pertes"] = [[*o, {s: U.get(o[0], {}).get(s) for s in o[2]}] for o in g]
+        if J := a_jouer(d, m, {y["joueur"] for y in R.values() if y["etat"] in ("absent", "incertain")} | horsjeu, memo): m["ajouer"] = J
         if E[k].get("reposte") and not m.get("gains") and not m.get("pertes"): m["rien"] = 1      # recalculé, mais trop petit pour bouger une ligne (30/12, cas Massa, 6 min)
         for y in R.values():
             if y["etat"] in ("incertain", "diminue"): y["eviter"] = eviter(m, prof, y["joueur"], y["equipe"])
