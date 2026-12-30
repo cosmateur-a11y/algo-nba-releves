@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T08:04Z",
- "lu_paris": "30/12 09h04",
+ "lu_utc": "2026-12-30T08:08Z",
+ "lu_paris": "30/12 09h08",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 02:15 AM ET + ESPN",
  "matchs": [
@@ -11563,7 +11563,10 @@
       ]
      },
      [],
-     1
+     1,
+     {
+      "pts": null
+     }
     ]
    ],
    "infos": [
@@ -13791,17 +13794,31 @@
        11.1,
        24.7,
        3,
-       "Darius Brown II"
+       "Darius Brown II",
+       17.9,
+       14.9
       ],
       [
        "pas",
        2.4,
        7.3,
        3,
-       "Darius Brown II"
+       "Darius Brown II",
+       4.8,
+       4.0
       ]
      ],
-     0
+     0,
+     {
+      "pas": [
+       2.5,
+       76
+      ],
+      "pts": [
+       9.5,
+       81
+      ]
+     }
     ],
     [
      "Quincy Olivari",
@@ -13813,10 +13830,18 @@
        15.0,
        19.7,
        3,
-       "Darius Brown II"
+       "Darius Brown II",
+       17.4,
+       14.9
       ]
      ],
-     0
+     0,
+     {
+      "pts": [
+       9.5,
+       80
+      ]
+     }
     ]
    ],
    "infos": [
@@ -15851,21 +15876,6 @@
    },
    "gains": [
     [
-     "Nikos Chougkaz",
-     "PAOK",
-     {},
-     [
-      [
-       "pts",
-       1.5,
-       6.8,
-       5,
-       "Cedi Osman"
-      ]
-     ],
-     1
-    ],
-    [
      "Kyle Alexander",
      "PAOK",
      {},
@@ -15875,10 +15885,18 @@
        7.0,
        11.6,
        5,
-       "Cedi Osman"
+       "Cedi Osman",
+       9.6,
+       8.5
       ]
      ],
-     1
+     1,
+     {
+      "pts": [
+       4.5,
+       80
+      ]
+     }
     ]
    ],
    "infos": [
@@ -24153,10 +24171,15 @@
        1.7,
        4.8,
        4,
-       "Marcelinho Huertas"
+       "Marcelinho Huertas",
+       3.5,
+       2.8
       ]
      ],
-     0
+     0,
+     {
+      "pas": null
+     }
     ],
     [
      "Bruno Fitipaldo",
@@ -24168,10 +24191,15 @@
        3.8,
        4.7,
        3,
-       "Marcelinho Huertas"
+       "Marcelinho Huertas",
+       4.2,
+       3.5
       ]
      ],
-     0
+     0,
+     {
+      "pas": null
+     }
     ]
    ],
    "infos": [
@@ -26218,7 +26246,13 @@
       ]
      },
      [],
-     0
+     0,
+     {
+      "pas": [
+       4.5,
+       70
+      ]
+     }
     ],
     [
      "Elijah Bryant",
@@ -26230,7 +26264,13 @@
       ]
      },
      [],
-     0
+     0,
+     {
+      "pas": [
+       2.5,
+       80
+      ]
+     }
     ],
     [
      "Tai Odiase",
@@ -26242,7 +26282,10 @@
       ]
      },
      [],
-     1
+     1,
+     {
+      "pts": null
+     }
     ],
     [
      "Keaton Wallace",
@@ -26254,7 +26297,10 @@
       ]
      },
      [],
-     1
+     1,
+     {
+      "pts": null
+     }
     ]
    ],
    "infos": [
@@ -34909,7 +34955,10 @@
       ]
      },
      [],
-     0
+     0,
+     {
+      "pts": null
+     }
     ],
     [
      "Kevarrius Hayes",
@@ -34921,7 +34970,13 @@
       ]
      },
      [],
-     0
+     0,
+     {
+      "pts": [
+       4.5,
+       80
+      ]
+     }
     ],
     [
      "Tonye Jekiri",
@@ -34942,10 +34997,16 @@
        6.1,
        10.9,
        7,
-       "Lamar Stevens"
+       "Lamar Stevens",
+       9.2,
+       7.0
       ]
      ],
-     1
+     1,
+     {
+      "reb": null,
+      "pts": null
+     }
     ],
     [
      "Kyle Allman",
@@ -34957,7 +35018,13 @@
       ]
      },
      [],
-     1
+     1,
+     {
+      "pts": [
+       4.5,
+       87
+      ]
+     }
     ],
     [
      "Ethan Thompson",
@@ -34969,7 +35036,13 @@
       ]
      },
      [],
-     1
+     1,
+     {
+      "pts": [
+       4.5,
+       74
+      ]
+     }
     ]
    ],
    "infos": [
@@ -37267,21 +37340,6 @@
    },
    "gains": [
     [
-     "Andres Feliz",
-     "Real Madrid",
-     {},
-     [
-      [
-       "pts",
-       12.6,
-       15.4,
-       5,
-       "Facundo Campazzo"
-      ]
-     ],
-     0
-    ],
-    [
      "Theo Maledon",
      "Real Madrid",
      {
@@ -37291,7 +37349,36 @@
       ]
      },
      [],
-     0
+     0,
+     {
+      "pts": [
+       9.5,
+       83
+      ]
+     }
+    ],
+    [
+     "Andres Feliz",
+     "Real Madrid",
+     {},
+     [
+      [
+       "pts",
+       12.6,
+       15.4,
+       5,
+       "Facundo Campazzo",
+       14.2,
+       12.3
+      ]
+     ],
+     0,
+     {
+      "pts": [
+       4.5,
+       94
+      ]
+     }
     ],
     [
      "Gabriele Procida",
@@ -37303,10 +37390,18 @@
        6.3,
        15.3,
        3,
-       "Timothe Luwawu"
+       "Timothe Luwawu",
+       10.8,
+       7.8
       ]
      ],
-     1
+     1,
+     {
+      "pts": [
+       4.5,
+       76
+      ]
+     }
     ]
    ],
    "infos": [
@@ -56019,10 +56114,18 @@
        7.0,
        11.8,
        4,
-       "De'Jour Reaves"
+       "De'Jour Reaves",
+       9.7,
+       7.4
       ]
      ],
-     0
+     0,
+     {
+      "pts": [
+       4.5,
+       76
+      ]
+     }
     ],
     [
      "Gian Aydinoglu",
@@ -56034,25 +56137,18 @@
        3.4,
        5.2,
        4,
-       "De'Jour Reaves"
+       "De'Jour Reaves",
+       4.4,
+       3.8
       ]
      ],
-     0
-    ],
-    [
-     "Juwan Gary",
-     "Hamburg Towers",
-     {},
-     [
-      [
-       "reb",
-       2.7,
-       4.0,
-       3,
-       "Martin Breunig"
+     0,
+     {
+      "pas": [
+       2.5,
+       72
       ]
-     ],
-     0
+     }
     ],
     [
      "Nicolas Pavrette",
@@ -56064,17 +56160,28 @@
        4.9,
        10.0,
        3,
-       "Martin Breunig"
+       "Martin Breunig",
+       7.5,
+       6.2
       ],
       [
        "reb",
        4.7,
        8.0,
        3,
-       "Martin Breunig"
+       "Martin Breunig",
+       6.3,
+       6.0
       ]
      ],
-     1
+     1,
+     {
+      "reb": [
+       4.5,
+       73
+      ],
+      "pts": null
+     }
     ]
    ],
    "infos": [
@@ -81336,7 +81443,13 @@
       ]
      },
      [],
-     0
+     0,
+     {
+      "pts": [
+       9.5,
+       83
+      ]
+     }
     ],
     [
      "Devon Hall",
@@ -81348,7 +81461,13 @@
       ]
      },
      [],
-     0
+     0,
+     {
+      "pts": [
+       4.5,
+       77
+      ]
+     }
     ]
    ],
    "infos": [
@@ -101960,10 +102079,40 @@
        3.5,
        8.2,
        5,
-       "Raul Neto"
+       "Raul Neto",
+       6.2,
+       4.3
       ]
      ],
-     0
+     0,
+     {
+      "pas": [
+       2.5,
+       82
+      ],
+      "pts": [
+       4.5,
+       83
+      ]
+     }
+    ],
+    [
+     "Nathan Sobey",
+     "South East Melbourne Phoenix",
+     {
+      "pas": [
+       4.6,
+       5.5
+      ]
+     },
+     [],
+     0,
+     {
+      "pas": [
+       4.5,
+       70
+      ]
+     }
     ],
     [
      "Tyler Harvey",
@@ -101980,17 +102129,18 @@
        11.5,
        15.6,
        7,
-       "Raul Neto"
-      ],
-      [
-       "pas",
-       1.5,
-       3.7,
-       7,
-       "Raul Neto"
+       "Raul Neto",
+       14.2,
+       14.4
       ]
      ],
-     0
+     0,
+     {
+      "pts": [
+       9.5,
+       80
+      ]
+     }
     ],
     [
      "Milton Doyle",
@@ -102007,29 +102157,18 @@
        11.8,
        14.0,
        7,
-       "Raul Neto"
-      ],
-      [
-       "pas",
-       2.2,
-       3.9,
-       7,
-       "Raul Neto"
+       "Raul Neto",
+       13.2,
+       12.8
       ]
      ],
-     0
-    ],
-    [
-     "Nathan Sobey",
-     "South East Melbourne Phoenix",
+     0,
      {
-      "pas": [
-       4.6,
-       5.5
+      "pts": [
+       9.5,
+       72
       ]
-     },
-     [],
-     0
+     }
     ],
     [
      "Yannis Morin",
@@ -102041,7 +102180,13 @@
       ]
      },
      [],
-     0
+     0,
+     {
+      "pts": [
+       4.5,
+       83
+      ]
+     }
     ],
     [
      "Angus Glover",
@@ -102053,7 +102198,13 @@
       ]
      },
      [],
-     0
+     0,
+     {
+      "pts": [
+       4.5,
+       86
+      ]
+     }
     ],
     [
      "Kelan Martin",
@@ -102065,7 +102216,13 @@
       ]
      },
      [],
-     0
+     0,
+     {
+      "pts": [
+       9.5,
+       84
+      ]
+     }
     ],
     [
      "Sam Froling",
@@ -102077,7 +102234,13 @@
       ]
      },
      [],
-     1
+     1,
+     {
+      "pts": [
+       4.5,
+       85
+      ]
+     }
     ]
    ],
    "infos": [

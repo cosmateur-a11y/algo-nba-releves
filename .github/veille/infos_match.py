@@ -29,6 +29,8 @@ def cinqs(m, d, date, memo):
     return {profite.simple(j["nom"]): j["cinq"] if "cinq" in j else int(j.get("five") == "confirme") for j in x["joueurs"] if "cinq" in j or j["equipe"] in sur}
 
 
+# 30/12 9h04 (SA DEMANDE, cas Procida : 15,3 points « déjà faits » sans Luwawu en 3 matchs, 2 au match suivant) : part du gain qui reste au match suivant, selon le nombre de matchs vus (engine/etudes/etude_reste_du_gain.py, 6 600 cas)
+RESTE = lambda n, nba: (.55 if n <= 3 else .65 if n <= 5 else .8 if n <= 9 else .9) if nba else (.5 if n <= 3 else .57 if n <= 5 else .65 if n <= 9 else .9)
 MINI = (("pts", .4), ("reb", .3), ("pas", .3), ("tp", .2))      # 30/12 4h09 (sa demande) : 3 points ajoutés
 # 29/12 21h (SA DEMANDE, cas Llull 5,0 points et 3,0 passes ; SON OUI de 21h27) : 1res lignes Winamax 4,5 points, 2,5 rebonds et passes ; 6 points ou moins, moins de 3,5 rebonds ou passes = trop juste, pas montré. Preuve et minutes : engine/etudes/etude_qui_montrer.py
 MONTRE = lambda s, v: v > 6 if s == "pts" else v >= (1.5 if s == "tp" else 3.5)
@@ -42,6 +44,17 @@ def cumuler(e, equipe, cur, nom=None):
         a = vieux.get(n)
         if a is None and n != nom: continue
         for i, (s, _) in enumerate(MINI[:len(v) - 1], 1): G.setdefault(n, [equipe, {}])[1].setdefault(s, [a[i] if a and len(a) > i else None if not a else v[i], v[i]])
+
+
+def tenables(m, d, date, memo):
+    """30/12 (SA REMARQUE : « mieux vaut les sous-estimer que les enlever ») : {joueur: {stat: [ligne, chance]}}, ligne Winamax la plus haute à 70 % ou plus"""
+    prevus(m, d, date, memo); lg = m.get("ligue") or "NBA"; f = f"{date}.json" if lg == "NBA" else f"{lg.lower()}.json"; O = {}
+    x = next((x for x in memo[f] if x["tipoff_utc"][:16] == m["tipoff_utc"][:16] and (x.get("match") == m["match"] if lg != "NBA" else x.get("teams") == m["equipes"])), {"joueurs": []})
+    for j in x["joueurs"]:
+        if j.get("winamax"): C = {s: [(k - .5, p) for k, p in zip(e, j["winamax"][i])] for i, (s, e) in enumerate((("pts", range(5, 56, 5)), ("reb", (3, 5, 7, 10, 13)), ("pas", (3, 5, 7, 10, 13)), ("tp", range(1, 9))))}
+        else: C = {s: (j.get("chances") or {}).get(c, []) for s, c in (("pts", "pts"), ("reb", "rebonds"), ("pas", "passes"), ("tp", "trois-points"))}
+        O[j["nom"]] = {s: [max(k for k, p in L if p >= 70), round(max((k, p) for k, p in L if p >= 70)[1])] for s, L in C.items() if any(p >= 70 for _, p in L)}
+    return O
 
 
 def par_equipe(L, n=6):
@@ -59,9 +72,9 @@ def gagnants(e, m, R, cur, prof=None, cinq=None):
         if T: O[n] = [n, eq, T, []]
     dehors = {profite.simple(y["joueur"]) for y in R.values() if y["etat"] == "absent"}
     for n, L in (m.get("profite") or {}).items():
-        V = [list(p[:5]) for p in L if profite.simple(p[4]) in dehors and p[5] and MONTRE(p[0], p[2])]
+        V = [[*p[:5], round(p[1] + RESTE(p[3], (m.get("ligue") or "NBA") == "NBA") * (p[2] - p[1]), 1), cur.get(n, [0] * 5)[1 + ("pts", "reb", "pas", "tp").index(p[0])]] for p in L if profite.simple(p[4]) in dehors and p[5]]; V = [v for v in V if MONTRE(v[0], v[5])]
         if V and (n in O or n in cur): O.setdefault(n, [n, cur[n][0], {}, []])[3] = V
-    poids = lambda o: sum((b - (a or 0)) * (1 if s == "pts" else 2) for s, (a, b) in o[2].items()) + sum((v[2] - v[1]) * (1 if v[0] == "pts" else 2) / 3 for v in o[3])
+    poids = lambda o: sum((b - (a or 0)) * (1 if s == "pts" else 2) for s, (a, b) in o[2].items()) + sum((v[5] - v[1]) * (1 if v[0] == "pts" else 2) / 3 for v in o[3])
     for o in O.values():
         f = profite.fiche(prof or {}, o[0], o[1]); g = [x[2] for x in (f or {}).get("g", []) if x[2] > 0][-10:]
         o.append(int(not (cinq or {}).get(profite.simple(o[0])) and (not g or sum(g) / len(g) < 20)))
@@ -145,8 +158,9 @@ def poser(b, depot):
         for n, t in E[k].get("reposte", {}).items():      # 30/12 : nouvelle repostée au moment du recalcul, avec les plus et les moins
             if n in R and R[n]["etat"] in ("absent", "revient"): R[n]["quand"] = max(t, R[n]["quand"]); R[n].pop("connu", None)
         lg = m.get("ligue") or "NBA"; f = d / f"{profite.FIC.get(lg)}.json"; prof = P.get(lg) or P.setdefault(lg, lire(f, {"joueurs": [], "equipes": [], "matchs": []}))
-        if g := gagnants(E[k], m, R, cur, prof, C): m["gains"] = g
-        if g := perdants(E[k], cur): m["pertes"] = g
+        U = tenables(m, d, b.get("date"), memo)
+        if g := gagnants(E[k], m, R, cur, prof, C): m["gains"] = [[*o, {s: U.get(o[0], {}).get(s) for s in {*o[2], *(v[0] for v in o[3])}}] for o in g]
+        if g := perdants(E[k], cur): m["pertes"] = [[*o, {s: U.get(o[0], {}).get(s) for s in o[2]}] for o in g]
         if E[k].get("reposte") and not m.get("gains") and not m.get("pertes"): m["rien"] = 1      # recalculé, mais trop petit pour bouger une ligne (30/12, cas Massa, 6 min)
         for y in R.values():
             if y["etat"] in ("incertain", "diminue"): y["eviter"] = eviter(m, prof, y["joueur"], y["equipe"])
