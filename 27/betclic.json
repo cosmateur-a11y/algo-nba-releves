@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-29T23:05Z",
- "lu_paris": "30/12 00h05",
+ "lu_utc": "2026-12-30T00:05Z",
+ "lu_paris": "30/12 01h05",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 06:00 PM ET + ESPN",
  "matchs": [
@@ -45717,6 +45717,26 @@
      ],
      "manques": 1,
      "important": true
+    },
+    {
+     "joueur": "Jahmai Mashack",
+     "equipe": "Memphis Grizzlies",
+     "moy": [
+      1.3,
+      2.3,
+      1.0,
+      12.9
+     ],
+     "manques": 0,
+     "important": false,
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "rapport de 29/12 07:00 PM ET",
+     "veille": "2026-12-30T00:05Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T00:05Z"
+     }
     }
    ],
    "score_m20": [
@@ -46851,7 +46871,21 @@
      "moyenne": 8.5
     }
    ],
+   "a_recalculer": {
+    "Jahmai Mashack": [
+     "Memphis Grizzlies",
+     "absent"
+    ]
+   },
    "infos": [
+    {
+     "joueur": "Jahmai Mashack",
+     "equipe": "Memphis Grizzlies",
+     "etat": "absent",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-30T00:05Z"
+    },
     {
      "joueur": "Kris Murray",
      "equipe": "Memphis Grizzlies",
