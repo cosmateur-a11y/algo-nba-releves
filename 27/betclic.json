@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T23:41Z",
- "lu_paris": "31/12 00h41",
+ "lu_utc": "2026-12-30T23:42Z",
+ "lu_paris": "31/12 00h42",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 06:30 PM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T23:41Z"
+     "quand": "2026-12-30T23:42Z"
     }
    ]
   },
@@ -7499,7 +7499,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:41Z"
+     "quand": "2026-12-30T23:42Z"
     },
     {
      "joueur": "Jerrick Harding",
@@ -7507,7 +7507,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:41Z"
+     "quand": "2026-12-30T23:42Z"
     },
     {
      "joueur": "Shaquielle McKissic",
@@ -7515,7 +7515,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:41Z"
+     "quand": "2026-12-30T23:42Z"
     },
     {
      "joueur": "Tarik Phillip",
@@ -7523,7 +7523,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:41Z"
+     "quand": "2026-12-30T23:42Z"
     }
    ]
   },
@@ -9567,7 +9567,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:41Z"
+     "quand": "2026-12-30T23:42Z"
     }
    ]
   },
@@ -11591,6 +11591,26 @@
      }
     ]
    ],
+   "raisons": {
+    "Fenerbahçe": [
+     [
+      "Shane Larkin",
+      "absent",
+      11.0,
+      1.7,
+      1.7,
+      1.9
+     ],
+     [
+      "Braxton Key",
+      "absent",
+      7.5,
+      4.2,
+      1.1,
+      0.3
+     ]
+    ]
+   },
    "infos": [
     {
      "joueur": "Braxton Key",
@@ -13832,13 +13852,13 @@
      ],
      0,
      {
-      "pts": [
-       9.5,
-       81
-      ],
       "pas": [
        2.5,
        76
+      ],
+      "pts": [
+       9.5,
+       81
       ]
      }
     ],
@@ -13866,6 +13886,18 @@
      }
     ]
    ],
+   "raisons": {
+    "Dolomiti Energia Trento": [
+     [
+      "Darius Brown II",
+      "absent",
+      13.5,
+      3.1,
+      6.5,
+      1.6
+     ]
+    ]
+   },
    "infos": [
     {
      "joueur": "Darius Brown II",
@@ -15921,6 +15953,18 @@
      }
     ]
    ],
+   "raisons": {
+    "PAOK": [
+     [
+      "Cedi Osman",
+      "absent",
+      22.2,
+      4.3,
+      1.7,
+      1.7
+     ]
+    ]
+   },
    "ajouer": [
     [
      "Marcquise Reed",
@@ -24235,6 +24279,18 @@
      }
     ]
    ],
+   "raisons": {
+    "La Laguna Tenerife": [
+     [
+      "Marcelinho Huertas",
+      "absent",
+      8.0,
+      1.5,
+      5.0,
+      0.7
+     ]
+    ]
+   },
    "ajouer": [
     [
      "Bamba Cisse",
@@ -35089,6 +35145,26 @@
      }
     ]
    ],
+   "raisons": {
+    "KK Partizan": [
+     [
+      "Lamar Stevens",
+      "absent",
+      9.5,
+      4.6,
+      0.7,
+      0.8
+     ],
+     [
+      "Antonio Reeves",
+      "absent",
+      4.1,
+      0.9,
+      0.5,
+      0.8
+     ]
+    ]
+   },
    "infos": [
     {
      "joueur": "Antonio Reeves",
@@ -37448,6 +37524,34 @@
      }
     ]
    ],
+   "raisons": {
+    "Real Madrid": [
+     [
+      "Facundo Campazzo",
+      "absent",
+      8.2,
+      2.6,
+      4.8,
+      1.6
+     ],
+     [
+      "Timothe Luwawu",
+      "absent",
+      12.0,
+      2.0,
+      1.1,
+      2.0
+     ],
+     [
+      "Chuma Okeke",
+      "revient",
+      5.8,
+      2.8,
+      1.0,
+      1.2
+     ]
+    ]
+   },
    "infos": [
     {
      "joueur": "Davion Mintz",
@@ -56485,6 +56589,28 @@
      }
     ]
    ],
+   "raisons": {
+    "Basketball Lowen Braunschweig": [
+     [
+      "De'Jour Reaves",
+      "absent",
+      11.4,
+      2.9,
+      3.0,
+      0.5
+     ]
+    ],
+    "Hamburg Towers": [
+     [
+      "Martin Breunig",
+      "absent",
+      9.5,
+      4.2,
+      1.5,
+      0.9
+     ]
+    ]
+   },
    "infos": [
     {
      "joueur": "De'Jour Reaves",
@@ -60485,6 +60611,18 @@
      }
     ]
    ],
+   "raisons": {
+    "Anadolu Efes": [
+     [
+      "Jordan Loyd",
+      "absent",
+      12.1,
+      3.2,
+      2.0,
+      1.9
+     ]
+    ]
+   },
    "ajouer": [
     [
      "Tyrese Martin",
@@ -81829,6 +81967,18 @@
      }
     ]
    ],
+   "raisons": {
+    "Olimpia Milano": [
+     [
+      "Leandro Bolmaro",
+      "absent",
+      13.1,
+      2.8,
+      3.1,
+      1.5
+     ]
+    ]
+   },
    "infos": [
     {
      "joueur": "Leandro Bolmaro",
@@ -90264,6 +90414,36 @@
      }
     ]
    ],
+   "raisons": {
+    "New Orleans Pelicans": [
+     [
+      "Michael Porter Jr.",
+      "absent",
+      16.4,
+      7.2,
+      2.1,
+      2.2
+     ],
+     [
+      "Saddiq Bey",
+      "absent",
+      12.4,
+      4.2,
+      1.5,
+      1.9
+     ]
+    ],
+    "Detroit Pistons": [
+     [
+      "Jalen Duren",
+      "revient",
+      10.6,
+      6.4,
+      2.3,
+      0.5
+     ]
+    ]
+   },
    "ajouer": [
     [
      "Derik Queen",
@@ -91578,13 +91758,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       83
-      ],
       "pas": [
        4.5,
        81
+      ],
+      "pts": [
+       4.5,
+       83
       ]
      }
     ],
@@ -91604,13 +91784,13 @@
      [],
      0,
      {
-      "pts": [
-       14.5,
-       88
-      ],
       "pas": [
        2.5,
        86
+      ],
+      "pts": [
+       14.5,
+       88
       ]
      }
     ],
@@ -91871,6 +92051,44 @@
      }
     ]
    ],
+   "raisons": {
+    "Toronto Raptors": [
+     [
+      "Immanuel Quickley",
+      "absent",
+      19.4,
+      4.0,
+      7.0,
+      2.2
+     ],
+     [
+      "Malachi Smith",
+      "absent",
+      3.3,
+      0.9,
+      0.7,
+      0.4
+     ]
+    ],
+    "Washington Wizards": [
+     [
+      "Kyshawn George",
+      "absent",
+      17.5,
+      5.0,
+      3.9,
+      2.4
+     ],
+     [
+      "Will Riley",
+      "absent",
+      9.4,
+      2.4,
+      1.4,
+      1.4
+     ]
+    ]
+   },
    "infos": [
     {
      "joueur": "Draymond Green",
@@ -93093,6 +93311,42 @@
      }
     ]
    ],
+   "raisons": {
+    "Chicago Bulls": [
+     [
+      "Jalen Smith",
+      "absent",
+      10.8,
+      7.3,
+      2.8,
+      1.8
+     ],
+     [
+      "Jaylin Sellers",
+      "absent",
+      6.6,
+      0.9,
+      2.0,
+      1.4
+     ],
+     [
+      "Nic Claxton",
+      "revient",
+      9.4,
+      6.4,
+      1.7,
+      0.0
+     ],
+     [
+      "Zach Collins",
+      "revient",
+      3.7,
+      2.8,
+      1.2,
+      0.7
+     ]
+    ]
+   },
    "infos": [
     {
      "joueur": "Devin Carter",
@@ -94480,15 +94734,15 @@
      [],
      0,
      {
+      "pas": [
+       2.5,
+       88
+      ],
       "pts": [
        19.5,
        71
       ],
-      "reb": null,
-      "pas": [
-       2.5,
-       88
-      ]
+      "reb": null
      }
     ],
     [
@@ -94511,6 +94765,10 @@
      [],
      0,
      {
+      "pas": [
+       2.5,
+       85
+      ],
       "pts": [
        9.5,
        77
@@ -94518,10 +94776,6 @@
       "reb": [
        2.5,
        89
-      ],
-      "pas": [
-       2.5,
-       85
       ]
      }
     ],
@@ -94610,6 +94864,44 @@
      }
     ]
    ],
+   "raisons": {
+    "Philadelphia 76ers": [
+     [
+      "Joel Embiid",
+      "absent",
+      19.6,
+      9.8,
+      4.6,
+      0.5
+     ],
+     [
+      "LeBron James",
+      "absent",
+      19.3,
+      6.5,
+      6.4,
+      2.9
+     ],
+     [
+      "Jaylen Brown",
+      "revient",
+      18.6,
+      5.6,
+      3.4,
+      1.3
+     ]
+    ],
+    "Phoenix Suns": [
+     [
+      "Dillon Brooks",
+      "absent",
+      21.3,
+      2.6,
+      1.6,
+      2.1
+     ]
+    ]
+   },
    "infos": [
     {
      "joueur": "Dillon Brooks",
@@ -96454,6 +96746,18 @@
      }
     ]
    ],
+   "raisons": {
+    "New York Knicks": [
+     [
+      "Landry Shamet",
+      "revient",
+      8.6,
+      2.4,
+      1.7,
+      1.8
+     ]
+    ]
+   },
    "infos": [
     {
      "joueur": "Jusuf Nurkic",
@@ -97714,13 +98018,13 @@
      ],
      0,
      {
-      "pts": [
-       9.5,
-       87
-      ],
       "pas": [
        2.5,
        77
+      ],
+      "pts": [
+       9.5,
+       87
       ]
      }
     ],
@@ -97766,13 +98070,13 @@
      [],
      0,
      {
-      "pts": [
-       19.5,
-       74
-      ],
       "pas": [
        4.5,
        83
+      ],
+      "pts": [
+       19.5,
+       74
       ]
      }
     ],
@@ -97870,6 +98174,44 @@
      }
     ]
    ],
+   "raisons": {
+    "Houston Rockets": [
+     [
+      "Kevin Durant",
+      "absent",
+      21.9,
+      3.2,
+      3.9,
+      1.2
+     ],
+     [
+      "Fred VanVleet",
+      "absent",
+      8.9,
+      2.1,
+      5.6,
+      2.0
+     ],
+     [
+      "Julian Phillips",
+      "absent",
+      3.3,
+      0.4,
+      0.3,
+      0.6
+     ]
+    ],
+    "Golden State Warriors": [
+     [
+      "Stephen Curry",
+      "absent",
+      26.5,
+      4.1,
+      3.6,
+      4.9
+     ]
+    ]
+   },
    "infos": [
     {
      "joueur": "Anthony Davis",
@@ -104034,13 +104376,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       83
-      ],
       "pas": [
        2.5,
        82
+      ],
+      "pts": [
+       4.5,
+       83
       ]
      }
     ],
@@ -104191,6 +104533,28 @@
      }
     ]
    ],
+   "raisons": {
+    "South East Melbourne Phoenix": [
+     [
+      "Will Cherry",
+      "absent",
+      6.0,
+      1.0,
+      4.0,
+      1.4
+     ]
+    ],
+    "Illawarra Hawks": [
+     [
+      "Raul Neto",
+      "absent",
+      12.0,
+      3.9,
+      5.9,
+      1.8
+     ]
+    ]
+   },
    "infos": [
     {
      "joueur": "Raul Neto",
@@ -109828,6 +110192,18 @@
      }
     ]
    ],
+   "raisons": {
+    "Cairns Taipans": [
+     [
+      "Sunday Dech",
+      "absent",
+      2.3,
+      1.5,
+      1.4,
+      0.2
+     ]
+    ]
+   },
    "infos": [
     {
      "joueur": "Malique Lewis",
@@ -117537,13 +117913,13 @@
      [],
      0,
      {
-      "pts": [
-       4.5,
-       79
-      ],
       "pas": [
        2.5,
        75
+      ],
+      "pts": [
+       4.5,
+       79
       ]
      }
     ],
@@ -117563,13 +117939,13 @@
      [],
      0,
      {
-      "pts": [
-       9.5,
-       87
-      ],
       "pas": [
        2.5,
        82
+      ],
+      "pts": [
+       9.5,
+       87
       ]
      }
     ],
@@ -117610,6 +117986,18 @@
      }
     ]
    ],
+   "raisons": {
+    "Perth Wildcats": [
+     [
+      "Brandon Knight",
+      "absent",
+      17.1,
+      2.9,
+      4.3,
+      1.9
+     ]
+    ]
+   },
    "infos": [
     {
      "joueur": "Brandon Knight",

@@ -178,7 +178,7 @@ def poser(b, depot):
                 mot = a["statut"].split("(", 1)[1].rstrip(")") if "(" in a["statut"] else ""; etat = "verifier" if s.startswith("absent au dernier") else "absent" if s.startswith(("out", "douteux", "doubtful", "absent", "forfait")) else "incertain"
                 if deja.get(n, ["", ""])[1] != etat: deja[n] = [utc().strftime("%Y-%m-%dT%H:%MZ"), etat]
                 R[n] = {"joueur": a["joueur"], "equipe": a["equipe"], "etat": etat, "motif": "absent au dernier match" if etat == "verifier" else FR.get(mot.strip().lower(), mot), "connu": True, "quand": deja[n][0]}
-        cur = prevus(m, d, b.get("date"), memo); m.pop("gains", None); m.pop("pertes", None); m.pop("rien", None); m.pop("ajouer", None)
+        cur = prevus(m, d, b.get("date"), memo); m.pop("gains", None); m.pop("pertes", None); m.pop("rien", None); m.pop("ajouer", None); m.pop("raisons", None)
         F = effets(E, k, R.values(), cur)
         horsjeu = {a["joueur"] for a in m.get("absents") or [] if not a["statut"].lower().startswith("présent")}
         if not R:
@@ -197,6 +197,7 @@ def poser(b, depot):
         U = tenables(m, d, b.get("date"), memo)
         if g := gagnants(E[k], m, R, cur, prof, C): m["gains"] = [[*o, {s: U.get(o[0], {}).get(s) for s in {*o[2], *(v[0] for v in o[3])}}] for o in g]
         if g := perdants(E[k], cur): m["pertes"] = [[*o, {s: U.get(o[0], {}).get(s) for s in o[2]}] for o in g]
+        if g := raisons(m, R, cur, prof): m["raisons"] = g      # 31/12 : POURQUOI ils en profitent ou y perdent
         if J := a_jouer(d, m, {y["joueur"] for y in R.values() if y["etat"] in ("absent", "incertain", "verifier")} | horsjeu, memo): m["ajouer"] = J
         if E[k].get("reposte") and not m.get("gains") and not m.get("pertes"): m["rien"] = 1      # recalculé, mais trop petit pour bouger une ligne (30/12, cas Massa, 6 min)
         for y in R.values():
