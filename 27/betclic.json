@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-30T03:14Z",
- "lu_paris": "30/12 04h14",
+ "lu_utc": "2026-12-30T03:20Z",
+ "lu_paris": "30/12 04h20",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 10:00 PM ET + ESPN",
  "matchs": [
@@ -52749,6 +52749,30 @@
    },
    "gains": [
     [
+     "Luka Doncic",
+     "Los Angeles Lakers",
+     {
+      "pts": [
+       null,
+       28.9
+      ],
+      "reb": [
+       null,
+       5.6
+      ],
+      "pas": [
+       null,
+       7.2
+      ],
+      "tp": [
+       null,
+       3.6
+      ]
+     },
+     [],
+     0
+    ],
+    [
      "Marcus Smart",
      "Houston Rockets",
      {
@@ -52807,18 +52831,100 @@
      },
      [],
      0
+    ]
+   ],
+   "pertes": [
+    [
+     "Quentin Grimes",
+     "Los Angeles Lakers",
+     {
+      "pts": [
+       14.9,
+       12.3
+      ],
+      "pas": [
+       3.5,
+       2.9
+      ],
+      "tp": [
+       2.2,
+       1.8
+      ]
+     }
     ],
     [
-     "Reed Sheppard",
-     "Houston Rockets",
+     "Austin Reaves",
+     "Los Angeles Lakers",
+     {
+      "pts": [
+       28.2,
+       26.7
+      ],
+      "reb": [
+       4.4,
+       4.1
+      ],
+      "pas": [
+       5.6,
+       5.3
+      ],
+      "tp": [
+       2.7,
+       2.5
+      ]
+     }
+    ],
+    [
+     "Collin Sexton",
+     "Los Angeles Lakers",
+     {
+      "pts": [
+       12.1,
+       9.7
+      ]
+     }
+    ],
+    [
+     "Sandro Mamukelashvili",
+     "Los Angeles Lakers",
      {
       "pts": [
        7.6,
-       8.5
+       6.3
+      ],
+      "reb": [
+       3.5,
+       3.1
       ]
-     },
-     [],
-     1
+     }
+    ],
+    [
+     "Jake LaRavia",
+     "Los Angeles Lakers",
+     {
+      "pts": [
+       7.9,
+       6.8
+      ],
+      "reb": [
+       4.4,
+       4.0
+      ]
+     }
+    ],
+    [
+     "Ziaire Williams",
+     "Los Angeles Lakers",
+     {
+      "pts": [
+       8.6,
+       7.3
+      ],
+      "tp": [
+       1.5,
+       1.3
+      ]
+     }
     ]
    ],
    "infos": [
@@ -52826,9 +52932,9 @@
      "joueur": "Cameron Carr",
      "equipe": "Los Angeles Lakers",
      "etat": "absent",
-     "motif": "hanche",
+     "motif": "hanche, ne jouait que 6 min, ne change rien",
      "hors": true,
-     "quand": "2026-12-30T03:14Z"
+     "quand": "2026-12-30T03:20Z"
     },
     {
      "joueur": "Tari Eason",
@@ -52877,18 +52983,18 @@
      "joueur": "Luka Doncic",
      "equipe": "Los Angeles Lakers",
      "etat": "revient",
-     "motif": "était incertain, quadriceps",
+     "motif": "28,9 points prévus en 34 min ; était incertain, quadriceps",
      "hors": false,
-     "quand": "2026-12-30T03:14Z",
+     "quand": "2026-12-30T03:20Z",
      "cinq": 1
     },
     {
      "joueur": "Quentin Grimes",
      "equipe": "Los Angeles Lakers",
      "etat": "revient",
-     "motif": "sort du cinq : 12,9 → 12,3 points, 26 min",
+     "motif": "sort du cinq, 26 min prévues",
      "hors": false,
-     "quand": "2026-12-30T03:14Z",
+     "quand": "2026-12-30T03:20Z",
      "cinq": 0
     }
    ]
