@@ -6252,6 +6252,61 @@
     },
     {
      "ligue": "EC",
+     "match": "FRA@CLU",
+     "equipes": [
+      "Skyliners Frankfurt",
+      "Cluj Napoca"
+     ],
+     "tipoff_utc": "2026-12-30T17:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Christian Bishop",
+     "equipe": "Cluj Napoca",
+     "stat": "reb",
+     "cat": 1,
+     "sens": "plus",
+     "ligne": 2.5,
+     "cote": 1.17,
+     "chance": 78.1,
+     "texte": "plus de 2,5 rebonds",
+     "reel": [
+      8,
+      11
+     ],
+     "forme": [
+      [
+       5,
+       5
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       8,
+       11
+      ]
+     ],
+     "minutes": 21,
+     "pourquoi": "Il tourne à 4,7 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 18 minutes.",
+     "details": [
+      "Moyenne : 5,4 rebonds sur ses 5 derniers matchs, 4,7 sur 10.",
+      "Défense de Skyliners Frankfurt sur les rebonds des pivots : 34e sur 35, ouverte, c'est bon pour lui.",
+      "À savoir : sur ses 11 derniers matchs, il ne l'a fait que 8 fois."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "repeche": true,
+     "etoiles": 2,
+     "gain": -8.6,
+     "cote_mini": 1.29
+    },
+    {
+     "ligue": "EC",
      "match": "SLA@TOF",
      "equipes": [
       "Slask Wroclaw",

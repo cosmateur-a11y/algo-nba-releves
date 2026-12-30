@@ -4405,6 +4405,168 @@
    },
    {
     "ligue": "EC",
+    "match": "FRA@CLU",
+    "equipes": [
+     "Skyliners Frankfurt",
+     "Cluj Napoca"
+    ],
+    "tipoff_utc": "2026-12-30T17:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Uros Plavsic",
+    "equipe": "Cluj Napoca",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 6.5,
+    "cote": 1.26,
+    "chance": 68.3,
+    "texte": "plus de 6,5 rebonds",
+    "reel": [
+     6,
+     8
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      6,
+      8
+     ],
+     [
+      6,
+      8
+     ]
+    ],
+    "minutes": 23,
+    "pourquoi": "Il tourne à 8,6 rebonds par match sur ses 8 derniers, et il lui en faut 7. Il est prévu à environ 20 minutes.",
+    "details": [
+     "Moyenne : 9,6 rebonds sur ses 5 derniers matchs, 8,6 sur 10.",
+     "Défense de Skyliners Frankfurt sur les rebonds des pivots : 34e sur 35, ouverte, c'est bon pour lui."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 68 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ]
+   },
+   {
+    "ligue": "EC",
+    "match": "FRA@CLU",
+    "equipes": [
+     "Skyliners Frankfurt",
+     "Cluj Napoca"
+    ],
+    "tipoff_utc": "2026-12-30T17:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Jalyn McCreary",
+    "equipe": "Cluj Napoca",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.26,
+    "chance": 67.6,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     11,
+     11
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      11,
+      11
+     ]
+    ],
+    "minutes": 25,
+    "pourquoi": "Il tourne à 4,4 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 21 minutes.",
+    "details": [
+     "Moyenne : 4,2 rebonds sur ses 5 derniers matchs, 4,4 sur 10.",
+     "Défense de Skyliners Frankfurt sur les rebonds des ailiers : 12e sur 35, moyenne."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "contre": [
+     "chance de 67 % (il en faut 70)"
+    ]
+   },
+   {
+    "ligue": "EC",
+    "match": "FRA@CLU",
+    "equipes": [
+     "Skyliners Frankfurt",
+     "Cluj Napoca"
+    ],
+    "tipoff_utc": "2026-12-30T17:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Judah Mintz",
+    "equipe": "Skyliners Frankfurt",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 14.5,
+    "cote": 1.33,
+    "chance": 65.9,
+    "texte": "plus de 14,5 points",
+    "reel": [
+     8,
+     11
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      8,
+      11
+     ]
+    ],
+    "minutes": 23,
+    "pourquoi": "Il tourne à 19,3 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 23 minutes.",
+    "details": [
+     "Moyenne : 21,2 points sur ses 5 derniers matchs, 19,3 sur 10.",
+     "Défense de Cluj Napoca sur les points des arrières : 19e sur 35, moyenne.",
+     "À savoir : sur ses 11 derniers matchs, il ne l'a fait que 8 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 65 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "ligue": "EC",
     "match": "SLA@TOF",
     "equipes": [
      "Slask Wroclaw",
@@ -4515,5 +4677,5 @@
    }
   ]
  },
- "maj": "2026-12-30T14:55Z"
+ "maj": "2026-12-30T14:58Z"
 }
