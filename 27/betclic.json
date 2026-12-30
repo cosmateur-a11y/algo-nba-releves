@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T14:58Z",
- "lu_paris": "30/12 15h58",
+ "lu_utc": "2026-12-30T15:01Z",
+ "lu_paris": "30/12 16h01",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 02:15 AM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T14:58Z"
+     "quand": "2026-12-30T15:01Z"
     }
    ]
   },
@@ -43072,8 +43072,12 @@
       "cote": null,
       "chance": 75.1,
       "cote_mini": 1.33,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.21,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Tryggvi Hlinason",
@@ -43109,8 +43113,12 @@
       "cote": null,
       "chance": 75.2,
       "cote_mini": 1.33,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.15,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Margiris Normantas",
@@ -43146,8 +43154,12 @@
       "cote": null,
       "chance": 59.8,
       "cote_mini": 1.67,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.28,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Tryggvi Hlinason",
@@ -43183,8 +43195,12 @@
       "cote": null,
       "chance": 53.3,
       "cote_mini": 1.88,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.5,
+      "vraie": true
+     },
+     "cw": 1.02,
+     "vraie": true
     }
    ],
    "ecartees": [],
@@ -45001,42 +45017,54 @@
      "equipe": "Forca Lleida",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 81.6
+     "chance": 81.6,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Mark Hughes",
      "equipe": "Forca Lleida",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 81.8
+     "chance": 81.8,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Bakary Dibba",
      "equipe": "Forca Lleida",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 80.1
+     "chance": 80.1,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Bakary Dibba",
      "equipe": "Forca Lleida",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 82.0
+     "chance": 82.0,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Oriol Pauli",
      "equipe": "Forca Lleida",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 82.0
+     "chance": 82.0,
+     "cw": 1.17,
+     "vraie": true
     },
     {
      "joueur": "Oriol Pauli",
      "equipe": "Forca Lleida",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 75.0
+     "chance": 75.0,
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Nelson Weidemann",
@@ -45057,7 +45085,9 @@
      "equipe": "Forca Lleida",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 81.0
+     "chance": 81.0,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Darius McGhee",
@@ -45085,70 +45115,90 @@
      "equipe": "Bilbao Basket",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 87.4
+     "chance": 87.4,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Tryggvi Hlinason",
      "equipe": "Bilbao Basket",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 94.3
+     "chance": 94.3,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Tryggvi Hlinason",
      "equipe": "Bilbao Basket",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 75.2
+     "chance": 75.2,
+     "cw": 1.15,
+     "vraie": true
     },
     {
      "joueur": "Darrun Hilliard",
      "equipe": "Bilbao Basket",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 75.1
+     "chance": 75.1,
+     "cw": 1.21,
+     "vraie": true
     },
     {
      "joueur": "Darrun Hilliard",
      "equipe": "Bilbao Basket",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 82.9
+     "chance": 82.9,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Margiris Normantas",
      "equipe": "Bilbao Basket",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.1
+     "chance": 89.1,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Margiris Normantas",
      "equipe": "Bilbao Basket",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 81.1
+     "chance": 81.1,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Nate Darling",
      "equipe": "Bilbao Basket",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 82.1
+     "chance": 82.1,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Nate Darling",
      "equipe": "Bilbao Basket",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 76.4
+     "chance": 76.4,
+     "cw": 1.11,
+     "vraie": true
     },
     {
      "joueur": "Luke Petrasek",
      "equipe": "Bilbao Basket",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 77.4
+     "chance": 77.4,
+     "cw": 1.06,
+     "vraie": true
     }
    ],
    "aide": {
@@ -45168,6 +45218,54 @@
      "Martin Krampelj": -1.6
     }
    },
+   "pm": [],
+   "ajouer": [
+    [
+     "Tryggvi Hlinason",
+     "Bilbao Basket",
+     "reb",
+     4.5,
+     1.15,
+     75,
+     1
+    ],
+    [
+     "Bakary Dibba",
+     "Forca Lleida",
+     "reb",
+     2.5,
+     1.09,
+     82,
+     0
+    ],
+    [
+     "Oriol Pauli",
+     "Forca Lleida",
+     "pts",
+     4.5,
+     1.17,
+     82,
+     0
+    ],
+    [
+     "Margiris Normantas",
+     "Bilbao Basket",
+     "tp",
+     0.5,
+     1.12,
+     81,
+     0
+    ],
+    [
+     "Luke Petrasek",
+     "Bilbao Basket",
+     "pts",
+     4.5,
+     1.06,
+     77,
+     0
+    ]
+   ],
    "infos": [
     {
      "joueur": "Harald Frey",

@@ -6000,6 +6000,62 @@
      "bilan": "Il a fait 8 rebonds en 24 minutes : 5 de plus qu'il n'en fallait.",
      "relais": 1
     }
+   ],
+   "2026-12-30": [
+    {
+     "ligue": "ACB",
+     "match": "LLE@BIL",
+     "equipes": [
+      "Forca Lleida",
+      "Bilbao Basket"
+     ],
+     "tipoff_utc": "2026-12-30T17:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Tryggvi Hlinason",
+     "equipe": "Bilbao Basket",
+     "stat": "reb",
+     "cat": 1,
+     "sens": "plus",
+     "ligne": 4.5,
+     "cote": 1.15,
+     "chance": 75.2,
+     "texte": "plus de 4,5 rebonds",
+     "reel": [
+      19,
+      20
+     ],
+     "forme": [
+      [
+       5,
+       5
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       19,
+       20
+      ]
+     ],
+     "minutes": 24,
+     "pourquoi": "Il tourne à 7,9 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 22 minutes.",
+     "details": [
+      "Moyenne : 7,6 rebonds sur ses 5 derniers matchs, 7,9 sur 10.",
+      "Défense de Forca Lleida sur les rebonds des pivots : 7e sur 20, moyenne."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "bas": null,
+     "repeche": false,
+     "etoiles": 3,
+     "gain": -13.5,
+     "cote_mini": 1.33
+    }
    ]
   },
   "EC": {
