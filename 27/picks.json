@@ -6194,6 +6194,63 @@
      "bilan": "Il a fait 22 points en 24 minutes : 17 de plus qu'il n'en fallait.",
      "relais": 1
     }
+   ],
+   "2026-12-30": [
+    {
+     "ligue": "EC",
+     "match": "SLA@TOF",
+     "equipes": [
+      "Slask Wroclaw",
+      "Tofas"
+     ],
+     "tipoff_utc": "2026-12-30T17:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Shavar Reynolds",
+     "equipe": "Tofas",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 9.5,
+     "cote": 1.16,
+     "chance": 74.5,
+     "texte": "plus de 9,5 points",
+     "reel": [
+      15,
+      18
+     ],
+     "forme": [
+      [
+       5,
+       5
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       15,
+       18
+      ]
+     ],
+     "minutes": 30,
+     "pourquoi": "Il tourne à 14,3 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 29 minutes.",
+     "details": [
+      "Moyenne : 15,4 points sur ses 5 derniers matchs, 14,3 sur 10.",
+      "Défense de Slask Wroclaw sur les points des arrières : 21e sur 35, moyenne.",
+      "À savoir : sur ses 18 derniers matchs, il ne l'a fait que 15 fois."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "repeche": true,
+     "etoiles": 2,
+     "gain": -13.6,
+     "cote_mini": 1.35
+    }
    ]
   },
   "EL": {

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T11:41Z",
- "lu_paris": "30/12 12h41",
+ "lu_utc": "2026-12-30T13:00Z",
+ "lu_paris": "30/12 14h00",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 02:15 AM ET + ESPN",
  "matchs": [
@@ -13832,13 +13832,13 @@
      ],
      0,
      {
-      "pts": [
-       9.5,
-       81
-      ],
       "pas": [
        2.5,
        76
+      ],
+      "pts": [
+       9.5,
+       81
       ]
      }
     ],
@@ -35048,8 +35048,8 @@
      ],
      1,
      {
-      "pts": null,
-      "reb": null
+      "reb": null,
+      "pts": null
      }
     ],
     [
@@ -51863,43 +51863,6 @@
    "lignes": [],
    "sures": [
     {
-     "joueur": "Shavar Reynolds",
-     "equipe": "Tofas",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 96.0,
-     "cote_mini": 1.04,
-     "ev": null,
-     "moyenne": 13.18,
-     "minutes": 29.1,
-     "poste": "G",
-     "rang_poste": 27,
-     "sur": 32,
-     "forme5": 15.4,
-     "moy20": 14.06,
-     "min20": 29.6,
-     "defense": [
-      27,
-      30,
-      16
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 74.5,
-      "cote_mini": 1.34,
-      "tout_vert": false
-     }
-    },
-    {
      "joueur": "Devin Robinson",
      "equipe": "Slask Wroclaw",
      "stat": "rebonds",
@@ -51934,7 +51897,9 @@
       "chance": 75.6,
       "cote_mini": 1.32,
       "tout_vert": false
-     }
+     },
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Zach Nutall",
@@ -51971,7 +51936,9 @@
       "chance": 73.0,
       "cote_mini": 1.37,
       "tout_vert": false
-     }
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Anthony Hickey",
@@ -52008,7 +51975,9 @@
       "chance": 67.2,
       "cote_mini": 1.49,
       "tout_vert": false
-     }
+     },
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Devin Robinson",
@@ -52045,7 +52014,9 @@
       "chance": 62.8,
       "cote_mini": 1.59,
       "tout_vert": false
-     }
+     },
+     "cw": 1.04,
+     "vraie": true
     }
    ],
    "ecartees": [
@@ -53823,21 +53794,27 @@
      "equipe": "Slask Wroclaw",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 87.4
+     "chance": 87.4,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Anthony Hickey",
      "equipe": "Slask Wroclaw",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 91.2
+     "chance": 91.2,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Jakub Niziol",
      "equipe": "Slask Wroclaw",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 79.2
+     "chance": 79.2,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Jakub Urbaniak",
@@ -53851,14 +53828,18 @@
      "equipe": "Slask Wroclaw",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 86.9
+     "chance": 86.9,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Devin Robinson",
      "equipe": "Slask Wroclaw",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 92.8
+     "chance": 92.8,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Devin Robinson",
@@ -53872,7 +53853,9 @@
      "equipe": "Tofas",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 92.0
+     "chance": 92.0,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Tre´Shawn Thurman",
@@ -53886,14 +53869,18 @@
      "equipe": "Tofas",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 76.6
+     "chance": 76.6,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Terrell Carter",
      "equipe": "Tofas",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 82.5
+     "chance": 82.5,
+     "cw": 1.06,
+     "vraie": true
     },
     {
      "joueur": "Yigitcan Saybir",
@@ -53920,6 +53907,7 @@
      "Gabe Brown": -2.6
     }
    },
+   "pm": [],
    "profite": {
     "Zach Nutall": [
      [
@@ -53933,6 +53921,26 @@
      ]
     ]
    },
+   "ajouer": [
+    [
+     "Shavar Reynolds",
+     "Tofas",
+     "pts",
+     9.5,
+     1.16,
+     74,
+     1
+    ],
+    [
+     "Anthony Hickey",
+     "Slask Wroclaw",
+     "tp",
+     0.5,
+     1.12,
+     74,
+     0
+    ]
+   ],
    "infos": [
     {
      "joueur": "Bryce Jones",
@@ -56269,11 +56277,11 @@
      ],
      1,
      {
-      "pts": null,
       "reb": [
        4.5,
        73
-      ]
+      ],
+      "pts": null
      }
     ]
    ],
@@ -92231,13 +92239,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       83
-      ],
       "reb": [
        2.5,
        90
+      ],
+      "pts": [
+       4.5,
+       83
       ]
      }
     ],
@@ -93429,7 +93437,72 @@
       "F"
      ]
     ]
-   }
+   },
+   "gains": [
+    [
+     "Miles Bridges",
+     "Phoenix Suns",
+     {},
+     [
+      [
+       "pts",
+       14.9,
+       17.4,
+       5,
+       "Dillon Brooks",
+       16.5,
+       16.2
+      ]
+     ],
+     0,
+     {
+      "pts": [
+       9.5,
+       87
+      ]
+     }
+    ]
+   ],
+   "infos": [
+    {
+     "joueur": "Dillon Brooks",
+     "equipe": "Phoenix Suns",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-30T13:00Z",
+     "vus": [
+      [
+       "Ryan Dunn",
+       "pts",
+       4.1,
+       6.6,
+       5
+      ],
+      [
+       "Miles Bridges",
+       "pts",
+       14.9,
+       17.4,
+       5
+      ]
+     ]
+    },
+    {
+     "joueur": "Jaylen Brown",
+     "equipe": "Philadelphia 76ers",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-30T13:00Z",
+     "eviter": [
+      [
+       "Kentavious Caldwell-Pope",
+       "pts"
+      ]
+     ]
+    }
+   ]
   },
   {
    "match": "NYK@UTA",
@@ -95027,6 +95100,42 @@
      "but": 800,
      "manque": 1,
      "moyenne": 1.0
+    }
+   ],
+   "infos": [
+    {
+     "joueur": "Jusuf Nurkic",
+     "equipe": "Utah Jazz",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-30T13:00Z"
+    },
+    {
+     "joueur": "Landry Shamet",
+     "equipe": "New York Knicks",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-30T13:00Z",
+     "eviter": [
+      [
+       "Josh Hart",
+       "pts"
+      ],
+      [
+       "Mikal Bridges",
+       "pts"
+      ],
+      [
+       "Jalen Brunson",
+       "pts"
+      ],
+      [
+       "Jose Alvarado",
+       "pts"
+      ]
+     ]
     }
    ]
   },
@@ -102356,13 +102465,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       83
-      ],
       "pas": [
        2.5,
        82
+      ],
+      "pts": [
+       4.5,
+       83
       ]
      }
     ],
