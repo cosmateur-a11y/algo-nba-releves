@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T08:38Z",
- "lu_paris": "30/12 09h38",
+ "lu_utc": "2026-12-30T11:41Z",
+ "lu_paris": "30/12 12h41",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 02:15 AM ET + ESPN",
  "matchs": [
@@ -89494,6 +89494,25 @@
      "manque": 1,
      "moyenne": null
     }
+   ],
+   "infos": [
+    {
+     "joueur": "John Collins",
+     "equipe": "Detroit Pistons",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-30T11:41Z"
+    },
+    {
+     "joueur": "Saddiq Bey",
+     "equipe": "New Orleans Pelicans",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-30T11:41Z",
+     "eviter": []
+    }
    ]
   },
   {
@@ -90580,7 +90599,58 @@
      "passes": 8.4,
      "sur": false
     }
-   }
+   },
+   "infos": [
+    {
+     "joueur": "Draymond Green",
+     "equipe": "Washington Wizards",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-30T11:41Z",
+     "eviter": []
+    },
+    {
+     "joueur": "Immanuel Quickley",
+     "equipe": "Toronto Raptors",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-30T11:41Z",
+     "eviter": [
+      [
+       "Jamal Shead",
+       "pts"
+      ],
+      [
+       "Jamal Shead",
+       "pas"
+      ],
+      [
+       "Alijah Martin",
+       "pts"
+      ]
+     ]
+    },
+    {
+     "joueur": "Kyshawn George",
+     "equipe": "Washington Wizards",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-30T11:41Z",
+     "eviter": []
+    },
+    {
+     "joueur": "Will Riley",
+     "equipe": "Washington Wizards",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-30T11:41Z",
+     "eviter": []
+    }
+   ]
   },
   {
    "match": "BOS@CHI",
@@ -92133,7 +92203,137 @@
       "F"
      ]
     ]
-   }
+   },
+   "gains": [
+    [
+     "Nic Claxton",
+     "Chicago Bulls",
+     {},
+     [
+      [
+       "pts",
+       7.8,
+       11.9,
+       7,
+       "Jalen Smith",
+       11.1,
+       9.3
+      ],
+      [
+       "reb",
+       4.5,
+       8.0,
+       7,
+       "Jalen Smith",
+       7.3,
+       6.3
+      ]
+     ],
+     0,
+     {
+      "pts": [
+       4.5,
+       83
+      ],
+      "reb": [
+       2.5,
+       90
+      ]
+     }
+    ],
+    [
+     "Matas Buzelis",
+     "Chicago Bulls",
+     {},
+     [
+      [
+       "reb",
+       4.5,
+       6.4,
+       8,
+       "Jalen Smith",
+       6.0,
+       5.1
+      ]
+     ],
+     0,
+     {
+      "reb": [
+       2.5,
+       82
+      ]
+     }
+    ],
+    [
+     "Patrick Williams",
+     "Chicago Bulls",
+     {},
+     [
+      [
+       "pts",
+       5.7,
+       9.0,
+       6,
+       "Jalen Smith",
+       8.3,
+       5.0
+      ]
+     ],
+     1,
+     {
+      "pts": null
+     }
+    ]
+   ],
+   "infos": [
+    {
+     "joueur": "Jalen Smith",
+     "equipe": "Chicago Bulls",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-30T11:41Z",
+     "vus": [
+      [
+       "Nic Claxton",
+       "pts",
+       7.8,
+       11.9,
+       7
+      ],
+      [
+       "Nic Claxton",
+       "reb",
+       4.5,
+       8.0,
+       7
+      ],
+      [
+       "Patrick Williams",
+       "pts",
+       5.7,
+       9.0,
+       6
+      ],
+      [
+       "Zach Collins",
+       "pts",
+       2.8,
+       5.6,
+       8
+      ]
+     ]
+    },
+    {
+     "joueur": "Devin Carter",
+     "equipe": "Boston Celtics",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-30T11:41Z",
+     "eviter": []
+    }
+   ]
   },
   {
    "match": "PHI@PHX",
