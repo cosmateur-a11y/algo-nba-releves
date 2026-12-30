@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T15:05Z",
- "lu_paris": "30/12 16h05",
+ "lu_utc": "2026-12-30T15:08Z",
+ "lu_paris": "30/12 16h08",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 02:15 AM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T15:05Z"
+     "quand": "2026-12-30T15:08Z"
     }
    ]
   },
@@ -35048,8 +35048,8 @@
      ],
      1,
      {
-      "pts": null,
-      "reb": null
+      "reb": null,
+      "pts": null
      }
     ],
     [
@@ -56618,11 +56618,11 @@
      ],
      1,
      {
-      "pts": null,
       "reb": [
        4.5,
        73
-      ]
+      ],
+      "pts": null
      }
     ]
    ],
@@ -58593,43 +58593,6 @@
    "lignes": [],
    "sures": [
     {
-     "joueur": "Dario Saric",
-     "equipe": "Anadolu Efes",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 94.8,
-     "cote_mini": 1.05,
-     "ev": null,
-     "moyenne": 11.65,
-     "minutes": 28.7,
-     "poste": "F",
-     "rang_poste": 13,
-     "sur": 20,
-     "forme5": 13.2,
-     "moy20": 12.11,
-     "min20": 26.7,
-     "defense": [
-      9,
-      13,
-      7
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "rouge"
-     ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 64.7,
-      "cote_mini": 1.55,
-      "tout_vert": false
-     }
-    },
-    {
      "joueur": "Justin Robinson",
      "equipe": "Barcelona",
      "stat": "pts",
@@ -58663,8 +58626,12 @@
       "cote": null,
       "chance": 66.4,
       "cote_mini": 1.51,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.56,
+      "vraie": true
+     },
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Kevin Punter",
@@ -58700,8 +58667,12 @@
       "cote": null,
       "chance": 64.2,
       "cote_mini": 1.56,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.21,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     }
    ],
    "ecartees": [
@@ -60447,28 +60418,36 @@
      "equipe": "Barcelona",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 79.4
+     "chance": 79.4,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Kevin Punter",
      "equipe": "Barcelona",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 87.1
+     "chance": 87.1,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Justin Robinson",
      "equipe": "Barcelona",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 91.5
+     "chance": 91.5,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Justin Robinson",
      "equipe": "Barcelona",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 77.5
+     "chance": 77.5,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Dain Dainja",
@@ -60482,21 +60461,18 @@
      "equipe": "Barcelona",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 79.4
-    },
-    {
-     "joueur": "Dario Saric",
-     "equipe": "Anadolu Efes",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 94.8
+     "chance": 79.4,
+     "cw": 1.33,
+     "vraie": true
     },
     {
      "joueur": "Dario Saric",
      "equipe": "Anadolu Efes",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 94.5
+     "chance": 94.5,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Dario Saric",
@@ -60508,51 +60484,47 @@
     {
      "joueur": "Cameron Payne",
      "equipe": "Anadolu Efes",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 91.0
-    },
-    {
-     "joueur": "Cameron Payne",
-     "equipe": "Anadolu Efes",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 82.8
+     "chance": 82.8,
+     "cw": 1.11,
+     "vraie": true
     },
     {
      "joueur": "Cameron Payne",
      "equipe": "Anadolu Efes",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 83.4
-    },
-    {
-     "joueur": "Matthew Strazel",
-     "equipe": "Anadolu Efes",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 89.2
+     "chance": 83.4,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Matthew Strazel",
      "equipe": "Anadolu Efes",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 82.0
+     "chance": 82.0,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Bruno Fernando",
      "equipe": "Anadolu Efes",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 85.3
+     "chance": 85.3,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Bruno Fernando",
      "equipe": "Anadolu Efes",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 89.4
+     "chance": 89.4,
+     "cw": 1.01,
+     "vraie": true
     }
    ],
    "aide": {
@@ -60577,6 +60549,7 @@
      "Georgios Papagiannis": -2.5
     }
    },
+   "pm": [],
    "profite": {
     "Bruno Fernando": [
      [
@@ -60630,6 +60603,62 @@
        89
       ]
      }
+    ]
+   ],
+   "ajouer": [
+    [
+     "Tyrese Martin",
+     "Barcelona",
+     "pts",
+     4.5,
+     1.33,
+     79,
+     1
+    ],
+    [
+     "Tyrese Martin",
+     "Barcelona",
+     "reb",
+     2.5,
+     1.18,
+     73,
+     1
+    ],
+    [
+     "Cameron Payne",
+     "Anadolu Efes",
+     "pas",
+     2.5,
+     1.11,
+     83,
+     0
+    ],
+    [
+     "Justin Robinson",
+     "Barcelona",
+     "tp",
+     0.5,
+     1.08,
+     78,
+     0
+    ],
+    [
+     "Kevin Punter",
+     "Barcelona",
+     "tp",
+     0.5,
+     1.11,
+     73,
+     0
+    ],
+    [
+     "Dario Saric",
+     "Anadolu Efes",
+     "tp",
+     0.5,
+     1.12,
+     72,
+     0
     ]
    ],
    "infos": [
@@ -92580,13 +92609,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       83
-      ],
       "reb": [
        2.5,
        90
+      ],
+      "pts": [
+       4.5,
+       83
       ]
      }
     ],
