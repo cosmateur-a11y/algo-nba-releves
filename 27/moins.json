@@ -5241,10 +5241,7 @@
      "Detroit Pistons"
     ],
     "tipoff_utc": "2026-12-31T00:00:00Z",
-    "doutes": [
-     "Jalen Duren",
-     "Michael Porter Jr."
-    ],
+    "doutes": [],
     "type": "joueur",
     "cible": "Jalen Green",
     "equipe": "New Orleans Pelicans",
@@ -5253,7 +5250,7 @@
     "sens": "plus",
     "ligne": 2.5,
     "cote": 1.43,
-    "chance": 65.5,
+    "chance": 67.5,
     "texte": "plus de 2,5 rebonds",
     "reel": [
      13,
@@ -5277,7 +5274,7 @@
       20
      ]
     ],
-    "pourquoi": "Sans Bey (arrière), il y a plus de rebonds à prendre. Il est prévu à environ 28 minutes.",
+    "pourquoi": "Sans Bey (arrière), il y a plus de rebonds à prendre. Il est prévu à environ 29 minutes.",
     "details": [
      "Moyenne : 2,2 rebonds sur ses 5 derniers matchs, 3,1 sur 10. Il lui en faut 3.",
      "Défense de Detroit Pistons sur les rebonds des arrières : 8e sur 30, fermée, ça ne l'aide pas.",
@@ -5291,7 +5288,7 @@
     "bas": "sous la ligne dans ses 3 derniers matchs",
     "ligue": "NBA",
     "contre": [
-     "chance de 65 % (il en faut 70)",
+     "chance de 67 % (il en faut 70)",
      "sous la ligne dans ses 3 derniers matchs",
      "défense adverse fermée à son poste",
      "en baisse sur ses 3 derniers matchs"
@@ -5305,10 +5302,67 @@
      "Detroit Pistons"
     ],
     "tipoff_utc": "2026-12-31T00:00:00Z",
-    "doutes": [
-     "Jalen Duren",
-     "Michael Porter Jr."
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Zion Williamson",
+    "equipe": "New Orleans Pelicans",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.43,
+    "chance": 65.3,
+    "texte": "plus de 4,5 rebonds",
+    "reel": [
+     13,
+     20
     ],
+    "dix": [
+     5,
+     10
+    ],
+    "forme": [
+     [
+      1,
+      5
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      13,
+      20
+     ]
+    ],
+    "pourquoi": "Sans Porter (ailier), il passe de 4,1 à 6,5 rebonds (en 11 matchs). Il est prévu à environ 34 minutes.",
+    "details": [
+     "Moyenne : 4 rebonds sur ses 5 derniers matchs, 4,7 sur 10. Il lui en faut 5.",
+     "Défense de Detroit Pistons sur les rebonds des ailiers : 24e sur 30, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
+    ],
+    "forme3": [
+     0,
+     3
+    ],
+    "froid": 2,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "chance de 65 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "en baisse sur ses 3 derniers matchs"
+    ],
+    "absence": "Sans Porter (ailier), il passe de 4,1 à 6,5 rebonds (en 11 matchs)."
+   },
+   {
+    "match": "NOP@DET",
+    "equipes": [
+     "New Orleans Pelicans",
+     "Detroit Pistons"
+    ],
+    "tipoff_utc": "2026-12-31T00:00:00Z",
+    "doutes": [],
     "type": "joueur",
     "cible": "Paul Reed",
     "equipe": "Detroit Pistons",
@@ -5317,7 +5371,7 @@
     "sens": "plus",
     "ligne": 9.5,
     "cote": 1.39,
-    "chance": 64.2,
+    "chance": 64.5,
     "texte": "plus de 9,5 points",
     "reel": [
      10,
@@ -5367,89 +5421,23 @@
      "Detroit Pistons"
     ],
     "tipoff_utc": "2026-12-31T00:00:00Z",
-    "doutes": [
-     "Jalen Duren",
-     "Michael Porter Jr."
-    ],
+    "doutes": [],
     "type": "joueur",
-    "cible": "Jeremiah Fears",
+    "cible": "DeAndre Jordan",
     "equipe": "New Orleans Pelicans",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 14.5,
-    "cote": 1.74,
-    "chance": 55.6,
-    "texte": "plus de 14,5 points",
-    "reel": [
-     9,
-     20
-    ],
-    "dix": [
-     3,
-     10
-    ],
-    "forme": [
-     [
-      3,
-      5
-     ],
-     [
-      3,
-      10
-     ],
-     [
-      9,
-      20
-     ]
-    ],
-    "pourquoi": "Sans Bey (arrière), il devrait prendre plus de tirs. Il est prévu à environ 32 minutes.",
-    "details": [
-     "Moyenne : 16,2 points sur ses 5 derniers matchs, 13,1 sur 10. Il lui en faut 15.",
-     "Défense de Detroit Pistons sur les points des arrières : 3e sur 30, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 9 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "chance de 55 % (il en faut 70)",
-     "sous la ligne dans ses 3 derniers matchs",
-     "défense adverse fermée à son poste"
-    ],
-    "absence": "Sans Bey (arrière), il devrait prendre plus de tirs."
-   },
-   {
-    "match": "NOP@DET",
-    "equipes": [
-     "New Orleans Pelicans",
-     "Detroit Pistons"
-    ],
-    "tipoff_utc": "2026-12-31T00:00:00Z",
-    "doutes": [
-     "Jalen Duren",
-     "Michael Porter Jr."
-    ],
-    "type": "joueur",
-    "cible": "Ausar Thompson",
-    "equipe": "Detroit Pistons",
     "stat": "reb",
     "cat": 1,
     "sens": "plus",
-    "ligne": 6.5,
-    "cote": 1.25,
-    "chance": 73.0,
-    "texte": "plus de 6,5 rebonds",
+    "ligne": 4.5,
+    "cote": 1.62,
+    "chance": 61.0,
+    "texte": "plus de 4,5 rebonds",
     "reel": [
-     14,
+     13,
      20
     ],
     "dix": [
-     8,
+     5,
      10
     ],
     "forme": [
@@ -5458,33 +5446,33 @@
       5
      ],
      [
-      8,
+      5,
       10
      ],
      [
-      14,
+      13,
       20
      ]
     ],
-    "pourquoi": "Il tourne à 9,1 rebonds par match sur ses 10 derniers, et il lui en faut 7. Il est prévu à environ 30 minutes.",
+    "pourquoi": "Sans Porter (ailier), il passe de 3,5 à 7,0 rebonds (en 3 matchs). Il est prévu à environ 16 minutes.",
     "details": [
-     "Moyenne : 7,8 rebonds sur ses 5 derniers matchs, 9,1 sur 10.",
-     "Défense de New Orleans Pelicans sur les rebonds des arrières : 1re sur 30, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+     "Moyenne : 5 rebonds sur ses 5 derniers matchs, 5,1 sur 10. Il lui en faut 5.",
+     "Défense de Detroit Pistons sur les rebonds des pivots : 28e sur 30, ouverte, c'est bon pour lui."
     ],
     "forme3": [
      2,
      3
     ],
-    "froid": 0,
+    "froid": 1,
     "bas": "sous la ligne dans ses 3 derniers matchs",
     "ligue": "NBA",
     "contre": [
-     "sous la ligne dans ses 3 derniers matchs",
-     "défense adverse fermée à son poste"
-    ]
+     "chance de 61 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ],
+    "absence": "Sans Porter (ailier), il passe de 3,5 à 7,0 rebonds (en 3 matchs)."
    }
   ]
  },
- "maj": "2026-12-30T18:41Z"
+ "maj": "2026-12-30T23:39Z"
 }
