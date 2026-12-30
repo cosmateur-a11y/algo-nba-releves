@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T23:00Z",
- "lu_paris": "31/12 00h00",
+ "lu_utc": "2026-12-30T23:15Z",
+ "lu_paris": "31/12 00h15",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 01:30 PM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T23:00Z"
+     "quand": "2026-12-30T23:15Z"
     }
    ]
   },
@@ -7499,7 +7499,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:00Z"
+     "quand": "2026-12-30T23:15Z"
     },
     {
      "joueur": "Jerrick Harding",
@@ -7507,7 +7507,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:00Z"
+     "quand": "2026-12-30T23:15Z"
     },
     {
      "joueur": "Shaquielle McKissic",
@@ -7515,7 +7515,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:00Z"
+     "quand": "2026-12-30T23:15Z"
     },
     {
      "joueur": "Tarik Phillip",
@@ -7523,7 +7523,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:00Z"
+     "quand": "2026-12-30T23:15Z"
     }
    ]
   },
@@ -91287,11 +91287,11 @@
      [],
      1,
      {
+      "pts": null,
       "tp": [
        0.5,
        75
-      ],
-      "pts": null
+      ]
      }
     ],
     [
@@ -91310,13 +91310,13 @@
      [],
      1,
      {
-      "tp": [
-       0.5,
-       76
-      ],
       "pts": [
        4.5,
        84
+      ],
+      "tp": [
+       0.5,
+       76
       ]
      }
     ]
@@ -92286,6 +92286,16 @@
      ]
     ]
    },
+   "a_recalculer": {
+    "Zach Collins": [
+     "Chicago Bulls",
+     "revient"
+    ],
+    "Nic Claxton": [
+     "Chicago Bulls",
+     "revient"
+    ]
+   },
    "gains": [
     [
      "Matas Buzelis",
@@ -92379,20 +92389,18 @@
     {
      "joueur": "Nic Claxton",
      "equipe": "Chicago Bulls",
-     "etat": "incertain",
+     "etat": "revient",
      "motif": "",
-     "source": "ESPN",
-     "quand": "2026-12-30T18:40Z",
-     "eviter": []
+     "source": "rapport NBA, RotoWire",
+     "quand": "2026-12-30T23:15Z"
     },
     {
      "joueur": "Zach Collins",
      "equipe": "Chicago Bulls",
-     "etat": "incertain",
+     "etat": "revient",
      "motif": "",
-     "source": "ESPN",
-     "quand": "2026-12-30T18:55Z",
-     "eviter": []
+     "source": "rapport NBA",
+     "quand": "2026-12-30T23:15Z"
     }
    ]
   },
@@ -95067,13 +95075,13 @@
      [],
      0,
      {
-      "tp": [
-       0.5,
-       81
-      ],
       "pts": [
        4.5,
        73
+      ],
+      "tp": [
+       0.5,
+       81
       ]
      }
     ],
@@ -110229,7 +110237,43 @@
      "Jordan Ford": -2.1,
      "Julius Bohmer": 4.7
     }
-   }
+   },
+   "infos": [
+    {
+     "joueur": "Jack Kayil",
+     "equipe": "Alba Berlin",
+     "etat": "incertain",
+     "motif": "cheville",
+     "connu": true,
+     "quand": "2026-12-30T23:15Z",
+     "eviter": [
+      [
+       "Malte Delow",
+       "pts"
+      ],
+      [
+       "Jonas Mattisseck",
+       "pts"
+      ],
+      [
+       "Sam Griesel",
+       "pts"
+      ],
+      [
+       "Jordan Ford",
+       "pts"
+      ]
+     ]
+    },
+    {
+     "joueur": "Justin Bean",
+     "equipe": "Alba Berlin",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T23:15Z"
+    }
+   ]
   },
   {
    "ligue": "NBL",
