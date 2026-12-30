@@ -9,12 +9,13 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 ICI = Path(__file__).resolve().parent; sys.path[:0] = [str(ICI), str(ICI.parent), str(ICI.parent / "nbl")]
-import absents_nbl, blessures, presse, effectifs_espn as espn
+import absents_nbl, blessures, cinq, presse, effectifs_espn as espn
 NOW = datetime.now(timezone.utc); FIC = {"NBA": "profils", "LNB": "lnb_profils", "BBL": "bbl_profils", "ACB": "acb_profils", "EL": "el_profils", "EC": "ec_profils", "NBL": "nbl_profils"}
 C365 = {"NBL": 5486, "LNB": 38, "EL": None, "EC": None, "BBL": None, "ACB": None}; NIV = {1: "incertain", 2: "out"}; NOTABLE = 12
 quand = lambda t: datetime.fromisoformat(t.replace("Z", "+00:00"))
 
 
+CINQS = {}
 def page(u):
     return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read().decode("utf-8", "ignore")
 
@@ -40,7 +41,7 @@ def s_rapport():
 
 
 def s_rotowire():
-    t = page("https://www.rotowire.com/basketball/nba-lineups.php"); R = []
+    t = page("https://www.rotowire.com/basketball/nba-lineups.php"); R = []; CINQS["NBA"] = [(None, n) for n in cinq.confirmes_nba(t)]      # 30/12 : cinq confirmés
     for b in re.findall(r'<li class="lineup__player.*?</li>', t, re.S):
         n = re.search(r'<a title="([^"]+)"', b) or re.search(r"<a[^>]*>([^<]+)</a>", b); s = re.search(r'lineup__inj">([^<]+)<', b)
         if n: R.append((html.unescape(n.group(1)), niveau(s.group(1)) if s else 0, "page des cinq de départ"))
@@ -71,7 +72,9 @@ def s_365(ids, matchs):
             for lg in {m["ligue"] for m in M if ids[m["ligue"]] == g["competitionId"] and abs((quand(m["tipoff_utc"]) - datetime.fromisoformat(g["startTime"])).total_seconds()) < 3600}:
                 z = lire(f"game/?{Q}&gameId={g['id']}")["game"]; noms = {x["id"]: x["name"] for x in z.get("members", [])}
                 for c in ("homeCompetitor", "awayCompetitor"):
-                    for a in (z[c].get("lineups") or {}).get("members", []):
+                    M5 = (z[c].get("lineups") or {}).get("members", []); T5 = [noms.get(a["id"], "") for a in M5 if a.get("statusText") == "Starting"]
+                    if len(T5) == 5 and sum(a.get("statusText") in ("Starting", "Substitute") for a in M5) >= 8: CINQS.setdefault(lg, []).append((g["startTime"], T5))
+                    for a in M5:
                         s = a.get("statusText"); n = 2 if s == "Missing" else 1 if s == "Doubtful" else 0
                         if s in ("Missing", "Doubtful", "Starting", "Substitute"): R.setdefault(lg, []).append((noms.get(a["id"], ""), n, (a.get("injury") or {}).get("reason") or ""))
     return R
@@ -156,14 +159,16 @@ def main(depot, essai=False):
         if N: (d / "infos_match.json").write_text(json.dumps(I, ensure_ascii=False, indent=1)); print("À VÉRIFIER (presse) :", N)
         if not essai and {m.get("ligue") for m in venir} & {"BBL", "ACB", "EL", "EC", "LNB"}: etat["presse et clubs"] = "ok"
     except Exception as e: etat["presse et clubs"] = f"panne ({type(e).__name__})"
+    try: N5 = 0 if essai else cinq.relever(d, B, venir, CINQS, prof, NOW)      # 30/12 11h56 : cinq de départ, à la place des réveils T-20
+    except Exception as e: N5 = 0; etat["cinq de départ"] = f"panne ({type(e).__name__})"
     panne = {s: v for s, v in etat.items() if (v == "ok") != (J["sources"].get(s, "ok") == "ok")}
     for x in neufs: print(f"{x[0]} {x[1]} : {x[4]} ({x[3]}, {x[8]} min) {x[5]} -> {x[6]} [{x[7]}]")
     print("SOURCES :", etat, "|", len(venir), "matchs suivis | changements :", len(neufs))
     if essai: return bool(neufs)
     (d / "veille_etat.json").write_text(json.dumps({"controle": f"{NOW:%Y-%m-%dT%H:%MZ}", "matchs": len(venir), "sources": etat, "changements": len(neufs)}, ensure_ascii=False))      # 2.36 : « dernier contrôle » du fil d'actu
-    if not (neufs or panne or N): return False
+    if not (neufs or panne or N or N5): return False
     J.update(maj=f"{NOW:%Y-%m-%dT%H:%MZ}", sources=etat); J["changements"] = ([[J["maj"], *x] for x in neufs] + J["changements"])[:200]; (d / "veille.json").write_text(json.dumps(J, ensure_ascii=False, indent=1))
-    if neufs or N:
+    if neufs or N or N5:
         import infos_match; infos_match.poser(B, depot)
         nettoyer(d, retirer)
         B["lu_utc"], B["lu_paris"] = f"{NOW:%Y-%m-%dT%H:%MZ}", f"{NOW.astimezone(ZoneInfo('Europe/Paris')):%d/%m %Hh%M}"; (d / "betclic.json").write_text(json.dumps(B, ensure_ascii=False, indent=1))
