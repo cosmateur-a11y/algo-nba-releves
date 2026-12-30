@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T17:11Z",
- "lu_paris": "30/12 18h11",
+ "lu_utc": "2026-12-30T17:15Z",
+ "lu_paris": "30/12 18h15",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 12:00 PM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T17:11Z"
+     "quand": "2026-12-30T17:15Z"
     }
    ]
   },
@@ -35048,8 +35048,8 @@
      ],
      1,
      {
-      "pts": null,
-      "reb": null
+      "reb": null,
+      "pts": null
      }
     ],
     [
@@ -56477,11 +56477,11 @@
      ],
      1,
      {
-      "pts": null,
       "reb": [
        4.5,
        73
-      ]
+      ],
+      "pts": null
      }
     ]
    ],
@@ -90752,6 +90752,46 @@
      ],
      "manques": 0,
      "important": false
+    },
+    {
+     "joueur": "Malachi Smith",
+     "equipe": "Toronto Raptors",
+     "moy": [
+      3.3,
+      0.9,
+      0.7,
+      9.6
+     ],
+     "manques": 0,
+     "important": false,
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "rapport de 30/12 12:15 PM ET",
+     "veille": "2026-12-30T17:15Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T17:15Z"
+     }
+    },
+    {
+     "joueur": "Tyreke Key",
+     "equipe": "Toronto Raptors",
+     "moy": [
+      3.0,
+      2.0,
+      1.0,
+      18.0
+     ],
+     "manques": 0,
+     "important": false,
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "rapport de 30/12 12:15 PM ET",
+     "veille": "2026-12-30T17:15Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T17:15Z"
+     }
     }
    ],
    "score_m20": [
@@ -91223,7 +91263,29 @@
      "moyenne": 2.1
     }
    ],
+   "a_recalculer": {
+    "Tyreke Key": [
+     "Toronto Raptors",
+     "absent"
+    ]
+   },
    "infos": [
+    {
+     "joueur": "Malachi Smith",
+     "equipe": "Toronto Raptors",
+     "etat": "absent",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-30T17:15Z"
+    },
+    {
+     "joueur": "Tyreke Key",
+     "equipe": "Toronto Raptors",
+     "etat": "absent",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-30T17:15Z"
+    },
     {
      "joueur": "Draymond Green",
      "equipe": "Washington Wizards",
@@ -92053,13 +92115,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       83
-      ],
       "reb": [
        2.5,
        90
+      ],
+      "pts": [
+       4.5,
+       83
       ]
      }
     ],
