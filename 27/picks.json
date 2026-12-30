@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T00:06Z",
+ "maj": "2026-12-30T00:16Z",
  "jours": {
   "2026-12-25": [
    {
@@ -3387,6 +3387,64 @@
     "cote_mini": 1.37
    },
    {
+    "match": "SAS@MEM",
+    "equipes": [
+     "San Antonio Spurs",
+     "Memphis Grizzlies"
+    ],
+    "tipoff_utc": "2026-12-30T01:00:00Z",
+    "doutes": [
+     "Victor Wembanyama"
+    ],
+    "type": "joueur",
+    "cible": "Cameron Boozer",
+    "equipe": "Memphis Grizzlies",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.24,
+    "chance": 81.9,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     18,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      18,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,2 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 28 minutes.",
+    "details": [
+     "Moyenne : 3,4 passes sur ses 5 derniers matchs, 4,2 sur 10.",
+     "Défense de San Antonio Spurs sur les passes des ailiers : 20e sur 30, moyenne."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "repeche": true,
+    "etoiles": 2,
+    "gain": 1.6,
+    "cote_mini": 1.23
+   },
+   {
     "match": "HOU@LAL",
     "equipes": [
      "Houston Rockets",
@@ -3514,50 +3572,51 @@
     "type": "joueur",
     "cible": "Cameron Boozer",
     "equipe": "Memphis Grizzlies",
-    "stat": "pas",
-    "cat": 2,
+    "stat": "reb",
+    "cat": 1,
     "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.24,
-    "chance": 78.1,
-    "texte": "plus de 2,5 passes",
+    "ligne": 4.5,
+    "cote": 1.16,
+    "chance": 84.8,
+    "texte": "plus de 4,5 rebonds",
     "reel": [
-     18,
+     19,
      20
     ],
     "dix": [
-     8,
+     9,
      10
     ],
     "forme": [
      [
-      3,
+      4,
       5
      ],
      [
-      8,
+      9,
       10
      ],
      [
-      18,
+      19,
       20
      ]
     ],
-    "pourquoi": "Il tourne à 4,2 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 26 minutes.",
+    "pourquoi": "Il tourne à 6,9 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 28 minutes.",
     "details": [
-     "Moyenne : 3,4 passes sur ses 5 derniers matchs, 4,2 sur 10.",
-     "Défense de San Antonio Spurs sur les passes des ailiers : 20e sur 30, moyenne."
+     "Moyenne : 5 rebonds sur ses 5 derniers matchs, 6,9 sur 10.",
+     "Défense de San Antonio Spurs sur les rebonds des ailiers : 16e sur 30, moyenne."
     ],
     "forme3": [
      2,
      3
     ],
-    "froid": 0,
+    "froid": 1,
     "bas": "sous la ligne dans ses 3 derniers matchs",
     "repeche": true,
     "etoiles": 2,
-    "gain": -3.2,
-    "cote_mini": 1.29
+    "chaud": "forme",
+    "gain": -1.6,
+    "cote_mini": 1.18
    },
    {
     "match": "BKN@POR",
@@ -3674,65 +3733,6 @@
     "etoiles": 3,
     "gain": -4.9,
     "cote_mini": 1.28
-   },
-   {
-    "match": "SAS@MEM",
-    "equipes": [
-     "San Antonio Spurs",
-     "Memphis Grizzlies"
-    ],
-    "tipoff_utc": "2026-12-30T01:00:00Z",
-    "doutes": [
-     "Victor Wembanyama"
-    ],
-    "type": "joueur",
-    "cible": "Cameron Boozer",
-    "equipe": "Memphis Grizzlies",
-    "stat": "reb",
-    "cat": 1,
-    "sens": "plus",
-    "ligne": 4.5,
-    "cote": 1.16,
-    "chance": 81.7,
-    "texte": "plus de 4,5 rebonds",
-    "reel": [
-     19,
-     20
-    ],
-    "dix": [
-     9,
-     10
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      9,
-      10
-     ],
-     [
-      19,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 6,9 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 26 minutes.",
-    "details": [
-     "Moyenne : 5 rebonds sur ses 5 derniers matchs, 6,9 sur 10.",
-     "Défense de San Antonio Spurs sur les rebonds des ailiers : 16e sur 30, moyenne."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 1,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "repeche": true,
-    "etoiles": 2,
-    "chaud": "forme",
-    "gain": -5.2,
-    "cote_mini": 1.23
    },
    {
     "match": "MIL@OKC",
