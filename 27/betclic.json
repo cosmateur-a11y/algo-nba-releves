@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T18:41Z",
- "lu_paris": "30/12 19h41",
+ "lu_utc": "2026-12-30T18:55Z",
+ "lu_paris": "30/12 19h55",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 01:30 PM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T18:41Z"
+     "quand": "2026-12-30T18:55Z"
     }
    ]
   },
@@ -13832,13 +13832,13 @@
      ],
      0,
      {
-      "pas": [
-       2.5,
-       76
-      ],
       "pts": [
        9.5,
        81
+      ],
+      "pas": [
+       2.5,
+       76
       ]
      }
     ],
@@ -35048,8 +35048,8 @@
      ],
      1,
      {
-      "reb": null,
-      "pts": null
+      "pts": null,
+      "reb": null
      }
     ],
     [
@@ -56477,11 +56477,11 @@
      ],
      1,
      {
+      "pts": null,
       "reb": [
        4.5,
        73
-      ],
-      "pts": null
+      ]
      }
     ]
    ],
@@ -91142,11 +91142,11 @@
      [],
      0,
      {
-      "reb": null,
       "pts": [
        4.5,
        72
-      ]
+      ],
+      "reb": null
      }
     ],
     [
@@ -91668,6 +91668,26 @@
      "change": {
       "avant": "présent",
       "quand": "2026-12-30T18:40Z"
+     }
+    },
+    {
+     "joueur": "Zach Collins",
+     "equipe": "Chicago Bulls",
+     "moy": [
+      5.0,
+      2.6,
+      1.1,
+      12.9
+     ],
+     "manques": 0,
+     "important": false,
+     "statut": "incertain",
+     "source": "ESPN",
+     "detail": "Collins (illness) is available for Tuesday's game against the Hawks.",
+     "veille": "2026-12-30T18:55Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T18:55Z"
      }
     }
    ],
@@ -92272,26 +92292,6 @@
       "F"
      ]
     ],
-    "Zach Collins": [
-     [
-      "pts",
-      2.8,
-      5.6,
-      8,
-      "Jalen Smith",
-      true,
-      "F"
-     ],
-     [
-      "reb",
-      2.2,
-      3.2,
-      8,
-      "Jalen Smith",
-      true,
-      "F"
-     ]
-    ],
     "Patrick Williams": [
      [
       "pts",
@@ -92374,24 +92374,10 @@
        6
       ],
       [
-       "Zach Collins",
-       "pts",
-       2.8,
-       5.6,
-       8
-      ],
-      [
        "Matas Buzelis",
        "reb",
        4.5,
        6.4,
-       8
-      ],
-      [
-       "Zach Collins",
-       "reb",
-       2.2,
-       3.2,
        8
       ]
      ]
@@ -92415,6 +92401,15 @@
      "motif": "",
      "source": "ESPN",
      "quand": "2026-12-30T18:40Z",
+     "eviter": []
+    },
+    {
+     "joueur": "Zach Collins",
+     "equipe": "Chicago Bulls",
+     "etat": "incertain",
+     "motif": "",
+     "source": "ESPN",
+     "quand": "2026-12-30T18:55Z",
      "eviter": []
     }
    ]
@@ -102784,13 +102779,13 @@
      ],
      0,
      {
-      "pas": [
-       2.5,
-       82
-      ],
       "pts": [
        4.5,
        83
+      ],
+      "pas": [
+       2.5,
+       82
       ]
      }
     ],
