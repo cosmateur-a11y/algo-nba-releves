@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T23:42Z",
- "lu_paris": "31/12 00h42",
+ "lu_utc": "2026-12-30T23:45Z",
+ "lu_paris": "31/12 00h45",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 06:30 PM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T23:42Z"
+     "quand": "2026-12-30T23:45Z"
     }
    ]
   },
@@ -7499,7 +7499,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:42Z"
+     "quand": "2026-12-30T23:45Z"
     },
     {
      "joueur": "Jerrick Harding",
@@ -7507,7 +7507,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:42Z"
+     "quand": "2026-12-30T23:45Z"
     },
     {
      "joueur": "Shaquielle McKissic",
@@ -7515,7 +7515,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:42Z"
+     "quand": "2026-12-30T23:45Z"
     },
     {
      "joueur": "Tarik Phillip",
@@ -7523,7 +7523,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:42Z"
+     "quand": "2026-12-30T23:45Z"
     }
    ]
   },
@@ -9567,7 +9567,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:42Z"
+     "quand": "2026-12-30T23:45Z"
     }
    ]
   },
@@ -11574,43 +11574,6 @@
     }
    },
    "pm": [],
-   "gains": [
-    [
-     "Johnny Juzang",
-     "Fenerbahçe",
-     {
-      "pts": [
-       6.0,
-       6.6
-      ]
-     },
-     [],
-     1,
-     {
-      "pts": null
-     }
-    ]
-   ],
-   "raisons": {
-    "Fenerbahçe": [
-     [
-      "Shane Larkin",
-      "absent",
-      11.0,
-      1.7,
-      1.7,
-      1.9
-     ],
-     [
-      "Braxton Key",
-      "absent",
-      7.5,
-      4.2,
-      1.1,
-      0.3
-     ]
-    ]
-   },
    "infos": [
     {
      "joueur": "Braxton Key",
@@ -11626,7 +11589,7 @@
      "etat": "absent",
      "motif": "injury report",
      "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "quand": "2026-12-30T23:45Z"
     },
     {
      "joueur": "Nigel Hayes-Davies",
@@ -11634,7 +11597,7 @@
      "etat": "absent",
      "motif": "injury report",
      "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "quand": "2026-12-30T23:45Z"
     },
     {
      "joueur": "Shane Larkin",
@@ -11642,24 +11605,7 @@
      "etat": "absent",
      "motif": "",
      "source": "365Scores",
-     "quand": "2026-12-29T17:29Z",
-     "effets": {
-      "sens": "plus",
-      "L": [
-       [
-        "Ignas Sargiunas",
-        "pts",
-        4.1,
-        4.8
-       ],
-       [
-        "Johnny Juzang",
-        "pts",
-        6.0,
-        6.6
-       ]
-      ]
-     }
+     "quand": "2026-12-29T17:29Z"
     },
     {
      "joueur": "Sylvain Francisco",
@@ -11667,7 +11613,7 @@
      "etat": "absent",
      "motif": "raisons personnelles, pas du voyage",
      "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "quand": "2026-12-30T23:45Z"
     }
    ]
   },
@@ -13852,13 +13798,13 @@
      ],
      0,
      {
-      "pas": [
-       2.5,
-       76
-      ],
       "pts": [
        9.5,
        81
+      ],
+      "pas": [
+       2.5,
+       76
       ]
      }
     ],
@@ -35104,8 +35050,8 @@
      ],
      1,
      {
-      "pts": null,
-      "reb": null
+      "reb": null,
+      "pts": null
      }
     ],
     [
@@ -56581,11 +56527,11 @@
      ],
      1,
      {
-      "pts": null,
       "reb": [
        4.5,
        73
-      ]
+      ],
+      "pts": null
      }
     ]
    ],
@@ -90102,13 +90048,13 @@
      [],
      0,
      {
-      "pts": [
-       4.5,
-       80
-      ],
       "reb": [
        2.5,
        82
+      ],
+      "pts": [
+       4.5,
+       80
       ]
      }
     ],
@@ -90138,13 +90084,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       86
-      ],
       "reb": [
        4.5,
        79
+      ],
+      "pts": [
+       4.5,
+       86
       ]
      }
     ],
@@ -90179,13 +90125,13 @@
      ],
      0,
      {
-      "pts": [
-       14.5,
-       82
-      ],
       "reb": [
        2.5,
        90
+      ],
+      "pts": [
+       14.5,
+       82
       ]
      }
     ],
@@ -90223,11 +90169,11 @@
      [],
      0,
      {
+      "reb": null,
       "pts": [
        9.5,
        83
-      ],
-      "reb": null
+      ]
      }
     ],
     [
@@ -90274,13 +90220,13 @@
      [],
      0,
      {
-      "pts": [
-       9.5,
-       85
-      ],
       "reb": [
        2.5,
        81
+      ],
+      "pts": [
+       9.5,
+       85
       ]
      }
     ]
@@ -91758,13 +91704,13 @@
      ],
      0,
      {
-      "pas": [
-       4.5,
-       81
-      ],
       "pts": [
        4.5,
        83
+      ],
+      "pas": [
+       4.5,
+       81
       ]
      }
     ],
@@ -91784,13 +91730,13 @@
      [],
      0,
      {
-      "pas": [
-       2.5,
-       86
-      ],
       "pts": [
        14.5,
        88
+      ],
+      "pas": [
+       2.5,
+       86
       ]
      }
     ],
@@ -91818,11 +91764,11 @@
        0.5,
        88
       ],
+      "reb": null,
       "pts": [
        4.5,
        89
-      ],
-      "reb": null
+      ]
      }
     ],
     [
@@ -91841,11 +91787,11 @@
      [],
      0,
      {
+      "reb": null,
       "pts": [
        4.5,
        72
-      ],
-      "reb": null
+      ]
      }
     ],
     [
@@ -93107,13 +93053,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       84
-      ],
       "reb": [
        4.5,
        71
+      ],
+      "pts": [
+       4.5,
+       84
       ]
      }
     ],
@@ -94704,13 +94650,13 @@
      [],
      0,
      {
-      "pts": [
-       14.5,
-       77
-      ],
       "reb": [
        2.5,
        87
+      ],
+      "pts": [
+       14.5,
+       77
       ]
      }
     ],
@@ -94734,15 +94680,15 @@
      [],
      0,
      {
-      "pas": [
-       2.5,
-       88
-      ],
+      "reb": null,
       "pts": [
        19.5,
        71
       ],
-      "reb": null
+      "pas": [
+       2.5,
+       88
+      ]
      }
     ],
     [
@@ -94765,17 +94711,17 @@
      [],
      0,
      {
-      "pas": [
+      "reb": [
        2.5,
-       85
+       89
       ],
       "pts": [
        9.5,
        77
       ],
-      "reb": [
+      "pas": [
        2.5,
-       89
+       85
       ]
      }
     ],
@@ -97164,9 +97110,9 @@
     {
      "joueur": "Gary Payton II",
      "equipe": "Golden State Warriors",
-     "statut": "incertain",
-     "source": "ESPN",
-     "detail": "Payton (knee) is questionable for Wednesday's game against Houston.",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "rapport de 30/12 06:45 PM ET",
      "moy": [
       5.2,
       3.1,
@@ -97176,10 +97122,10 @@
      "manques": 0,
      "important": false,
      "change": {
-      "avant": "présent",
-      "quand": "2026-12-30T23:00Z"
+      "avant": "incertain",
+      "quand": "2026-12-30T23:45Z"
      },
-     "veille": "2026-12-30T23:00Z"
+     "veille": "2026-12-30T23:45Z"
     },
     {
      "joueur": "Will Richard",
@@ -97946,6 +97892,12 @@
      ]
     ]
    },
+   "a_recalculer": {
+    "Gary Payton II": [
+     "Golden State Warriors",
+     "absent"
+    ]
+   },
    "gains": [
     [
      "Marcus Smart",
@@ -98018,13 +97970,13 @@
      ],
      0,
      {
-      "pas": [
-       2.5,
-       77
-      ],
       "pts": [
        9.5,
        87
+      ],
+      "pas": [
+       2.5,
+       77
       ]
      }
     ],
@@ -98044,13 +97996,13 @@
      [],
      0,
      {
-      "pts": [
-       9.5,
-       70
-      ],
       "reb": [
        2.5,
        90
+      ],
+      "pts": [
+       9.5,
+       70
       ]
      }
     ],
@@ -98070,13 +98022,13 @@
      [],
      0,
      {
-      "pas": [
-       4.5,
-       83
-      ],
       "pts": [
        19.5,
        74
+      ],
+      "pas": [
+       4.5,
+       83
       ]
      }
     ],
@@ -98209,6 +98161,14 @@
       4.1,
       3.6,
       4.9
+     ],
+     [
+      "Gary Payton II",
+      "absent",
+      5.9,
+      3.9,
+      2.1,
+      0.3
      ]
     ]
    },
@@ -98258,6 +98218,14 @@
        4
       ]
      ]
+    },
+    {
+     "joueur": "Gary Payton II",
+     "equipe": "Golden State Warriors",
+     "etat": "absent",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-30T23:45Z"
     },
     {
      "joueur": "Julian Phillips",
@@ -98351,15 +98319,6 @@
        "reb"
       ]
      ]
-    },
-    {
-     "joueur": "Gary Payton II",
-     "equipe": "Golden State Warriors",
-     "etat": "incertain",
-     "motif": "",
-     "source": "ESPN, rapport NBA, RotoWire",
-     "quand": "2026-12-30T23:00Z",
-     "eviter": []
     },
     {
      "joueur": "Tari Eason",
@@ -104376,13 +104335,13 @@
      ],
      0,
      {
-      "pas": [
-       2.5,
-       82
-      ],
       "pts": [
        4.5,
        83
+      ],
+      "pas": [
+       2.5,
+       82
       ]
      }
     ],
@@ -117913,13 +117872,13 @@
      [],
      0,
      {
-      "pas": [
-       2.5,
-       75
-      ],
       "pts": [
        4.5,
        79
+      ],
+      "pas": [
+       2.5,
+       75
       ]
      }
     ],
@@ -117939,13 +117898,13 @@
      [],
      0,
      {
-      "pas": [
-       2.5,
-       82
-      ],
       "pts": [
        9.5,
        87
+      ],
+      "pas": [
+       2.5,
+       82
       ]
      }
     ],
