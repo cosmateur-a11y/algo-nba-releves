@@ -4786,8 +4786,63 @@
     "contre": [
      "sous la ligne dans ses 3 derniers matchs"
     ]
+   },
+   {
+    "ligue": "EC",
+    "match": "ARI@CED",
+    "equipes": [
+     "Aris Bsa",
+     "KK Cedevita Olimpija"
+    ],
+    "tipoff_utc": "2026-12-30T17:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Rihards Lomazs",
+    "equipe": "KK Cedevita Olimpija",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.33,
+    "chance": 65.4,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     11,
+     16
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      11,
+      16
+     ]
+    ],
+    "minutes": 27,
+    "pourquoi": "Il tourne à 10,7 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 25 minutes.",
+    "details": [
+     "Moyenne : 11,4 points sur ses 5 derniers matchs, 10,7 sur 10.",
+     "Défense de Aris Bsa sur les points des arrières : 23e sur 35, moyenne.",
+     "À savoir : sur ses 16 derniers matchs, il ne l'a fait que 11 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 65 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
    }
   ]
  },
- "maj": "2026-12-30T15:08Z"
+ "maj": "2026-12-30T15:09Z"
 }

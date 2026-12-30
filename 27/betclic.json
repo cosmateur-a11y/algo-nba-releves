@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T15:08Z",
- "lu_paris": "30/12 16h08",
+ "lu_utc": "2026-12-30T15:09Z",
+ "lu_paris": "30/12 16h09",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 02:15 AM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T15:08Z"
+     "quand": "2026-12-30T15:09Z"
     }
    ]
   },
@@ -56709,9 +56709,9 @@
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 4.5,
+     "ligne": 9.5,
      "cote": null,
-     "chance": 95.7,
+     "chance": 76.9,
      "cote_mini": 1.05,
      "ev": null,
      "moyenne": 13.78,
@@ -56732,13 +56732,8 @@
       "orange",
       "rouge"
      ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 76.9,
-      "cote_mini": 1.3,
-      "tout_vert": false
-     }
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Jeremiah Robinson-Earl",
@@ -56746,9 +56741,9 @@
      "stat": "rebonds",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 2.5,
+     "ligne": 4.5,
      "cote": null,
-     "chance": 95.5,
+     "chance": 79.7,
      "cote_mini": 1.05,
      "ev": null,
      "moyenne": 7.07,
@@ -56769,13 +56764,8 @@
       "orange",
       "rouge"
      ],
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 79.7,
-      "cote_mini": 1.25,
-      "tout_vert": false
-     }
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Rihards Lomazs",
@@ -56811,8 +56801,12 @@
       "cote": null,
       "chance": 65.4,
       "cote_mini": 1.53,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.33,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     }
    ],
    "ecartees": [],
@@ -58432,56 +58426,54 @@
      "equipe": "Aris Bsa",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 86.3
-    },
-    {
-     "joueur": "Neno Dimitrijevic",
-     "equipe": "Aris Bsa",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 92.2
+     "chance": 86.3,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Neno Dimitrijevic",
      "equipe": "Aris Bsa",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 79.8
+     "chance": 79.8,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Adam Mokoka",
      "equipe": "Aris Bsa",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 84.4
+     "chance": 84.4,
+     "cw": 1.13,
+     "vraie": true
     },
     {
      "joueur": "E.J. Liddell",
      "equipe": "Aris Bsa",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 82.8
+     "chance": 82.8,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "E.J. Liddell",
      "equipe": "Aris Bsa",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 83.1
-    },
-    {
-     "joueur": "Jeremiah Robinson-Earl",
-     "equipe": "Aris Bsa",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 95.5
+     "chance": 83.1,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Jeremiah Robinson-Earl",
      "equipe": "Aris Bsa",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 79.7
+     "chance": 79.7,
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Matthew Hurt",
@@ -58495,28 +58487,36 @@
      "equipe": "KK Cedevita Olimpija",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 76.9
+     "chance": 76.9,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Jordan Gainey",
      "equipe": "KK Cedevita Olimpija",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 79.2
+     "chance": 79.2,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Rihards Lomazs",
      "equipe": "KK Cedevita Olimpija",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 91.4
+     "chance": 91.4,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Rihards Lomazs",
      "equipe": "KK Cedevita Olimpija",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 76.4
+     "chance": 76.4,
+     "cw": 1.1,
+     "vraie": true
     }
    ],
    "aide": {
@@ -58538,6 +58538,63 @@
      "Jayce Johnson": 2.4
     }
    },
+   "pm": [],
+   "ajouer": [
+    [
+     "Jeremiah Robinson-Earl",
+     "Aris Bsa",
+     "pts",
+     9.5,
+     1.16,
+     73,
+     1
+    ],
+    [
+     "Neno Dimitrijevic",
+     "Aris Bsa",
+     "pts",
+     9.5,
+     1.18,
+     71,
+     1
+    ],
+    [
+     "Adam Mokoka",
+     "Aris Bsa",
+     "pts",
+     4.5,
+     1.13,
+     84,
+     0
+    ],
+    [
+     "Anthony Cowan",
+     "KK Cedevita Olimpija",
+     "pts",
+     9.5,
+     1.12,
+     77,
+     0
+    ],
+    [
+     "Rihards Lomazs",
+     "KK Cedevita Olimpija",
+     "tp",
+     0.5,
+     1.1,
+     76,
+     0
+    ],
+    [
+     "Matt Morgan",
+     "Aris Bsa",
+     "pts",
+     9.5,
+     1.11,
+     72,
+     0
+    ]
+   ],
    "infos": [
     {
      "joueur": "David Skara",

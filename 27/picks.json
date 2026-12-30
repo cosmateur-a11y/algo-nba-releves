@@ -6525,6 +6525,115 @@
      "etoiles": 2,
      "gain": -13.6,
      "cote_mini": 1.35
+    },
+    {
+     "ligue": "EC",
+     "match": "ARI@CED",
+     "equipes": [
+      "Aris Bsa",
+      "KK Cedevita Olimpija"
+     ],
+     "tipoff_utc": "2026-12-30T17:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Jeremiah Robinson-Earl",
+     "equipe": "Aris Bsa",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 9.5,
+     "cote": 1.16,
+     "chance": 72.7,
+     "texte": "plus de 9,5 points",
+     "reel": [
+      10,
+      11
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       10,
+       11
+      ]
+     ],
+     "minutes": 28,
+     "pourquoi": "Il tourne à 14,9 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 28 minutes.",
+     "details": [
+      "Moyenne : 15 points sur ses 5 derniers matchs, 14,9 sur 10.",
+      "Défense de KK Cedevita Olimpija sur les points des ailiers : 27e sur 35, ouverte, c'est bon pour lui."
+     ],
+     "forme3": [
+      2,
+      3
+     ],
+     "froid": 0,
+     "bas": "sous la ligne dans ses 3 derniers matchs",
+     "repeche": true,
+     "etoiles": 2,
+     "gain": -15.7,
+     "cote_mini": 1.38
+    },
+    {
+     "ligue": "EC",
+     "match": "ARI@CED",
+     "equipes": [
+      "Aris Bsa",
+      "KK Cedevita Olimpija"
+     ],
+     "tipoff_utc": "2026-12-30T17:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Neno Dimitrijevic",
+     "equipe": "Aris Bsa",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 9.5,
+     "cote": 1.18,
+     "chance": 70.7,
+     "texte": "plus de 9,5 points",
+     "reel": [
+      9,
+      11
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       9,
+       11
+      ]
+     ],
+     "minutes": 22,
+     "pourquoi": "Il tourne à 14,5 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 23 minutes.",
+     "details": [
+      "Moyenne : 14 points sur ses 5 derniers matchs, 14,5 sur 10.",
+      "Défense de KK Cedevita Olimpija sur les points des arrières : 5e sur 35, fermée, ça ne l'aide pas.",
+      "À savoir : sur ses 11 derniers matchs, il ne l'a fait que 9 fois."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "bas": null,
+     "repeche": false,
+     "etoiles": 3,
+     "gain": -16.6,
+     "cote_mini": 1.42
     }
    ]
   },
