@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-30T02:29Z",
- "lu_paris": "30/12 03h29",
+ "lu_utc": "2026-12-30T02:37Z",
+ "lu_paris": "30/12 03h37",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 09:15 PM ET + ESPN",
  "matchs": [
@@ -48442,9 +48442,9 @@
     {
      "joueur": "Jayson Kent",
      "equipe": "Portland Trail Blazers",
-     "statut": "incertain",
+     "statut": "out",
      "source": "rapport NBA",
-     "detail": "",
+     "detail": "rapport de 29/12 09:30 PM ET",
      "moy": [
       4.7,
       2.1,
@@ -48454,16 +48454,17 @@
      "manques": 0,
      "important": false,
      "change": {
-      "avant": "présent",
-      "quand": "2026-12-29T21:02Z"
-     }
+      "avant": "incertain",
+      "quand": "2026-12-30T02:37Z"
+     },
+     "veille": "2026-12-30T02:37Z"
     },
     {
      "joueur": "John Tonje",
      "equipe": "Portland Trail Blazers",
-     "statut": "incertain",
+     "statut": "out",
      "source": "rapport NBA",
-     "detail": "",
+     "detail": "rapport de 29/12 09:30 PM ET",
      "moy": [
       2.6,
       1.2,
@@ -48471,7 +48472,12 @@
       5.5
      ],
      "manques": 6,
-     "important": false
+     "important": false,
+     "veille": "2026-12-30T02:37Z",
+     "change": {
+      "avant": "incertain",
+      "quand": "2026-12-30T02:37Z"
+     }
     }
    ],
    "score_m20": [
@@ -49457,6 +49463,12 @@
      "moyenne": 20.9
     }
    ],
+   "a_recalculer": {
+    "Jayson Kent": [
+     "Portland Trail Blazers",
+     "absent"
+    ]
+   },
    "gains": [
     [
      "Damian Lillard",
@@ -49479,11 +49491,18 @@
     {
      "joueur": "Jayson Kent",
      "equipe": "Portland Trail Blazers",
-     "etat": "incertain",
+     "etat": "absent",
      "motif": "",
      "source": "rapport NBA",
-     "quand": "2026-12-29T21:02Z",
-     "eviter": []
+     "quand": "2026-12-30T02:37Z"
+    },
+    {
+     "joueur": "John Tonje",
+     "equipe": "Portland Trail Blazers",
+     "etat": "absent",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-30T02:37Z"
     },
     {
      "joueur": "Damian Lillard",
@@ -50860,6 +50879,12 @@
      ]
     ]
    },
+   "a_recalculer": {
+    "LeBron James": [
+     "Philadelphia 76ers",
+     "revient"
+    ]
+   },
    "gains": [
     [
      "Tyrese Maxey",
@@ -51078,32 +51103,10 @@
     {
      "joueur": "LeBron James",
      "equipe": "Philadelphia 76ers",
-     "etat": "incertain",
+     "etat": "revient",
      "motif": "",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z",
-     "eviter": [
-      [
-       "Joel Embiid",
-       "pts"
-      ],
-      [
-       "Jabari Walker",
-       "pts"
-      ],
-      [
-       "Jabari Walker",
-       "reb"
-      ],
-      [
-       "Adem Bona",
-       "pts"
-      ],
-      [
-       "Adem Bona",
-       "reb"
-      ]
-     ]
+     "source": "rapport NBA, RotoWire",
+     "quand": "2026-12-30T02:37Z"
     }
    ]
   },
@@ -91492,6 +91495,26 @@
      ],
      "manques": 1,
      "important": false
+    },
+    {
+     "joueur": "Bodian Massa",
+     "equipe": "ASVEL Villeurbanne",
+     "moy": [
+      3.6,
+      2.7,
+      0.9,
+      15.3
+     ],
+     "manques": 0,
+     "important": false,
+     "statut": "Incertain (Blessure, ischios jambiers)",
+     "source": "basketguru.fr",
+     "detail": "Blessure, ischios jambiers",
+     "veille": "2026-12-30T02:37Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T02:37Z"
+     }
     }
    ],
    "fun2": [
@@ -91629,7 +91652,18 @@
      "Tremont Waters": 2.7,
      "Tyty Washington Jr.": 2.3
     }
-   }
+   },
+   "infos": [
+    {
+     "joueur": "Bodian Massa",
+     "equipe": "ASVEL Villeurbanne",
+     "etat": "incertain",
+     "motif": "Blessure, ischios jambiers",
+     "source": "basketguru.fr",
+     "quand": "2026-12-30T02:37Z",
+     "eviter": []
+    }
+   ]
   },
   {
    "ligue": "EL",
