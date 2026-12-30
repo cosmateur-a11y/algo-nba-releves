@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-30T02:39Z",
- "lu_paris": "30/12 03h39",
+ "lu_utc": "2026-12-30T02:47Z",
+ "lu_paris": "30/12 03h47",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 09:30 PM ET + ESPN",
  "matchs": [
@@ -51066,6 +51066,12 @@
      ]
     ]
    },
+   "a_recalculer": {
+    "Joel Embiid": [
+     "Philadelphia 76ers",
+     "revient"
+    ]
+   },
    "gains": [
     [
      "Tyrese Maxey",
@@ -51258,28 +51264,10 @@
     {
      "joueur": "Joel Embiid",
      "equipe": "Philadelphia 76ers",
-     "etat": "incertain",
+     "etat": "revient",
      "motif": "",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z",
-     "eviter": [
-      [
-       "LeBron James",
-       "pts"
-      ],
-      [
-       "Jabari Walker",
-       "pts"
-      ],
-      [
-       "Adem Bona",
-       "pts"
-      ],
-      [
-       "Adem Bona",
-       "reb"
-      ]
-     ]
+     "source": "rapport NBA, RotoWire",
+     "quand": "2026-12-30T02:47Z"
     },
     {
      "joueur": "LeBron James",
