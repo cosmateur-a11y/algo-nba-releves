@@ -2736,6 +2736,126 @@
     ]
    },
    {
+    "match": "SAS@MEM",
+    "equipes": [
+     "San Antonio Spurs",
+     "Memphis Grizzlies"
+    ],
+    "tipoff_utc": "2026-12-30T01:00:00Z",
+    "doutes": [
+     "Victor Wembanyama"
+    ],
+    "type": "joueur",
+    "cible": "Devin Vassell",
+    "equipe": "San Antonio Spurs",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.21,
+    "chance": 66.6,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,3 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 32 minutes.",
+    "details": [
+     "Moyenne : 5 rebonds sur ses 5 derniers matchs, 4,3 sur 10.",
+     "Défense de Memphis Grizzlies sur les rebonds des arrières : 5e sur 30, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "chance de 66 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "match": "SAS@MEM",
+    "equipes": [
+     "San Antonio Spurs",
+     "Memphis Grizzlies"
+    ],
+    "tipoff_utc": "2026-12-30T01:00:00Z",
+    "doutes": [
+     "Victor Wembanyama"
+    ],
+    "type": "joueur",
+    "cible": "Cedric Coward",
+    "equipe": "Memphis Grizzlies",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 14.5,
+    "cote": 1.39,
+    "chance": 65.1,
+    "texte": "plus de 14,5 points",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 22,8 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 32 minutes.",
+    "details": [
+     "Moyenne : 20,8 points sur ses 5 derniers matchs, 22,8 sur 10.",
+     "Défense de San Antonio Spurs sur les points des ailiers : 3e sur 30, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "ligue": "NBA",
+    "contre": [
+     "chance de 65 % (il en faut 70)",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
     "match": "MIL@OKC",
     "equipes": [
      "Milwaukee Bucks",
@@ -3136,126 +3256,6 @@
     "ligue": "NBA",
     "contre": [
      "sous la ligne dans ses 3 derniers matchs"
-    ]
-   },
-   {
-    "match": "SAS@MEM",
-    "equipes": [
-     "San Antonio Spurs",
-     "Memphis Grizzlies"
-    ],
-    "tipoff_utc": "2026-12-30T01:00:00Z",
-    "doutes": [
-     "Victor Wembanyama"
-    ],
-    "type": "joueur",
-    "cible": "Devin Vassell",
-    "equipe": "San Antonio Spurs",
-    "stat": "reb",
-    "cat": 1,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.21,
-    "chance": 66.5,
-    "texte": "plus de 2,5 rebonds",
-    "reel": [
-     15,
-     20
-    ],
-    "dix": [
-     7,
-     10
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      7,
-      10
-     ],
-     [
-      15,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 4,3 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 32 minutes.",
-    "details": [
-     "Moyenne : 5 rebonds sur ses 5 derniers matchs, 4,3 sur 10.",
-     "Défense de Memphis Grizzlies sur les rebonds des arrières : 5e sur 30, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "chance de 66 % (il en faut 70)",
-     "sous la ligne dans ses 3 derniers matchs",
-     "défense adverse fermée à son poste"
-    ]
-   },
-   {
-    "match": "SAS@MEM",
-    "equipes": [
-     "San Antonio Spurs",
-     "Memphis Grizzlies"
-    ],
-    "tipoff_utc": "2026-12-30T01:00:00Z",
-    "doutes": [
-     "Victor Wembanyama"
-    ],
-    "type": "joueur",
-    "cible": "Cedric Coward",
-    "equipe": "Memphis Grizzlies",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 14.5,
-    "cote": 1.39,
-    "chance": 66.1,
-    "texte": "plus de 14,5 points",
-    "reel": [
-     16,
-     20
-    ],
-    "dix": [
-     9,
-     10
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      9,
-      10
-     ],
-     [
-      16,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 22,8 points par match sur ses 10 derniers, et il lui en faut 15. Il est prévu à environ 32 minutes.",
-    "details": [
-     "Moyenne : 20,8 points sur ses 5 derniers matchs, 22,8 sur 10.",
-     "Défense de San Antonio Spurs sur les points des ailiers : 3e sur 30, fermée, ça ne l'aide pas."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": null,
-    "ligue": "NBA",
-    "contre": [
-     "chance de 66 % (il en faut 70)",
-     "défense adverse fermée à son poste"
     ]
    },
    {
@@ -3978,5 +3978,5 @@
    }
   ]
  },
- "maj": "2026-12-29T23:05Z"
+ "maj": "2026-12-30T00:06Z"
 }
