@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T17:47Z",
- "lu_paris": "30/12 18h47",
+ "lu_utc": "2026-12-30T18:10Z",
+ "lu_paris": "30/12 19h10",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 12:45 PM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T17:47Z"
+     "quand": "2026-12-30T18:10Z"
     }
    ]
   },
@@ -13832,13 +13832,13 @@
      ],
      0,
      {
-      "pas": [
-       2.5,
-       76
-      ],
       "pts": [
        9.5,
        81
+      ],
+      "pas": [
+       2.5,
+       76
       ]
      }
     ],
@@ -35048,8 +35048,8 @@
      ],
      1,
      {
-      "reb": null,
-      "pts": null
+      "pts": null,
+      "reb": null
      }
     ],
     [
@@ -56477,11 +56477,11 @@
      ],
      1,
      {
+      "pts": null,
       "reb": [
        4.5,
        73
-      ],
-      "pts": null
+      ]
      }
     ]
    ],
@@ -91104,11 +91104,11 @@
      [],
      0,
      {
-      "reb": null,
       "pts": [
        4.5,
        72
-      ]
+      ],
+      "reb": null
      }
     ],
     [
@@ -91561,9 +91561,9 @@
     {
      "joueur": "Devin Carter",
      "equipe": "Boston Celtics",
-     "statut": "incertain",
-     "source": "ESPN",
-     "detail": "Carter (right wrist sprain) is questionable for Wednesday's game against Chicago, per Taylor Snow of the Celtics' official site.",
+     "statut": "out",
+     "source": "RotoWire",
+     "detail": "page des cinq de départ",
      "moy": [
       10.3,
       4.2,
@@ -91571,7 +91571,12 @@
       21.2
      ],
      "manques": 5,
-     "important": false
+     "important": false,
+     "veille": "2026-12-30T18:10Z",
+     "change": {
+      "avant": "incertain",
+      "quand": "2026-12-30T18:10Z"
+     }
     },
     {
      "joueur": "Jalen Smith",
@@ -92269,6 +92274,12 @@
      ]
     ]
    },
+   "a_recalculer": {
+    "Devin Carter": [
+     "Boston Celtics",
+     "absent"
+    ]
+   },
    "gains": [
     [
      "Nic Claxton",
@@ -92296,13 +92307,13 @@
      ],
      0,
      {
-      "reb": [
-       2.5,
-       90
-      ],
       "pts": [
        4.5,
        83
+      ],
+      "reb": [
+       2.5,
+       90
       ]
      }
     ],
@@ -92352,6 +92363,14 @@
    ],
    "infos": [
     {
+     "joueur": "Devin Carter",
+     "equipe": "Boston Celtics",
+     "etat": "absent",
+     "motif": "",
+     "source": "RotoWire",
+     "quand": "2026-12-30T18:10Z"
+    },
+    {
      "joueur": "Jalen Smith",
      "equipe": "Chicago Bulls",
      "etat": "absent",
@@ -92388,15 +92407,6 @@
        8
       ]
      ]
-    },
-    {
-     "joueur": "Devin Carter",
-     "equipe": "Boston Celtics",
-     "etat": "incertain",
-     "motif": "",
-     "connu": true,
-     "quand": "2026-12-30T11:41Z",
-     "eviter": []
     }
    ]
   },
@@ -102727,13 +102737,13 @@
      ],
      0,
      {
-      "pas": [
-       2.5,
-       82
-      ],
       "pts": [
        4.5,
        83
+      ],
+      "pas": [
+       2.5,
+       82
       ]
      }
     ],
