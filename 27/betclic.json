@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T17:41Z",
- "lu_paris": "30/12 18h41",
+ "lu_utc": "2026-12-30T17:45Z",
+ "lu_paris": "30/12 18h45",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 12:30 PM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T17:41Z"
+     "quand": "2026-12-30T17:45Z"
     }
    ]
   },
@@ -90654,9 +90654,9 @@
     {
      "joueur": "Kyshawn George",
      "equipe": "Washington Wizards",
-     "statut": "incertain",
-     "source": "ESPN",
-     "detail": "George (groin) is questionable for Wednesday's game against Toronto.",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "rapport de 30/12 12:45 PM ET",
      "moy": [
       17.4,
       4.9,
@@ -90664,14 +90664,19 @@
       34.0
      ],
      "manques": 2,
-     "important": true
+     "important": true,
+     "veille": "2026-12-30T17:45Z",
+     "change": {
+      "avant": "incertain",
+      "quand": "2026-12-30T17:45Z"
+     }
     },
     {
      "joueur": "Will Riley",
      "equipe": "Washington Wizards",
-     "statut": "incertain",
-     "source": "ESPN",
-     "detail": "Riley (migraine) is listed as questionable for Wednesday's game at Toronto.",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "rapport de 30/12 12:45 PM ET",
      "moy": [
       7.2,
       2.1,
@@ -90679,7 +90684,12 @@
       18.6
      ],
      "manques": 0,
-     "important": false
+     "important": false,
+     "veille": "2026-12-30T17:45Z",
+     "change": {
+      "avant": "incertain",
+      "quand": "2026-12-30T17:45Z"
+     }
     },
     {
      "joueur": "Malachi Smith",
@@ -91170,8 +91180,26 @@
      "moyenne": 2.1
     }
    ],
+   "a_recalculer": {
+    "Kyshawn George": [
+     "Washington Wizards",
+     "absent"
+    ],
+    "Will Riley": [
+     "Washington Wizards",
+     "absent"
+    ]
+   },
    "rien": 1,
    "infos": [
+    {
+     "joueur": "Kyshawn George",
+     "equipe": "Washington Wizards",
+     "etat": "absent",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-30T17:45Z"
+    },
     {
      "joueur": "Malachi Smith",
      "equipe": "Toronto Raptors",
@@ -91216,6 +91244,14 @@
      }
     },
     {
+     "joueur": "Will Riley",
+     "equipe": "Washington Wizards",
+     "etat": "absent",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-30T17:45Z"
+    },
+    {
      "joueur": "Draymond Green",
      "equipe": "Washington Wizards",
      "etat": "incertain",
@@ -91245,24 +91281,6 @@
        "pts"
       ]
      ]
-    },
-    {
-     "joueur": "Kyshawn George",
-     "equipe": "Washington Wizards",
-     "etat": "incertain",
-     "motif": "",
-     "connu": true,
-     "quand": "2026-12-30T11:41Z",
-     "eviter": []
-    },
-    {
-     "joueur": "Will Riley",
-     "equipe": "Washington Wizards",
-     "etat": "incertain",
-     "motif": "",
-     "connu": true,
-     "quand": "2026-12-30T11:41Z",
-     "eviter": []
     },
     {
      "joueur": "Tyreke Key",
