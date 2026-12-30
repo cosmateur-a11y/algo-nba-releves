@@ -4127,7 +4127,62 @@
     "passe": true
    }
   ],
-  "2026-12-30": []
+  "2026-12-30": [
+   {
+    "ligue": "NBL",
+    "match": "ADL@BRI",
+    "equipes": [
+     "Adelaide 36ers",
+     "Brisbane Bullets"
+    ],
+    "tipoff_utc": "2026-12-30T08:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Nate Hinton",
+    "equipe": "Brisbane Bullets",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.27,
+    "chance": 66.1,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     16,
+     20
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "minutes": 30,
+    "pourquoi": "Il tourne à 4,2 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 30 minutes.",
+    "details": [
+     "Moyenne : 3,8 passes sur ses 5 derniers matchs, 4,2 sur 10.",
+     "Défense de Adelaide 36ers sur les passes des arrières : 10e sur 10, ouverte, c'est bon pour lui."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 66 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   }
+  ]
  },
- "maj": "2026-12-30T07:31Z"
+ "maj": "2026-12-30T08:04Z"
 }

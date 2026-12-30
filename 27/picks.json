@@ -4470,6 +4470,63 @@
      "bilan": "Il a fait 26 points en 36 minutes : 6 de plus qu'il n'en fallait.",
      "relais": 1
     }
+   ],
+   "2026-12-30": [
+    {
+     "ligue": "NBL",
+     "match": "ADL@BRI",
+     "equipes": [
+      "Adelaide 36ers",
+      "Brisbane Bullets"
+     ],
+     "tipoff_utc": "2026-12-30T08:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Zylan Cheatham",
+     "equipe": "Adelaide 36ers",
+     "stat": "reb",
+     "cat": 1,
+     "sens": "plus",
+     "ligne": 6.5,
+     "cote": 1.17,
+     "chance": 72.5,
+     "texte": "plus de 6,5 rebonds",
+     "reel": [
+      16,
+      20
+     ],
+     "forme": [
+      [
+       5,
+       5
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       16,
+       20
+      ]
+     ],
+     "minutes": 31,
+     "pourquoi": "Il tourne à 9,4 rebonds par match sur ses 10 derniers, et il lui en faut 7. Il est prévu à environ 30 minutes.",
+     "details": [
+      "Moyenne : 9 rebonds sur ses 5 derniers matchs, 9,4 sur 10.",
+      "Défense de Brisbane Bullets sur les rebonds des ailiers : 5e sur 10, moyenne.",
+      "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 16 fois."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "bas": null,
+     "repeche": false,
+     "etoiles": 3,
+     "gain": -15.2,
+     "cote_mini": 1.38
+    }
    ]
   },
   "BBL": {
