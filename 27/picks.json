@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T02:56Z",
+ "maj": "2026-12-30T03:11Z",
  "jours": {
   "2026-12-25": [
    {
@@ -3831,62 +3831,6 @@
     "minutes": 30
    },
    {
-    "match": "HOU@LAL",
-    "equipes": [
-     "Houston Rockets",
-     "Los Angeles Lakers"
-    ],
-    "tipoff_utc": "2026-12-30T03:30:00Z",
-    "doutes": [],
-    "type": "joueur",
-    "cible": "Kevin Durant",
-    "equipe": "Houston Rockets",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 14.5,
-    "cote": 1.15,
-    "chance": 86.8,
-    "texte": "plus de 14,5 points",
-    "reel": [
-     20,
-     20
-    ],
-    "dix": [
-     10,
-     10
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      10,
-      10
-     ],
-     [
-      20,
-      20
-     ]
-    ],
-    "pourquoi": "Sans Eason (ailier), il devrait prendre plus de tirs. Il est prévu à environ 34 minutes.",
-    "details": [
-     "Moyenne : 20,4 points sur ses 5 derniers matchs, 22,6 sur 10. Il lui en faut 15.",
-     "Défense de Los Angeles Lakers sur les points des ailiers : 13e sur 30, moyenne."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": null,
-    "repeche": false,
-    "etoiles": 3,
-    "gain": -0.2,
-    "cote_mini": 1.16
-   },
-   {
     "match": "BKN@POR",
     "equipes": [
      "Brooklyn Nets",
@@ -4057,6 +4001,62 @@
     "etoiles": 3,
     "gain": -15.3,
     "cote_mini": 1.43
+   },
+   {
+    "match": "HOU@LAL",
+    "equipes": [
+     "Houston Rockets",
+     "Los Angeles Lakers"
+    ],
+    "tipoff_utc": "2026-12-30T03:30:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Kevin Durant",
+    "equipe": "Houston Rockets",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 14.5,
+    "cote": 1.15,
+    "chance": 86.8,
+    "texte": "plus de 14,5 points",
+    "reel": [
+     20,
+     20
+    ],
+    "dix": [
+     10,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      20,
+      20
+     ]
+    ],
+    "pourquoi": "Sans Eason (ailier), il devrait prendre plus de tirs. Il est prévu à environ 34 minutes.",
+    "details": [
+     "Moyenne : 20,4 points sur ses 5 derniers matchs, 22,6 sur 10. Il lui en faut 15.",
+     "Défense de Los Angeles Lakers sur les points des ailiers : 13e sur 30, moyenne."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -0.2,
+    "cote_mini": 1.16
    }
   ]
  },
