@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T07:18Z",
- "lu_paris": "30/12 08h18",
+ "lu_utc": "2026-12-30T07:30Z",
+ "lu_paris": "30/12 08h30",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 02:15 AM ET + ESPN",
  "matchs": [
@@ -79559,43 +79559,6 @@
      }
     },
     {
-     "joueur": "Leandro Bolmaro",
-     "equipe": "Olimpia Milano",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 87.9,
-     "cote_mini": 1.14,
-     "ev": null,
-     "moyenne": 10.95,
-     "minutes": 21.6,
-     "poste": "F",
-     "rang_poste": 12,
-     "sur": 20,
-     "forme5": 13.2,
-     "moy20": 10.75,
-     "min20": 23.4,
-     "defense": [
-      18,
-      12,
-      12
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 62.0,
-      "cote_mini": 1.61,
-      "tout_vert": false
-     }
-    },
-    {
      "joueur": "Aliou Diarra",
      "equipe": "Virtus Bologna",
      "stat": "rebonds",
@@ -81461,16 +81424,29 @@
      ],
      "manques": 1,
      "important": false
-    }
-   ],
-   "fun2": [
+    },
     {
      "joueur": "Leandro Bolmaro",
      "equipe": "Olimpia Milano",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 87.9
-    },
+     "moy": [
+      13.1,
+      2.8,
+      3.1,
+      23.6
+     ],
+     "manques": 0,
+     "important": true,
+     "statut": "Out (Concussion)",
+     "source": "365Scores",
+     "detail": "Concussion",
+     "veille": "2026-12-30T07:30Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T07:30Z"
+     }
+    }
+   ],
+   "fun2": [
     {
      "joueur": "Moses Wright",
      "equipe": "Olimpia Milano",
@@ -81595,7 +81571,21 @@
      ]
     ]
    },
+   "a_recalculer": {
+    "Leandro Bolmaro": [
+     "Olimpia Milano",
+     "absent"
+    ]
+   },
    "infos": [
+    {
+     "joueur": "Leandro Bolmaro",
+     "equipe": "Olimpia Milano",
+     "etat": "absent",
+     "motif": "commotion",
+     "source": "365Scores",
+     "quand": "2026-12-30T07:30Z"
+    },
     {
      "joueur": "Derrick Alston Jr.",
      "equipe": "Virtus Bologna",
