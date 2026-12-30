@@ -29,9 +29,9 @@ def cinqs(m, d, date, memo):
     return {profite.simple(j["nom"]): j["cinq"] if "cinq" in j else int(j.get("five") == "confirme") for j in x["joueurs"] if "cinq" in j or j["equipe"] in sur}
 
 
-MINI = (("pts", .4), ("reb", .3), ("pas", .3))
+MINI = (("pts", .4), ("reb", .3), ("pas", .3), ("tp", .2))      # 30/12 4h09 (sa demande) : 3 points ajoutés
 # 29/12 21h (SA DEMANDE, cas Llull 5,0 points et 3,0 passes ; SON OUI de 21h27) : 1res lignes Winamax 4,5 points, 2,5 rebonds et passes ; 6 points ou moins, moins de 3,5 rebonds ou passes = trop juste, pas montré. Preuve et minutes : engine/etudes/etude_qui_montrer.py
-MONTRE = lambda s, v: v > 6 if s == "pts" else v >= 3.5
+MONTRE = lambda s, v: v > 6 if s == "pts" else v >= (1.5 if s == "tp" else 3.5)
 
 
 def cumuler(e, equipe, cur, nom=None):
@@ -41,7 +41,7 @@ def cumuler(e, equipe, cur, nom=None):
         if v[0] != equipe: continue
         a = vieux.get(n)
         if a is None and n != nom: continue
-        for i, (s, _) in enumerate(MINI, 1): G.setdefault(n, [equipe, {}])[1].setdefault(s, [a[i] if a else None, v[i]])
+        for i, (s, _) in enumerate(MINI[:len(v) - 1], 1): G.setdefault(n, [equipe, {}])[1].setdefault(s, [a[i] if a and len(a) > i else None if not a else v[i], v[i]])
 
 
 def gagnants(e, m, R, cur, prof=None, cinq=None):
