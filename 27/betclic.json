@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-30T03:11Z",
- "lu_paris": "30/12 04h11",
+ "lu_utc": "2026-12-30T03:14Z",
+ "lu_paris": "30/12 04h14",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 10:00 PM ET + ESPN",
  "matchs": [
@@ -52823,6 +52823,14 @@
    ],
    "infos": [
     {
+     "joueur": "Cameron Carr",
+     "equipe": "Los Angeles Lakers",
+     "etat": "absent",
+     "motif": "hanche",
+     "hors": true,
+     "quand": "2026-12-30T03:14Z"
+    },
+    {
      "joueur": "Tari Eason",
      "equipe": "Houston Rockets",
      "etat": "absent",
@@ -52864,6 +52872,24 @@
        ]
       ]
      }
+    },
+    {
+     "joueur": "Luka Doncic",
+     "equipe": "Los Angeles Lakers",
+     "etat": "revient",
+     "motif": "était incertain, quadriceps",
+     "hors": false,
+     "quand": "2026-12-30T03:14Z",
+     "cinq": 1
+    },
+    {
+     "joueur": "Quentin Grimes",
+     "equipe": "Los Angeles Lakers",
+     "etat": "revient",
+     "motif": "sort du cinq : 12,9 → 12,3 points, 26 min",
+     "hors": false,
+     "quand": "2026-12-30T03:14Z",
+     "cinq": 0
     }
    ]
   },

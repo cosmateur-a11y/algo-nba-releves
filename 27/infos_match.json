@@ -262,5 +262,31 @@
    "hors": false,
    "quand": "2026-12-30T03:02Z"
   }
+ ],
+ "NBA:HOU@LAL:2026-12-30T03:30": [
+  {
+   "joueur": "Luka Doncic",
+   "equipe": "Los Angeles Lakers",
+   "etat": "revient",
+   "motif": "était incertain, quadriceps",
+   "hors": false,
+   "quand": "2026-12-30T03:14Z"
+  },
+  {
+   "joueur": "Quentin Grimes",
+   "equipe": "Los Angeles Lakers",
+   "etat": "revient",
+   "motif": "sort du cinq : 12,9 → 12,3 points, 26 min",
+   "hors": false,
+   "quand": "2026-12-30T03:14Z"
+  },
+  {
+   "joueur": "Cameron Carr",
+   "equipe": "Los Angeles Lakers",
+   "etat": "absent",
+   "motif": "hanche",
+   "hors": true,
+   "quand": "2026-12-30T03:14Z"
+  }
  ]
 }
