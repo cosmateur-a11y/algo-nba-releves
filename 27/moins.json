@@ -2742,9 +2742,7 @@
      "Memphis Grizzlies"
     ],
     "tipoff_utc": "2026-12-30T01:00:00Z",
-    "doutes": [
-     "Victor Wembanyama"
-    ],
+    "doutes": [],
     "type": "joueur",
     "cible": "Jaylen Wells",
     "equipe": "Memphis Grizzlies",
@@ -2801,9 +2799,63 @@
      "Memphis Grizzlies"
     ],
     "tipoff_utc": "2026-12-30T01:00:00Z",
-    "doutes": [
-     "Victor Wembanyama"
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Victor Wembanyama",
+    "equipe": "San Antonio Spurs",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.29,
+    "chance": 67.2,
+    "texte": "plus de 9,5 rebonds",
+    "reel": [
+     18,
+     20
     ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      18,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 13,1 rebonds par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 33 minutes.",
+    "details": [
+     "Moyenne : 14 rebonds sur ses 5 derniers matchs, 13,1 sur 10.",
+     "Défense de Memphis Grizzlies sur les rebonds des ailiers : 18e sur 30, moyenne."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "ligue": "NBA",
+    "contre": [
+     "chance de 67 % (il en faut 70)"
+    ]
+   },
+   {
+    "match": "SAS@MEM",
+    "equipes": [
+     "San Antonio Spurs",
+     "Memphis Grizzlies"
+    ],
+    "tipoff_utc": "2026-12-30T01:00:00Z",
+    "doutes": [],
     "type": "joueur",
     "cible": "Cedric Coward",
     "equipe": "Memphis Grizzlies",
@@ -2861,9 +2913,7 @@
      "Memphis Grizzlies"
     ],
     "tipoff_utc": "2026-12-30T01:00:00Z",
-    "doutes": [
-     "Victor Wembanyama"
-    ],
+    "doutes": [],
     "type": "joueur",
     "cible": "Devin Vassell",
     "equipe": "San Antonio Spurs",
@@ -2913,66 +2963,6 @@
      "chance de 66 % (il en faut 70)",
      "sous la ligne dans ses 3 derniers matchs",
      "défense adverse fermée à son poste"
-    ]
-   },
-   {
-    "match": "SAS@MEM",
-    "equipes": [
-     "San Antonio Spurs",
-     "Memphis Grizzlies"
-    ],
-    "tipoff_utc": "2026-12-30T01:00:00Z",
-    "doutes": [
-     "Victor Wembanyama"
-    ],
-    "type": "joueur",
-    "cible": "Cam Spencer",
-    "equipe": "Memphis Grizzlies",
-    "stat": "reb",
-    "cat": 1,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.36,
-    "chance": 66.2,
-    "texte": "plus de 2,5 rebonds",
-    "reel": [
-     13,
-     20
-    ],
-    "dix": [
-     8,
-     10
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      8,
-      10
-     ],
-     [
-      13,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 3,7 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 32 minutes.",
-    "details": [
-     "Moyenne : 3,6 rebonds sur ses 5 derniers matchs, 3,7 sur 10.",
-     "Défense de San Antonio Spurs sur les rebonds des arrières : 27e sur 30, ouverte, c'est bon pour lui.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "chance de 66 % (il en faut 70)",
-     "sous la ligne dans ses 3 derniers matchs"
     ]
    },
    {
@@ -4098,5 +4088,5 @@
    }
   ]
  },
- "maj": "2026-12-30T00:16Z"
+ "maj": "2026-12-30T00:26Z"
 }
