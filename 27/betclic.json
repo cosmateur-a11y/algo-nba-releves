@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-30T03:01Z",
- "lu_paris": "30/12 04h01",
+ "lu_utc": "2026-12-30T03:02Z",
+ "lu_paris": "30/12 04h02",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 09:45 PM ET + ESPN",
  "matchs": [
@@ -51307,6 +51307,58 @@
      0
     ]
    ],
+   "pertes": [
+    [
+     "Jrue Holiday",
+     "Portland Trail Blazers",
+     {
+      "pts": [
+       12.2,
+       11.7
+      ]
+     }
+    ],
+    [
+     "Toumani Camara",
+     "Portland Trail Blazers",
+     {
+      "pts": [
+       15.2,
+       14.7
+      ]
+     }
+    ],
+    [
+     "Deni Avdija",
+     "Portland Trail Blazers",
+     {
+      "pts": [
+       20.4,
+       19.9
+      ]
+     }
+    ],
+    [
+     "Scoot Henderson",
+     "Portland Trail Blazers",
+     {
+      "pts": [
+       10.9,
+       10.5
+      ]
+     }
+    ],
+    [
+     "Ja Morant",
+     "Portland Trail Blazers",
+     {
+      "pts": [
+       18.0,
+       17.6
+      ]
+     }
+    ]
+   ],
    "infos": [
     {
      "joueur": "Jayson Kent",
@@ -51363,7 +51415,7 @@
      "joueur": "Damian Lillard",
      "equipe": "Portland Trail Blazers",
      "etat": "revient",
-     "motif": "27 min prévues ; font moins de points : Avdija 20,4 → 19,9, Morant 18,0 → 17,6, Camara 15,2 → 14,7, Holiday 12,2 → 11,7",
+     "motif": "5 semaines d'absence, environ 27 min prévues",
      "hors": false,
      "quand": "2026-12-29T21:22Z",
      "effets": {

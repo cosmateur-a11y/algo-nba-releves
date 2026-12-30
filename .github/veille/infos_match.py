@@ -62,6 +62,16 @@ def gagnants(e, m, R, cur, prof=None, cinq=None):
     return sorted(O.values(), key=lambda o: (o[4], -poids(o)))[:6]
 
 
+def perdants(e, cur):
+    """2.39 (30/12 4h01, SA DEMANDE, cas Lillard : « mets aussi ceux qui perdent ») : [[joueur, équipe, {stat: [avant, maintenant]}]], mêmes seuils que les gagnants, 6 au plus"""
+    O = []
+    for n, (eq, S) in (e.get("gains") or {}).items():
+        if n not in cur: continue
+        T = {s: [S[s][0], cur[n][i]] for i, (s, mini) in enumerate(MINI, 1) if s in S and S[s][0] is not None and MONTRE(s, S[s][0]) and round(S[s][0] - cur[n][i], 2) >= mini}
+        if T: O.append([n, eq, T])
+    return sorted(O, key=lambda o: -sum((a - b) * (1 if s == "pts" else 2) for s, (a, b) in o[2].items()))[:6]
+
+
 def effets(E, k, infos, cur):
     """29/12 20h (SA DEMANDE : « avec le calcul de l'algo, ce que ça donne pour les joueurs ») : quand un joueur sort du calcul ou y revient, garder ce que l'algo donne en plus ou en moins à ses coéquipiers (avant -> après)."""
     e = E.setdefault(k, {"prevus": {}, "effets": {}}); vieux = e["prevus"]; pris = set()
@@ -108,7 +118,7 @@ def poser(b, depot):
                 mot = a["statut"].split("(", 1)[1].rstrip(")") if "(" in a["statut"] else ""; etat = "verifier" if s.startswith("absent au dernier") else "absent" if s.startswith(("out", "douteux", "doubtful", "absent", "forfait")) else "incertain"
                 if deja.get(n, ["", ""])[1] != etat: deja[n] = [utc().strftime("%Y-%m-%dT%H:%MZ"), etat]
                 R[n] = {"joueur": a["joueur"], "equipe": a["equipe"], "etat": etat, "motif": "absent au dernier match" if etat == "verifier" else FR.get(mot.strip().lower(), mot), "connu": True, "quand": deja[n][0]}
-        cur = prevus(m, d, b.get("date"), memo); m.pop("gains", None)
+        cur = prevus(m, d, b.get("date"), memo); m.pop("gains", None); m.pop("pertes", None)
         F = effets(E, k, R.values(), cur)
         if not R: continue
         C = cinqs(m, d, b.get("date"), memo); vu5 = E[k].setdefault("cinqs", {})      # 2.37 : un incertain annoncé dans le cinq = nouvelle, « titulaire »
@@ -120,6 +130,7 @@ def poser(b, depot):
             elif y["etat"] == "revient": y["cinq"] = 0
         lg = m.get("ligue") or "NBA"; f = d / f"{profite.FIC.get(lg)}.json"; prof = P.get(lg) or P.setdefault(lg, lire(f, {"joueurs": [], "equipes": [], "matchs": []}))
         if g := gagnants(E[k], m, R, cur, prof, C): m["gains"] = g
+        if g := perdants(E[k], cur): m["pertes"] = g
         for y in R.values():
             if y["etat"] in ("incertain", "diminue"): y["eviter"] = eviter(m, prof, y["joueur"], y["equipe"])
             z = profite.simple(y["joueur"])
