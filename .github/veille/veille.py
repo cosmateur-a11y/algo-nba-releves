@@ -1,15 +1,15 @@
 """VEILLE DES EFFECTIFS (29/12/2026, SA DEMANDE : « un script de veille des sites qui donnent les effectifs… dès qu'il y a un changement notable, mettre à jour automatiquement »).
 Tourne sur GitHub (dépôt public, .github/workflows/veille.yml, toutes les 10 minutes environ), sans Claude. python3 veille.py DEPOT_PUBLIC [--essai]
 Sources lues par programme : ESPN blessures, rapport officiel NBA, RotoWire (NBA) ; 365Scores (Euroligue surtout) ; basketguru.fr (France) ; basketball.com.au (Australie).
-PAS LUS, leurs sites refusent les robots ou n'ont pas de liste : Allemagne, Espagne, Eurocoupe hors clubs français (restent la composition 365Scores et la recherche de T20.md).
+Depuis le 30/12 : tableau des blessés Euroligue de BasketNews, et presse.py (sites des clubs et presse, Allemagne, Espagne, Euroligue, Eurocoupe) = « à vérifier » dans le fil.
 Compare à 27/betclic.json. Joueur compté présent et maintenant absent ou incertain : ajouté aux absents du match, ses lignes et ses picks retirés tout de suite ; un joueur de 12 min ou plus qui passe absent, ou qui revient : match « a_recalculer » (engine/veille/recalculer.py refait les chances des autres).
 Statut le plus prudent entre les sources. Une source en panne n'efface jamais un absent. Journal : 27/veille.json. Aucun mot de passe."""
-import html, json, re, subprocess, sys, unicodedata, urllib.request
+import html, json, os, re, subprocess, sys, unicodedata, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 ICI = Path(__file__).resolve().parent; sys.path[:0] = [str(ICI), str(ICI.parent), str(ICI.parent / "nbl")]
-import absents_nbl, blessures, effectifs_espn as espn
+import absents_nbl, blessures, presse, effectifs_espn as espn
 NOW = datetime.now(timezone.utc); FIC = {"NBA": "profils", "LNB": "lnb_profils", "BBL": "bbl_profils", "ACB": "acb_profils", "EL": "el_profils", "EC": "ec_profils", "NBL": "nbl_profils"}
 C365 = {"NBL": 5486, "LNB": 38, "EL": None, "EC": None, "BBL": None, "ACB": None}; NIV = {1: "incertain", 2: "out"}; NOTABLE = 12
 quand = lambda t: datetime.fromisoformat(t.replace("Z", "+00:00"))
@@ -110,7 +110,7 @@ def main(depot, essai=False):
     B = lit("betclic.json"); J = lit("veille.json", {"sources": {}, "changements": []}); venir = [m for m in B["matchs"] if NOW + timedelta(minutes=5) < quand(m["tipoff_utc"]) < NOW + timedelta(hours=36)]; ligues = {m.get("ligue") or "NBA" for m in venir}
     ids = {**{k: v for k, v in C365.items() if v}, **{k: v["id365"] for k, v in json.loads((ICI / "ligues.json" if (ICI / "ligues.json").exists() else ICI.parent / "ligues/ligues.json").read_text()).items()}}
     vues, etat = {}, {}
-    for nom, f, lg in (("ESPN", s_espn, {"NBA"}), ("rapport NBA", s_rapport, {"NBA"}), ("RotoWire", s_rotowire, {"NBA"}), ("basketguru.fr", s_basketguru, {"LNB", "EL", "EC"}), ("liste NBL", s_nbl, {"NBL"}), ("365Scores", lambda: s_365(ids, venir), set(ids))):
+    for nom, f, lg in (("ESPN", s_espn, {"NBA"}), ("rapport NBA", s_rapport, {"NBA"}), ("RotoWire", s_rotowire, {"NBA"}), ("basketguru.fr", s_basketguru, {"LNB", "EL", "EC"}), ("BasketNews", presse.s_euroligue, {"EL"}), ("liste NBL", s_nbl, {"NBL"}), ("365Scores", lambda: s_365(ids, venir), set(ids))):
         if not lg & ligues: continue
         try:
             r = f(); vues[nom] = r if isinstance(r, dict) else {l: r for l in lg}
@@ -145,14 +145,25 @@ def main(depot, essai=False):
         lignes_sans(m, retirer)
         for t, n in retirer:
             if t == m["tipoff_utc"]: (m.get("profite") or {}).pop(n, None)
+    # 30/12 9h33 (SA DEMANDE) : presse et sites des clubs -> « ❔ À vérifier » dans le fil, jamais absent d'office
+    N = []
+    try:
+        I = lit("infos_match.json", {})
+        for m, n, e, site, date in ([] if essai else presse.passer(d, venir, int(os.environ.get("PRESSE_H", 5)))):
+            k = f"{m['ligue']}:{m['match']}:{m['tipoff_utc'][:16]}"; L = I.setdefault(k, [])
+            if any(espn.meme_joueur(a["joueur"], n) for a in m.get("absents", []) if a["equipe"] == e) or any(espn.meme_joueur(x["joueur"], n) for x in L): continue
+            L.append({"joueur": n, "equipe": e, "etat": "verifier", "motif": f"{site}, {date[8:]}/{date[5:7]}", "quand": f"{NOW:%Y-%m-%dT%H:%MZ}"}); N.append(n)
+        if N: (d / "infos_match.json").write_text(json.dumps(I, ensure_ascii=False, indent=1)); print("À VÉRIFIER (presse) :", N)
+        if not essai and {m.get("ligue") for m in venir} & {"BBL", "ACB", "EL", "EC", "LNB"}: etat["presse et clubs"] = "ok"
+    except Exception as e: etat["presse et clubs"] = f"panne ({type(e).__name__})"
     panne = {s: v for s, v in etat.items() if (v == "ok") != (J["sources"].get(s, "ok") == "ok")}
     for x in neufs: print(f"{x[0]} {x[1]} : {x[4]} ({x[3]}, {x[8]} min) {x[5]} -> {x[6]} [{x[7]}]")
     print("SOURCES :", etat, "|", len(venir), "matchs suivis | changements :", len(neufs))
     if essai: return bool(neufs)
     (d / "veille_etat.json").write_text(json.dumps({"controle": f"{NOW:%Y-%m-%dT%H:%MZ}", "matchs": len(venir), "sources": etat, "changements": len(neufs)}, ensure_ascii=False))      # 2.36 : « dernier contrôle » du fil d'actu
-    if not (neufs or panne): return False
+    if not (neufs or panne or N): return False
     J.update(maj=f"{NOW:%Y-%m-%dT%H:%MZ}", sources=etat); J["changements"] = ([[J["maj"], *x] for x in neufs] + J["changements"])[:200]; (d / "veille.json").write_text(json.dumps(J, ensure_ascii=False, indent=1))
-    if neufs:
+    if neufs or N:
         import infos_match; infos_match.poser(B, depot)
         nettoyer(d, retirer)
         B["lu_utc"], B["lu_paris"] = f"{NOW:%Y-%m-%dT%H:%MZ}", f"{NOW.astimezone(ZoneInfo('Europe/Paris')):%d/%m %Hh%M}"; (d / "betclic.json").write_text(json.dumps(B, ensure_ascii=False, indent=1))

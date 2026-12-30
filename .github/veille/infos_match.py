@@ -179,7 +179,7 @@ def poser(b, depot):
         U = tenables(m, d, b.get("date"), memo)
         if g := gagnants(E[k], m, R, cur, prof, C): m["gains"] = [[*o, {s: U.get(o[0], {}).get(s) for s in {*o[2], *(v[0] for v in o[3])}}] for o in g]
         if g := perdants(E[k], cur): m["pertes"] = [[*o, {s: U.get(o[0], {}).get(s) for s in o[2]}] for o in g]
-        if J := a_jouer(d, m, {y["joueur"] for y in R.values() if y["etat"] in ("absent", "incertain")} | horsjeu, memo): m["ajouer"] = J
+        if J := a_jouer(d, m, {y["joueur"] for y in R.values() if y["etat"] in ("absent", "incertain", "verifier")} | horsjeu, memo): m["ajouer"] = J
         if E[k].get("reposte") and not m.get("gains") and not m.get("pertes"): m["rien"] = 1      # recalculé, mais trop petit pour bouger une ligne (30/12, cas Massa, 6 min)
         for y in R.values():
             if y["etat"] in ("incertain", "diminue"): y["eviter"] = eviter(m, prof, y["joueur"], y["equipe"])

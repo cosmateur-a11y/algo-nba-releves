@@ -4,10 +4,36 @@
   "rapport NBA": "ok",
   "RotoWire": "ok",
   "basketguru.fr": "ok",
+  "BasketNews": "ok",
   "liste NBL": "ok",
-  "365Scores": "ok"
+  "365Scores": "ok",
+  "presse et clubs": "ok"
  },
  "changements": [
+  [
+   "2026-12-30T08:37Z",
+   "EL",
+   "BAR@EFS",
+   "2026-12-30T17:30Z",
+   "Anadolu Efes",
+   "Jordan Loyd",
+   "présent",
+   "absent",
+   "BasketNews",
+   28
+  ],
+  [
+   "2026-12-30T08:37Z",
+   "EL",
+   "BJK@BAY",
+   "2026-12-30T19:00Z",
+   "Besiktas",
+   "Mady Sissoko",
+   "présent",
+   "incertain",
+   "BasketNews",
+   14
+  ],
   [
    "2026-12-30T07:30Z",
    "EL",
@@ -561,5 +587,5 @@
    26
   ]
  ],
- "maj": "2026-12-30T07:30Z"
+ "maj": "2026-12-30T08:37Z"
 }

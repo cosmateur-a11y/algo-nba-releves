@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T08:16Z",
- "lu_paris": "30/12 09h16",
+ "lu_utc": "2026-12-30T08:37Z",
+ "lu_paris": "30/12 09h37",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 02:15 AM ET + ESPN",
  "matchs": [
@@ -35048,8 +35048,8 @@
      ],
      1,
      {
-      "pts": null,
-      "reb": null
+      "reb": null,
+      "pts": null
      }
     ],
     [
@@ -56305,11 +56305,11 @@
      ],
      1,
      {
-      "pts": null,
       "reb": [
        4.5,
        73
-      ]
+      ],
+      "pts": null
      }
     ]
    ],
@@ -60223,6 +60223,26 @@
      ],
      "manques": 1,
      "important": false
+    },
+    {
+     "joueur": "Jordan Loyd",
+     "equipe": "Anadolu Efes",
+     "moy": [
+      12.1,
+      3.2,
+      2.0,
+      27.5
+     ],
+     "manques": 0,
+     "important": true,
+     "statut": "Out (annoncé absent)",
+     "source": "BasketNews",
+     "detail": "",
+     "veille": "2026-12-30T08:37Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T08:37Z"
+     }
     }
    ],
    "fun2": [
@@ -60318,20 +60338,6 @@
      "chance": 85.2
     },
     {
-     "joueur": "Jordan Loyd",
-     "equipe": "Anadolu Efes",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 87.4
-    },
-    {
-     "joueur": "Jordan Loyd",
-     "equipe": "Anadolu Efes",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 76.2
-    },
-    {
      "joueur": "Matthew Strazel",
      "equipe": "Anadolu Efes",
      "stat": "pts",
@@ -60417,7 +60423,21 @@
      ]
     ]
    },
+   "a_recalculer": {
+    "Jordan Loyd": [
+     "Anadolu Efes",
+     "absent"
+    ]
+   },
    "infos": [
+    {
+     "joueur": "Jordan Loyd",
+     "equipe": "Anadolu Efes",
+     "etat": "absent",
+     "motif": "",
+     "source": "BasketNews",
+     "quand": "2026-12-30T08:37Z"
+    },
     {
      "joueur": "Collin Malcolm",
      "equipe": "Anadolu Efes",
@@ -79332,6 +79352,26 @@
      ],
      "manques": 6,
      "important": false
+    },
+    {
+     "joueur": "Mady Sissoko",
+     "equipe": "Besiktas",
+     "moy": [
+      3.2,
+      4.2,
+      0.5,
+      14.2
+     ],
+     "manques": 0,
+     "important": false,
+     "statut": "Incertain (annoncé incertain)",
+     "source": "BasketNews",
+     "detail": "",
+     "veille": "2026-12-30T08:37Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T08:37Z"
+     }
     }
    ],
    "fun2": [
@@ -79469,6 +79509,29 @@
    },
    "infos": [
     {
+     "joueur": "Mady Sissoko",
+     "equipe": "Besiktas",
+     "etat": "incertain",
+     "motif": "",
+     "source": "BasketNews",
+     "quand": "2026-12-30T08:37Z",
+     "eviter": []
+    },
+    {
+     "joueur": "Andreas Obst",
+     "equipe": "Bayern Munich",
+     "etat": "verifier",
+     "motif": "Piratas del Basket, 28/12",
+     "quand": "2026-12-30T08:37Z"
+    },
+    {
+     "joueur": "Johannes Thiemann",
+     "equipe": "Bayern Munich",
+     "etat": "verifier",
+     "motif": "Piratas del Basket, 28/12",
+     "quand": "2026-12-30T08:37Z"
+    },
+    {
      "joueur": "Johannes Voigtmann",
      "equipe": "Bayern Munich",
      "etat": "verifier",
@@ -79491,6 +79554,13 @@
      "motif": "absent au dernier match",
      "connu": true,
      "quand": "2026-12-30T07:17Z"
+    },
+    {
+     "joueur": "Vladimir Lucic",
+     "equipe": "Bayern Munich",
+     "etat": "verifier",
+     "motif": "Piratas del Basket, 28/12",
+     "quand": "2026-12-30T08:37Z"
     }
    ]
   },
