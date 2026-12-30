@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-30T00:46Z",
- "lu_paris": "30/12 01h46",
+ "lu_utc": "2026-12-30T01:16Z",
+ "lu_paris": "30/12 02h16",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 07:15 PM ET + ESPN",
  "matchs": [
@@ -48389,6 +48389,12 @@
      "moyenne": 20.9
     }
    ],
+   "a_recalculer": {
+    "Donovan Clingan": [
+     "Portland Trail Blazers",
+     "revient"
+    ]
+   },
    "gains": [
     [
      "Damian Lillard",
@@ -48408,15 +48414,6 @@
     ]
    ],
    "infos": [
-    {
-     "joueur": "Donovan Clingan",
-     "equipe": "Portland Trail Blazers",
-     "etat": "incertain",
-     "motif": "",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z",
-     "eviter": []
-    },
     {
      "joueur": "Jayson Kent",
      "equipe": "Portland Trail Blazers",
@@ -48468,6 +48465,14 @@
        ]
       ]
      }
+    },
+    {
+     "joueur": "Donovan Clingan",
+     "equipe": "Portland Trail Blazers",
+     "etat": "revient",
+     "motif": "",
+     "source": "rapport NBA, RotoWire",
+     "quand": "2026-12-30T01:16Z"
     }
    ]
   },
