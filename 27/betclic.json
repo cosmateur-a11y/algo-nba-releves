@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T16:00Z",
- "lu_paris": "30/12 17h00",
+ "lu_utc": "2026-12-30T16:45Z",
+ "lu_paris": "30/12 17h45",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 02:15 AM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T16:00Z"
+     "quand": "2026-12-30T16:45Z"
     }
    ]
   },
@@ -13832,13 +13832,13 @@
      ],
      0,
      {
-      "pts": [
-       9.5,
-       81
-      ],
       "pas": [
        2.5,
        76
+      ],
+      "pts": [
+       9.5,
+       81
       ]
      }
     ],
@@ -45276,6 +45276,13 @@
      "quand": "2026-12-30T03:01Z"
     },
     {
+     "joueur": "Atoumane Diagne",
+     "equipe": "Forca Lleida",
+     "etat": "verifier",
+     "motif": "Piratas del Basket, 30/12",
+     "quand": "2026-12-30T16:45Z"
+    },
+    {
      "joueur": "Melvin Ejim",
      "equipe": "Forca Lleida",
      "etat": "verifier",
@@ -47720,6 +47727,13 @@
      "motif": "",
      "connu": true,
      "quand": "2026-12-30T03:01Z"
+    },
+    {
+     "joueur": "Tomas Dimsa",
+     "equipe": "Leyma Coruña",
+     "etat": "verifier",
+     "motif": "Solobasket, 30/12",
+     "quand": "2026-12-30T16:45Z"
     }
    ]
   },
@@ -64950,6 +64964,13 @@
      "quand": "2026-12-30T07:17Z"
     },
     {
+     "joueur": "Maxi Fjellerup",
+     "equipe": "Basquet Girona",
+     "etat": "verifier",
+     "motif": "Piratas del Basket, 30/12",
+     "quand": "2026-12-30T16:45Z"
+    },
+    {
      "joueur": "Stanley Whittaker",
      "equipe": "Basquet Girona",
      "etat": "verifier",
@@ -69216,6 +69237,13 @@
      "motif": "absent au dernier match",
      "connu": true,
      "quand": "2026-12-30T07:17Z"
+    },
+    {
+     "joueur": "Tevin Brown",
+     "equipe": "SC Rasta Vechta",
+     "etat": "verifier",
+     "motif": "Solobasket, 30/12",
+     "quand": "2026-12-30T16:45Z"
     }
    ]
   },
@@ -86544,6 +86572,13 @@
      "motif": "absent au dernier match",
      "connu": true,
      "quand": "2026-12-30T07:17Z"
+    },
+    {
+     "joueur": "Nikola Radičević",
+     "equipe": "Joventut de Badalona",
+     "etat": "verifier",
+     "motif": "Piratas del Basket, 30/12",
+     "quand": "2026-12-30T16:45Z"
     }
    ]
   },
@@ -103134,13 +103169,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       83
-      ],
       "pas": [
        2.5,
        82
+      ],
+      "pts": [
+       4.5,
+       83
       ]
      }
     ],

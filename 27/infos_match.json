@@ -355,9 +355,52 @@
    "quand": "2026-12-30T16:00Z"
   }
  ],
- "ACB:AND@GIR:2026-12-30T18:30": [],
- "ACB:LLE@BIL:2026-12-30T17:00": [],
+ "ACB:AND@GIR:2026-12-30T18:30": [
+  {
+   "joueur": "Maxi Fjellerup",
+   "equipe": "Basquet Girona",
+   "etat": "verifier",
+   "motif": "Piratas del Basket, 30/12",
+   "quand": "2026-12-30T16:45Z"
+  }
+ ],
+ "ACB:LLE@BIL:2026-12-30T17:00": [
+  {
+   "joueur": "Atoumane Diagne",
+   "equipe": "Forca Lleida",
+   "etat": "verifier",
+   "motif": "Piratas del Basket, 30/12",
+   "quand": "2026-12-30T16:45Z"
+  }
+ ],
  "ACB:OBR@UNI:2026-12-30T20:00": [],
  "EL:MIL@VIR:2026-12-30T19:30": [],
- "EL:CZV@PRS:2026-12-30T19:45": []
+ "EL:CZV@PRS:2026-12-30T19:45": [],
+ "ACB:COR@BRE:2026-12-30T17:00": [
+  {
+   "joueur": "Tomas Dimsa",
+   "equipe": "Leyma Coruña",
+   "etat": "verifier",
+   "motif": "Solobasket, 30/12",
+   "quand": "2026-12-30T16:45Z"
+  }
+ ],
+ "BBL:OLD@VEC:2026-12-30T19:00": [
+  {
+   "joueur": "Tevin Brown",
+   "equipe": "SC Rasta Vechta",
+   "etat": "verifier",
+   "motif": "Solobasket, 30/12",
+   "quand": "2026-12-30T16:45Z"
+  }
+ ],
+ "ACB:JOV@MUR:2026-12-30T20:00": [
+  {
+   "joueur": "Nikola Radičević",
+   "equipe": "Joventut de Badalona",
+   "etat": "verifier",
+   "motif": "Piratas del Basket, 30/12",
+   "quand": "2026-12-30T16:45Z"
+  }
+ ]
 }
