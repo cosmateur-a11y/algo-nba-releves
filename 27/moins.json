@@ -4238,8 +4238,61 @@
      "défense adverse fermée à son poste"
     ],
     "absence": "Si Parsons (arrière) ne joue toujours pas, il devrait prendre plus de tirs."
+   },
+   {
+    "ligue": "EC",
+    "match": "SLA@TOF",
+    "equipes": [
+     "Slask Wroclaw",
+     "Tofas"
+    ],
+    "tipoff_utc": "2026-12-30T17:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Zach Nutall",
+    "equipe": "Tofas",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.24,
+    "chance": 73.0,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     7,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      7,
+      10
+     ]
+    ],
+    "minutes": 25,
+    "pourquoi": "Il tourne à 13,9 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 24 minutes.",
+    "details": [
+     "Moyenne : 13,8 points sur ses 5 derniers matchs, 13,9 sur 10.",
+     "Défense de Slask Wroclaw sur les points des arrières : 21e sur 35, moyenne."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
    }
   ]
  },
- "maj": "2026-12-30T13:00Z"
+ "maj": "2026-12-30T14:34Z"
 }

@@ -6206,6 +6206,60 @@
      "tipoff_utc": "2026-12-30T17:00Z",
      "doutes": [],
      "type": "joueur",
+     "cible": "Devin Robinson",
+     "equipe": "Slask Wroclaw",
+     "stat": "reb",
+     "cat": 1,
+     "sens": "plus",
+     "ligne": 4.5,
+     "cote": 1.3,
+     "chance": 75.6,
+     "texte": "plus de 4,5 rebonds",
+     "reel": [
+      8,
+      10
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       8,
+       10
+      ],
+      [
+       8,
+       10
+      ]
+     ],
+     "minutes": 29,
+     "pourquoi": "Il tourne à 6,9 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 29 minutes.",
+     "details": [
+      "Moyenne : 6,8 rebonds sur ses 5 derniers matchs, 6,9 sur 10.",
+      "Défense de Tofas sur les rebonds des ailiers : 31e sur 35, ouverte, c'est bon pour lui."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "repeche": true,
+     "etoiles": 2,
+     "gain": -1.7,
+     "cote_mini": 1.33
+    },
+    {
+     "ligue": "EC",
+     "match": "SLA@TOF",
+     "equipes": [
+      "Slask Wroclaw",
+      "Tofas"
+     ],
+     "tipoff_utc": "2026-12-30T17:00Z",
+     "doutes": [],
+     "type": "joueur",
      "cible": "Shavar Reynolds",
      "equipe": "Tofas",
      "stat": "pts",
