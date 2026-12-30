@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T17:16Z",
- "lu_paris": "30/12 18h16",
+ "lu_utc": "2026-12-30T17:25Z",
+ "lu_paris": "30/12 18h25",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 12:15 PM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T17:16Z"
+     "quand": "2026-12-30T17:25Z"
     }
    ]
   },
@@ -95133,6 +95133,12 @@
      "moyenne": 1.0
     }
    ],
+   "a_recalculer": {
+    "Landry Shamet": [
+     "New York Knicks",
+     "revient"
+    ]
+   },
    "infos": [
     {
      "joueur": "Jusuf Nurkic",
@@ -95145,28 +95151,10 @@
     {
      "joueur": "Landry Shamet",
      "equipe": "New York Knicks",
-     "etat": "incertain",
+     "etat": "revient",
      "motif": "",
-     "connu": true,
-     "quand": "2026-12-30T13:00Z",
-     "eviter": [
-      [
-       "Josh Hart",
-       "pts"
-      ],
-      [
-       "Mikal Bridges",
-       "pts"
-      ],
-      [
-       "Jalen Brunson",
-       "pts"
-      ],
-      [
-       "Jose Alvarado",
-       "pts"
-      ]
-     ]
+     "source": "rapport NBA",
+     "quand": "2026-12-30T17:25Z"
     }
    ]
   },
