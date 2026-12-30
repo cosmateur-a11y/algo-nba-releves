@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T18:32Z",
- "lu_paris": "30/12 19h32",
+ "lu_utc": "2026-12-30T18:40Z",
+ "lu_paris": "30/12 19h40",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 01:30 PM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T18:32Z"
+     "quand": "2026-12-30T18:40Z"
     }
    ]
   },
@@ -35048,8 +35048,8 @@
      ],
      1,
      {
-      "pts": null,
-      "reb": null
+      "reb": null,
+      "pts": null
      }
     ],
     [
@@ -56477,11 +56477,11 @@
      ],
      1,
      {
-      "pts": null,
       "reb": [
        4.5,
        73
-      ]
+      ],
+      "pts": null
      }
     ]
    ],
@@ -91142,11 +91142,11 @@
      [],
      0,
      {
+      "reb": null,
       "pts": [
        4.5,
        72
-      ],
-      "reb": null
+      ]
      }
     ],
     [
@@ -91291,11 +91291,11 @@
      [],
      1,
      {
-      "pts": null,
       "tp": [
        0.5,
        75
-      ]
+      ],
+      "pts": null
      }
     ],
     [
@@ -91314,13 +91314,13 @@
      [],
      1,
      {
-      "pts": [
-       4.5,
-       84
-      ],
       "tp": [
        0.5,
        76
+      ],
+      "pts": [
+       4.5,
+       84
       ]
      }
     ]
@@ -91649,6 +91649,26 @@
       "avant": "présent",
       "quand": "2026-12-30T18:30Z"
      }
+    },
+    {
+     "joueur": "Nic Claxton",
+     "equipe": "Chicago Bulls",
+     "moy": [
+      10.2,
+      7.3,
+      2.0,
+      24.7
+     ],
+     "manques": 0,
+     "important": false,
+     "statut": "incertain",
+     "source": "ESPN",
+     "detail": "Claxton finished Tuesday's 112-111 loss to the Hawks with 12 points (3-6 FG, 6-6 FT), 10 rebounds, five assists and one block over 27 minute",
+     "veille": "2026-12-30T18:40Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T18:40Z"
+     }
     }
    ],
    "score_m20": [
@@ -91808,20 +91828,6 @@
      "chance": 86.6
     },
     {
-     "joueur": "Nic Claxton",
-     "equipe": "Chicago Bulls",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 84.2
-    },
-    {
-     "joueur": "Nic Claxton",
-     "equipe": "Chicago Bulls",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 90.6
-    },
-    {
      "joueur": "Matas Buzelis",
      "equipe": "Chicago Bulls",
      "stat": "pts",
@@ -91861,13 +91867,6 @@
     {
      "joueur": "Mitchell Robinson",
      "equipe": "Boston Celtics",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 90.6
-    },
-    {
-     "joueur": "Nic Claxton",
-     "equipe": "Chicago Bulls",
      "stat": "rebonds",
      "ligne": 2.5,
      "chance": 90.6
@@ -92308,65 +92307,9 @@
       true,
       "F"
      ]
-    ],
-    "Nic Claxton": [
-     [
-      "pts",
-      7.8,
-      11.9,
-      7,
-      "Jalen Smith",
-      true,
-      "F"
-     ],
-     [
-      "reb",
-      4.5,
-      8.0,
-      7,
-      "Jalen Smith",
-      true,
-      "F"
-     ]
     ]
    },
    "gains": [
-    [
-     "Nic Claxton",
-     "Chicago Bulls",
-     {},
-     [
-      [
-       "pts",
-       7.8,
-       11.9,
-       7,
-       "Jalen Smith",
-       11.1,
-       9.4
-      ],
-      [
-       "reb",
-       4.5,
-       8.0,
-       7,
-       "Jalen Smith",
-       7.3,
-       6.4
-      ]
-     ],
-     0,
-     {
-      "pts": [
-       4.5,
-       84
-      ],
-      "reb": [
-       4.5,
-       71
-      ]
-     }
-    ],
     [
      "Matas Buzelis",
      "Chicago Bulls",
@@ -92429,20 +92372,6 @@
      "quand": "2026-12-30T11:41Z",
      "vus": [
       [
-       "Nic Claxton",
-       "pts",
-       7.8,
-       11.9,
-       7
-      ],
-      [
-       "Nic Claxton",
-       "reb",
-       4.5,
-       8.0,
-       7
-      ],
-      [
        "Patrick Williams",
        "pts",
        5.7,
@@ -92454,6 +92383,20 @@
        "pts",
        2.8,
        5.6,
+       8
+      ],
+      [
+       "Matas Buzelis",
+       "reb",
+       4.5,
+       6.4,
+       8
+      ],
+      [
+       "Zach Collins",
+       "reb",
+       2.2,
+       3.2,
        8
       ]
      ]
@@ -92469,6 +92412,15 @@
       "sens": "plus",
       "L": []
      }
+    },
+    {
+     "joueur": "Nic Claxton",
+     "equipe": "Chicago Bulls",
+     "etat": "incertain",
+     "motif": "",
+     "source": "ESPN",
+     "quand": "2026-12-30T18:40Z",
+     "eviter": []
     }
    ]
   },
@@ -95262,13 +95214,13 @@
      [],
      0,
      {
-      "pts": [
-       4.5,
-       73
-      ],
       "tp": [
        0.5,
        81
+      ],
+      "pts": [
+       4.5,
+       73
       ]
      }
     ],
@@ -108493,6 +108445,26 @@
      ],
      "manques": 2,
      "important": false
+    },
+    {
+     "joueur": "Sunday Dech",
+     "equipe": "Cairns Taipans",
+     "moy": [
+      2.3,
+      1.5,
+      1.4,
+      12.8
+     ],
+     "manques": 0,
+     "important": false,
+     "statut": "Out (Flu-like Symptoms)",
+     "source": "liste NBL",
+     "detail": "Flu-like Symptoms",
+     "veille": "2026-12-30T18:40Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T18:40Z"
+     }
     }
    ],
    "fun2": [
@@ -108713,6 +108685,12 @@
      "quand": "2026-12-26T23:36Z"
     }
    ],
+   "a_recalculer": {
+    "Sunday Dech": [
+     "Cairns Taipans",
+     "absent"
+    ]
+   },
    "infos": [
     {
      "joueur": "Malique Lewis",
@@ -108721,6 +108699,14 @@
      "motif": "",
      "connu": true,
      "quand": "2026-12-30T18:31Z"
+    },
+    {
+     "joueur": "Sunday Dech",
+     "equipe": "Cairns Taipans",
+     "etat": "absent",
+     "motif": "Flu-like Symptoms",
+     "source": "liste NBL",
+     "quand": "2026-12-30T18:40Z"
     }
    ]
   },
