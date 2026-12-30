@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T15:20Z",
- "lu_paris": "30/12 16h20",
+ "lu_utc": "2026-12-30T16:00Z",
+ "lu_paris": "30/12 17h00",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 02:15 AM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T15:20Z"
+     "quand": "2026-12-30T16:00Z"
     }
    ]
   },
@@ -13832,13 +13832,13 @@
      ],
      0,
      {
-      "pas": [
-       2.5,
-       76
-      ],
       "pts": [
        9.5,
        81
+      ],
+      "pas": [
+       2.5,
+       76
       ]
      }
     ],
@@ -60745,6 +60745,13 @@
      }
     },
     {
+     "joueur": "Bruno Fernando",
+     "equipe": "Anadolu Efes",
+     "etat": "verifier",
+     "motif": "Sportando, 30/12",
+     "quand": "2026-12-30T16:00Z"
+    },
+    {
      "joueur": "Collin Malcolm",
      "equipe": "Anadolu Efes",
      "etat": "verifier",
@@ -80011,6 +80018,13 @@
      "motif": "absent au dernier match",
      "connu": true,
      "quand": "2026-12-30T07:17Z"
+    },
+    {
+     "joueur": "Metecan Birsen",
+     "equipe": "Besiktas",
+     "etat": "verifier",
+     "motif": "Sportando, 30/12",
+     "quand": "2026-12-30T16:00Z"
     },
     {
      "joueur": "Vladimir Lucic",
@@ -103120,13 +103134,13 @@
      ],
      0,
      {
-      "pas": [
-       2.5,
-       82
-      ],
       "pts": [
        4.5,
        83
+      ],
+      "pas": [
+       2.5,
+       82
       ]
      }
     ],

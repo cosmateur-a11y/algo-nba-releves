@@ -315,7 +315,15 @@
    "quand": "2026-12-30T08:15Z"
   }
  ],
- "EL:BAR@EFS:2026-12-30T17:30": [],
+ "EL:BAR@EFS:2026-12-30T17:30": [
+  {
+   "joueur": "Bruno Fernando",
+   "equipe": "Anadolu Efes",
+   "etat": "verifier",
+   "motif": "Sportando, 30/12",
+   "quand": "2026-12-30T16:00Z"
+  }
+ ],
  "EL:OLY@ASV:2026-12-30T19:00": [],
  "EL:BJK@BAY:2026-12-30T19:00": [
   {
@@ -338,8 +346,18 @@
    "etat": "verifier",
    "motif": "Piratas del Basket, 28/12",
    "quand": "2026-12-30T08:37Z"
+  },
+  {
+   "joueur": "Metecan Birsen",
+   "equipe": "Besiktas",
+   "etat": "verifier",
+   "motif": "Sportando, 30/12",
+   "quand": "2026-12-30T16:00Z"
   }
  ],
  "ACB:AND@GIR:2026-12-30T18:30": [],
- "ACB:LLE@BIL:2026-12-30T17:00": []
+ "ACB:LLE@BIL:2026-12-30T17:00": [],
+ "ACB:OBR@UNI:2026-12-30T20:00": [],
+ "EL:MIL@VIR:2026-12-30T19:30": [],
+ "EL:CZV@PRS:2026-12-30T19:45": []
 }
