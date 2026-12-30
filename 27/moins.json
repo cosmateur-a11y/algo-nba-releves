@@ -4841,8 +4841,64 @@
      "chance de 65 % (il en faut 70)",
      "sous la ligne dans ses 3 derniers matchs"
     ]
+   },
+   {
+    "ligue": "EC",
+    "match": "LIE@ULM",
+    "equipes": [
+     "Lietkabelis",
+     "Ratiopharm Ulm"
+    ],
+    "tipoff_utc": "2026-12-30T18:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Armel Traore",
+    "equipe": "Ratiopharm Ulm",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.37,
+    "chance": 66.0,
+    "texte": "plus de 4,5 rebonds",
+    "reel": [
+     6,
+     11
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      6,
+      11
+     ]
+    ],
+    "minutes": 22,
+    "pourquoi": "Il tourne à 6 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 22 minutes.",
+    "details": [
+     "Moyenne : 6,2 rebonds sur ses 5 derniers matchs, 6 sur 10.",
+     "Défense de Lietkabelis sur les rebonds des ailiers : 5e sur 35, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 11 derniers matchs, il ne l'a fait que 6 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 66 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
    }
   ]
  },
- "maj": "2026-12-30T15:09Z"
+ "maj": "2026-12-30T15:12Z"
 }

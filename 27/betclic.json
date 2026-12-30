@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T15:09Z",
- "lu_paris": "30/12 16h09",
+ "lu_utc": "2026-12-30T15:12Z",
+ "lu_paris": "30/12 16h12",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 02:15 AM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T15:09Z"
+     "quand": "2026-12-30T15:12Z"
     }
    ]
   },
@@ -60803,9 +60803,9 @@
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 4.5,
+     "ligne": 9.5,
      "cote": null,
-     "chance": 96.5,
+     "chance": 82.0,
      "cote_mini": 1.04,
      "ev": null,
      "moyenne": 15.04,
@@ -60826,13 +60826,8 @@
       "vert",
       "vert"
      ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 82.0,
-      "cote_mini": 1.22,
-      "tout_vert": false
-     }
+     "cw": 1.12,
+     "vraie": true
     }
    ],
    "ecartees": [
@@ -62469,84 +62464,99 @@
      "equipe": "Lietkabelis",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 82.0
+     "chance": 82.0,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Keondre Kennedy",
      "equipe": "Lietkabelis",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 79.9
+     "chance": 79.9,
+     "cw": 1.11,
+     "vraie": true
     },
     {
      "joueur": "Alex Schumacher",
      "equipe": "Lietkabelis",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 77.3
+     "chance": 77.3,
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Alex Schumacher",
      "equipe": "Lietkabelis",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 81.5
+     "chance": 81.5,
+     "cw": 1.11,
+     "vraie": true
     },
     {
      "joueur": "Bandja Sy",
      "equipe": "Lietkabelis",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 83.0
+     "chance": 83.0,
+     "cw": 1.11,
+     "vraie": true
     },
     {
      "joueur": "Gabrielius Maldunas",
      "equipe": "Lietkabelis",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 87.7
+     "chance": 87.7,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Marius Valinskas",
      "equipe": "Lietkabelis",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 76.1
-    },
-    {
-     "joueur": "Ibi Watson",
-     "equipe": "Ratiopharm Ulm",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 89.1
+     "chance": 76.1,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Ibi Watson",
      "equipe": "Ratiopharm Ulm",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 80.2
+     "chance": 80.2,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Armel Traore",
      "equipe": "Ratiopharm Ulm",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 81.4
+     "chance": 81.4,
+     "cw": 1.06,
+     "vraie": true
     },
     {
      "joueur": "Armel Traore",
      "equipe": "Ratiopharm Ulm",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 88.8
+     "chance": 88.8,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Meissa Faye",
      "equipe": "Ratiopharm Ulm",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 80.1
+     "chance": 80.1,
+     "cw": 1.11,
+     "vraie": true
     }
    ],
    "aide": {
@@ -62564,6 +62574,45 @@
      "Devin Schmidt": -2.0
     }
    },
+   "pm": [],
+   "ajouer": [
+    [
+     "Gabrielius Maldunas",
+     "Lietkabelis",
+     "reb",
+     2.5,
+     1.12,
+     88,
+     0
+    ],
+    [
+     "Keondre Kennedy",
+     "Lietkabelis",
+     "pts",
+     9.5,
+     1.12,
+     82,
+     0
+    ],
+    [
+     "Armel Traore",
+     "Ratiopharm Ulm",
+     "pts",
+     4.5,
+     1.06,
+     81,
+     0
+    ],
+    [
+     "Ibi Watson",
+     "Ratiopharm Ulm",
+     "tp",
+     0.5,
+     1.08,
+     80,
+     0
+    ]
+   ],
    "infos": [
     {
      "joueur": "Michael Rataj",
