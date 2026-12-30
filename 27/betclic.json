@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T23:39Z",
- "lu_paris": "31/12 00h39",
+ "lu_utc": "2026-12-30T23:40Z",
+ "lu_paris": "31/12 00h40",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 06:30 PM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T23:39Z"
+     "quand": "2026-12-30T23:40Z"
     }
    ]
   },
@@ -7499,7 +7499,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:39Z"
+     "quand": "2026-12-30T23:40Z"
     },
     {
      "joueur": "Jerrick Harding",
@@ -7507,7 +7507,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:39Z"
+     "quand": "2026-12-30T23:40Z"
     },
     {
      "joueur": "Shaquielle McKissic",
@@ -7515,7 +7515,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:39Z"
+     "quand": "2026-12-30T23:40Z"
     },
     {
      "joueur": "Tarik Phillip",
@@ -7523,7 +7523,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:39Z"
+     "quand": "2026-12-30T23:40Z"
     }
    ]
   },
@@ -9567,7 +9567,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-30T23:39Z"
+     "quand": "2026-12-30T23:40Z"
     }
    ]
   },
@@ -90281,6 +90281,14 @@
        ]
       ]
      }
+    },
+    {
+     "joueur": "Jalen Duren",
+     "equipe": "Detroit Pistons",
+     "etat": "revient",
+     "motif": "",
+     "source": "rapport NBA, RotoWire",
+     "quand": "2026-12-30T23:35Z"
     }
    ]
   },
@@ -91436,14 +91444,14 @@
      [],
      0,
      {
-      "tp": [
-       0.5,
-       88
-      ],
       "reb": null,
       "pts": [
        4.5,
        89
+      ],
+      "tp": [
+       0.5,
+       88
       ]
      }
     ],
@@ -91486,13 +91494,13 @@
      [],
      0,
      {
-      "tp": [
-       0.5,
-       85
-      ],
       "pts": [
        4.5,
        81
+      ],
+      "tp": [
+       0.5,
+       85
       ]
      }
     ],
@@ -91602,13 +91610,13 @@
      [],
      1,
      {
-      "tp": [
-       0.5,
-       75
-      ],
       "pts": [
        4.5,
        71
+      ],
+      "tp": [
+       0.5,
+       75
       ]
      }
     ],
@@ -91628,13 +91636,13 @@
      [],
      1,
      {
-      "tp": [
-       0.5,
-       76
-      ],
       "pts": [
        4.5,
        84
+      ],
+      "tp": [
+       0.5,
+       76
       ]
      }
     ]
@@ -94282,11 +94290,11 @@
      [],
      0,
      {
+      "reb": null,
       "pas": [
        2.5,
        88
       ],
-      "reb": null,
       "pts": [
        19.5,
        71
@@ -94313,13 +94321,13 @@
      [],
      0,
      {
-      "pas": [
-       2.5,
-       85
-      ],
       "reb": [
        2.5,
        89
+      ],
+      "pas": [
+       2.5,
+       85
       ],
       "pts": [
        9.5,
@@ -96159,13 +96167,13 @@
      [],
      0,
      {
-      "tp": [
-       0.5,
-       81
-      ],
       "pts": [
        4.5,
        73
+      ],
+      "tp": [
+       0.5,
+       81
       ]
      }
     ],
@@ -97471,12 +97479,12 @@
      ],
      0,
      {
-      "tp": [
-       0.5,
-       76
-      ],
       "pts": [
        4.5,
+       76
+      ],
+      "tp": [
+       0.5,
        76
       ]
      }
@@ -97594,13 +97602,13 @@
      [],
      0,
      {
-      "tp": [
-       0.5,
-       86
-      ],
       "pts": [
        9.5,
        84
+      ],
+      "tp": [
+       0.5,
+       86
       ]
      }
     ],
@@ -97620,13 +97628,13 @@
      [],
      1,
      {
-      "tp": [
-       0.5,
-       88
-      ],
       "pts": [
        4.5,
        86
+      ],
+      "tp": [
+       0.5,
+       88
       ]
      }
     ],
