@@ -4184,6 +4184,227 @@
    },
    {
     "ligue": "EC",
+    "match": "BUR@RIG",
+    "equipes": [
+     "San Pablo Burgos",
+     "Rīgas Zelli"
+    ],
+    "tipoff_utc": "2026-12-30T17:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Retin Obasohan",
+    "equipe": "San Pablo Burgos",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.3,
+    "chance": 77.0,
+    "texte": "plus de 4,5 points",
+    "reel": [
+     12,
+     12
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      10,
+      10
+     ],
+     [
+      12,
+      12
+     ]
+    ],
+    "minutes": 20,
+    "pourquoi": "Si Steward (arrière) ne joue toujours pas, il devrait prendre plus de tirs. Il est prévu à environ 15 minutes.",
+    "peu": true,
+    "details": [
+     "Moyenne : 7,4 points sur ses 5 derniers matchs, 12,1 sur 10. Il lui en faut 5.",
+     "Défense de Rīgas Zelli sur les points des arrières : 28e sur 35, ouverte, c'est bon pour lui."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "contre": [
+     "ligne juste sous nos règles"
+    ],
+    "absence": "Si Steward (arrière) ne joue toujours pas, il devrait prendre plus de tirs."
+   },
+   {
+    "ligue": "EC",
+    "match": "BUR@RIG",
+    "equipes": [
+     "San Pablo Burgos",
+     "Rīgas Zelli"
+    ],
+    "tipoff_utc": "2026-12-30T17:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Chase Audige",
+    "equipe": "San Pablo Burgos",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.29,
+    "chance": 69.8,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     6,
+     11
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      6,
+      11
+     ]
+    ],
+    "minutes": 23,
+    "pourquoi": "Si Steward (arrière) ne joue toujours pas, il passe de 9,9 à 17,0 points (en 4 matchs). Il est prévu à environ 20 minutes.",
+    "details": [
+     "Moyenne : 16,4 points sur ses 5 derniers matchs, 12,7 sur 10. Il lui en faut 10.",
+     "Défense de Rīgas Zelli sur les points des arrières : 28e sur 35, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 11 derniers matchs, il ne l'a fait que 6 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 69 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ],
+    "absence": "Si Steward (arrière) ne joue toujours pas, il passe de 9,9 à 17,0 points (en 4 matchs)."
+   },
+   {
+    "ligue": "EC",
+    "match": "BUR@RIG",
+    "equipes": [
+     "San Pablo Burgos",
+     "Rīgas Zelli"
+    ],
+    "tipoff_utc": "2026-12-30T17:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Christian Sengfelder",
+    "equipe": "San Pablo Burgos",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.44,
+    "chance": 63.8,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     13,
+     18
+    ],
+    "forme": [
+     [
+      2,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      13,
+      18
+     ]
+    ],
+    "minutes": 19,
+    "pourquoi": "Si Díez (ailier) ne joue toujours pas, il y a plus de rebonds à prendre. Il est prévu à environ 18 minutes.",
+    "peu": true,
+    "details": [
+     "Moyenne : 3,4 rebonds sur ses 5 derniers matchs, 3,6 sur 10. Il lui en faut 3.",
+     "Défense de Rīgas Zelli sur les rebonds des ailiers : 17e sur 35, moyenne."
+    ],
+    "forme3": [
+     1,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 63 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ],
+    "absence": "Si Díez (ailier) ne joue toujours pas, il y a plus de rebonds à prendre."
+   },
+   {
+    "ligue": "EC",
+    "match": "BUR@RIG",
+    "equipes": [
+     "San Pablo Burgos",
+     "Rīgas Zelli"
+    ],
+    "tipoff_utc": "2026-12-30T17:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Ben Shungu",
+    "equipe": "Rīgas Zelli",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.21,
+    "chance": 74.0,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     8,
+     11
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      11
+     ]
+    ],
+    "minutes": 25,
+    "pourquoi": "Il tourne à 4,1 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 25 minutes.",
+    "details": [
+     "Moyenne : 3,8 passes sur ses 5 derniers matchs, 4,1 sur 10.",
+     "Défense de San Pablo Burgos sur les passes des arrières : 32e sur 35, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 11 derniers matchs, il ne l'a fait que 8 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "ligue": "EC",
     "match": "SLA@TOF",
     "equipes": [
      "Slask Wroclaw",
@@ -4294,5 +4515,5 @@
    }
   ]
  },
- "maj": "2026-12-30T14:34Z"
+ "maj": "2026-12-30T14:55Z"
 }

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T14:34Z",
- "lu_paris": "30/12 15h34",
+ "lu_utc": "2026-12-30T14:55Z",
+ "lu_paris": "30/12 15h55",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 02:15 AM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T14:34Z"
+     "quand": "2026-12-30T14:55Z"
     }
    ]
   },
@@ -13832,13 +13832,13 @@
      ],
      0,
      {
-      "pts": [
-       9.5,
-       81
-      ],
       "pas": [
        2.5,
        76
+      ],
+      "pts": [
+       9.5,
+       81
       ]
      }
     ],
@@ -47590,9 +47590,9 @@
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 4.5,
+     "ligne": 9.5,
      "cote": null,
-     "chance": 98.5,
+     "chance": 83.9,
      "cote_mini": 1.02,
      "ev": null,
      "moyenne": 15.74,
@@ -47613,13 +47613,8 @@
       "vert",
       "rouge"
      ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 83.9,
-      "cote_mini": 1.19,
-      "tout_vert": false
-     }
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Chase Audige",
@@ -47655,8 +47650,12 @@
       "cote": null,
       "chance": 69.8,
       "cote_mini": 1.43,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.29,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Tyler Wahl",
@@ -47692,8 +47691,12 @@
       "cote": null,
       "chance": 67.3,
       "cote_mini": 1.49,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.29,
+      "vraie": true
+     },
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Martynas Varnas",
@@ -47729,8 +47732,12 @@
       "cote": null,
       "chance": 60.2,
       "cote_mini": 1.66,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.52,
+      "vraie": true
+     },
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Klavs Cavars",
@@ -47766,8 +47773,12 @@
       "cote": null,
       "chance": 60.3,
       "cote_mini": 1.66,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.5,
+      "vraie": true
+     },
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Chase Audige",
@@ -47803,8 +47814,12 @@
       "cote": null,
       "chance": 64.3,
       "cote_mini": 1.56,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.46,
+      "vraie": true
+     },
+     "cw": 1.06,
+     "vraie": true
     }
    ],
    "ecartees": [
@@ -49549,14 +49564,18 @@
      "equipe": "San Pablo Burgos",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 93.8
+     "chance": 93.8,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Chase Audige",
      "equipe": "San Pablo Burgos",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 85.2
+     "chance": 85.2,
+     "cw": 1.06,
+     "vraie": true
     },
     {
      "joueur": "Vlatko Cancar",
@@ -49570,49 +49589,63 @@
      "equipe": "Rīgas Zelli",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 81.0
+     "chance": 81.0,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Martynas Varnas",
      "equipe": "Rīgas Zelli",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.7
+     "chance": 89.7,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Klavs Cavars",
      "equipe": "Rīgas Zelli",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 86.8
+     "chance": 86.8,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Tyler Wahl",
      "equipe": "Rīgas Zelli",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 82.6
+     "chance": 82.6,
+     "cw": 1.05,
+     "vraie": true
     },
     {
      "joueur": "Tyler Wahl",
      "equipe": "Rīgas Zelli",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 90.5
+     "chance": 90.5,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Tony Perkins",
      "equipe": "Rīgas Zelli",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 83.9
+     "chance": 83.9,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Tony Perkins",
      "equipe": "Rīgas Zelli",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 78.7
+     "chance": 78.7,
+     "cw": 1.11,
+     "vraie": true
     }
    ],
    "aide": {
@@ -49635,6 +49668,7 @@
      "Toms Skuja": 2.8
     }
    },
+   "pm": [],
    "profite": {
     "Balsa Koprivica": [
      [
@@ -49679,6 +49713,44 @@
      ]
     ]
    },
+   "ajouer": [
+    [
+     "Chase Audige",
+     "San Pablo Burgos",
+     "tp",
+     0.5,
+     1.06,
+     85,
+     0
+    ],
+    [
+     "Tyler Wahl",
+     "Rīgas Zelli",
+     "pts",
+     4.5,
+     1.05,
+     83,
+     0
+    ],
+    [
+     "Tony Perkins",
+     "Rīgas Zelli",
+     "tp",
+     0.5,
+     1.11,
+     79,
+     0
+    ],
+    [
+     "Ben Shungu",
+     "Rīgas Zelli",
+     "pas",
+     2.5,
+     1.21,
+     74,
+     0
+    ]
+   ],
    "infos": [
     {
      "joueur": "DJ Steward",
@@ -102581,13 +102653,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       83
-      ],
       "pas": [
        2.5,
        82
+      ],
+      "pts": [
+       4.5,
+       83
       ]
      }
     ],
