@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-30T02:18Z",
- "lu_paris": "30/12 03h18",
+ "lu_utc": "2026-12-30T02:27Z",
+ "lu_paris": "30/12 03h27",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 09:15 PM ET + ESPN",
  "matchs": [
@@ -51697,9 +51697,9 @@
     {
      "joueur": "Tari Eason",
      "equipe": "Houston Rockets",
-     "statut": "incertain",
-     "source": "ESPN + rapport NBA",
-     "detail": "Eason (thigh) is questionable for Tuesday's game against the Lakers.",
+     "statut": "out",
+     "source": "ESPN, RotoWire",
+     "detail": "Eason (thigh) has been ruled out for Tuesday's game against the Lakers, Benjamin Royer of The Orange County Register reports.",
      "moy": [
       11.4,
       5.8,
@@ -51709,9 +51709,10 @@
      "manques": 0,
      "important": false,
      "change": {
-      "avant": "out",
-      "quand": "2026-12-30T02:18Z"
-     }
+      "avant": "incertain",
+      "quand": "2026-12-30T02:27Z"
+     },
+     "veille": "2026-12-30T02:27Z"
     },
     {
      "joueur": "Cameron Carr",
@@ -52481,13 +52482,19 @@
     }
    },
    "risque": {},
+   "a_recalculer": {
+    "Tari Eason": [
+     "Houston Rockets",
+     "absent"
+    ]
+   },
    "infos": [
     {
      "joueur": "Tari Eason",
      "equipe": "Houston Rockets",
      "etat": "absent",
      "motif": "",
-     "source": "RotoWire",
+     "source": "ESPN, RotoWire",
      "quand": "2026-12-30T02:06Z"
     },
     {
