@@ -4899,6 +4899,119 @@
     ]
    },
    {
+    "ligue": "ACB",
+    "match": "AND@GIR",
+    "equipes": [
+     "MoraBanc Andorra",
+     "Basquet Girona"
+    ],
+    "tipoff_utc": "2026-12-30T18:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Kyle Kuric",
+    "equipe": "MoraBanc Andorra",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.5,
+    "chance": 58.0,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     10,
+     20
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      4,
+      10
+     ],
+     [
+      10,
+      20
+     ]
+    ],
+    "minutes": 17,
+    "pourquoi": "Si Akinjo (arrière) ne joue toujours pas, il passe de 9,3 à 12,8 points (en 5 matchs). Il est prévu à environ 17 minutes.",
+    "peu": true,
+    "details": [
+     "Moyenne : 12,8 points sur ses 5 derniers matchs, 10,3 sur 10. Il lui en faut 10.",
+     "Défense de Basquet Girona sur les points des arrières : 16e sur 20, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 10 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 58 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ],
+    "absence": "Si Akinjo (arrière) ne joue toujours pas, il passe de 9,3 à 12,8 points (en 5 matchs).",
+    "demarre": true
+   },
+   {
+    "ligue": "ACB",
+    "match": "AND@GIR",
+    "equipes": [
+     "MoraBanc Andorra",
+     "Basquet Girona"
+    ],
+    "tipoff_utc": "2026-12-30T18:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Sergi Martinez",
+    "equipe": "Basquet Girona",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.25,
+    "chance": 78.5,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     15,
+     20
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "minutes": 24,
+    "pourquoi": "Il tourne à 4,1 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 24 minutes.",
+    "details": [
+     "Moyenne : 5,4 rebonds sur ses 5 derniers matchs, 4,1 sur 10.",
+     "Défense de MoraBanc Andorra sur les rebonds des ailiers : 4e sur 20, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
     "ligue": "EC",
     "match": "ROM@BOS",
     "equipes": [
@@ -5123,5 +5236,5 @@
    }
   ]
  },
- "maj": "2026-12-30T15:16Z"
+ "maj": "2026-12-30T15:20Z"
 }

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T15:16Z",
- "lu_paris": "30/12 16h16",
+ "lu_utc": "2026-12-30T15:20Z",
+ "lu_paris": "30/12 16h20",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 02:15 AM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T15:16Z"
+     "quand": "2026-12-30T15:20Z"
     }
    ]
   },
@@ -62714,8 +62714,12 @@
       "cote": null,
       "chance": 58.0,
       "cote_mini": 1.72,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.5,
+      "vraie": true
+     },
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Jassel Perez",
@@ -62751,8 +62755,12 @@
       "cote": null,
       "chance": 62.1,
       "cote_mini": 1.61,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.2,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     }
    ],
    "ecartees": [],
@@ -64624,14 +64632,18 @@
      "equipe": "MoraBanc Andorra",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 81.5
+     "chance": 81.5,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Cameron McGriff",
      "equipe": "MoraBanc Andorra",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 76.3
+     "chance": 76.3,
+     "cw": 1.18,
+     "vraie": true
     },
     {
      "joueur": "Wes Iwundu",
@@ -64652,21 +64664,27 @@
      "equipe": "MoraBanc Andorra",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 86.9
+     "chance": 86.9,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Kyle Kuric",
      "equipe": "MoraBanc Andorra",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 79.9
+     "chance": 79.9,
+     "cw": 1.14,
+     "vraie": true
     },
     {
      "joueur": "Aaron Best",
      "equipe": "MoraBanc Andorra",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 77.8
+     "chance": 77.8,
+     "cw": 1.22,
+     "vraie": true
     },
     {
      "joueur": "Ronaldo Segu",
@@ -64708,63 +64726,81 @@
      "equipe": "Basquet Girona",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 86.1
+     "chance": 86.1,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Jassel Perez",
      "equipe": "Basquet Girona",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 82.7
+     "chance": 82.7,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Andrzej Pluta",
      "equipe": "Basquet Girona",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 80.4
+     "chance": 80.4,
+     "cw": 1.1,
+     "vraie": true
     },
     {
      "joueur": "Andrzej Pluta",
      "equipe": "Basquet Girona",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 76.8
+     "chance": 76.8,
+     "cw": 1.14,
+     "vraie": true
     },
     {
      "joueur": "Sergi Martinez",
      "equipe": "Basquet Girona",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 78.5
+     "chance": 78.5,
+     "cw": 1.25,
+     "vraie": true
     },
     {
      "joueur": "Martinas Geben",
      "equipe": "Basquet Girona",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 79.5
+     "chance": 79.5,
+     "cw": 1.13,
+     "vraie": true
     },
     {
      "joueur": "Martinas Geben",
      "equipe": "Basquet Girona",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 81.7
+     "chance": 81.7,
+     "cw": 1.13,
+     "vraie": true
     },
     {
      "joueur": "David N'Guessan",
      "equipe": "Basquet Girona",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 83.7
+     "chance": 83.7,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "David N'Guessan",
      "equipe": "Basquet Girona",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 87.2
+     "chance": 87.2,
+     "cw": 1.09,
+     "vraie": true
     }
    ],
    "aide": {
@@ -64787,6 +64823,7 @@
      "Stanley Whittaker": 1.6
     }
    },
+   "pm": [],
    "profite": {
     "Kyle Kuric": [
      [
@@ -64833,6 +64870,53 @@
      ]
     ]
    },
+   "ajouer": [
+    [
+     "Cameron McGriff",
+     "MoraBanc Andorra",
+     "reb",
+     2.5,
+     1.18,
+     76,
+     1
+    ],
+    [
+     "David N'Guessan",
+     "Basquet Girona",
+     "reb",
+     2.5,
+     1.09,
+     87,
+     0
+    ],
+    [
+     "Jassel Perez",
+     "Basquet Girona",
+     "tp",
+     0.5,
+     1.08,
+     83,
+     0
+    ],
+    [
+     "Martinas Geben",
+     "Basquet Girona",
+     "pts",
+     4.5,
+     1.13,
+     80,
+     0
+    ],
+    [
+     "Sergi Martinez",
+     "Basquet Girona",
+     "reb",
+     2.5,
+     1.25,
+     78,
+     0
+    ]
+   ],
    "infos": [
     {
      "joueur": "Kassius Robertson",
