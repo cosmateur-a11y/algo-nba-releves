@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T08:08Z",
- "lu_paris": "30/12 09h08",
+ "lu_utc": "2026-12-30T08:15Z",
+ "lu_paris": "30/12 09h15",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 02:15 AM ET + ESPN",
  "matchs": [
@@ -5531,6 +5531,17 @@
     }
    ],
    "pm": [],
+   "ajouer": [
+    [
+     "Kendric Davis",
+     "Sydney Kings",
+     "pts",
+     19.5,
+     1.25,
+     73,
+     1
+    ]
+   ],
    "infos": [
     {
      "joueur": "Will Johnston",
@@ -7470,6 +7481,17 @@
      ]
     ]
    },
+   "ajouer": [
+    [
+     "Kris Bankston",
+     "Turk Telekom",
+     "reb",
+     2.5,
+     1.23,
+     72,
+     1
+    ]
+   ],
    "infos": [
     {
      "joueur": "DeVante Jones",
@@ -13810,13 +13832,13 @@
      ],
      0,
      {
-      "pas": [
-       2.5,
-       76
-      ],
       "pts": [
        9.5,
        81
+      ],
+      "pas": [
+       2.5,
+       76
       ]
      }
     ],
@@ -15897,6 +15919,17 @@
        80
       ]
      }
+    ]
+   ],
+   "ajouer": [
+    [
+     "Marcquise Reed",
+     "Bahçeşehir Koleji",
+     "pts",
+     9.5,
+     1.24,
+     71,
+     1
     ]
    ],
    "infos": [
@@ -24200,6 +24233,17 @@
      {
       "pas": null
      }
+    ]
+   ],
+   "ajouer": [
+    [
+     "Bamba Cisse",
+     "La Laguna Tenerife",
+     "pts",
+     4.5,
+     1.22,
+     82,
+     1
     ]
    ],
    "infos": [
@@ -35004,8 +35048,8 @@
      ],
      1,
      {
-      "reb": null,
-      "pts": null
+      "pts": null,
+      "reb": null
      }
     ],
     [
@@ -42899,30 +42943,115 @@
     }
    },
    "pm": [],
+   "gains": [
+    [
+     "Bryce Cotton",
+     "Adelaide 36ers",
+     {
+      "pas": [
+       5.7,
+       6.1
+      ]
+     },
+     [],
+     0,
+     {
+      "pas": [
+       4.5,
+       77
+      ]
+     }
+    ],
+    [
+     "Zylan Cheatham",
+     "Adelaide 36ers",
+     {
+      "pas": [
+       4.2,
+       4.6
+      ]
+     },
+     [],
+     0,
+     {
+      "pas": [
+       2.5,
+       84
+      ]
+     }
+    ]
+   ],
+   "ajouer": [
+    [
+     "Zylan Cheatham",
+     "Adelaide 36ers",
+     "reb",
+     6.5,
+     1.17,
+     72,
+     1
+    ],
+    [
+     "Nate Hinton",
+     "Brisbane Bullets",
+     "pts",
+     9.5,
+     1.07,
+     81,
+     0
+    ],
+    [
+     "Jaylin Williams",
+     "Brisbane Bullets",
+     "tp",
+     0.5,
+     1.12,
+     77,
+     0
+    ],
+    [
+     "Max Mackinnon",
+     "Brisbane Bullets",
+     "pts",
+     9.5,
+     1.06,
+     75,
+     0
+    ],
+    [
+     "John Jenkins",
+     "Adelaide 36ers",
+     "tp",
+     1.5,
+     1.06,
+     74,
+     0
+    ]
+   ],
    "infos": [
     {
      "joueur": "Flynn Cameron",
      "equipe": "Adelaide 36ers",
      "etat": "absent",
-     "motif": "",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "motif": "commotion",
+     "hors": true,
+     "quand": "2026-12-30T08:15Z"
     },
     {
      "joueur": "Jacob Holt",
      "equipe": "Brisbane Bullets",
      "etat": "absent",
-     "motif": "",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "motif": "hanche",
+     "hors": true,
+     "quand": "2026-12-30T08:15Z"
     },
     {
      "joueur": "Keanu Rasmussen",
      "equipe": "Adelaide 36ers",
      "etat": "absent",
-     "motif": "",
-     "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "motif": "ischio",
+     "hors": true,
+     "quand": "2026-12-30T08:15Z"
     }
    ]
   },
@@ -56176,11 +56305,11 @@
      ],
      1,
      {
+      "pts": null,
       "reb": [
        4.5,
        73
-      ],
-      "pts": null
+      ]
      }
     ]
    ],
@@ -102086,13 +102215,13 @@
      ],
      0,
      {
-      "pas": [
-       2.5,
-       82
-      ],
       "pts": [
        4.5,
        83
+      ],
+      "pas": [
+       2.5,
+       82
       ]
      }
     ],
