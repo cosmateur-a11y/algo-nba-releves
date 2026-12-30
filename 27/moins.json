@@ -4897,8 +4897,231 @@
      "sous la ligne dans ses 3 derniers matchs",
      "défense adverse fermée à son poste"
     ]
+   },
+   {
+    "ligue": "EC",
+    "match": "ROM@BOS",
+    "equipes": [
+     "Roma Basketball",
+     "KK Bosna"
+    ],
+    "tipoff_utc": "2026-12-30T18:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Corey Davis",
+    "equipe": "Roma Basketball",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.34,
+    "chance": 64.6,
+    "texte": "plus de 4,5 points",
+    "reel": [
+     12,
+     17
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      12,
+      17
+     ]
+    ],
+    "minutes": 24,
+    "pourquoi": "Si Ayayi (arrière) ne joue toujours pas, il passe de 3,6 à 9,0 points (en 3 matchs). Il est prévu à environ 23 minutes.",
+    "details": [
+     "Moyenne : 5,6 points sur ses 5 derniers matchs, 5,4 sur 10. Il lui en faut 5.",
+     "Défense de KK Bosna sur les points des arrières : 27e sur 35, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 17 derniers matchs, il ne l'a fait que 12 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 64 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ],
+    "absence": "Si Ayayi (arrière) ne joue toujours pas, il passe de 3,6 à 9,0 points (en 3 matchs)."
+   },
+   {
+    "ligue": "EC",
+    "match": "ROM@BOS",
+    "equipes": [
+     "Roma Basketball",
+     "KK Bosna"
+    ],
+    "tipoff_utc": "2026-12-30T18:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Erik Stevenson",
+    "equipe": "Roma Basketball",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.32,
+    "chance": 64.0,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     7,
+     11
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      7,
+      11
+     ]
+    ],
+    "minutes": 23,
+    "pourquoi": "Si Ayayi (arrière) ne joue toujours pas, il passe de 10,2 à 14,7 points (en 3 matchs). Il est prévu à environ 21 minutes.",
+    "details": [
+     "Moyenne : 13 points sur ses 5 derniers matchs, 12,4 sur 10. Il lui en faut 10.",
+     "Défense de KK Bosna sur les points des arrières : 27e sur 35, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 11 derniers matchs, il ne l'a fait que 7 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 64 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ],
+    "absence": "Si Ayayi (arrière) ne joue toujours pas, il passe de 10,2 à 14,7 points (en 3 matchs)."
+   },
+   {
+    "ligue": "EC",
+    "match": "ROM@BOS",
+    "equipes": [
+     "Roma Basketball",
+     "KK Bosna"
+    ],
+    "tipoff_utc": "2026-12-30T18:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Ryan Hawkins",
+    "equipe": "KK Bosna",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.39,
+    "chance": 60.8,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     7,
+     11
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      7,
+      11
+     ]
+    ],
+    "minutes": 19,
+    "pourquoi": "Sans Perry (pivot), il y a plus de rebonds à prendre. Il est prévu à environ 20 minutes.",
+    "peu": true,
+    "details": [
+     "Moyenne : 3 rebonds sur ses 5 derniers matchs, 3 sur 10. Il lui en faut 3.",
+     "Défense de Roma Basketball sur les rebonds des ailiers : 13e sur 35, moyenne.",
+     "À savoir : sur ses 11 derniers matchs, il ne l'a fait que 7 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 60 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ],
+    "absence": "Sans Perry (pivot), il y a plus de rebonds à prendre."
+   },
+   {
+    "ligue": "EC",
+    "match": "ROM@BOS",
+    "equipes": [
+     "Roma Basketball",
+     "KK Bosna"
+    ],
+    "tipoff_utc": "2026-12-30T18:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Kelly Olynyk",
+    "equipe": "Roma Basketball",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.24,
+    "chance": 67.2,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     7,
+     9
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      9
+     ],
+     [
+      7,
+      9
+     ]
+    ],
+    "minutes": 24,
+    "pourquoi": "Il tourne à 13,6 points par match sur ses 9 derniers, et il lui en faut 10. Il est prévu à environ 23 minutes.",
+    "details": [
+     "Moyenne : 13 points sur ses 5 derniers matchs, 13,6 sur 10.",
+     "Défense de KK Bosna sur les points des pivots : 19e sur 35, moyenne."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 67 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
    }
   ]
  },
- "maj": "2026-12-30T15:12Z"
+ "maj": "2026-12-30T15:16Z"
 }
