@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T16:45Z",
- "lu_paris": "30/12 17h45",
+ "lu_utc": "2026-12-30T17:05Z",
+ "lu_paris": "30/12 18h05",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 02:15 AM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T16:45Z"
+     "quand": "2026-12-30T17:05Z"
     }
    ]
   },
@@ -13832,13 +13832,13 @@
      ],
      0,
      {
-      "pas": [
-       2.5,
-       76
-      ],
       "pts": [
        9.5,
        81
+      ],
+      "pas": [
+       2.5,
+       76
       ]
      }
     ],
@@ -35048,8 +35048,8 @@
      ],
      1,
      {
-      "reb": null,
-      "pts": null
+      "pts": null,
+      "reb": null
      }
     ],
     [
@@ -56632,11 +56632,11 @@
      ],
      1,
      {
+      "pts": null,
       "reb": [
        4.5,
        73
-      ],
-      "pts": null
+      ]
      }
     ]
    ],
@@ -88747,46 +88747,6 @@
      "cinq": "probable"
     },
     {
-     "joueur": "Michael Porter Jr.",
-     "equipe": "New Orleans Pelicans",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 91.1,
-     "cote_mini": 1.1,
-     "ev": null,
-     "moyenne": 6.33,
-     "minutes": 31.7,
-     "correction": "rebonds corrigés des absents adverses (John Collins) : x0.991",
-     "poste": "F",
-     "rang_poste": 24,
-     "postes_ok": false,
-     "defense": [
-      8,
-      24,
-      28
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "vert"
-     ],
-     "forme5": 7.8,
-     "moy20": 6.6,
-     "min20": 33.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 72.6,
-      "cote_mini": 1.38,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
      "joueur": "Derik Queen",
      "equipe": "New Orleans Pelicans",
      "stat": "rebonds",
@@ -89416,9 +89376,9 @@
     {
      "joueur": "Saddiq Bey",
      "equipe": "New Orleans Pelicans",
-     "statut": "incertain",
-     "source": "ESPN",
-     "detail": "Bey (illness) is questionable for Wednesday's game against the Pistons.",
+     "statut": "out",
+     "source": "rapport NBA, RotoWire",
+     "detail": "rapport de 30/12 12:00 PM ET",
      "moy": [
       12.7,
       4.7,
@@ -89426,7 +89386,32 @@
       28.4
      ],
      "manques": 0,
-     "important": false
+     "important": false,
+     "veille": "2026-12-30T17:05Z",
+     "change": {
+      "avant": "incertain",
+      "quand": "2026-12-30T17:05Z"
+     }
+    },
+    {
+     "joueur": "Michael Porter Jr.",
+     "equipe": "New Orleans Pelicans",
+     "moy": [
+      16.4,
+      7.2,
+      2.1,
+      31.7
+     ],
+     "manques": 0,
+     "important": true,
+     "statut": "incertain",
+     "source": "rapport NBA",
+     "detail": "rapport de 30/12 12:00 PM ET",
+     "veille": "2026-12-30T17:05Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T17:05Z"
+     }
     }
    ],
    "score_m20": [
@@ -89466,13 +89451,6 @@
    },
    "handicap": "DET -9.5",
    "fun": [
-    {
-     "joueur": "Michael Porter Jr.",
-     "equipe": "New Orleans Pelicans",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 91.1
-    },
     {
      "joueur": "Derik Queen",
      "equipe": "New Orleans Pelicans",
@@ -89523,13 +89501,6 @@
      "chance": 88.4
     },
     {
-     "joueur": "Michael Porter Jr.",
-     "equipe": "New Orleans Pelicans",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 87.1
-    },
-    {
      "joueur": "Daniss Jenkins",
      "equipe": "Detroit Pistons",
      "stat": "passes",
@@ -89538,27 +89509,6 @@
     }
    ],
    "fun2": [
-    {
-     "joueur": "Michael Porter Jr.",
-     "equipe": "New Orleans Pelicans",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 85.3
-    },
-    {
-     "joueur": "Michael Porter Jr.",
-     "equipe": "New Orleans Pelicans",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 91.1
-    },
-    {
-     "joueur": "Michael Porter Jr.",
-     "equipe": "New Orleans Pelicans",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 87.1
-    },
     {
      "joueur": "Zion Williamson",
      "equipe": "New Orleans Pelicans",
@@ -89851,54 +89801,6 @@
     {
      "sens": "moins de",
      "ligne_moy": 2.5,
-     "chance_moy": 73.3,
-     "ligne70": 2.5,
-     "chance70": 73.3,
-     "joueur": "Michael Porter Jr.",
-     "equipe": "New Orleans Pelicans",
-     "stat": "passes",
-     "poste": "F",
-     "moyenne": 1.77,
-     "minutes": 31.7,
-     "defense": [
-      7,
-      4,
-      10
-     ],
-     "couleurs": [
-      "rouge",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 58.1,
-     "ligne70": 3.5,
-     "chance70": 76.7,
-     "joueur": "Michael Porter Jr.",
-     "equipe": "New Orleans Pelicans",
-     "stat": "trois-points",
-     "poste": "F",
-     "moyenne": 2.31,
-     "minutes": 31.7,
-     "defense": [
-      1,
-      6,
-      13
-     ],
-     "couleurs": [
-      "rouge",
-      "rouge",
-      "orange"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
      "chance_moy": 47.6,
      "ligne70": 4.5,
      "chance70": 82.5,
@@ -90130,6 +90032,12 @@
      "moyenne": null
     }
    ],
+   "a_recalculer": {
+    "Saddiq Bey": [
+     "New Orleans Pelicans",
+     "absent"
+    ]
+   },
    "infos": [
     {
      "joueur": "John Collins",
@@ -90142,11 +90050,40 @@
     {
      "joueur": "Saddiq Bey",
      "equipe": "New Orleans Pelicans",
+     "etat": "absent",
+     "motif": "",
+     "source": "rapport NBA, RotoWire",
+     "quand": "2026-12-30T17:05Z"
+    },
+    {
+     "joueur": "Michael Porter Jr.",
+     "equipe": "New Orleans Pelicans",
      "etat": "incertain",
      "motif": "",
-     "connu": true,
-     "quand": "2026-12-30T11:41Z",
-     "eviter": []
+     "source": "rapport NBA",
+     "quand": "2026-12-30T17:05Z",
+     "eviter": [
+      [
+       "Zion Williamson",
+       "pts"
+      ],
+      [
+       "Zion Williamson",
+       "reb"
+      ],
+      [
+       "Yves Missi",
+       "reb"
+      ],
+      [
+       "Herbert Jones",
+       "pts"
+      ],
+      [
+       "Herbert Jones",
+       "reb"
+      ]
+     ]
     }
    ]
   },
@@ -92866,13 +92803,13 @@
      ],
      0,
      {
-      "reb": [
-       2.5,
-       90
-      ],
       "pts": [
        4.5,
        83
+      ],
+      "reb": [
+       2.5,
+       90
       ]
      }
     ],
@@ -103169,13 +103106,13 @@
      ],
      0,
      {
-      "pas": [
-       2.5,
-       82
-      ],
       "pts": [
        4.5,
        83
+      ],
+      "pas": [
+       2.5,
+       82
       ]
      }
     ],
