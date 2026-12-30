@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-30T00:26Z",
- "lu_paris": "30/12 01h26",
+ "lu_utc": "2026-12-30T00:45Z",
+ "lu_paris": "30/12 01h45",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 07:15 PM ET + ESPN",
  "matchs": [
@@ -106859,7 +106859,7 @@
     {
      "equipe": "Illawarra Hawks",
      "joueur": "Raul Neto",
-     "statut": "Day-to-Day",
+     "statut": "Out (Calf)",
      "moy": [
       11.7,
       3.7,
@@ -106869,9 +106869,12 @@
      "manques": 0,
      "important": true,
      "change": {
-      "avant": "présent",
-      "quand": "2026-12-29T06:36Z"
-     }
+      "avant": "Day-to-Day",
+      "quand": "2026-12-30T00:45Z"
+     },
+     "source": "liste NBL",
+     "detail": "Calf",
+     "veille": "2026-12-30T00:45Z"
     },
     {
      "equipe": "Illawarra Hawks",
@@ -106885,6 +106888,26 @@
      ],
      "manques": 19,
      "important": false
+    },
+    {
+     "joueur": "Will Cherry",
+     "equipe": "South East Melbourne Phoenix",
+     "moy": [
+      6.0,
+      1.0,
+      4.0,
+      20.0
+     ],
+     "manques": 0,
+     "important": false,
+     "statut": "Out (Suspended)",
+     "source": "liste NBL",
+     "detail": "Suspended",
+     "veille": "2026-12-30T00:45Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T00:45Z"
+     }
     }
    ],
    "fun2": [
@@ -106964,13 +106987,6 @@
      "stat": "pts",
      "ligne": 4.5,
      "chance": 78.9
-    },
-    {
-     "joueur": "Will Cherry",
-     "equipe": "South East Melbourne Phoenix",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 78.1
     },
     {
      "joueur": "Yannis Morin",
@@ -107107,7 +107123,35 @@
      "Kelan Martin": 2.2,
      "Makur Maker": 4.2
     }
-   }
+   },
+   "a_recalculer": {
+    "Will Cherry": [
+     "South East Melbourne Phoenix",
+     "absent"
+    ],
+    "Raul Neto": [
+     "Illawarra Hawks",
+     "absent"
+    ]
+   },
+   "infos": [
+    {
+     "joueur": "Raul Neto",
+     "equipe": "Illawarra Hawks",
+     "etat": "absent",
+     "motif": "mollet",
+     "source": "liste NBL",
+     "quand": "2026-12-30T00:45Z"
+    },
+    {
+     "joueur": "Will Cherry",
+     "equipe": "South East Melbourne Phoenix",
+     "etat": "absent",
+     "motif": "Suspended",
+     "source": "liste NBL",
+     "quand": "2026-12-30T00:45Z"
+    }
+   ]
   },
   {
    "ligue": "NBL",
