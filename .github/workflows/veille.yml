@@ -2,11 +2,8 @@ name: Veille des effectifs
 # 29/12/2026 : lit les sites d'effectifs, retire tout de suite les lignes d'un joueur absent, demande le recalcul (copie de algo-nba-app/engine/veille)
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    - cron: "7 */2 * * *"
   workflow_dispatch:
-    inputs:
-      pause: { description: "secondes entre deux contrôles", default: "600" }
-      passages: { description: "contrôles avant de se relancer", default: "5" }
 permissions:
   contents: write
 concurrency:
@@ -15,7 +12,7 @@ concurrency:
 jobs:
   veille:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 345
     steps:
       - uses: actions/checkout@v4
         with:
@@ -31,4 +28,4 @@ jobs:
       - name: Veiller, publier, demander le recalcul, se relancer
         env:
           CLE: ${{ secrets.CLE_VEILLE }}
-        run: bash .github/veille/boucle.sh "${{ inputs.pause || '600' }}" "${{ inputs.passages || '5' }}"
+        run: bash .github/veille/boucle.sh
