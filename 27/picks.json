@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T02:29Z",
+ "maj": "2026-12-30T02:39Z",
  "jours": {
   "2026-12-25": [
    {
@@ -3215,7 +3215,16 @@
     "etoiles": 2,
     "gain": -6.6,
     "cote_mini": 1.24,
-    "minutes": 26
+    "minutes": 26,
+    "fait": 14,
+    "joue": 31,
+    "score": [
+     120,
+     118
+    ],
+    "passe": true,
+    "bilan": "Il a fait 14 points en 31 minutes, 5 de plus que prévu : 9 de plus qu'il n'en fallait.",
+    "relais": 1
    },
    {
     "match": "ORL@CHA",
@@ -3340,7 +3349,16 @@
     "etoiles": 2,
     "gain": -9.6,
     "cote_mini": 1.33,
-    "minutes": 28
+    "minutes": 28,
+    "fait": 11,
+    "joue": 25,
+    "score": [
+     120,
+     118
+    ],
+    "passe": true,
+    "bilan": "Il a fait 11 points en 25 minutes : 1 de plus qu'il n'en fallait.",
+    "relais": 1
    },
    {
     "match": "ORL@CHA",
@@ -3879,7 +3897,7 @@
     "sens": "plus",
     "ligne": 2.5,
     "cote": 1.21,
-    "chance": 80.0,
+    "chance": 78.9,
     "texte": "plus de 2,5 rebonds",
     "reel": [
      16,
@@ -3918,8 +3936,8 @@
     "repeche": true,
     "nouveau": 7,
     "etoiles": 2,
-    "gain": -3.2,
-    "cote_mini": 1.25
+    "gain": -4.5,
+    "cote_mini": 1.27
    },
    {
     "match": "BKN@POR",
@@ -3937,7 +3955,7 @@
     "sens": "plus",
     "ligne": 6.5,
     "cote": 1.23,
-    "chance": 71.2,
+    "chance": 71.0,
     "texte": "plus de 6,5 rebonds",
     "reel": [
      14,
@@ -3975,8 +3993,65 @@
     "bas": null,
     "repeche": false,
     "etoiles": 3,
-    "gain": -12.4,
+    "gain": -12.7,
     "cote_mini": 1.41
+   },
+   {
+    "match": "BKN@POR",
+    "equipes": [
+     "Brooklyn Nets",
+     "Portland Trail Blazers"
+    ],
+    "tipoff_utc": "2026-12-30T03:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Mikel Brown Jr.",
+    "equipe": "Brooklyn Nets",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.21,
+    "chance": 70.0,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     9,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 4,3 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 30 minutes.",
+    "details": [
+     "Moyenne : 4,4 passes sur ses 5 derniers matchs, 4,3 sur 10.",
+     "Défense de Portland Trail Blazers sur les passes des arrières : 1re sur 30, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": null,
+    "repeche": false,
+    "etoiles": 3,
+    "gain": -15.3,
+    "cote_mini": 1.43
    }
   ]
  },

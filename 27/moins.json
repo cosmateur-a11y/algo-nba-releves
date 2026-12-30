@@ -3384,7 +3384,7 @@
     "sens": "plus",
     "ligne": 4.5,
     "cote": 1.26,
-    "chance": 73.2,
+    "chance": 73.7,
     "texte": "plus de 4,5 passes",
     "reel": [
      13,
@@ -3408,7 +3408,7 @@
       20
      ]
     ],
-    "pourquoi": "Il tourne à 5,7 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 31 minutes.",
+    "pourquoi": "Il tourne à 5,7 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 32 minutes.",
     "details": [
      "Moyenne : 8 passes sur ses 5 derniers matchs, 5,7 sur 10.",
      "Défense de Brooklyn Nets sur les passes des arrières : 22e sur 30, ouverte, c'est bon pour lui.",
@@ -3434,53 +3434,53 @@
     "tipoff_utc": "2026-12-30T03:00:00Z",
     "doutes": [],
     "type": "joueur",
-    "cible": "Mikel Brown Jr.",
+    "cible": "Julius Randle",
     "equipe": "Brooklyn Nets",
     "stat": "pas",
     "cat": 2,
     "sens": "plus",
     "ligne": 2.5,
-    "cote": 1.21,
-    "chance": 69.5,
+    "cote": 1.23,
+    "chance": 69.0,
     "texte": "plus de 2,5 passes",
     "reel": [
-     15,
+     16,
      20
     ],
     "dix": [
-     9,
+     7,
      10
     ],
     "forme": [
      [
-      5,
+      3,
       5
      ],
      [
-      9,
+      7,
       10
      ],
      [
-      15,
+      16,
       20
      ]
     ],
-    "pourquoi": "Il tourne à 4,3 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 30 minutes.",
+    "pourquoi": "Il tourne à 3,4 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 35 minutes.",
     "details": [
-     "Moyenne : 4,4 passes sur ses 5 derniers matchs, 4,3 sur 10.",
-     "Défense de Portland Trail Blazers sur les passes des arrières : 1re sur 30, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+     "Moyenne : 3,8 passes sur ses 5 derniers matchs, 3,4 sur 10.",
+     "Défense de Portland Trail Blazers sur les passes des ailiers : 14e sur 30, moyenne.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 16 fois."
     ],
     "forme3": [
-     3,
+     2,
      3
     ],
     "froid": 0,
-    "bas": null,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
     "ligue": "NBA",
     "contre": [
      "chance de 69 % (il en faut 70)",
-     "défense adverse fermée à son poste"
+     "sous la ligne dans ses 3 derniers matchs"
     ]
    },
    {
@@ -3499,7 +3499,7 @@
     "sens": "plus",
     "ligne": 14.5,
     "cote": 1.45,
-    "chance": 68.5,
+    "chance": 68.3,
     "texte": "plus de 14,5 points",
     "reel": [
      15,
@@ -3549,42 +3549,41 @@
     "tipoff_utc": "2026-12-30T03:00:00Z",
     "doutes": [],
     "type": "joueur",
-    "cible": "Julius Randle",
-    "equipe": "Brooklyn Nets",
+    "cible": "Deni Avdija",
+    "equipe": "Portland Trail Blazers",
     "stat": "pas",
     "cat": 2,
     "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.23,
-    "chance": 68.5,
-    "texte": "plus de 2,5 passes",
+    "ligne": 4.5,
+    "cote": 1.36,
+    "chance": 67.2,
+    "texte": "plus de 4,5 passes",
     "reel": [
-     16,
+     15,
      20
     ],
     "dix": [
-     7,
+     8,
      10
     ],
     "forme": [
      [
-      3,
+      4,
       5
      ],
      [
-      7,
+      8,
       10
      ],
      [
-      16,
+      15,
       20
      ]
     ],
-    "pourquoi": "Il tourne à 3,4 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 35 minutes.",
+    "pourquoi": "Il tourne à 6,6 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 34 minutes.",
     "details": [
-     "Moyenne : 3,8 passes sur ses 5 derniers matchs, 3,4 sur 10.",
-     "Défense de Portland Trail Blazers sur les passes des ailiers : 14e sur 30, moyenne.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 16 fois."
+     "Moyenne : 6,6 passes sur ses 5 derniers matchs, 6,6 sur 10.",
+     "Défense de Brooklyn Nets sur les passes des ailiers : 16e sur 30, moyenne."
     ],
     "forme3": [
      2,
@@ -3594,7 +3593,7 @@
     "bas": "sous la ligne dans ses 3 derniers matchs",
     "ligue": "NBA",
     "contre": [
-     "chance de 68 % (il en faut 70)",
+     "chance de 67 % (il en faut 70)",
      "sous la ligne dans ses 3 derniers matchs"
     ]
    },
@@ -3606,8 +3605,7 @@
     ],
     "tipoff_utc": "2026-12-30T03:00:00Z",
     "doutes": [
-     "Joel Embiid",
-     "LeBron James"
+     "Joel Embiid"
     ],
     "type": "joueur",
     "cible": "Domantas Sabonis",
@@ -3667,8 +3665,7 @@
     ],
     "tipoff_utc": "2026-12-30T03:00:00Z",
     "doutes": [
-     "Joel Embiid",
-     "LeBron James"
+     "Joel Embiid"
     ],
     "type": "joueur",
     "cible": "Darius Acuff Jr.",
@@ -3728,8 +3725,66 @@
     ],
     "tipoff_utc": "2026-12-30T03:00:00Z",
     "doutes": [
-     "Joel Embiid",
-     "LeBron James"
+     "Joel Embiid"
+    ],
+    "type": "joueur",
+    "cible": "LeBron James",
+    "equipe": "Philadelphia 76ers",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.22,
+    "chance": 76.0,
+    "texte": "plus de 4,5 passes",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 6,5 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 33 minutes.",
+    "details": [
+     "Moyenne : 6,4 passes sur ses 5 derniers matchs, 6,5 sur 10.",
+     "Défense de Sacramento Kings sur les passes des ailiers : 24e sur 30, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 16 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ]
+   },
+   {
+    "match": "PHI@SAC",
+    "equipes": [
+     "Philadelphia 76ers",
+     "Sacramento Kings"
+    ],
+    "tipoff_utc": "2026-12-30T03:00:00Z",
+    "doutes": [
+     "Joel Embiid"
     ],
     "type": "joueur",
     "cible": "Zach LaVine",
@@ -3767,66 +3822,6 @@
     "details": [
      "Moyenne : 2,8 rebonds sur ses 5 derniers matchs, 4,1 sur 10.",
      "Défense de Philadelphia 76ers sur les rebonds des arrières : 30e sur 30, ouverte, c'est bon pour lui."
-    ],
-    "forme3": [
-     1,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "sous la ligne dans ses 3 derniers matchs"
-    ]
-   },
-   {
-    "match": "PHI@SAC",
-    "equipes": [
-     "Philadelphia 76ers",
-     "Sacramento Kings"
-    ],
-    "tipoff_utc": "2026-12-30T03:00:00Z",
-    "doutes": [
-     "Joel Embiid",
-     "LeBron James"
-    ],
-    "type": "joueur",
-    "cible": "De'Andre Hunter",
-    "equipe": "Sacramento Kings",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 9.5,
-    "cote": 1.25,
-    "chance": 74.6,
-    "texte": "plus de 9,5 points",
-    "reel": [
-     14,
-     20
-    ],
-    "dix": [
-     7,
-     10
-    ],
-    "forme": [
-     [
-      3,
-      5
-     ],
-     [
-      7,
-      10
-     ],
-     [
-      14,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 15 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 34 minutes.",
-    "details": [
-     "Moyenne : 12,4 points sur ses 5 derniers matchs, 15 sur 10.",
-     "Défense de Philadelphia 76ers sur les points des ailiers : 15e sur 30, moyenne.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
     ],
     "forme3": [
      1,
@@ -4080,5 +4075,5 @@
    }
   ]
  },
- "maj": "2026-12-30T02:28Z"
+ "maj": "2026-12-30T02:39Z"
 }
