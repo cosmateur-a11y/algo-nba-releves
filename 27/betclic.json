@@ -1,7 +1,7 @@
 {
  "date": "2026-12-29",
- "lu_utc": "2026-12-30T02:57Z",
- "lu_paris": "30/12 03h57",
+ "lu_utc": "2026-12-30T03:01Z",
+ "lu_paris": "30/12 04h01",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 29/12 09:45 PM ET + ESPN",
  "matchs": [
@@ -51363,7 +51363,7 @@
      "joueur": "Damian Lillard",
      "equipe": "Portland Trail Blazers",
      "etat": "revient",
-     "motif": "5 semaines d'absence, environ 27 min prévues",
+     "motif": "27 min prévues ; font moins de points : Avdija 20,4 → 19,9, Morant 18,0 → 17,6, Camara 15,2 → 14,7, Holiday 12,2 → 11,7",
      "hors": false,
      "quand": "2026-12-29T21:22Z",
      "effets": {
@@ -60698,7 +60698,33 @@
      "Margiris Normantas": 1.6,
      "Martin Krampelj": -1.6
     }
-   }
+   },
+   "infos": [
+    {
+     "joueur": "Harald Frey",
+     "equipe": "Bilbao Basket",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    },
+    {
+     "joueur": "Melvin Ejim",
+     "equipe": "Forca Lleida",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    },
+    {
+     "joueur": "Zacharie Perrin",
+     "equipe": "Forca Lleida",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    }
+   ]
   },
   {
    "ligue": "ACB",
@@ -63058,7 +63084,17 @@
      "Josep Peris": 2.0,
      "Aleksa Ilic": -2.1
     }
-   }
+   },
+   "infos": [
+    {
+     "joueur": "Danko Brankovic",
+     "equipe": "Breogán",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    }
+   ]
   },
   {
    "ligue": "EC",
@@ -65173,7 +65209,57 @@
       "G"
      ]
     ]
-   }
+   },
+   "infos": [
+    {
+     "joueur": "DJ Steward",
+     "equipe": "San Pablo Burgos",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    },
+    {
+     "joueur": "Dani Díez",
+     "equipe": "San Pablo Burgos",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    },
+    {
+     "joueur": "Dušan Radosavljevic",
+     "equipe": "San Pablo Burgos",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    },
+    {
+     "joueur": "Ivan Tkachenko",
+     "equipe": "Rīgas Zelli",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    },
+    {
+     "joueur": "Rolands Sulcs",
+     "equipe": "Rīgas Zelli",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    },
+    {
+     "joueur": "Sekou Doumbouya",
+     "equipe": "San Pablo Burgos",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    }
+   ]
   },
   {
    "ligue": "EC",
@@ -67244,7 +67330,49 @@
       "F"
      ]
     ]
-   }
+   },
+   "infos": [
+    {
+     "joueur": "Javon Bess",
+     "equipe": "Cluj Napoca",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    },
+    {
+     "joueur": "Otis Livingston",
+     "equipe": "Cluj Napoca",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    },
+    {
+     "joueur": "Race Thompson",
+     "equipe": "Skyliners Frankfurt",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    },
+    {
+     "joueur": "Radii Caisin",
+     "equipe": "Skyliners Frankfurt",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    },
+    {
+     "joueur": "William Christmas",
+     "equipe": "Skyliners Frankfurt",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    }
+   ]
   },
   {
    "ligue": "EC",
@@ -69335,7 +69463,33 @@
       "G"
      ]
     ]
-   }
+   },
+   "infos": [
+    {
+     "joueur": "Bryce Jones",
+     "equipe": "Tofas",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    },
+    {
+     "joueur": "John Egbunu",
+     "equipe": "Slask Wroclaw",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    },
+    {
+     "joueur": "Malik Parsons",
+     "equipe": "Slask Wroclaw",
+     "etat": "verifier",
+     "motif": "absent au dernier match",
+     "connu": true,
+     "quand": "2026-12-30T03:01Z"
+    }
+   ]
   },
   {
    "ligue": "BBL",
