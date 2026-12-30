@@ -20,7 +20,7 @@ while [ $SECONDS -lt "$DUREE" ] && [ ! -f .github/veille/STOP ]; do
   done
   if python3 .github/veille/demander.py 27/betclic.json; then
     if [ -z "$CLE" ]; then echo "pas de clé CLE_VEILLE : recalcul fait avant le match"
-    # déjà en cours, ou en échec depuis moins d'une heure : pas redemandé
+    # déjà en cours, ou en échec depuis moins de 5 min (31/12, avant : 1 h) : pas redemandé
     elif appel "$API/algo-nba-app/actions/workflows/recalcul.yml/runs?per_page=1" | python3 .github/veille/demander.py --libre; then
       appel -f -X POST "$API/algo-nba-app/actions/workflows/recalcul.yml/dispatches" -d '{"ref":"main"}' && echo "recalcul demandé"
     fi

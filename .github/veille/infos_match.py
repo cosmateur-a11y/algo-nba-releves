@@ -128,6 +128,24 @@ def effets(E, k, infos, cur):
     return e["effets"]
 
 
+def raisons(m, R, cur, prof):
+    """31/12 0h32 (SA DEMANDE : « il faut absolument que tu mettes la raison : tel joueur est absent et redistribue ses points, ses passes ») : {équipe: [[joueur, "absent" ou "revient", points, rebonds, passes, 3 points]]}. Absent = sa moyenne des 10 derniers matchs (ce qui est à redistribuer) ; de retour = sa prévision (ce qu'il reprend)"""
+    O = {}; cites = {profite.simple(v[4]) for g in m.get("gains") or [] for v in g[3]}; touchees = {g[1] for g in (m.get("gains") or []) + (m.get("pertes") or [])}
+    def moyennes(n, e):
+        g = [x for x in (profite.fiche(prof or {}, n, e) or {}).get("g", []) if x[2] > 0][-10:]
+        return [round(sum(x[c] for x in g) / len(g), 1) for c in (3, 4, 5, 6, 2)] if g else None
+    for n, y in R.items():
+        if y["equipe"] not in touchees: continue
+        if y["etat"] == "absent" and ((not y.get("connu") and not y.get("hors")) or n in cites):
+            if (v := moyennes(y["joueur"], y["equipe"])) and v[4] >= 8: O.setdefault(y["equipe"], []).append([y["joueur"], "absent", *v[:4]])
+        elif y["etat"] == "revient" and not y.get("connu"):
+            if v := next((v for c, v in cur.items() if profite.simple(c) == n), None): O.setdefault(y["equipe"], []).append([y["joueur"], "revient", *v[1:5]])
+    for a in m.get("absents") or []:      # absent plus ancien, cité par « Sans … »
+        n = profite.simple(a["joueur"])
+        if n in cites and a["equipe"] in touchees and not any(profite.simple(x[0]) == n for x in O.get(a["equipe"], [])) and (v := moyennes(a["joueur"], a["equipe"])): O.setdefault(a["equipe"], []).append([a["joueur"], "absent", *v[:4]])
+    return {e: sorted(L, key=lambda x: (x[1] != "absent", -sum(x[2:5])))[:5] for e, L in O.items()}
+
+
 def eviter(m, prof, nom, equipe):
     f = profite.fiche(prof, nom, equipe)
     if not f or not f["g"]: return []

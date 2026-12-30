@@ -5311,7 +5311,7 @@
     "sens": "plus",
     "ligne": 4.5,
     "cote": 1.43,
-    "chance": 65.3,
+    "chance": 65.8,
     "texte": "plus de 4,5 rebonds",
     "reel": [
      13,
@@ -5371,7 +5371,7 @@
     "sens": "plus",
     "ligne": 9.5,
     "cote": 1.39,
-    "chance": 64.5,
+    "chance": 60.5,
     "texte": "plus de 9,5 points",
     "reel": [
      10,
@@ -5395,7 +5395,7 @@
       20
      ]
     ],
-    "pourquoi": "Sans Collins (ailier), il devrait prendre plus de tirs. Il est prévu à environ 25 minutes.",
+    "pourquoi": "Sans Collins (ailier), il devrait prendre plus de tirs. Il est prévu à environ 24 minutes.",
     "details": [
      "Moyenne : 9,8 points sur ses 5 derniers matchs, 9,9 sur 10. Il lui en faut 10.",
      "Défense de New Orleans Pelicans sur les points des ailiers : 27e sur 30, ouverte, c'est bon pour lui.",
@@ -5409,7 +5409,7 @@
     "bas": "sous la ligne dans ses 3 derniers matchs",
     "ligue": "NBA",
     "contre": [
-     "chance de 64 % (il en faut 70)",
+     "chance de 60 % (il en faut 70)",
      "sous la ligne dans ses 3 derniers matchs"
     ],
     "absence": "Sans Collins (ailier), il devrait prendre plus de tirs."
@@ -5423,21 +5423,21 @@
     "tipoff_utc": "2026-12-31T00:00:00Z",
     "doutes": [],
     "type": "joueur",
-    "cible": "DeAndre Jordan",
+    "cible": "Jeremiah Fears",
     "equipe": "New Orleans Pelicans",
-    "stat": "reb",
-    "cat": 1,
+    "stat": "pts",
+    "cat": 0,
     "sens": "plus",
-    "ligne": 4.5,
-    "cote": 1.62,
-    "chance": 61.0,
-    "texte": "plus de 4,5 rebonds",
+    "ligne": 14.5,
+    "cote": 1.74,
+    "chance": 60.2,
+    "texte": "plus de 14,5 points",
     "reel": [
-     13,
+     9,
      20
     ],
     "dix": [
-     5,
+     3,
      10
     ],
     "forme": [
@@ -5446,33 +5446,35 @@
       5
      ],
      [
-      5,
+      3,
       10
      ],
      [
-      13,
+      9,
       20
      ]
     ],
-    "pourquoi": "Sans Porter (ailier), il passe de 3,5 à 7,0 rebonds (en 3 matchs). Il est prévu à environ 16 minutes.",
+    "pourquoi": "Sans Bey (arrière), il devrait prendre plus de tirs. Il est prévu à environ 32 minutes.",
     "details": [
-     "Moyenne : 5 rebonds sur ses 5 derniers matchs, 5,1 sur 10. Il lui en faut 5.",
-     "Défense de Detroit Pistons sur les rebonds des pivots : 28e sur 30, ouverte, c'est bon pour lui."
+     "Moyenne : 16,2 points sur ses 5 derniers matchs, 13,1 sur 10. Il lui en faut 15.",
+     "Défense de Detroit Pistons sur les points des arrières : 3e sur 30, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 9 fois."
     ],
     "forme3": [
      2,
      3
     ],
-    "froid": 1,
+    "froid": 0,
     "bas": "sous la ligne dans ses 3 derniers matchs",
     "ligue": "NBA",
     "contre": [
-     "chance de 61 % (il en faut 70)",
-     "sous la ligne dans ses 3 derniers matchs"
+     "chance de 60 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
     ],
-    "absence": "Sans Porter (ailier), il passe de 3,5 à 7,0 rebonds (en 3 matchs)."
+    "absence": "Sans Bey (arrière), il devrait prendre plus de tirs."
    }
   ]
  },
- "maj": "2026-12-30T23:39Z"
+ "maj": "2026-12-30T23:41Z"
 }
