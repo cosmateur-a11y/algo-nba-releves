@@ -3,13 +3,143 @@
   "ESPN": "ok",
   "rapport NBA": "ok",
   "RotoWire": "ok",
-  "basketguru.fr": "ok",
-  "BasketNews": "panne (RuntimeError)",
   "liste NBL": "ok",
   "365Scores": "ok",
   "presse et clubs": "ok"
  },
  "changements": [
+  [
+   "2026-12-30T23:00Z",
+   "NBA",
+   "NOP@DET",
+   "2026-12-31T00:00:00Z",
+   "New Orleans Pelicans",
+   "Michael Porter Jr.",
+   "incertain",
+   "absent",
+   "ESPN, rapport NBA, RotoWire",
+   32
+  ],
+  [
+   "2026-12-30T23:00Z",
+   "NBA",
+   "WAS@TOR",
+   "2026-12-31T00:30:00Z",
+   "Toronto Raptors",
+   "Immanuel Quickley",
+   "incertain",
+   "absent",
+   "RotoWire",
+   32
+  ],
+  [
+   "2026-12-30T23:00Z",
+   "NBA",
+   "PHI@PHX",
+   "2026-12-31T02:00:00Z",
+   "Philadelphia 76ers",
+   "LeBron James",
+   "présent",
+   "absent",
+   "ESPN, rapport NBA, RotoWire",
+   32
+  ],
+  [
+   "2026-12-30T23:00Z",
+   "NBA",
+   "PHI@PHX",
+   "2026-12-31T02:00:00Z",
+   "Philadelphia 76ers",
+   "Joel Embiid",
+   "présent",
+   "absent",
+   "ESPN, rapport NBA, RotoWire",
+   31
+  ],
+  [
+   "2026-12-30T23:00Z",
+   "NBA",
+   "PHI@PHX",
+   "2026-12-31T02:00:00Z",
+   "Philadelphia 76ers",
+   "Jaylen Brown",
+   "incertain",
+   "présent",
+   "RotoWire",
+   29
+  ],
+  [
+   "2026-12-30T23:00Z",
+   "NBA",
+   "HOU@GSW",
+   "2026-12-31T03:00:00Z",
+   "Houston Rockets",
+   "Kevin Durant",
+   "présent",
+   "absent",
+   "ESPN, rapport NBA, RotoWire",
+   33
+  ],
+  [
+   "2026-12-30T23:00Z",
+   "NBA",
+   "HOU@GSW",
+   "2026-12-31T03:00:00Z",
+   "Houston Rockets",
+   "Alperen Sengun",
+   "présent",
+   "incertain",
+   "ESPN, rapport NBA, RotoWire",
+   35
+  ],
+  [
+   "2026-12-30T23:00Z",
+   "NBA",
+   "HOU@GSW",
+   "2026-12-31T03:00:00Z",
+   "Houston Rockets",
+   "Fred VanVleet",
+   "présent",
+   "absent",
+   "ESPN, rapport NBA, RotoWire",
+   29
+  ],
+  [
+   "2026-12-30T23:00Z",
+   "NBA",
+   "HOU@GSW",
+   "2026-12-31T03:00:00Z",
+   "Houston Rockets",
+   "Julian Phillips",
+   "incertain",
+   "absent",
+   "rapport NBA",
+   8
+  ],
+  [
+   "2026-12-30T23:00Z",
+   "NBA",
+   "HOU@GSW",
+   "2026-12-31T03:00:00Z",
+   "Golden State Warriors",
+   "Gary Payton II",
+   "présent",
+   "incertain",
+   "ESPN, rapport NBA, RotoWire",
+   16
+  ],
+  [
+   "2026-12-30T23:00Z",
+   "NBL",
+   "PER@TAS",
+   "2027-01-01T08:30Z",
+   "Perth Wildcats",
+   "Brandon Knight",
+   "présent",
+   "absent",
+   "liste NBL",
+   27
+  ],
   [
    "2026-12-30T18:55Z",
    "NBA",
@@ -755,5 +885,5 @@
    26
   ]
  ],
- "maj": "2026-12-30T18:55Z"
+ "maj": "2026-12-30T23:00Z"
 }

@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T18:55Z",
- "lu_paris": "30/12 19h55",
+ "lu_utc": "2026-12-30T23:00Z",
+ "lu_paris": "31/12 00h00",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 01:30 PM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T18:55Z"
+     "quand": "2026-12-30T23:00Z"
     }
    ]
   },
@@ -7499,7 +7499,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "quand": "2026-12-30T23:00Z"
     },
     {
      "joueur": "Jerrick Harding",
@@ -7507,7 +7507,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "quand": "2026-12-30T23:00Z"
     },
     {
      "joueur": "Shaquielle McKissic",
@@ -7515,7 +7515,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "quand": "2026-12-30T23:00Z"
     },
     {
      "joueur": "Tarik Phillip",
@@ -7523,7 +7523,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "quand": "2026-12-30T23:00Z"
     }
    ]
   },
@@ -13832,13 +13832,13 @@
      ],
      0,
      {
-      "pts": [
-       9.5,
-       81
-      ],
       "pas": [
        2.5,
        76
+      ],
+      "pts": [
+       9.5,
+       81
       ]
      }
     ],
@@ -35048,8 +35048,8 @@
      ],
      1,
      {
-      "pts": null,
-      "reb": null
+      "reb": null,
+      "pts": null
      }
     ],
     [
@@ -56477,11 +56477,11 @@
      ],
      1,
      {
-      "pts": null,
       "reb": [
        4.5,
        73
-      ]
+      ],
+      "pts": null
      }
     ]
    ],
@@ -89131,9 +89131,9 @@
     {
      "joueur": "Michael Porter Jr.",
      "equipe": "New Orleans Pelicans",
-     "statut": "incertain",
-     "source": "ESPN",
-     "detail": "Porter (illness) has been downgraded to questionable for Wednesday's game against Detroit.",
+     "statut": "out",
+     "source": "ESPN, rapport NBA, RotoWire",
+     "detail": "Porter (illness) has been ruled out for Wednesday's game against the Pistons.",
      "moy": [
       17.6,
       6.6,
@@ -89143,9 +89143,10 @@
      "manques": 0,
      "important": true,
      "change": {
-      "avant": "présent",
-      "quand": "2026-12-30T17:05Z"
-     }
+      "avant": "incertain",
+      "quand": "2026-12-30T23:00Z"
+     },
+     "veille": "2026-12-30T23:00Z"
     }
    ],
    "score_m20": [
@@ -89871,6 +89872,12 @@
      "moyenne": null
     }
    ],
+   "a_recalculer": {
+    "Michael Porter Jr.": [
+     "New Orleans Pelicans",
+     "absent"
+    ]
+   },
    "gains": [
     [
      "Jalen Green",
@@ -90047,6 +90054,14 @@
      "quand": "2026-12-30T11:41Z"
     },
     {
+     "joueur": "Michael Porter Jr.",
+     "equipe": "New Orleans Pelicans",
+     "etat": "absent",
+     "motif": "",
+     "source": "ESPN, rapport NBA, RotoWire",
+     "quand": "2026-12-30T23:00Z"
+    },
+    {
      "joueur": "Saddiq Bey",
      "equipe": "New Orleans Pelicans",
      "etat": "absent",
@@ -90088,36 +90103,6 @@
        ]
       ]
      }
-    },
-    {
-     "joueur": "Michael Porter Jr.",
-     "equipe": "New Orleans Pelicans",
-     "etat": "incertain",
-     "motif": "",
-     "source": "rapport NBA",
-     "quand": "2026-12-30T17:05Z",
-     "eviter": [
-      [
-       "Zion Williamson",
-       "pts"
-      ],
-      [
-       "Zion Williamson",
-       "reb"
-      ],
-      [
-       "Yves Missi",
-       "reb"
-      ],
-      [
-       "Herbert Jones",
-       "pts"
-      ],
-      [
-       "Herbert Jones",
-       "reb"
-      ]
-     ]
     }
    ]
   },
@@ -90526,9 +90511,9 @@
     {
      "joueur": "Immanuel Quickley",
      "equipe": "Toronto Raptors",
-     "statut": "incertain",
-     "source": "ESPN",
-     "detail": "Quickley (finger sprain) is questionable for Wednesday's game against the Wizards, per Blake Murphy of Sportsnet.ca.",
+     "statut": "out",
+     "source": "RotoWire",
+     "detail": "page des cinq de départ",
      "moy": [
       18.6,
       3.9,
@@ -90536,7 +90521,12 @@
       32.5
      ],
      "manques": 0,
-     "important": true
+     "important": true,
+     "veille": "2026-12-30T23:00Z",
+     "change": {
+      "avant": "incertain",
+      "quand": "2026-12-30T23:00Z"
+     }
     },
     {
      "joueur": "Nate Bittle",
@@ -91125,6 +91115,12 @@
      "sur": false
     }
    },
+   "a_recalculer": {
+    "Immanuel Quickley": [
+     "Toronto Raptors",
+     "absent"
+    ]
+   },
    "gains": [
     [
      "Bilal Coulibaly",
@@ -91142,11 +91138,11 @@
      [],
      0,
      {
+      "reb": null,
       "pts": [
        4.5,
        72
-      ],
-      "reb": null
+      ]
      }
     ],
     [
@@ -91393,6 +91389,14 @@
    ],
    "infos": [
     {
+     "joueur": "Immanuel Quickley",
+     "equipe": "Toronto Raptors",
+     "etat": "absent",
+     "motif": "",
+     "source": "RotoWire",
+     "quand": "2026-12-30T23:00Z"
+    },
+    {
      "joueur": "Kyshawn George",
      "equipe": "Washington Wizards",
      "etat": "absent",
@@ -91494,28 +91498,6 @@
      "connu": true,
      "quand": "2026-12-30T11:41Z",
      "eviter": []
-    },
-    {
-     "joueur": "Immanuel Quickley",
-     "equipe": "Toronto Raptors",
-     "etat": "incertain",
-     "motif": "",
-     "connu": true,
-     "quand": "2026-12-30T11:41Z",
-     "eviter": [
-      [
-       "Jamal Shead",
-       "pts"
-      ],
-      [
-       "Jamal Shead",
-       "pas"
-      ],
-      [
-       "Alijah Martin",
-       "pts"
-      ]
-     ]
     },
     {
      "joueur": "Tyreke Key",
@@ -92459,86 +92441,6 @@
      "cinq": "probable"
     },
     {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 91.5,
-     "cote_mini": 1.09,
-     "ev": null,
-     "moyenne": 6.07,
-     "minutes": 32.2,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 21,
-     "postes_ok": false,
-     "defense": [
-      4,
-      21,
-      26
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "vert"
-     ],
-     "forme5": 7.6,
-     "moy20": 6.6,
-     "min20": 32.2,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 68.9,
-      "cote_mini": 1.45,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Joel Embiid",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 89.1,
-     "cote_mini": 1.12,
-     "ev": null,
-     "moyenne": 17.4,
-     "minutes": 31.3,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 25,
-     "postes_ok": false,
-     "defense": [
-      18,
-      9,
-      25
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 20.8,
-     "moy20": 19.55,
-     "min20": 31.2,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 66.5,
-      "cote_mini": 1.5,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
      "joueur": "Devin Booker",
      "equipe": "Phoenix Suns",
      "stat": "passes",
@@ -92574,46 +92476,6 @@
       "cote": null,
       "chance": 56.6,
       "cote_mini": 1.77,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Joel Embiid",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 84.4,
-     "cote_mini": 1.18,
-     "ev": null,
-     "moyenne": 8.49,
-     "minutes": 31.3,
-     "correction": "rebonds corrigés des absents adverses (Dillon Brooks) : x0.969",
-     "poste": "C",
-     "rang_poste": 23,
-     "postes_ok": false,
-     "defense": [
-      19,
-      11,
-      23
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "vert"
-     ],
-     "forme5": 8.8,
-     "moy20": 8.85,
-     "min20": 31.2,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 63.6,
-      "cote_mini": 1.57,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -92952,6 +92814,46 @@
      "statut": "out",
      "source": "ESPN",
      "detail": "Williams underwent surgery Thursday to repair a torn labrum in his left shoulder and will miss an extended period of time, Shams Charania of"
+    },
+    {
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "moy": [
+      19.3,
+      6.5,
+      6.4,
+      32.2
+     ],
+     "manques": 0,
+     "important": true,
+     "statut": "out",
+     "source": "ESPN, rapport NBA, RotoWire",
+     "detail": "James (back) is out for Wednesday's game against the Suns, Noah Levick of NBC Sports Philadelphia reports.",
+     "veille": "2026-12-30T23:00Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T23:00Z"
+     }
+    },
+    {
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "moy": [
+      19.6,
+      9.8,
+      4.6,
+      31.3
+     ],
+     "manques": 0,
+     "important": true,
+     "statut": "out",
+     "source": "ESPN, rapport NBA, RotoWire",
+     "detail": "Embiid (ankle) is out for Wednesday's game against Phoenix, Kris Rhim of ESPN.com reports.",
+     "veille": "2026-12-30T23:00Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T23:00Z"
+     }
     }
    ],
    "score_m20": [
@@ -92990,32 +92892,11 @@
    "handicap": "PHX -3.5",
    "fun": [
     {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 91.5
-    },
-    {
      "joueur": "Devin Booker",
      "equipe": "Phoenix Suns",
      "stat": "trois-points",
      "ligne": 0.5,
      "chance": 89.7
-    },
-    {
-     "joueur": "Joel Embiid",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 89.1
-    },
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 89.0
     },
     {
      "joueur": "Miles Bridges",
@@ -93039,13 +92920,6 @@
      "chance": 85.5
     },
     {
-     "joueur": "Joel Embiid",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "ligne": 4.5,
-     "chance": 84.4
-    },
-    {
      "joueur": "VJ Edgecombe",
      "equipe": "Philadelphia 76ers",
      "stat": "rebonds",
@@ -93061,41 +92935,6 @@
     }
    ],
    "fun2": [
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 83.4
-    },
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 89.0
-    },
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 91.5
-    },
-    {
-     "joueur": "Joel Embiid",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 89.1
-    },
-    {
-     "joueur": "Joel Embiid",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "ligne": 4.5,
-     "chance": 84.4
-    },
     {
      "joueur": "Tyrese Maxey",
      "equipe": "Philadelphia 76ers",
@@ -93509,6 +93348,20 @@
      ]
     ]
    },
+   "a_recalculer": {
+    "LeBron James": [
+     "Philadelphia 76ers",
+     "absent"
+    ],
+    "Joel Embiid": [
+     "Philadelphia 76ers",
+     "absent"
+    ],
+    "Jaylen Brown": [
+     "Philadelphia 76ers",
+     "revient"
+    ]
+   },
    "gains": [
     [
      "Miles Bridges",
@@ -93560,18 +93413,28 @@
      ]
     },
     {
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "etat": "absent",
+     "motif": "",
+     "source": "ESPN, rapport NBA, RotoWire",
+     "quand": "2026-12-30T23:00Z"
+    },
+    {
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "etat": "absent",
+     "motif": "",
+     "source": "ESPN, rapport NBA, RotoWire",
+     "quand": "2026-12-30T23:00Z"
+    },
+    {
      "joueur": "Jaylen Brown",
      "equipe": "Philadelphia 76ers",
-     "etat": "incertain",
+     "etat": "revient",
      "motif": "",
-     "connu": true,
-     "quand": "2026-12-30T13:00Z",
-     "eviter": [
-      [
-       "Kentavious Caldwell-Pope",
-       "pts"
-      ]
-     ]
+     "source": "RotoWire",
+     "quand": "2026-12-30T23:00Z"
     }
    ]
   },
@@ -95391,46 +95254,6 @@
      "cinq": "probable"
     },
     {
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 14.5,
-     "cote": null,
-     "chance": 89.1,
-     "cote_mini": 1.12,
-     "ev": null,
-     "moyenne": 24.27,
-     "minutes": 34.8,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 15,
-     "postes_ok": false,
-     "defense": [
-      7,
-      28,
-      15
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "orange"
-     ],
-     "forme5": 28.8,
-     "moy20": 24.1,
-     "min20": 33.0,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 19.5,
-      "cote": null,
-      "chance": 69.5,
-      "cote_mini": 1.44,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
      "joueur": "Jabari Smith Jr.",
      "equipe": "Houston Rockets",
      "stat": "rebonds",
@@ -95466,86 +95289,6 @@
       "cote": null,
       "chance": 63.5,
       "cote_mini": 1.57,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Fred VanVleet",
-     "equipe": "Houston Rockets",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 87.2,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 5.37,
-     "minutes": 28.9,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 22,
-     "postes_ok": true,
-     "defense": [
-      22,
-      30,
-      18
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "forme5": 4.0,
-     "moy20": 5.25,
-     "min20": 29.4,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 57.1,
-      "cote_mini": 1.75,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Kevin Durant",
-     "equipe": "Houston Rockets",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 14.5,
-     "cote": null,
-     "chance": 87.1,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 21.16,
-     "minutes": 33.2,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 28,
-     "postes_ok": false,
-     "defense": [
-      7,
-      28,
-      15
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "orange"
-     ],
-     "forme5": 19.4,
-     "moy20": 21.55,
-     "min20": 32.6,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 19.5,
-      "cote": null,
-      "chance": 64.3,
-      "cote_mini": 1.56,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -95626,166 +95369,6 @@
       "cote": null,
       "chance": 57.9,
       "cote_mini": 1.73,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Kevin Durant",
-     "equipe": "Houston Rockets",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 78.6,
-     "cote_mini": 1.27,
-     "ev": null,
-     "moyenne": 1.38,
-     "minutes": 33.2,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 25,
-     "postes_ok": false,
-     "defense": [
-      10,
-      25,
-      18
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "orange"
-     ],
-     "forme5": 0.8,
-     "moy20": 1.65,
-     "min20": 32.6,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 50.6,
-      "cote_mini": 1.98,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Kevin Durant",
-     "equipe": "Houston Rockets",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 77.8,
-     "cote_mini": 1.28,
-     "ev": null,
-     "moyenne": 4.03,
-     "minutes": 33.2,
-     "correction": "rebonds corrigés des absents adverses (Stephen Curry) : x0.960",
-     "poste": "F",
-     "rang_poste": 26,
-     "postes_ok": false,
-     "defense": [
-      2,
-      26,
-      11
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "orange"
-     ],
-     "forme5": 3.0,
-     "moy20": 3.9,
-     "min20": 32.6,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 45.2,
-      "cote_mini": 2.21,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 77.2,
-     "cote_mini": 1.3,
-     "ev": null,
-     "moyenne": 6.61,
-     "minutes": 34.8,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 18,
-     "postes_ok": true,
-     "defense": [
-      22,
-      30,
-      18
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "forme5": 6.2,
-     "moy20": 6.9,
-     "min20": 33.0,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 6.5,
-      "cote": null,
-      "chance": 47.4,
-      "cote_mini": 2.11,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Kevin Durant",
-     "equipe": "Houston Rockets",
-     "stat": "passes",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 77.0,
-     "cote_mini": 1.3,
-     "ev": null,
-     "moyenne": 3.62,
-     "minutes": 33.2,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 30,
-     "postes_ok": true,
-     "defense": [
-      22,
-      30,
-      18
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "forme5": 3.2,
-     "moy20": 3.95,
-     "min20": 32.6,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 43.4,
-      "cote_mini": 2.3,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -95938,9 +95521,9 @@
     {
      "joueur": "Julian Phillips",
      "equipe": "Houston Rockets",
-     "statut": "incertain",
-     "source": "ESPN",
-     "detail": "Phillips was recalled from the G League's Rio Grande Valley Vipers on Wednesday, Varun Shankar of the Houston Chronicle reports.",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "rapport de 30/12 05:45 PM ET",
      "moy": [
       3.0,
       0.5,
@@ -95950,9 +95533,10 @@
      "manques": 2,
      "important": false,
      "change": {
-      "avant": "présent",
-      "quand": "2026-12-30T17:11Z"
-     }
+      "avant": "incertain",
+      "quand": "2026-12-30T23:00Z"
+     },
+     "veille": "2026-12-30T23:00Z"
     },
     {
      "joueur": "Tari Eason",
@@ -95968,6 +95552,86 @@
      ],
      "manques": 1,
      "important": false
+    },
+    {
+     "joueur": "Kevin Durant",
+     "equipe": "Houston Rockets",
+     "moy": [
+      21.9,
+      3.2,
+      3.9,
+      33.2
+     ],
+     "manques": 0,
+     "important": true,
+     "statut": "out",
+     "source": "ESPN, rapport NBA, RotoWire",
+     "detail": "Durant (rest) is out for Wednesday's game against the Warriors.",
+     "veille": "2026-12-30T23:00Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T23:00Z"
+     }
+    },
+    {
+     "joueur": "Alperen Sengun",
+     "equipe": "Houston Rockets",
+     "moy": [
+      25.2,
+      9.9,
+      7.3,
+      34.8
+     ],
+     "manques": 0,
+     "important": true,
+     "statut": "incertain",
+     "source": "ESPN, rapport NBA, RotoWire",
+     "detail": "Sengun (right hand sprain) is questionable for Wednesday's game against the Warriors.",
+     "veille": "2026-12-30T23:00Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T23:00Z"
+     }
+    },
+    {
+     "joueur": "Fred VanVleet",
+     "equipe": "Houston Rockets",
+     "moy": [
+      8.9,
+      2.1,
+      5.6,
+      28.9
+     ],
+     "manques": 0,
+     "important": false,
+     "statut": "out",
+     "source": "ESPN, rapport NBA, RotoWire",
+     "detail": "VanVleet (right knee injury management) is out for Wednesday's game against the Warriors.",
+     "veille": "2026-12-30T23:00Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T23:00Z"
+     }
+    },
+    {
+     "joueur": "Gary Payton II",
+     "equipe": "Golden State Warriors",
+     "moy": [
+      5.9,
+      3.9,
+      2.1,
+      16.1
+     ],
+     "manques": 0,
+     "important": false,
+     "statut": "incertain",
+     "source": "ESPN, rapport NBA, RotoWire",
+     "detail": "Payton (knee) is questionable for Wednesday's game against Houston.",
+     "veille": "2026-12-30T23:00Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T23:00Z"
+     }
     }
    ],
    "score_m20": [
@@ -96014,32 +95678,11 @@
      "chance": 91.3
     },
     {
-     "joueur": "Fred VanVleet",
-     "equipe": "Houston Rockets",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 90.7
-    },
-    {
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "rebonds",
-     "ligne": 4.5,
-     "chance": 90.1
-    },
-    {
      "joueur": "Yaxel Lendeborg",
      "equipe": "Golden State Warriors",
      "stat": "pts",
      "ligne": 9.5,
      "chance": 89.5
-    },
-    {
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "pts",
-     "ligne": 14.5,
-     "chance": 89.1
     },
     {
      "joueur": "Jabari Smith Jr.",
@@ -96049,25 +95692,11 @@
      "chance": 88.4
     },
     {
-     "joueur": "Fred VanVleet",
-     "equipe": "Houston Rockets",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 88.1
-    },
-    {
      "joueur": "Gui Santos",
      "equipe": "Golden State Warriors",
      "stat": "pts",
      "ligne": 4.5,
      "chance": 87.6
-    },
-    {
-     "joueur": "Kevin Durant",
-     "equipe": "Houston Rockets",
-     "stat": "pts",
-     "ligne": 14.5,
-     "chance": 87.1
     },
     {
      "joueur": "Brandin Podziemski",
@@ -96078,55 +95707,6 @@
     }
    ],
    "fun2": [
-    {
-     "joueur": "Fred VanVleet",
-     "equipe": "Houston Rockets",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 88.1
-    },
-    {
-     "joueur": "Fred VanVleet",
-     "equipe": "Houston Rockets",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 87.2
-    },
-    {
-     "joueur": "Fred VanVleet",
-     "equipe": "Houston Rockets",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 90.7
-    },
-    {
-     "joueur": "Kevin Durant",
-     "equipe": "Houston Rockets",
-     "stat": "pts",
-     "ligne": 14.5,
-     "chance": 87.1
-    },
-    {
-     "joueur": "Kevin Durant",
-     "equipe": "Houston Rockets",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 77.8
-    },
-    {
-     "joueur": "Kevin Durant",
-     "equipe": "Houston Rockets",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 77.0
-    },
-    {
-     "joueur": "Kevin Durant",
-     "equipe": "Houston Rockets",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 78.6
-    },
     {
      "joueur": "Jabari Smith Jr.",
      "equipe": "Houston Rockets",
@@ -96161,34 +95741,6 @@
      "stat": "rebonds",
      "ligne": 2.5,
      "chance": 92.0
-    },
-    {
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "pts",
-     "ligne": 14.5,
-     "chance": 89.1
-    },
-    {
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "rebonds",
-     "ligne": 4.5,
-     "chance": 90.1
-    },
-    {
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "rebonds",
-     "ligne": 6.5,
-     "chance": 75.2
-    },
-    {
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "passes",
-     "ligne": 4.5,
-     "chance": 77.2
     },
     {
      "joueur": "Brandin Podziemski",
@@ -96410,78 +95962,6 @@
       "orange",
       "rouge",
       "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 6.5,
-     "chance_moy": 47.4,
-     "ligne70": 4.5,
-     "chance70": 77.2,
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "passes",
-     "poste": "C",
-     "moyenne": 6.61,
-     "minutes": 34.8,
-     "defense": [
-      22,
-      30,
-      18
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 4.5,
-     "chance_moy": 57.1,
-     "ligne70": 2.5,
-     "chance70": 87.2,
-     "joueur": "Fred VanVleet",
-     "equipe": "Houston Rockets",
-     "stat": "passes",
-     "poste": "G",
-     "moyenne": 5.37,
-     "minutes": 28.9,
-     "defense": [
-      22,
-      30,
-      18
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 4.5,
-     "chance_moy": 43.4,
-     "ligne70": 2.5,
-     "chance70": 77.0,
-     "joueur": "Kevin Durant",
-     "equipe": "Houston Rockets",
-     "stat": "passes",
-     "poste": "F",
-     "moyenne": 3.62,
-     "minutes": 33.2,
-     "defense": [
-      22,
-      30,
-      18
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
      ],
      "cinq": "probable"
     }
@@ -96706,6 +96186,16 @@
      ]
     ]
    },
+   "a_recalculer": {
+    "Kevin Durant": [
+     "Houston Rockets",
+     "absent"
+    ],
+    "Fred VanVleet": [
+     "Houston Rockets",
+     "absent"
+    ]
+   },
    "gains": [
     [
      "Brandon Williams",
@@ -96741,6 +96231,30 @@
      "quand": "2026-12-30T14:34Z"
     },
     {
+     "joueur": "Fred VanVleet",
+     "equipe": "Houston Rockets",
+     "etat": "absent",
+     "motif": "",
+     "source": "ESPN, rapport NBA, RotoWire",
+     "quand": "2026-12-30T23:00Z"
+    },
+    {
+     "joueur": "Julian Phillips",
+     "equipe": "Houston Rockets",
+     "etat": "absent",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-30T23:00Z"
+    },
+    {
+     "joueur": "Kevin Durant",
+     "equipe": "Houston Rockets",
+     "etat": "absent",
+     "motif": "",
+     "source": "ESPN, rapport NBA, RotoWire",
+     "quand": "2026-12-30T23:00Z"
+    },
+    {
      "joueur": "Stephen Curry",
      "equipe": "Golden State Warriors",
      "etat": "absent",
@@ -96763,6 +96277,33 @@
        9
       ]
      ]
+    },
+    {
+     "joueur": "Alperen Sengun",
+     "equipe": "Houston Rockets",
+     "etat": "incertain",
+     "motif": "",
+     "source": "ESPN, rapport NBA, RotoWire",
+     "quand": "2026-12-30T23:00Z",
+     "eviter": [
+      [
+       "Jabari Smith Jr.",
+       "pts"
+      ],
+      [
+       "Tari Eason",
+       "reb"
+      ]
+     ]
+    },
+    {
+     "joueur": "Gary Payton II",
+     "equipe": "Golden State Warriors",
+     "etat": "incertain",
+     "motif": "",
+     "source": "ESPN, rapport NBA, RotoWire",
+     "quand": "2026-12-30T23:00Z",
+     "eviter": []
     },
     {
      "joueur": "Tari Eason",
@@ -102779,13 +102320,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       83
-      ],
       "pas": [
        2.5,
        82
+      ],
+      "pts": [
+       4.5,
+       83
       ]
      }
     ],
@@ -116033,6 +115574,26 @@
      ],
      "manques": 26,
      "important": true
+    },
+    {
+     "joueur": "Brandon Knight",
+     "equipe": "Perth Wildcats",
+     "moy": [
+      17.1,
+      2.9,
+      4.3,
+      26.9
+     ],
+     "manques": 0,
+     "important": true,
+     "statut": "Out (Groin)",
+     "source": "liste NBL",
+     "detail": "Groin",
+     "veille": "2026-12-30T23:00Z",
+     "change": {
+      "avant": "présent",
+      "quand": "2026-12-30T23:00Z"
+     }
     }
    ],
    "fun2": [
@@ -116042,20 +115603,6 @@
      "stat": "pts",
      "ligne": 4.5,
      "chance": 87.1
-    },
-    {
-     "joueur": "Brandon Knight",
-     "equipe": "Perth Wildcats",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 84.8
-    },
-    {
-     "joueur": "Brandon Knight",
-     "equipe": "Perth Wildcats",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 83.9
     },
     {
      "joueur": "Elijah Pepper",
@@ -116188,6 +115735,22 @@
       25.4
      ],
      "quand": "2026-12-29T06:36Z"
+    }
+   ],
+   "a_recalculer": {
+    "Brandon Knight": [
+     "Perth Wildcats",
+     "absent"
+    ]
+   },
+   "infos": [
+    {
+     "joueur": "Brandon Knight",
+     "equipe": "Perth Wildcats",
+     "etat": "absent",
+     "motif": "adducteurs",
+     "source": "liste NBL",
+     "quand": "2026-12-30T23:00Z"
     }
    ]
   },
