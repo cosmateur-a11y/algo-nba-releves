@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T07:18Z",
+ "maj": "2026-12-30T17:11Z",
  "jours": {
   "2026-12-25": [
    {
@@ -4525,7 +4525,16 @@
      "repeche": false,
      "etoiles": 3,
      "gain": -15.2,
-     "cote_mini": 1.38
+     "cote_mini": 1.38,
+     "fait": 11,
+     "joue": 34,
+     "score": [
+      83,
+      93
+     ],
+     "passe": true,
+     "bilan": "Il a fait 11 rebonds en 34 minutes : 4 de plus qu'il n'en fallait.",
+     "relais": 1
     }
    ]
   },
@@ -6114,6 +6123,60 @@
     },
     {
      "ligue": "ACB",
+     "match": "LLE@BIL",
+     "equipes": [
+      "Forca Lleida",
+      "Bilbao Basket"
+     ],
+     "tipoff_utc": "2026-12-30T17:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Tryggvi Hlinason",
+     "equipe": "Bilbao Basket",
+     "stat": "reb",
+     "cat": 1,
+     "sens": "plus",
+     "ligne": 4.5,
+     "cote": 1.15,
+     "chance": 75.2,
+     "texte": "plus de 4,5 rebonds",
+     "reel": [
+      19,
+      20
+     ],
+     "forme": [
+      [
+       5,
+       5
+      ],
+      [
+       10,
+       10
+      ],
+      [
+       19,
+       20
+      ]
+     ],
+     "minutes": 24,
+     "pourquoi": "Il tourne à 7,9 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 22 minutes.",
+     "details": [
+      "Moyenne : 7,6 rebonds sur ses 5 derniers matchs, 7,9 sur 10.",
+      "Défense de Forca Lleida sur les rebonds des pivots : 7e sur 20, moyenne."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "bas": null,
+     "repeche": false,
+     "etoiles": 3,
+     "gain": -13.5,
+     "cote_mini": 1.33
+    },
+    {
+     "ligue": "ACB",
      "match": "AND@GIR",
      "equipes": [
       "MoraBanc Andorra",
@@ -6166,60 +6229,6 @@
      "etoiles": 2,
      "gain": -10.0,
      "cote_mini": 1.32
-    },
-    {
-     "ligue": "ACB",
-     "match": "LLE@BIL",
-     "equipes": [
-      "Forca Lleida",
-      "Bilbao Basket"
-     ],
-     "tipoff_utc": "2026-12-30T17:00Z",
-     "doutes": [],
-     "type": "joueur",
-     "cible": "Tryggvi Hlinason",
-     "equipe": "Bilbao Basket",
-     "stat": "reb",
-     "cat": 1,
-     "sens": "plus",
-     "ligne": 4.5,
-     "cote": 1.15,
-     "chance": 75.2,
-     "texte": "plus de 4,5 rebonds",
-     "reel": [
-      19,
-      20
-     ],
-     "forme": [
-      [
-       5,
-       5
-      ],
-      [
-       10,
-       10
-      ],
-      [
-       19,
-       20
-      ]
-     ],
-     "minutes": 24,
-     "pourquoi": "Il tourne à 7,9 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 22 minutes.",
-     "details": [
-      "Moyenne : 7,6 rebonds sur ses 5 derniers matchs, 7,9 sur 10.",
-      "Défense de Forca Lleida sur les rebonds des pivots : 7e sur 20, moyenne."
-     ],
-     "forme3": [
-      3,
-      3
-     ],
-     "froid": 0,
-     "bas": null,
-     "repeche": false,
-     "etoiles": 3,
-     "gain": -13.5,
-     "cote_mini": 1.33
     }
    ]
   },
