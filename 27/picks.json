@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T02:39Z",
+ "maj": "2026-12-30T02:49Z",
  "jours": {
   "2026-12-25": [
    {
@@ -3480,7 +3480,8 @@
     "repeche": true,
     "etoiles": 2,
     "gain": 1.6,
-    "cote_mini": 1.23
+    "cote_mini": 1.23,
+    "minutes": 26
    },
    {
     "match": "MIL@OKC",
@@ -3537,7 +3538,8 @@
     "repeche": false,
     "etoiles": 3,
     "gain": -1.4,
-    "cote_mini": 1.3
+    "cote_mini": 1.3,
+    "minutes": 32
    },
    {
     "match": "SAS@MEM",
@@ -3594,7 +3596,8 @@
     "etoiles": 2,
     "chaud": "forme",
     "gain": -1.6,
-    "cote_mini": 1.18
+    "cote_mini": 1.18,
+    "minutes": 26
    },
    {
     "match": "MIL@OKC",
@@ -3650,7 +3653,8 @@
     "repeche": false,
     "etoiles": 3,
     "gain": -4.9,
-    "cote_mini": 1.28
+    "cote_mini": 1.28,
+    "minutes": 28
    },
    {
     "match": "MIL@OKC",
@@ -3707,7 +3711,8 @@
     "repeche": true,
     "etoiles": 2,
     "gain": -5.5,
-    "cote_mini": 1.35
+    "cote_mini": 1.35,
+    "minutes": 21
    },
    {
     "match": "MIA@DAL",
@@ -3764,7 +3769,8 @@
     "repeche": false,
     "etoiles": 3,
     "gain": -5.7,
-    "cote_mini": 1.3
+    "cote_mini": 1.3,
+    "minutes": 38
    },
    {
     "match": "MIA@DAL",
@@ -3821,7 +3827,8 @@
     "repeche": false,
     "etoiles": 3,
     "gain": -6.8,
-    "cote_mini": 1.42
+    "cote_mini": 1.42,
+    "minutes": 30
    },
    {
     "match": "HOU@LAL",
@@ -3830,9 +3837,7 @@
      "Los Angeles Lakers"
     ],
     "tipoff_utc": "2026-12-30T03:30:00Z",
-    "doutes": [
-     "Luka Doncic"
-    ],
+    "doutes": [],
     "type": "joueur",
     "cible": "Kevin Durant",
     "equipe": "Houston Rockets",

@@ -3369,6 +3369,237 @@
     ]
    },
    {
+    "match": "PHI@SAC",
+    "equipes": [
+     "Philadelphia 76ers",
+     "Sacramento Kings"
+    ],
+    "tipoff_utc": "2026-12-30T03:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Joel Embiid",
+    "equipe": "Philadelphia 76ers",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.27,
+    "chance": 84.0,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     13,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      13,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 5,2 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 32 minutes.",
+    "details": [
+     "Moyenne : 3,2 passes sur ses 5 derniers matchs, 5,2 sur 10.",
+     "Défense de Sacramento Kings sur les passes des pivots : 9e sur 30, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "match": "PHI@SAC",
+    "equipes": [
+     "Philadelphia 76ers",
+     "Sacramento Kings"
+    ],
+    "tipoff_utc": "2026-12-30T03:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Domantas Sabonis",
+    "equipe": "Sacramento Kings",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.21,
+    "chance": 81.2,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     13,
+     20
+    ],
+    "dix": [
+     5,
+     10
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      5,
+      10
+     ],
+     [
+      13,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 3,1 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 32 minutes.",
+    "details": [
+     "Moyenne : 3,4 passes sur ses 5 derniers matchs, 3,1 sur 10.",
+     "Défense de Philadelphia 76ers sur les passes des ailiers : 7e sur 30, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
+    ],
+    "forme3": [
+     1,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "match": "PHI@SAC",
+    "equipes": [
+     "Philadelphia 76ers",
+     "Sacramento Kings"
+    ],
+    "tipoff_utc": "2026-12-30T03:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Darius Acuff Jr.",
+    "equipe": "Sacramento Kings",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 19.5,
+    "cote": 1.3,
+    "chance": 78.4,
+    "texte": "plus de 19,5 points",
+    "reel": [
+     15,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      15,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 24,7 points par match sur ses 10 derniers, et il lui en faut 20. Il est prévu à environ 37 minutes.",
+    "details": [
+     "Moyenne : 25,4 points sur ses 5 derniers matchs, 24,7 sur 10.",
+     "Défense de Philadelphia 76ers sur les points des arrières : 10e sur 30, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "match": "PHI@SAC",
+    "equipes": [
+     "Philadelphia 76ers",
+     "Sacramento Kings"
+    ],
+    "tipoff_utc": "2026-12-30T03:00:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "LeBron James",
+    "equipe": "Philadelphia 76ers",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.22,
+    "chance": 76.0,
+    "texte": "plus de 4,5 passes",
+    "reel": [
+     16,
+     20
+    ],
+    "dix": [
+     8,
+     10
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      16,
+      20
+     ]
+    ],
+    "pourquoi": "Il tourne à 6,5 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 33 minutes.",
+    "details": [
+     "Moyenne : 6,4 passes sur ses 5 derniers matchs, 6,5 sur 10.",
+     "Défense de Sacramento Kings sur les passes des ailiers : 24e sur 30, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 16 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "ligue": "NBA",
+    "contre": [
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ]
+   },
+   {
     "match": "BKN@POR",
     "equipes": [
      "Brooklyn Nets",
@@ -3598,252 +3829,13 @@
     ]
    },
    {
-    "match": "PHI@SAC",
-    "equipes": [
-     "Philadelphia 76ers",
-     "Sacramento Kings"
-    ],
-    "tipoff_utc": "2026-12-30T03:00:00Z",
-    "doutes": [
-     "Joel Embiid"
-    ],
-    "type": "joueur",
-    "cible": "Domantas Sabonis",
-    "equipe": "Sacramento Kings",
-    "stat": "pas",
-    "cat": 2,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.21,
-    "chance": 81.2,
-    "texte": "plus de 2,5 passes",
-    "reel": [
-     13,
-     20
-    ],
-    "dix": [
-     5,
-     10
-    ],
-    "forme": [
-     [
-      3,
-      5
-     ],
-     [
-      5,
-      10
-     ],
-     [
-      13,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 3,1 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 32 minutes.",
-    "details": [
-     "Moyenne : 3,4 passes sur ses 5 derniers matchs, 3,1 sur 10.",
-     "Défense de Philadelphia 76ers sur les passes des ailiers : 7e sur 30, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 13 fois."
-    ],
-    "forme3": [
-     1,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "sous la ligne dans ses 3 derniers matchs",
-     "défense adverse fermée à son poste"
-    ]
-   },
-   {
-    "match": "PHI@SAC",
-    "equipes": [
-     "Philadelphia 76ers",
-     "Sacramento Kings"
-    ],
-    "tipoff_utc": "2026-12-30T03:00:00Z",
-    "doutes": [
-     "Joel Embiid"
-    ],
-    "type": "joueur",
-    "cible": "Darius Acuff Jr.",
-    "equipe": "Sacramento Kings",
-    "stat": "pts",
-    "cat": 0,
-    "sens": "plus",
-    "ligne": 19.5,
-    "cote": 1.3,
-    "chance": 78.4,
-    "texte": "plus de 19,5 points",
-    "reel": [
-     15,
-     20
-    ],
-    "dix": [
-     8,
-     10
-    ],
-    "forme": [
-     [
-      4,
-      5
-     ],
-     [
-      8,
-      10
-     ],
-     [
-      15,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 24,7 points par match sur ses 10 derniers, et il lui en faut 20. Il est prévu à environ 37 minutes.",
-    "details": [
-     "Moyenne : 25,4 points sur ses 5 derniers matchs, 24,7 sur 10.",
-     "Défense de Philadelphia 76ers sur les points des arrières : 10e sur 30, fermée, ça ne l'aide pas.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 15 fois."
-    ],
-    "forme3": [
-     2,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "sous la ligne dans ses 3 derniers matchs",
-     "défense adverse fermée à son poste"
-    ]
-   },
-   {
-    "match": "PHI@SAC",
-    "equipes": [
-     "Philadelphia 76ers",
-     "Sacramento Kings"
-    ],
-    "tipoff_utc": "2026-12-30T03:00:00Z",
-    "doutes": [
-     "Joel Embiid"
-    ],
-    "type": "joueur",
-    "cible": "LeBron James",
-    "equipe": "Philadelphia 76ers",
-    "stat": "pas",
-    "cat": 2,
-    "sens": "plus",
-    "ligne": 4.5,
-    "cote": 1.22,
-    "chance": 76.0,
-    "texte": "plus de 4,5 passes",
-    "reel": [
-     16,
-     20
-    ],
-    "dix": [
-     8,
-     10
-    ],
-    "forme": [
-     [
-      5,
-      5
-     ],
-     [
-      8,
-      10
-     ],
-     [
-      16,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 6,5 passes par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 33 minutes.",
-    "details": [
-     "Moyenne : 6,4 passes sur ses 5 derniers matchs, 6,5 sur 10.",
-     "Défense de Sacramento Kings sur les passes des ailiers : 24e sur 30, ouverte, c'est bon pour lui.",
-     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 16 fois."
-    ],
-    "forme3": [
-     3,
-     3
-    ],
-    "froid": 0,
-    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
-    ]
-   },
-   {
-    "match": "PHI@SAC",
-    "equipes": [
-     "Philadelphia 76ers",
-     "Sacramento Kings"
-    ],
-    "tipoff_utc": "2026-12-30T03:00:00Z",
-    "doutes": [
-     "Joel Embiid"
-    ],
-    "type": "joueur",
-    "cible": "Zach LaVine",
-    "equipe": "Sacramento Kings",
-    "stat": "reb",
-    "cat": 1,
-    "sens": "plus",
-    "ligne": 2.5,
-    "cote": 1.38,
-    "chance": 75.4,
-    "texte": "plus de 2,5 rebonds",
-    "reel": [
-     16,
-     20
-    ],
-    "dix": [
-     7,
-     10
-    ],
-    "forme": [
-     [
-      2,
-      5
-     ],
-     [
-      7,
-      10
-     ],
-     [
-      16,
-      20
-     ]
-    ],
-    "pourquoi": "Il tourne à 4,1 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 33 minutes.",
-    "details": [
-     "Moyenne : 2,8 rebonds sur ses 5 derniers matchs, 4,1 sur 10.",
-     "Défense de Philadelphia 76ers sur les rebonds des arrières : 30e sur 30, ouverte, c'est bon pour lui."
-    ],
-    "forme3": [
-     1,
-     3
-    ],
-    "froid": 0,
-    "bas": "sous la ligne dans ses 3 derniers matchs",
-    "ligue": "NBA",
-    "contre": [
-     "sous la ligne dans ses 3 derniers matchs"
-    ]
-   },
-   {
     "match": "HOU@LAL",
     "equipes": [
      "Houston Rockets",
      "Los Angeles Lakers"
     ],
     "tipoff_utc": "2026-12-30T03:30:00Z",
-    "doutes": [
-     "Luka Doncic"
-    ],
+    "doutes": [],
     "type": "joueur",
     "cible": "Jabari Smith Jr.",
     "equipe": "Houston Rockets",
@@ -3901,9 +3893,7 @@
      "Los Angeles Lakers"
     ],
     "tipoff_utc": "2026-12-30T03:30:00Z",
-    "doutes": [
-     "Luka Doncic"
-    ],
+    "doutes": [],
     "type": "joueur",
     "cible": "Alperen Sengun",
     "equipe": "Houston Rockets",
@@ -3961,9 +3951,7 @@
      "Los Angeles Lakers"
     ],
     "tipoff_utc": "2026-12-30T03:30:00Z",
-    "doutes": [
-     "Luka Doncic"
-    ],
+    "doutes": [],
     "type": "joueur",
     "cible": "Amen Thompson",
     "equipe": "Houston Rockets",
@@ -4020,9 +4008,7 @@
      "Los Angeles Lakers"
     ],
     "tipoff_utc": "2026-12-30T03:30:00Z",
-    "doutes": [
-     "Luka Doncic"
-    ],
+    "doutes": [],
     "type": "joueur",
     "cible": "Reed Sheppard",
     "equipe": "Houston Rockets",
@@ -4075,5 +4061,5 @@
    }
   ]
  },
- "maj": "2026-12-30T02:39Z"
+ "maj": "2026-12-30T02:49Z"
 }
