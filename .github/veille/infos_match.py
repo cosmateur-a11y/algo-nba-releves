@@ -44,6 +44,12 @@ def cumuler(e, equipe, cur, nom=None):
         for i, (s, _) in enumerate(MINI[:len(v) - 1], 1): G.setdefault(n, [equipe, {}])[1].setdefault(s, [a[i] if a and len(a) > i else None if not a else v[i], v[i]])
 
 
+def par_equipe(L, n=6):
+    """6 joueurs au plus PAR ÉQUIPE (30/12 : avec 6 par match, une équipe cachait l'autre)"""
+    V = {}
+    return [o for o in L if (V.__setitem__(o[1], V.get(o[1], 0) + 1) or V[o[1]] <= n)]
+
+
 def gagnants(e, m, R, cur, prof=None, cinq=None):
     """[[joueur, équipe, {stat: [avant, maintenant]}, [[stat, avec, sans, matchs, absent]], peu]] : seulement ceux qui y gagnent, les plus gros gains d'abord ; peu = 1 : moins de 20 min de moyenne sur 10 matchs et pas annoncé titulaire, rangé en dernier"""
     O = {}
@@ -59,7 +65,7 @@ def gagnants(e, m, R, cur, prof=None, cinq=None):
     for o in O.values():
         f = profite.fiche(prof or {}, o[0], o[1]); g = [x[2] for x in (f or {}).get("g", []) if x[2] > 0][-10:]
         o.append(int(not (cinq or {}).get(profite.simple(o[0])) and (not g or sum(g) / len(g) < 20)))
-    return sorted(O.values(), key=lambda o: (o[4], -poids(o)))[:6]
+    return par_equipe(sorted(O.values(), key=lambda o: (o[4], -poids(o))))
 
 
 def perdants(e, cur):
@@ -67,9 +73,9 @@ def perdants(e, cur):
     O = []
     for n, (eq, S) in (e.get("gains") or {}).items():
         if n not in cur: continue
-        T = {s: [S[s][0], cur[n][i]] for i, (s, mini) in enumerate(MINI, 1) if s in S and S[s][0] is not None and MONTRE(s, S[s][0]) and round(S[s][0] - cur[n][i], 2) >= mini}
-        if T: O.append([n, eq, T])
-    return sorted(O, key=lambda o: -sum((a - b) * (1 if s == "pts" else 2) for s, (a, b) in o[2].items()))[:6]
+        T = {s: [S[s][0], cur[n][i]] for i, (s, mini) in enumerate(MINI, 1) if s in S and S[s][0] is not None and round(S[s][0] - cur[n][i], 2) >= mini}
+        if any(MONTRE(s, a) for s, (a, _) in T.items()): O.append([n, eq, T])      # 30/12 : toutes ses catégories en baisse, dès qu'une seule est jouable
+    return par_equipe(sorted(O, key=lambda o: -sum((a - b) * (1 if s == "pts" else 2) for s, (a, b) in o[2].items())))
 
 
 def effets(E, k, infos, cur):
@@ -82,6 +88,14 @@ def effets(E, k, infos, cur):
             L = [[n, s, vieux[n][i], v[i]] for n, v in cur.items() if n != nom and n in vieux and v[0] == y["equipe"] for i, (s, mini) in enumerate((("pts", .4), ("reb", .3), ("pas", .3)), 1) if len(v) > i and len(vieux[n]) > i and (v[i] - vieux[n][i]) * (1 if av else -1) >= mini and max(v[i], vieux[n][i]) >= profite.BAS[s]]      # au moins le premier palier Winamax
             if y["equipe"] not in pris: cumuler(e, y["equipe"], cur, None if av else nom)
             pris.add(y["equipe"]); e["effets"][profite.simple(nom)] = {"sens": "plus" if av else "moins", "L": sorted(L, key=lambda t: -abs(t[3] - t[2]) * (1 if t[1] == "pts" else 2))[:5]}
+    # 30/12 (SA RÈGLE, cas Doncic) : incertain déjà compté puis confirmé présent : les prévisions ne bougent pas, mais le fil montre ce que sa présence change (simulation « sans lui », veille/recalculer.py)
+    S = e.pop("sans", None)
+    if S and cur:
+        for n, v in cur.items():
+            if v[0] not in S["equipes"]: continue
+            G = e.setdefault("gains", {}).setdefault(n, [v[0], {}])[1]; x = S["prevus"].get(n)
+            for i, (s, _) in enumerate(MINI[:len(v) - 1], 1):
+                a = G.get(s, [v[i]])[0]; G[s] = [None if n in S["noms"] else v[i] if not x or a is None else round(a + x[i] - v[i], 1), v[i]]
     if cur: e["prevus"] = cur
     return e["effets"]
 
@@ -118,7 +132,7 @@ def poser(b, depot):
                 mot = a["statut"].split("(", 1)[1].rstrip(")") if "(" in a["statut"] else ""; etat = "verifier" if s.startswith("absent au dernier") else "absent" if s.startswith(("out", "douteux", "doubtful", "absent", "forfait")) else "incertain"
                 if deja.get(n, ["", ""])[1] != etat: deja[n] = [utc().strftime("%Y-%m-%dT%H:%MZ"), etat]
                 R[n] = {"joueur": a["joueur"], "equipe": a["equipe"], "etat": etat, "motif": "absent au dernier match" if etat == "verifier" else FR.get(mot.strip().lower(), mot), "connu": True, "quand": deja[n][0]}
-        cur = prevus(m, d, b.get("date"), memo); m.pop("gains", None); m.pop("pertes", None)
+        cur = prevus(m, d, b.get("date"), memo); m.pop("gains", None); m.pop("pertes", None); m.pop("rien", None)
         F = effets(E, k, R.values(), cur)
         if not R: continue
         C = cinqs(m, d, b.get("date"), memo); vu5 = E[k].setdefault("cinqs", {})      # 2.37 : un incertain annoncé dans le cinq = nouvelle, « titulaire »
@@ -128,9 +142,12 @@ def poser(b, depot):
                 if y["etat"] != "revient": y["quand"] = vu5.setdefault(n, utc().strftime("%Y-%m-%dT%H:%MZ")); y["etat"] = "revient"; y.pop("connu", None)
                 y["cinq"] = 1
             elif y["etat"] == "revient": y["cinq"] = 0
+        for n, t in E[k].get("reposte", {}).items():      # 30/12 : nouvelle repostée au moment du recalcul, avec les plus et les moins
+            if n in R and R[n]["etat"] in ("absent", "revient"): R[n]["quand"] = max(t, R[n]["quand"]); R[n].pop("connu", None)
         lg = m.get("ligue") or "NBA"; f = d / f"{profite.FIC.get(lg)}.json"; prof = P.get(lg) or P.setdefault(lg, lire(f, {"joueurs": [], "equipes": [], "matchs": []}))
         if g := gagnants(E[k], m, R, cur, prof, C): m["gains"] = g
         if g := perdants(E[k], cur): m["pertes"] = g
+        if E[k].get("reposte") and not m.get("gains") and not m.get("pertes"): m["rien"] = 1      # recalculé, mais trop petit pour bouger une ligne (30/12, cas Massa, 6 min)
         for y in R.values():
             if y["etat"] in ("incertain", "diminue"): y["eviter"] = eviter(m, prof, y["joueur"], y["equipe"])
             z = profite.simple(y["joueur"])

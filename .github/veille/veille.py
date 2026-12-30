@@ -89,6 +89,22 @@ def ranger(L, joueurs):
     CACHE[id(L), id(joueurs)] = R; return R
 
 
+def lignes_sans(m, retirer):
+    for c in ("sures", "fun2", "fun", "pm", "toutes", "lignes"):
+        if m.get(c): m[c] = [l for l in m[c] if (m["tipoff_utc"], l.get("joueur")) not in retirer]
+
+
+def nettoyer(d, retirer):
+    """retire des picks, « Moins solides », paliers et interceptions / contres les (début, joueur) de « retirer »"""
+    lit = lambda n: json.loads((d / n).read_text())
+    P = {n: lit(n) for n in ("picks.json", "moins.json", "paliers.json", "intctr.json") if (d / n).exists()}; garde = lambda L: [x for x in L if (x["tipoff_utc"], x.get("cible")) not in retirer]
+    for D in [P.get("picks.json", {}).get("jours", {}), P.get("moins.json", {}).get("jours", {}), *P.get("picks.json", {}).get("ligues", {}).values()]:
+        for k in D: D[k] = garde(D[k])
+    for m in [*P.get("paliers.json", {}).get("matchs", []), *(m for L in P.get("paliers.json", {}).get("ligues", {}).values() for m in L), *P.get("intctr.json", {}).get("matchs", [])]:
+        m["lignes"] = [l for l in m["lignes"] if (m["tipoff_utc"], l.get("joueur") if isinstance(l, dict) else l[0]) not in retirer]
+    for n, v in P.items(): (d / n).write_text(json.dumps(v, ensure_ascii=False, **({"separators": (",", ":")} if n in ("paliers.json", "intctr.json") else {"indent": 1})))
+
+
 def main(depot, essai=False):
     d = Path(depot) / "27"; lit = lambda n, v=None: json.loads((d / n).read_text()) if (d / n).exists() else v
     B = lit("betclic.json"); J = lit("veille.json", {"sources": {}, "changements": []}); venir = [m for m in B["matchs"] if NOW + timedelta(minutes=5) < quand(m["tipoff_utc"]) < NOW + timedelta(hours=36)]; ligues = {m.get("ligue") or "NBA" for m in venir}
@@ -123,9 +139,10 @@ def main(depot, essai=False):
                     retirer.add((m["tipoff_utc"], nom)); neufs.append([lg, m["match"], m["tipoff_utc"], e, nom, ["présent", "incertain", "absent"][avant], ["", "incertain", "absent"][n], src, round(mn)])
                     if n == 2 and mn >= NOTABLE: m.setdefault("a_recalculer", {})[nom] = [e, "absent"]
                 elif n < avant and ici and mn >= NOTABLE and (ici.get("veille") and any(s in S for s in ici.get("source", "").split(", ")) or lg == "NBA" and {"ESPN", "rapport NBA"} <= set(S) and "ESPN" in str(ici.get("source"))):
+                    if n == 1:      # 30/12 (SA RÈGLE) : absent -> incertain = pas confirmé, pas de recalcul ; ses lignes restent retirées
+                        neufs.append([lg, m["match"], m["tipoff_utc"], e, nom, "absent", "incertain", ", ".join(dit) or ", ".join(S), round(mn)]); m.get("a_recalculer", {}).pop(nom, None); ici.update(statut="incertain" if lg == "NBA" else f"Incertain ({pire[1][1] or 'annoncé incertain'})", source=", ".join(dit) or ici.get("source", ""), veille=f"{NOW:%Y-%m-%dT%H:%MZ}"); continue
                     if nom not in m.get("a_recalculer", {}): neufs.append([lg, m["match"], m["tipoff_utc"], e, nom, ["", "incertain", "absent"][avant], ["présent", "incertain"][n], ", ".join(dit) or ", ".join(S), round(mn)]); m.setdefault("a_recalculer", {})[nom] = [e, ["revient", "incertain"][n]]
-        for c in ("sures", "fun2", "fun", "pm", "toutes", "lignes"):
-            if m.get(c): m[c] = [l for l in m[c] if (m["tipoff_utc"], l.get("joueur")) not in retirer]
+        lignes_sans(m, retirer)
         for t, n in retirer:
             if t == m["tipoff_utc"]: (m.get("profite") or {}).pop(n, None)
     panne = {s: v for s, v in etat.items() if (v == "ok") != (J["sources"].get(s, "ok") == "ok")}
@@ -137,12 +154,7 @@ def main(depot, essai=False):
     J.update(maj=f"{NOW:%Y-%m-%dT%H:%MZ}", sources=etat); J["changements"] = ([[J["maj"], *x] for x in neufs] + J["changements"])[:200]; (d / "veille.json").write_text(json.dumps(J, ensure_ascii=False, indent=1))
     if neufs:
         import infos_match; infos_match.poser(B, depot)
-        P = {n: lit(n) for n in ("picks.json", "moins.json", "paliers.json", "intctr.json") if (d / n).exists()}; garde = lambda L: [x for x in L if (x["tipoff_utc"], x.get("cible")) not in retirer]
-        for D in [P.get("picks.json", {}).get("jours", {}), P.get("moins.json", {}).get("jours", {}), *P.get("picks.json", {}).get("ligues", {}).values()]:
-            for k in D: D[k] = garde(D[k])
-        for m in [*P.get("paliers.json", {}).get("matchs", []), *(m for L in P.get("paliers.json", {}).get("ligues", {}).values() for m in L), *P.get("intctr.json", {}).get("matchs", [])]:
-            m["lignes"] = [l for l in m["lignes"] if (m["tipoff_utc"], l.get("joueur") if isinstance(l, dict) else l[0]) not in retirer]
-        for n, v in P.items(): (d / n).write_text(json.dumps(v, ensure_ascii=False, **({"separators": (",", ":")} if n in ("paliers.json", "intctr.json") else {"indent": 1})))
+        nettoyer(d, retirer)
         B["lu_utc"], B["lu_paris"] = f"{NOW:%Y-%m-%dT%H:%MZ}", f"{NOW.astimezone(ZoneInfo('Europe/Paris')):%d/%m %Hh%M}"; (d / "betclic.json").write_text(json.dumps(B, ensure_ascii=False, indent=1))
     return bool(neufs)
 
