@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-30T15:04Z",
- "lu_paris": "30/12 16h04",
+ "lu_utc": "2026-12-30T15:05Z",
+ "lu_paris": "30/12 16h05",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 02:15 AM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-30T15:04Z"
+     "quand": "2026-12-30T15:05Z"
     }
    ]
   },
@@ -13832,13 +13832,13 @@
      ],
      0,
      {
-      "pts": [
-       9.5,
-       81
-      ],
       "pas": [
        2.5,
        76
+      ],
+      "pts": [
+       9.5,
+       81
       ]
      }
     ],
@@ -35048,8 +35048,8 @@
      ],
      1,
      {
-      "reb": null,
-      "pts": null
+      "pts": null,
+      "reb": null
      }
     ],
     [
@@ -45318,9 +45318,9 @@
      "stat": "passes",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 2.5,
+     "ligne": 4.5,
      "cote": null,
-     "chance": 95.9,
+     "chance": 83.9,
      "cote_mini": 1.04,
      "ev": null,
      "moyenne": 7.39,
@@ -45341,13 +45341,8 @@
       "vert",
       "vert"
      ],
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 83.9,
-      "cote_mini": 1.19,
-      "tout_vert": false
-     }
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Rasir Bolton",
@@ -45355,9 +45350,9 @@
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 4.5,
+     "ligne": 9.5,
      "cote": null,
-     "chance": 95.7,
+     "chance": 78.9,
      "cote_mini": 1.04,
      "ev": null,
      "moyenne": 14.44,
@@ -45378,13 +45373,8 @@
       "vert",
       "vert"
      ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 78.9,
-      "cote_mini": 1.27,
-      "tout_vert": false
-     }
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Tevin Brown",
@@ -45457,45 +45447,12 @@
       "cote": null,
       "chance": 79.3,
       "cote_mini": 1.26,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Francis Alonso",
-     "equipe": "Breogán",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 94.4,
-     "cote_mini": 1.06,
-     "ev": null,
-     "moyenne": 13.72,
-     "minutes": 23.0,
-     "poste": "G",
-     "rang_poste": 17,
-     "sur": 18,
-     "forme5": 12.2,
-     "moy20": 15.9,
-     "min20": 24.1,
-     "defense": [
-      17,
-      15,
-      13
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "vert"
-     ],
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 74.3,
-      "cote_mini": 1.35,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.28,
+      "vraie": true
+     },
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Alonzo Verge",
@@ -45503,9 +45460,9 @@
      "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 9.5,
+     "ligne": 14.5,
      "cote": null,
-     "chance": 93.2,
+     "chance": 76.5,
      "cote_mini": 1.07,
      "ev": null,
      "moyenne": 19.2,
@@ -45526,13 +45483,8 @@
       "vert",
       "vert"
      ],
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 76.5,
-      "cote_mini": 1.31,
-      "tout_vert": false
-     }
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "George Conditt IV",
@@ -45568,8 +45520,12 @@
       "cote": null,
       "chance": 59.1,
       "cote_mini": 1.69,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.24,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Tevin Brown",
@@ -45642,8 +45598,12 @@
       "cote": null,
       "chance": 61.3,
       "cote_mini": 1.63,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.29,
+      "vraie": true
+     },
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Andersson Garcia",
@@ -45679,8 +45639,12 @@
       "cote": null,
       "chance": 64.7,
       "cote_mini": 1.55,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.41,
+      "vraie": true
+     },
+     "cw": 1.05,
+     "vraie": true
     },
     {
      "joueur": "Francis Alonso",
@@ -45716,8 +45680,12 @@
       "cote": null,
       "chance": 65.6,
       "cote_mini": 1.52,
-      "tout_vert": false
-     }
+      "tout_vert": false,
+      "cw": 1.26,
+      "vraie": true
+     },
+     "cw": 1.02,
+     "vraie": true
     }
    ],
    "ecartees": [],
@@ -47462,112 +47430,135 @@
      "equipe": "Leyma Coruña",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 90.3
+     "chance": 90.3,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "George Conditt IV",
      "equipe": "Leyma Coruña",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 85.0
+     "chance": 85.0,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Paul Jorgensen",
      "equipe": "Leyma Coruña",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 83.1
+     "chance": 83.1,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Paul Jorgensen",
      "equipe": "Leyma Coruña",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 79.8
-    },
-    {
-     "joueur": "Alonzo Verge",
-     "equipe": "Leyma Coruña",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 93.2
+     "chance": 79.8,
+     "cw": 1.06,
+     "vraie": true
     },
     {
      "joueur": "Alonzo Verge",
      "equipe": "Leyma Coruña",
      "stat": "pts",
      "ligne": 14.5,
-     "chance": 76.5
+     "chance": 76.5,
+     "cw": 1.08,
+     "vraie": true
     },
     {
      "joueur": "Alonzo Verge",
      "equipe": "Leyma Coruña",
      "stat": "passes",
      "ligne": 4.5,
-     "chance": 83.9
+     "chance": 83.9,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Dino Radoncic ",
      "equipe": "Leyma Coruña",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 76.6
+     "chance": 76.6,
+     "cw": 1.24,
+     "vraie": true
     },
     {
      "joueur": "Lukas Uleckas",
      "equipe": "Leyma Coruña",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 77.0
+     "chance": 77.0,
+     "cw": 1.09,
+     "vraie": true
     },
     {
      "joueur": "Lukas Uleckas",
      "equipe": "Leyma Coruña",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 95.0
+     "chance": 95.0,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Lukas Uleckas",
      "equipe": "Leyma Coruña",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 79.3
+     "chance": 79.3,
+     "cw": 1.28,
+     "vraie": true
     },
     {
      "joueur": "Caio Pacheco",
      "equipe": "Leyma Coruña",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 78.1
+     "chance": 78.1,
+     "cw": 1.13,
+     "vraie": true
     },
     {
      "joueur": "Rasir Bolton",
      "equipe": "Breogán",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 78.9
+     "chance": 78.9,
+     "cw": 1.03,
+     "vraie": true
     },
     {
      "joueur": "Rasir Bolton",
      "equipe": "Breogán",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 83.9
+     "chance": 83.9,
+     "cw": 1.02,
+     "vraie": true
     },
     {
      "joueur": "Mihajlo Andric",
      "equipe": "Breogán",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 78.1
+     "chance": 78.1,
+     "cw": 1.04,
+     "vraie": true
     },
     {
      "joueur": "Mihajlo Andric",
      "equipe": "Breogán",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 76.4
+     "chance": 76.4,
+     "cw": 1.07,
+     "vraie": true
     },
     {
      "joueur": "Tevin Brown",
@@ -47595,42 +47586,54 @@
      "equipe": "Breogán",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.6
+     "chance": 89.6,
+     "cw": 1.01,
+     "vraie": true
     },
     {
      "joueur": "Dominik Mavra",
      "equipe": "Breogán",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 84.9
+     "chance": 84.9,
+     "cw": 1.06,
+     "vraie": true
     },
     {
      "joueur": "Andersson Garcia",
      "equipe": "Breogán",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 79.1
+     "chance": 79.1,
+     "cw": 1.12,
+     "vraie": true
     },
     {
      "joueur": "Andersson Garcia",
      "equipe": "Breogán",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 88.6
+     "chance": 88.6,
+     "cw": 1.05,
+     "vraie": true
     },
     {
      "joueur": "Aleksandar Aranitovic",
      "equipe": "Breogán",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 82.1
+     "chance": 82.1,
+     "cw": 1.29,
+     "vraie": true
     },
     {
      "joueur": "Francis Alonso",
      "equipe": "Breogán",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 86.4
+     "chance": 86.4,
+     "cw": 1.02,
+     "vraie": true
     }
    ],
    "aide": {
@@ -47652,6 +47655,63 @@
      "Aleksa Ilic": -2.1
     }
    },
+   "pm": [],
+   "ajouer": [
+    [
+     "Lukas Uleckas",
+     "Leyma Coruña",
+     "reb",
+     4.5,
+     1.28,
+     79,
+     1
+    ],
+    [
+     "Dino Radoncic ",
+     "Leyma Coruña",
+     "reb",
+     2.5,
+     1.24,
+     77,
+     1
+    ],
+    [
+     "Paul Jorgensen",
+     "Leyma Coruña",
+     "tp",
+     0.5,
+     1.06,
+     80,
+     0
+    ],
+    [
+     "Mihajlo Andric",
+     "Breogán",
+     "tp",
+     0.5,
+     1.07,
+     76,
+     0
+    ],
+    [
+     "Francis Alonso",
+     "Breogán",
+     "pts",
+     9.5,
+     1.07,
+     74,
+     0
+    ],
+    [
+     "Caio Pacheco",
+     "Leyma Coruña",
+     "tp",
+     0.5,
+     1.17,
+     74,
+     0
+    ]
+   ],
    "infos": [
     {
      "joueur": "Danko Brankovic",
@@ -56558,11 +56618,11 @@
      ],
      1,
      {
+      "pts": null,
       "reb": [
        4.5,
        73
-      ],
-      "pts": null
+      ]
      }
     ]
    ],
@@ -92520,13 +92580,13 @@
      ],
      0,
      {
-      "reb": [
-       2.5,
-       90
-      ],
       "pts": [
        4.5,
        83
+      ],
+      "reb": [
+       2.5,
+       90
       ]
      }
     ],
@@ -102823,13 +102883,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       83
-      ],
       "pas": [
        2.5,
        82
+      ],
+      "pts": [
+       4.5,
+       83
       ]
      }
     ],
