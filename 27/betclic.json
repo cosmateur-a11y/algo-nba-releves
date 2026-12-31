@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-31T00:11Z",
- "lu_paris": "31/12 01h11",
+ "lu_utc": "2026-12-31T00:35Z",
+ "lu_paris": "31/12 01h35",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 07:00 PM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-31T00:11Z"
+     "quand": "2026-12-31T00:35Z"
     }
    ]
   },
@@ -7499,7 +7499,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T00:11Z"
+     "quand": "2026-12-31T00:35Z"
     },
     {
      "joueur": "Jerrick Harding",
@@ -7507,7 +7507,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T00:11Z"
+     "quand": "2026-12-31T00:35Z"
     },
     {
      "joueur": "Shaquielle McKissic",
@@ -7515,7 +7515,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T00:11Z"
+     "quand": "2026-12-31T00:35Z"
     },
     {
      "joueur": "Tarik Phillip",
@@ -7523,7 +7523,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T00:11Z"
+     "quand": "2026-12-31T00:35Z"
     }
    ]
   },
@@ -9567,7 +9567,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T00:11Z"
+     "quand": "2026-12-31T00:35Z"
     }
    ]
   },
@@ -11589,7 +11589,7 @@
      "etat": "absent",
      "motif": "injury report",
      "connu": true,
-     "quand": "2026-12-31T00:11Z"
+     "quand": "2026-12-31T00:35Z"
     },
     {
      "joueur": "Nigel Hayes-Davies",
@@ -11597,7 +11597,7 @@
      "etat": "absent",
      "motif": "injury report",
      "connu": true,
-     "quand": "2026-12-31T00:11Z"
+     "quand": "2026-12-31T00:35Z"
     },
     {
      "joueur": "Shane Larkin",
@@ -11613,7 +11613,7 @@
      "etat": "absent",
      "motif": "raisons personnelles, pas du voyage",
      "connu": true,
-     "quand": "2026-12-31T00:11Z"
+     "quand": "2026-12-31T00:35Z"
     }
    ]
   },
@@ -13798,13 +13798,13 @@
      ],
      0,
      {
-      "pas": [
-       2.5,
-       76
-      ],
       "pts": [
        9.5,
        81
+      ],
+      "pas": [
+       2.5,
+       76
       ]
      }
     ],
@@ -13851,7 +13851,7 @@
      "etat": "absent",
      "motif": "lésion au mollet",
      "connu": true,
-     "quand": "2026-12-31T00:11Z",
+     "quand": "2026-12-31T00:35Z",
      "vus": [
       [
        "Charlie Brown Jr.",
@@ -15929,7 +15929,7 @@
      "etat": "absent",
      "motif": "ménisque, retour en février",
      "connu": true,
-     "quand": "2026-12-29T19:35Z",
+     "quand": "2026-12-31T00:35Z",
      "vus": [
       [
        "Nikos Chougkaz",
@@ -17919,7 +17919,7 @@
      "etat": "absent",
      "motif": "parti le 14/12",
      "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "quand": "2026-12-31T00:35Z"
     },
     {
      "joueur": "Ryan Mikesell",
@@ -17927,7 +17927,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "quand": "2026-12-31T00:35Z"
     },
     {
      "joueur": "Stefan Smith",
@@ -17935,7 +17935,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "quand": "2026-12-31T00:35Z"
     },
     {
      "joueur": "Tyger Campbell",
@@ -17943,7 +17943,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-29T19:35Z"
+     "quand": "2026-12-31T00:35Z"
     }
    ]
   },
@@ -91297,13 +91297,13 @@
      ],
      0,
      {
-      "pas": [
-       4.5,
-       81
-      ],
       "pts": [
        4.5,
        83
+      ],
+      "pas": [
+       4.5,
+       81
       ]
      }
     ],
@@ -91328,13 +91328,13 @@
      0,
      {
       "reb": null,
-      "tp": [
-       0.5,
-       88
-      ],
       "pts": [
        4.5,
        90
+      ],
+      "tp": [
+       0.5,
+       88
       ]
      }
     ],
@@ -91354,13 +91354,13 @@
      [],
      0,
      {
-      "pas": [
-       2.5,
-       86
-      ],
       "pts": [
        14.5,
        88
+      ],
+      "pas": [
+       2.5,
+       86
       ]
      }
     ],
@@ -91967,56 +91967,64 @@
      "equipe": "Boston Celtics",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 77.9
+     "chance": 77.9,
+     "cinq": "confirme"
     },
     {
      "joueur": "Derrick White",
      "equipe": "Boston Celtics",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 82.9
+     "chance": 82.9,
+     "cinq": "confirme"
     },
     {
      "joueur": "Derrick White",
      "equipe": "Boston Celtics",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 85.1
+     "chance": 85.1,
+     "cinq": "confirme"
     },
     {
      "joueur": "Jayson Tatum",
      "equipe": "Boston Celtics",
      "stat": "pts",
      "ligne": 19.5,
-     "chance": 82.7
+     "chance": 82.7,
+     "cinq": "confirme"
     },
     {
      "joueur": "Jayson Tatum",
      "equipe": "Boston Celtics",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 84.4
+     "chance": 84.4,
+     "cinq": "confirme"
     },
     {
      "joueur": "Jayson Tatum",
      "equipe": "Boston Celtics",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 94.0
+     "chance": 94.0,
+     "cinq": "confirme"
     },
     {
      "joueur": "Jayson Tatum",
      "equipe": "Boston Celtics",
      "stat": "passes",
      "ligne": 4.5,
-     "chance": 78.2
+     "chance": 78.2,
+     "cinq": "confirme"
     },
     {
      "joueur": "Jayson Tatum",
      "equipe": "Boston Celtics",
      "stat": "trois-points",
      "ligne": 1.5,
-     "chance": 78.1
+     "chance": 78.1,
+     "cinq": "confirme"
     },
     {
      "joueur": "Payton Pritchard",
@@ -92030,28 +92038,32 @@
      "equipe": "Boston Celtics",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 87.3
+     "chance": 87.3,
+     "cinq": "confirme"
     },
     {
      "joueur": "Paul George",
      "equipe": "Boston Celtics",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 82.5
+     "chance": 82.5,
+     "cinq": "confirme"
     },
     {
      "joueur": "Paul George",
      "equipe": "Boston Celtics",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 92.7
+     "chance": 92.7,
+     "cinq": "confirme"
     },
     {
      "joueur": "Paul George",
      "equipe": "Boston Celtics",
      "stat": "trois-points",
      "ligne": 1.5,
-     "chance": 77.6
+     "chance": 77.6,
+     "cinq": "confirme"
     },
     {
      "joueur": "Mitchell Robinson",
@@ -92065,14 +92077,16 @@
      "equipe": "Boston Celtics",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 86.4
+     "chance": 86.4,
+     "cinq": "confirme"
     },
     {
      "joueur": "Neemias Queta",
      "equipe": "Boston Celtics",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 86.5
+     "chance": 86.5,
+     "cinq": "confirme"
     },
     {
      "joueur": "Norman Powell",
@@ -92151,7 +92165,8 @@
      "equipe": "Boston Celtics",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 87.3
+     "chance": 87.3,
+     "cinq": "confirme"
     },
     {
      "joueur": "Payton Pritchard",
@@ -92172,7 +92187,8 @@
      "equipe": "Boston Celtics",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 86.5
+     "chance": 86.5,
+     "cinq": "confirme"
     },
     {
      "joueur": "Josh Giddey",
@@ -92186,21 +92202,24 @@
      "equipe": "Boston Celtics",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 86.4
+     "chance": 86.4,
+     "cinq": "confirme"
     },
     {
      "joueur": "Derrick White",
      "equipe": "Boston Celtics",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 85.1
+     "chance": 85.1,
+     "cinq": "confirme"
     },
     {
      "joueur": "Jayson Tatum",
      "equipe": "Boston Celtics",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 84.4
+     "chance": 84.4,
+     "cinq": "confirme"
     }
    ],
    "pm": [
@@ -92249,7 +92268,7 @@
       "rouge",
       "rouge"
      ],
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "sens": "moins de",
@@ -92273,7 +92292,7 @@
       "rouge",
       "rouge"
      ],
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "sens": "moins de",
@@ -92297,7 +92316,7 @@
       "rouge",
       "rouge"
      ],
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "sens": "moins de",
@@ -94268,13 +94287,13 @@
      0,
      {
       "reb": null,
-      "pas": [
-       2.5,
-       88
-      ],
       "pts": [
        19.5,
        71
+      ],
+      "pas": [
+       2.5,
+       88
       ]
      }
     ],
@@ -94302,13 +94321,13 @@
        2.5,
        89
       ],
-      "pas": [
-       2.5,
-       85
-      ],
       "pts": [
        9.5,
        77
+      ],
+      "pas": [
+       2.5,
+       85
       ]
      }
     ],
@@ -97545,13 +97564,13 @@
      ],
      0,
      {
-      "pas": [
-       2.5,
-       77
-      ],
       "pts": [
        9.5,
        87
+      ],
+      "pas": [
+       2.5,
+       77
       ]
      }
     ],
@@ -97597,13 +97616,13 @@
      [],
      0,
      {
-      "pas": [
-       4.5,
-       84
-      ],
       "pts": [
        19.5,
        75
+      ],
+      "pas": [
+       4.5,
+       84
       ]
      }
     ],
@@ -104001,13 +104020,13 @@
      ],
      0,
      {
-      "pas": [
-       2.5,
-       82
-      ],
       "pts": [
        4.5,
        83
+      ],
+      "pas": [
+       2.5,
+       82
       ]
      }
     ],
@@ -117538,13 +117557,13 @@
      [],
      0,
      {
-      "pas": [
-       2.5,
-       75
-      ],
       "pts": [
        4.5,
        79
+      ],
+      "pas": [
+       2.5,
+       75
       ]
      }
     ],
@@ -117564,13 +117583,13 @@
      [],
      0,
      {
-      "pas": [
-       2.5,
-       82
-      ],
       "pts": [
        9.5,
        87
+      ],
+      "pas": [
+       2.5,
+       82
       ]
      }
     ],
