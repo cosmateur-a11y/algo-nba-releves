@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T01:46Z",
+ "maj": "2026-12-31T02:37Z",
  "jours": {
   "2026-12-25": [
    {
@@ -4218,7 +4218,16 @@
     "etoiles": 3,
     "gain": 6.9,
     "cote_mini": 1.28,
-    "minutes": 21
+    "minutes": 21,
+    "fait": 10,
+    "joue": 21,
+    "score": [
+     115,
+     97
+    ],
+    "passe": true,
+    "bilan": "Il a fait 10 rebonds en 21 minutes : 5 de plus qu'il n'en fallait.",
+    "relais": 1
    }
   ]
  },
