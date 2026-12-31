@@ -1,7 +1,7 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-31T00:06Z",
- "lu_paris": "31/12 01h06",
+ "lu_utc": "2026-12-31T00:10Z",
+ "lu_paris": "31/12 01h10",
  "source": "Betclic (lecture navigateur) + M20",
  "espn": "rapport NBA 30/12 07:00 PM ET + ESPN",
  "matchs": [
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-31T00:06Z"
+     "quand": "2026-12-31T00:10Z"
     }
    ]
   },
@@ -7499,7 +7499,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T00:06Z"
+     "quand": "2026-12-31T00:10Z"
     },
     {
      "joueur": "Jerrick Harding",
@@ -7507,7 +7507,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T00:06Z"
+     "quand": "2026-12-31T00:10Z"
     },
     {
      "joueur": "Shaquielle McKissic",
@@ -7515,7 +7515,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T00:06Z"
+     "quand": "2026-12-31T00:10Z"
     },
     {
      "joueur": "Tarik Phillip",
@@ -7523,7 +7523,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T00:06Z"
+     "quand": "2026-12-31T00:10Z"
     }
    ]
   },
@@ -9567,7 +9567,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T00:06Z"
+     "quand": "2026-12-31T00:10Z"
     }
    ]
   },
@@ -11589,7 +11589,7 @@
      "etat": "absent",
      "motif": "injury report",
      "connu": true,
-     "quand": "2026-12-31T00:06Z"
+     "quand": "2026-12-31T00:10Z"
     },
     {
      "joueur": "Nigel Hayes-Davies",
@@ -11597,7 +11597,7 @@
      "etat": "absent",
      "motif": "injury report",
      "connu": true,
-     "quand": "2026-12-31T00:06Z"
+     "quand": "2026-12-31T00:10Z"
     },
     {
      "joueur": "Shane Larkin",
@@ -11613,7 +11613,7 @@
      "etat": "absent",
      "motif": "raisons personnelles, pas du voyage",
      "connu": true,
-     "quand": "2026-12-31T00:06Z"
+     "quand": "2026-12-31T00:10Z"
     }
    ]
   },
@@ -13851,7 +13851,7 @@
      "etat": "absent",
      "motif": "lésion au mollet",
      "connu": true,
-     "quand": "2026-12-31T00:06Z",
+     "quand": "2026-12-31T00:10Z",
      "vus": [
       [
        "Charlie Brown Jr.",
@@ -35050,8 +35050,8 @@
      ],
      1,
      {
-      "pts": null,
-      "reb": null
+      "reb": null,
+      "pts": null
      }
     ],
     [
@@ -56527,11 +56527,11 @@
      ],
      1,
      {
-      "pts": null,
       "reb": [
        4.5,
        73
-      ]
+      ],
+      "pts": null
      }
     ]
    ],
@@ -91405,11 +91405,11 @@
      [],
      0,
      {
+      "reb": null,
       "pts": [
        4.5,
        76
-      ],
-      "reb": null
+      ]
      }
     ],
     [
@@ -92672,13 +92672,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       84
-      ],
       "reb": [
        4.5,
        71
+      ],
+      "pts": [
+       4.5,
+       84
       ]
      }
     ],
@@ -94269,13 +94269,13 @@
      [],
      0,
      {
-      "pts": [
-       14.5,
-       77
-      ],
       "reb": [
        2.5,
        87
+      ],
+      "pts": [
+       14.5,
+       77
       ]
      }
     ],
@@ -94299,6 +94299,7 @@
      [],
      0,
      {
+      "reb": null,
       "pas": [
        2.5,
        88
@@ -94306,8 +94307,7 @@
       "pts": [
        19.5,
        71
-      ],
-      "reb": null
+      ]
      }
     ],
     [
@@ -94330,6 +94330,10 @@
      [],
      0,
      {
+      "reb": [
+       2.5,
+       89
+      ],
       "pas": [
        2.5,
        85
@@ -94337,10 +94341,6 @@
       "pts": [
        9.5,
        77
-      ],
-      "reb": [
-       2.5,
-       89
       ]
      }
     ],
@@ -97608,13 +97608,13 @@
      [],
      0,
      {
-      "pts": [
-       9.5,
-       70
-      ],
       "reb": [
        2.5,
        89
+      ],
+      "pts": [
+       9.5,
+       70
       ]
      }
     ],
