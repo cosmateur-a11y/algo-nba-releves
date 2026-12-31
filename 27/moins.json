@@ -5293,7 +5293,9 @@
      "défense adverse fermée à son poste",
      "en baisse sur ses 3 derniers matchs"
     ],
-    "absence": "Sans Bey (arrière), il y a plus de rebonds à prendre."
+    "absence": "Sans Bey (arrière), il y a plus de rebonds à prendre.",
+    "fait": 2,
+    "passe": false
    },
    {
     "match": "NOP@DET",
@@ -5353,7 +5355,9 @@
      "sous la ligne dans ses 3 derniers matchs",
      "en baisse sur ses 3 derniers matchs"
     ],
-    "absence": "Sans Porter (ailier), il passe de 4,1 à 6,5 rebonds (en 11 matchs)."
+    "absence": "Sans Porter (ailier), il passe de 4,1 à 6,5 rebonds (en 11 matchs).",
+    "fait": 6,
+    "passe": true
    },
    {
     "match": "NOP@DET",
@@ -5412,7 +5416,9 @@
      "chance de 60 % (il en faut 70)",
      "sous la ligne dans ses 3 derniers matchs"
     ],
-    "absence": "Sans Collins (ailier), il devrait prendre plus de tirs."
+    "absence": "Sans Collins (ailier), il devrait prendre plus de tirs.",
+    "fait": 2,
+    "passe": false
    },
    {
     "match": "NOP@DET",
@@ -5472,9 +5478,12 @@
      "sous la ligne dans ses 3 derniers matchs",
      "défense adverse fermée à son poste"
     ],
-    "absence": "Sans Bey (arrière), il devrait prendre plus de tirs."
+    "absence": "Sans Bey (arrière), il devrait prendre plus de tirs.",
+    "fait": 8,
+    "passe": false
    }
-  ]
+  ],
+  "2026-12-31": []
  },
- "maj": "2026-12-31T02:47Z"
+ "maj": "2026-12-31T07:21Z"
 }
