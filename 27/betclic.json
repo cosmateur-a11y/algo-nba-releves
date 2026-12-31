@@ -1,9 +1,9 @@
 {
  "date": "2026-12-30",
- "lu_utc": "2026-12-31T01:00Z",
- "lu_paris": "31/12 02h00",
+ "lu_utc": "2026-12-31T01:01Z",
+ "lu_paris": "31/12 02h01",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 30/12 07:30 PM ET + ESPN",
+ "espn": "rapport NBA 30/12 08:00 PM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2026-12-31T01:00Z"
+     "quand": "2026-12-31T01:01Z"
     }
    ]
   },
@@ -7499,7 +7499,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T01:00Z"
+     "quand": "2026-12-31T01:01Z"
     },
     {
      "joueur": "Jerrick Harding",
@@ -7507,7 +7507,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T01:00Z"
+     "quand": "2026-12-31T01:01Z"
     },
     {
      "joueur": "Shaquielle McKissic",
@@ -7515,7 +7515,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T01:00Z"
+     "quand": "2026-12-31T01:01Z"
     },
     {
      "joueur": "Tarik Phillip",
@@ -7523,7 +7523,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T01:00Z"
+     "quand": "2026-12-31T01:01Z"
     }
    ]
   },
@@ -9567,7 +9567,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T01:00Z"
+     "quand": "2026-12-31T01:01Z"
     }
    ]
   },
@@ -11589,7 +11589,7 @@
      "etat": "absent",
      "motif": "injury report",
      "connu": true,
-     "quand": "2026-12-31T01:00Z"
+     "quand": "2026-12-31T01:01Z"
     },
     {
      "joueur": "Nigel Hayes-Davies",
@@ -11597,7 +11597,7 @@
      "etat": "absent",
      "motif": "injury report",
      "connu": true,
-     "quand": "2026-12-31T01:00Z"
+     "quand": "2026-12-31T01:01Z"
     },
     {
      "joueur": "Shane Larkin",
@@ -11613,7 +11613,7 @@
      "etat": "absent",
      "motif": "raisons personnelles, pas du voyage",
      "connu": true,
-     "quand": "2026-12-31T01:00Z"
+     "quand": "2026-12-31T01:01Z"
     }
    ]
   },
@@ -13798,13 +13798,13 @@
      ],
      0,
      {
-      "pts": [
-       9.5,
-       81
-      ],
       "pas": [
        2.5,
        76
+      ],
+      "pts": [
+       9.5,
+       81
       ]
      }
     ],
@@ -13851,7 +13851,7 @@
      "etat": "absent",
      "motif": "lésion au mollet",
      "connu": true,
-     "quand": "2026-12-31T01:00Z",
+     "quand": "2026-12-31T01:01Z",
      "vus": [
       [
        "Charlie Brown Jr.",
@@ -15929,7 +15929,7 @@
      "etat": "absent",
      "motif": "ménisque, retour en février",
      "connu": true,
-     "quand": "2026-12-31T01:00Z",
+     "quand": "2026-12-31T01:01Z",
      "vus": [
       [
        "Nikos Chougkaz",
@@ -17919,7 +17919,7 @@
      "etat": "absent",
      "motif": "parti le 14/12",
      "connu": true,
-     "quand": "2026-12-31T01:00Z"
+     "quand": "2026-12-31T01:01Z"
     },
     {
      "joueur": "Ryan Mikesell",
@@ -17927,7 +17927,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T01:00Z"
+     "quand": "2026-12-31T01:01Z"
     },
     {
      "joueur": "Stefan Smith",
@@ -17935,7 +17935,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T01:00Z"
+     "quand": "2026-12-31T01:01Z"
     },
     {
      "joueur": "Tyger Campbell",
@@ -17943,7 +17943,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2026-12-31T01:00Z"
+     "quand": "2026-12-31T01:01Z"
     }
    ]
   },
@@ -24251,7 +24251,7 @@
      "etat": "absent",
      "motif": "n'est plus au club",
      "connu": true,
-     "quand": "2026-12-31T01:00Z",
+     "quand": "2026-12-31T01:01Z",
      "vus": [
       [
        "Jaime Fernández",
@@ -89597,30 +89597,50 @@
      "Chaz Lanier": 1.7
     },
     "cran": {
-     "jaronpierre": [
-      -4.2,
-      6.7,
-      0.91
-     ],
-     "karlomatkovic": [
-      8.8,
-      4.3,
-      1.24
-     ],
      "trendonwatford": [
       16.0,
       3.1,
       1.74
+     ],
+     "jeremiahfears": [
+      8.8,
+      13.6,
+      1.11
+     ],
+     "herbertjones": [
+      8.9,
+      6.1,
+      0.89
      ],
      "bennedictmathurin": [
       18.2,
       4.9,
       1.04
      ],
-     "herbertjones": [
-      8.9,
-      6.1,
-      0.89
+     "karlomatkovic": [
+      8.8,
+      4.3,
+      1.24
+     ],
+     "terancemann": [
+      16.9,
+      1.5,
+      0.96
+     ],
+     "julianreese": [
+      7.8,
+      0.8,
+      1.2
+     ],
+     "zionwilliamson": [
+      9.6,
+      15.2,
+      1.51
+     ],
+     "jalengreen": [
+      21.8,
+      13.3,
+      1.13
      ],
      "derikqueen": [
       8.8,
@@ -89632,90 +89652,30 @@
       4.9,
       1.0
      ],
-     "julianreese": [
-      7.8,
-      0.8,
-      1.2
+     "deandrejordan": [
+      11.2,
+      1.4,
+      2.29
+     ],
+     "jaronpierre": [
+      -4.2,
+      6.7,
+      0.91
      ],
      "brycemcgowens": [
       14.4,
       4.0,
       1.52
      ],
-     "deandrejordan": [
-      11.2,
-      1.4,
-      2.29
-     ],
      "ajjohnson": [
       3.9,
       1.4,
       0.7
      ],
-     "jalengreen": [
-      21.8,
-      13.3,
-      1.13
-     ],
-     "zionwilliamson": [
-      9.6,
-      15.2,
-      1.51
-     ],
-     "jeremiahfears": [
-      8.8,
-      13.6,
-      1.11
-     ],
-     "terancemann": [
-      16.9,
-      1.5,
-      0.96
-     ],
-     "isaacjones": [
-      3.4,
-      0.7,
-      2.0
-     ],
-     "ronaldholland": [
-      -7.4,
-      6.2,
-      1.27
-     ],
-     "ausarthompson": [
-      -10.8,
-      9.0,
-      1.33
-     ],
-     "kevinhuerter": [
-      -9.1,
-      9.8,
-      1.14
-     ],
-     "elijahharkless": [
-      -12.1,
-      3.1,
-      1.14
-     ],
-     "chazlanier": [
-      -9.0,
-      2.8,
-      1.34
-     ],
-     "duncanrobinson": [
-      -2.4,
-      10.7,
-      1.39
-     ],
-     "isaiahjoe": [
-      -7.9,
-      10.9,
-      1.36
-     ],
-     "javontegreen": [
-      -3.4,
-      5.0,
-      1.19
+     "tolusmith": [
+      -5.8,
+      2.2,
+      1.59
      ],
      "danissjenkins": [
       -10.8,
@@ -89727,14 +89687,54 @@
       8.2,
       1.25
      ],
-     "tolusmith": [
-      -5.8,
-      2.2,
-      1.59
+     "duncanrobinson": [
+      -2.4,
+      10.7,
+      1.39
+     ],
+     "isaiahjoe": [
+      -7.9,
+      10.9,
+      1.36
+     ],
+     "chazlanier": [
+      -9.0,
+      2.8,
+      1.34
      ],
      "ebukaokorie": [
       -1.4,
       5.7,
+      1.14
+     ],
+     "ronaldholland": [
+      -7.4,
+      6.2,
+      1.27
+     ],
+     "javontegreen": [
+      -3.4,
+      5.0,
+      1.19
+     ],
+     "isaacjones": [
+      3.4,
+      0.7,
+      2.0
+     ],
+     "elijahharkless": [
+      -12.1,
+      3.1,
+      1.14
+     ],
+     "ausarthompson": [
+      -10.8,
+      9.0,
+      1.33
+     ],
+     "kevinhuerter": [
+      -9.1,
+      9.8,
       1.14
      ]
     }
@@ -90628,7 +90628,6 @@
      "Allen Graves": 21.3
     }
    },
-   "handicap": "TOR -7.5",
    "fun2": [
     {
      "joueur": "Trae Young",
@@ -90888,10 +90887,30 @@
      "Malachi Smith": -8.0
     },
     "cran": {
-     "bubcarrington": [
-      11.2,
-      3.4,
-      1.21
+     "khrismiddleton": [
+      14.4,
+      3.0,
+      1.14
+     ],
+     "trejohnson": [
+      13.1,
+      7.2,
+      1.13
+     ],
+     "alexsarr": [
+      12.2,
+      8.6,
+      1.22
+     ],
+     "traeyoung": [
+      12.2,
+      11.8,
+      1.34
+     ],
+     "anthonydavis": [
+      16.1,
+      17.4,
+      1.42
      ],
      "anthonygill": [
       11.6,
@@ -90903,50 +90922,50 @@
       1.0,
       1.4
      ],
+     "bilalcoulibaly": [
+      12.2,
+      5.0,
+      1.21
+     ],
      "ajdybantsa": [
       12.2,
       14.7,
       1.24
-     ],
-     "khrismiddleton": [
-      14.4,
-      3.0,
-      1.14
      ],
      "deandreayton": [
       11.3,
       2.5,
       1.35
      ],
-     "alexsarr": [
-      12.2,
-      8.6,
-      1.22
-     ],
-     "anthonydavis": [
-      16.1,
-      17.4,
-      1.42
-     ],
-     "bilalcoulibaly": [
-      12.2,
-      5.0,
-      1.21
-     ],
-     "traeyoung": [
-      12.2,
-      11.8,
-      1.34
-     ],
      "tremann": [
       13.5,
       1.2,
       1.06
      ],
-     "trejohnson": [
-      13.1,
-      7.2,
-      1.13
+     "bubcarrington": [
+      11.2,
+      3.4,
+      1.21
+     ],
+     "jadenbradley": [
+      19.8,
+      0.8,
+      2.0
+     ],
+     "jakobpoeltl": [
+      16.0,
+      8.7,
+      1.38
+     ],
+     "rjbarrett": [
+      20.6,
+      16.6,
+      1.2
+     ],
+     "jamisonbattle": [
+      15.0,
+      7.7,
+      1.33
      ],
      "collinmurrayboyles": [
       17.9,
@@ -90958,55 +90977,35 @@
       6.3,
       1.1
      ],
-     "rjbarrett": [
-      20.6,
-      16.6,
-      1.2
-     ],
-     "jadenbradley": [
-      19.8,
-      0.8,
-      2.0
-     ],
-     "natebittle": [
-      8.0,
-      3.3,
-      1.23
-     ],
-     "jamisonbattle": [
-      15.0,
-      7.7,
-      1.33
-     ],
      "jakobewalter": [
       15.1,
       9.1,
       1.17
-     ],
-     "jamalshead": [
-      15.1,
-      7.2,
-      1.1
-     ],
-     "jakobpoeltl": [
-      16.0,
-      8.7,
-      1.38
      ],
      "alijahmartin": [
       14.9,
       3.7,
       1.19
      ],
-     "kyleanderson": [
-      17.2,
-      1.7,
-      0.67
+     "jamalshead": [
+      15.1,
+      7.2,
+      1.1
      ],
      "malachismith": [
       5.8,
       2.4,
       1.06
+     ],
+     "natebittle": [
+      8.0,
+      3.3,
+      1.23
+     ],
+     "kyleanderson": [
+      17.2,
+      1.7,
+      0.67
      ]
     }
    },
@@ -91017,15 +91016,6 @@
      "Toronto Raptors",
      5.8
     ],
-    "marche": [
-     "Toronto Raptors",
-     7.5
-    ],
-    "q1": [
-     "Toronto Raptors",
-     57
-    ],
-    "plie": 18,
     "profite": {
      "Washington Wizards": [
       "Anthony Davis",
@@ -91286,35 +91276,7 @@
    "lignes": [],
    "sures": [],
    "toutes": [],
-   "ecartees": [
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées",
-    "Caleb Wilson : revient de blessure, 20 minutes jouées, 28 comptées"
-   ],
+   "ecartees": [],
    "tipoff_utc": "2026-12-31T01:00:00Z",
    "equipes": [
     "Boston Celtics",
@@ -91354,26 +91316,6 @@
      ],
      "manques": 5,
      "important": true
-    },
-    {
-     "joueur": "Jaylin Sellers",
-     "equipe": "Chicago Bulls",
-     "moy": [
-      6.6,
-      0.9,
-      2.0,
-      12.9
-     ],
-     "manques": 2,
-     "important": false,
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": "rapport de 30/12 01:30 PM ET",
-     "veille": "2026-12-30T18:30Z",
-     "change": {
-      "avant": "présent",
-      "quand": "2026-12-30T18:30Z"
-     }
     }
    ],
    "score_m20": [
@@ -91580,6 +91522,13 @@
      "stat": "rebonds",
      "ligne": 4.5,
      "chance": 76.9
+    },
+    {
+     "joueur": "Caleb Wilson",
+     "equipe": "Chicago Bulls",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 79.4
     }
    ],
    "fun": [
@@ -91800,125 +91749,120 @@
      "Drew Peterson": -3.0
     },
     "cran": {
-     "mikeconley": [
-      -15.2,
-      3.1,
-      1.73
-     ],
-     "samhauser": [
-      -10.4,
-      6.3,
-      1.17
-     ],
-     "jaysontatum": [
-      -7.7,
-      21.4,
-      1.28
-     ],
-     "baylorscheierman": [
-      -10.1,
-      6.2,
-      1.29
-     ],
-     "jordanwalsh": [
-      -10.8,
-      4.6,
-      1.41
-     ],
-     "mitchellrobinson": [
-      -7.2,
-      3.0,
-      1.72
-     ],
-     "derrickwhite": [
-      -7.5,
-      12.7,
-      1.18
-     ],
      "ronharper": [
       -11.1,
       2.6,
       1.16
-     ],
-     "neemiasqueta": [
-      -8.8,
-      7.7,
-      1.55
-     ],
-     "hugogonzalez": [
-      -10.4,
-      3.8,
-      1.05
-     ],
-     "chriscenac": [
-      -7.5,
-      2.5,
-      1.0
-     ],
-     "paulgeorge": [
-      -4.9,
-      15.1,
-      1.18
-     ],
-     "paytonpritchard": [
-      -5.8,
-      13.2,
-      1.12
      ],
      "lukagarza": [
       -9.2,
       4.0,
       1.3
      ],
-     "buddyhield": [
-      -9.4,
-      8.7,
+     "jordanwalsh": [
+      -10.8,
+      4.6,
       1.41
      ],
-     "trejones": [
-      -9.4,
-      9.9,
-      1.4
+     "paytonpritchard": [
+      -5.8,
+      13.2,
+      1.12
      ],
-     "calebwilson": [
-      4.9,
+     "jaysontatum": [
+      -7.7,
+      21.4,
+      1.28
+     ],
+     "paulgeorge": [
+      -4.9,
       15.1,
-      1.13
+      1.18
+     ],
+     "hugogonzalez": [
+      -10.4,
+      3.8,
+      1.05
+     ],
+     "mitchellrobinson": [
+      -7.2,
+      3.0,
+      1.72
+     ],
+     "samhauser": [
+      -10.4,
+      6.3,
+      1.17
+     ],
+     "baylorscheierman": [
+      -10.1,
+      6.2,
+      1.29
+     ],
+     "derrickwhite": [
+      -7.5,
+      12.7,
+      1.18
+     ],
+     "chriscenac": [
+      -7.5,
+      2.5,
+      1.0
+     ],
+     "neemiasqueta": [
+      -8.8,
+      7.7,
+      1.55
+     ],
+     "mikeconley": [
+      -15.2,
+      3.1,
+      1.73
+     ],
+     "joshgiddey": [
+      -8.6,
+      10.3,
+      1.03
      ],
      "leonardmiller": [
       0.3,
       4.9,
       1.24
      ],
-     "jaylinsellers": [
-      0.3,
-      5.2,
-      1.26
-     ],
-     "dailynswain": [
-      -6.4,
-      3.0,
-      1.1
-     ],
      "matasbuzelis": [
       -9.4,
       12.3,
       1.36
-     ],
-     "noaessengue": [
-      -11.2,
-      4.8,
-      1.28
      ],
      "jordanhawkins": [
       -8.4,
       5.8,
       1.15
      ],
-     "joshgiddey": [
-      -8.6,
-      10.3,
-      1.03
+     "nicclaxton": [
+      -8.7,
+      5.6,
+      1.6
+     ],
+     "trejones": [
+      -9.4,
+      9.9,
+      1.4
+     ],
+     "zachcollins": [
+      -4.4,
+      3.6,
+      1.08
+     ],
+     "isaacokoro": [
+      -9.4,
+      6.3,
+      1.36
+     ],
+     "normanpowell": [
+      0.7,
+      15.4,
+      1.37
      ],
      "patrickwilliams": [
       -10.3,
@@ -91930,25 +91874,30 @@
       1.4,
       2.0
      ],
-     "isaacokoro": [
+     "calebwilson": [
+      4.9,
+      15.1,
+      1.13
+     ],
+     "buddyhield": [
       -9.4,
-      6.3,
-      1.36
+      8.7,
+      1.41
      ],
-     "nicclaxton": [
-      -8.7,
-      5.6,
-      1.6
+     "dailynswain": [
+      -6.4,
+      3.0,
+      1.1
      ],
-     "zachcollins": [
-      -4.4,
-      3.6,
-      1.08
+     "noaessengue": [
+      -11.2,
+      4.8,
+      1.28
      ],
-     "normanpowell": [
-      0.7,
-      15.4,
-      1.37
+     "jaylinsellers": [
+      0.3,
+      5.2,
+      1.26
      ]
     }
    },
@@ -91978,23 +91927,8 @@
     "Baylor Scheierman": [
      14,
      "remplaçant, temps de jeu irrégulier"
-    ],
-    "Caleb Wilson": [
-     26,
-     "titulaire d'habitude, annoncé sur le banc"
     ]
    },
-   "jalons": [
-    {
-     "joueur": "Nic Claxton",
-     "equipe": "Chicago Bulls",
-     "stat": "reb",
-     "total": 2997,
-     "but": 3000,
-     "manque": 3,
-     "moyenne": 5.5
-    }
-   ],
    "profite": {
     "Matas Buzelis": [
      [
@@ -92059,282 +91993,7 @@
      ]
     ]
    },
-   "gains": [
-    [
-     "Nic Claxton",
-     "Chicago Bulls",
-     {
-      "pts": [
-       null,
-       9.4
-      ],
-      "reb": [
-       null,
-       6.4
-      ]
-     },
-     [
-      [
-       "pts",
-       7.8,
-       11.9,
-       7,
-       "Jalen Smith",
-       11.1,
-       9.4
-      ],
-      [
-       "reb",
-       4.5,
-       8.0,
-       7,
-       "Jalen Smith",
-       7.3,
-       6.4
-      ]
-     ],
-     0,
-     {
-      "reb": [
-       4.5,
-       72
-      ],
-      "pts": [
-       4.5,
-       84
-      ]
-     }
-    ],
-    [
-     "Matas Buzelis",
-     "Chicago Bulls",
-     {},
-     [
-      [
-       "reb",
-       4.5,
-       6.4,
-       8,
-       "Jalen Smith",
-       6.0,
-       5.1
-      ]
-     ],
-     0,
-     {
-      "reb": [
-       2.5,
-       83
-      ]
-     }
-    ],
-    [
-     "Patrick Williams",
-     "Chicago Bulls",
-     {},
-     [
-      [
-       "pts",
-       5.7,
-       9.0,
-       6,
-       "Jalen Smith",
-       8.3,
-       5.1
-      ]
-     ],
-     1,
-     {
-      "pts": null
-     }
-    ]
-   ],
-   "pertes": [
-    [
-     "Caleb Wilson",
-     "Chicago Bulls",
-     {
-      "pts": [
-       14.0,
-       12.9
-      ],
-      "reb": [
-       5.9,
-       5.0
-      ],
-      "tp": [
-       1.6,
-       1.4
-      ]
-     },
-     {
-      "pts": [
-       4.5,
-       86
-      ],
-      "reb": [
-       2.5,
-       79
-      ],
-      "tp": [
-       0.5,
-       72
-      ]
-     }
-    ],
-    [
-     "Buddy Hield",
-     "Chicago Bulls",
-     {
-      "pts": [
-       10.3,
-       9.6
-      ],
-      "reb": [
-       3.6,
-       3.2
-      ],
-      "tp": [
-       2.4,
-       2.2
-      ]
-     },
-     {
-      "pts": null,
-      "reb": null,
-      "tp": [
-       0.5,
-       82
-      ]
-     }
-    ],
-    [
-     "Tre Jones",
-     "Chicago Bulls",
-     {
-      "pts": [
-       13.8,
-       13.0
-      ],
-      "reb": [
-       3.0,
-       2.5
-      ]
-     },
-     {
-      "pts": [
-       4.5,
-       92
-      ],
-      "reb": null
-     }
-    ],
-    [
-     "Josh Giddey",
-     "Chicago Bulls",
-     {
-      "pts": [
-       11.5,
-       11.0
-      ],
-      "reb": [
-       8.3,
-       7.7
-      ]
-     },
-     {
-      "pts": [
-       4.5,
-       86
-      ],
-      "reb": [
-       4.5,
-       77
-      ]
-     }
-    ],
-    [
-     "Matas Buzelis",
-     "Chicago Bulls",
-     {
-      "pts": [
-       15.3,
-       14.8
-      ],
-      "reb": [
-       5.5,
-       5.1
-      ]
-     },
-     {
-      "pts": [
-       9.5,
-       77
-      ],
-      "reb": [
-       2.5,
-       83
-      ]
-     }
-    ],
-    [
-     "Norman Powell",
-     "Chicago Bulls",
-     {
-      "pts": [
-       20.4,
-       19.8
-      ],
-      "reb": [
-       2.6,
-       2.3
-      ]
-     },
-     {
-      "pts": [
-       9.5,
-       88
-      ],
-      "reb": null
-     }
-    ]
-   ],
-   "raisons": {
-    "Chicago Bulls": [
-     [
-      "Jalen Smith",
-      "absent",
-      10.8,
-      7.3,
-      2.8,
-      1.8
-     ],
-     [
-      "Jaylin Sellers",
-      "absent",
-      6.6,
-      0.9,
-      2.0,
-      1.4
-     ],
-     [
-      "Nic Claxton",
-      "revient",
-      9.4,
-      6.4,
-      1.7,
-      0.0
-     ],
-     [
-      "Zach Collins",
-      "revient",
-      3.6,
-      2.8,
-      1.2,
-      0.7
-     ]
-    ]
-   },
+   "rien": 1,
    "infos": [
     {
      "joueur": "Devin Carter",
@@ -92400,8 +92059,7 @@
      "etat": "revient",
      "motif": "",
      "source": "rapport NBA, RotoWire",
-     "quand": "2026-12-30T23:39Z",
-     "cinq": 1
+     "quand": "2026-12-30T23:39Z"
     },
     {
      "joueur": "Zach Collins",
@@ -92409,8 +92067,1933 @@
      "etat": "revient",
      "motif": "",
      "source": "rapport NBA",
-     "quand": "2026-12-30T23:39Z",
-     "cinq": 0
+     "quand": "2026-12-30T23:39Z"
+    }
+   ]
+  },
+  {
+   "match": "NYK@UTA",
+   "lignes": [],
+   "sures": [
+    {
+     "joueur": "Karl-Anthony Towns",
+     "equipe": "New York Knicks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 6.5,
+     "cote": null,
+     "chance": 96.6,
+     "cote_mini": 1.04,
+     "ev": null,
+     "moyenne": 13.39,
+     "minutes": 34.3,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 18,
+     "postes_ok": false,
+     "defense": [
+      17,
+      16,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "forme5": 14.6,
+     "moy20": 13.15,
+     "min20": 34.2,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 81.2,
+      "cote_mini": 1.23,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Josh Hart",
+     "equipe": "New York Knicks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 95.3,
+     "cote_mini": 1.05,
+     "ev": null,
+     "moyenne": 6.84,
+     "minutes": 33.1,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 17,
+     "postes_ok": false,
+     "defense": [
+      17,
+      16,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "forme5": 8.6,
+     "moy20": 6.65,
+     "min20": 32.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 81.9,
+      "cote_mini": 1.22,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Jalen Brunson",
+     "equipe": "New York Knicks",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 14.5,
+     "cote": null,
+     "chance": 94.0,
+     "cote_mini": 1.06,
+     "ev": null,
+     "moyenne": 26.15,
+     "minutes": 37.4,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 29,
+     "postes_ok": false,
+     "defense": [
+      29,
+      18,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "forme5": 28.2,
+     "moy20": 25.6,
+     "min20": 36.5,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 19.5,
+      "cote": null,
+      "chance": 82.4,
+      "cote_mini": 1.21,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Lauri Markkanen",
+     "equipe": "Utah Jazz",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 94.0,
+     "cote_mini": 1.06,
+     "ev": null,
+     "moyenne": 6.97,
+     "minutes": 32.4,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 23,
+     "postes_ok": false,
+     "defense": [
+      9,
+      23,
+      10
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "forme5": 6.0,
+     "moy20": 6.1,
+     "min20": 30.8,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 77.8,
+      "cote_mini": 1.29,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "OG Anunoby",
+     "equipe": "New York Knicks",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 87.8,
+     "cote_mini": 1.14,
+     "ev": null,
+     "moyenne": 2.06,
+     "minutes": 32.3,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 22,
+     "postes_ok": false,
+     "defense": [
+      18,
+      22,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "forme5": 1.6,
+     "moy20": 2.25,
+     "min20": 33.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 65.8,
+      "cote_mini": 1.52,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Jalen Brunson",
+     "equipe": "New York Knicks",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 87.4,
+     "cote_mini": 1.14,
+     "ev": null,
+     "moyenne": 2.13,
+     "minutes": 37.4,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 18,
+     "postes_ok": false,
+     "defense": [
+      18,
+      22,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "forme5": 1.4,
+     "moy20": 2.15,
+     "min20": 36.5,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 62.0,
+      "cote_mini": 1.61,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Lauri Markkanen",
+     "equipe": "Utah Jazz",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 1.5,
+     "cote": null,
+     "chance": 86.7,
+     "cote_mini": 1.15,
+     "ev": null,
+     "moyenne": 3.45,
+     "minutes": 32.4,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 26,
+     "postes_ok": true,
+     "defense": [
+      14,
+      26,
+      26
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "forme5": 4.4,
+     "moy20": 3.3,
+     "min20": 30.8,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 2.5,
+      "cote": null,
+      "chance": 71.9,
+      "cote_mini": 1.39,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Jaren Jackson Jr.",
+     "equipe": "Utah Jazz",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 86.6,
+     "cote_mini": 1.15,
+     "ev": null,
+     "moyenne": 5.6,
+     "minutes": 20.9,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 23,
+     "postes_ok": false,
+     "defense": [
+      9,
+      23,
+      10
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "forme5": 5.0,
+     "moy20": 5.35,
+     "min20": 25.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 58.2,
+      "cote_mini": 1.72,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "OG Anunoby",
+     "equipe": "New York Knicks",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 85.5,
+     "cote_mini": 1.17,
+     "ev": null,
+     "moyenne": 15.1,
+     "minutes": 32.3,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 18,
+     "postes_ok": false,
+     "defense": [
+      29,
+      18,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "forme5": 11.8,
+     "moy20": 15.55,
+     "min20": 33.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 59.7,
+      "cote_mini": 1.68,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Mikal Bridges",
+     "equipe": "New York Knicks",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 85.0,
+     "cote_mini": 1.18,
+     "ev": null,
+     "moyenne": 2.2,
+     "minutes": 36.0,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 18,
+     "postes_ok": false,
+     "defense": [
+      18,
+      22,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "forme5": 3.2,
+     "moy20": 2.3,
+     "min20": 34.2,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 59.5,
+      "cote_mini": 1.68,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "OG Anunoby",
+     "equipe": "New York Knicks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 84.6,
+     "cote_mini": 1.18,
+     "ev": null,
+     "moyenne": 5.44,
+     "minutes": 32.3,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 16,
+     "postes_ok": false,
+     "defense": [
+      17,
+      16,
+      18
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "orange"
+     ],
+     "forme5": 3.8,
+     "moy20": 5.3,
+     "min20": 33.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 57.0,
+      "cote_mini": 1.75,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Brice Sensabaugh",
+     "equipe": "Utah Jazz",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 81.3,
+     "cote_mini": 1.23,
+     "ev": null,
+     "moyenne": 10.53,
+     "minutes": 23.0,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 21,
+     "postes_ok": false,
+     "defense": [
+      2,
+      21,
+      10
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "forme5": 8.8,
+     "moy20": 14.0,
+     "min20": 23.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 55.7,
+      "cote_mini": 1.8,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Landry Shamet",
+     "equipe": "New York Knicks",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 79.9,
+     "cote_mini": 1.25,
+     "ev": null,
+     "moyenne": 1.82,
+     "minutes": 30.3,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 18,
+     "postes_ok": false,
+     "defense": [
+      18,
+      22,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "forme5": 3.2,
+     "moy20": 2.7,
+     "min20": 29.6,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 51.9,
+      "cote_mini": 1.93,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Brice Sensabaugh",
+     "equipe": "Utah Jazz",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 79.6,
+     "cote_mini": 1.26,
+     "ev": null,
+     "moyenne": 1.65,
+     "minutes": 23.0,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 26,
+     "postes_ok": true,
+     "defense": [
+      14,
+      26,
+      26
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "forme5": 1.4,
+     "moy20": 2.3,
+     "min20": 23.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 54.6,
+      "cote_mini": 1.83,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Josh Hart",
+     "equipe": "New York Knicks",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 79.4,
+     "cote_mini": 1.26,
+     "ev": null,
+     "moyenne": 8.5,
+     "minutes": 33.1,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 29,
+     "postes_ok": false,
+     "defense": [
+      29,
+      18,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "forme5": 9.0,
+     "moy20": 8.25,
+     "min20": 32.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 48.7,
+      "cote_mini": 2.05,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Josh Hart",
+     "equipe": "New York Knicks",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 78.0,
+     "cote_mini": 1.28,
+     "ev": null,
+     "moyenne": 1.58,
+     "minutes": 33.1,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 18,
+     "postes_ok": false,
+     "defense": [
+      18,
+      22,
+      12
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "forme5": 1.6,
+     "moy20": 1.4,
+     "min20": 32.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 47.8,
+      "cote_mini": 2.09,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Mikal Bridges",
+     "equipe": "New York Knicks",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 75.6,
+     "cote_mini": 1.32,
+     "ev": null,
+     "moyenne": 13.95,
+     "minutes": 36.0,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 29,
+     "postes_ok": false,
+     "defense": [
+      29,
+      18,
+      13
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "orange"
+     ],
+     "forme5": 17.2,
+     "moy20": 14.85,
+     "min20": 34.2,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 45.1,
+      "cote_mini": 2.22,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Lauri Markkanen",
+     "equipe": "Utah Jazz",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 14.5,
+     "cote": null,
+     "chance": 75.0,
+     "cote_mini": 1.33,
+     "ev": null,
+     "moyenne": 18.38,
+     "minutes": 32.4,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 21,
+     "postes_ok": false,
+     "defense": [
+      2,
+      21,
+      10
+     ],
+     "couleurs": [
+      "rouge",
+      "vert",
+      "rouge"
+     ],
+     "forme5": 21.4,
+     "moy20": 18.95,
+     "min20": 30.8,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 19.5,
+      "cote": null,
+      "chance": 54.5,
+      "cote_mini": 1.83,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    }
+   ],
+   "toutes": [],
+   "ecartees": [],
+   "tipoff_utc": "2026-12-31T02:00:00Z",
+   "equipes": [
+    "New York Knicks",
+    "Utah Jazz"
+   ],
+   "absents": [
+    {
+     "joueur": "Miles McBride",
+     "equipe": "New York Knicks",
+     "statut": "out",
+     "source": "ESPN",
+     "detail": "McBride (groin) is out for Wednesday's game against the Jazz.",
+     "moy": [
+      6.8,
+      1.8,
+      1.0,
+      18.2
+     ],
+     "manques": 8,
+     "important": false
+    },
+    {
+     "joueur": "Mohamed Diawara",
+     "equipe": "New York Knicks",
+     "statut": "out",
+     "source": "ESPN",
+     "detail": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz.",
+     "moy": [
+      2.8,
+      1.8,
+      1.1,
+      10.2
+     ],
+     "manques": 6,
+     "important": false
+    },
+    {
+     "joueur": "Tyler Nickel",
+     "equipe": "New York Knicks",
+     "statut": "incertain",
+     "source": "ESPN",
+     "detail": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to th",
+     "moy": [
+      1.2,
+      0.0,
+      0.0,
+      4.2
+     ],
+     "manques": 5,
+     "important": false
+    },
+    {
+     "joueur": "Darryn Peterson",
+     "equipe": "Utah Jazz",
+     "statut": "out",
+     "source": "ESPN",
+     "detail": "Peterson (adductor) will be re-evaluated in one week.",
+     "moy": [
+      16.4,
+      3.9,
+      4.2,
+      30.8
+     ],
+     "manques": 6,
+     "important": true
+    },
+    {
+     "joueur": "Josh Green",
+     "equipe": "Utah Jazz",
+     "statut": "out",
+     "source": "ESPN",
+     "detail": "Green (ankle) was cleared to return to practice Saturday.",
+     "moy": [
+      4.4,
+      1.8,
+      0.9,
+      19.9
+     ],
+     "manques": 11,
+     "important": false
+    },
+    {
+     "joueur": "Jusuf Nurkic",
+     "equipe": "Utah Jazz",
+     "statut": "out",
+     "source": "ESPN",
+     "detail": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks.",
+     "moy": [
+      8.9,
+      9.6,
+      6.8,
+      24.1
+     ],
+     "manques": 2,
+     "important": true
+    },
+    {
+     "joueur": "Jaxson Hayes",
+     "equipe": "Utah Jazz",
+     "statut": "out",
+     "source": "rapport NBA",
+     "detail": "Hayes (left knee tendinitis) is questionable for Wednesday's game against the Knicks.",
+     "moy": [
+      10.4,
+      6.2,
+      1.6,
+      22.4
+     ],
+     "manques": 0,
+     "important": false,
+     "change": {
+      "avant": "out",
+      "quand": "2026-12-31T01:01Z"
+     },
+     "veille": "2026-12-31T01:00Z"
+    }
+   ],
+   "score_m20": [
+    114.7,
+    108.5
+   ],
+   "releve": {
+    "home_win": 0.458,
+    "prevues": {
+     "Jordan Clarkson": 10.6,
+     "Josh Hart": 34.0,
+     "Karl-Anthony Towns": 35.0,
+     "Mikal Bridges": 34.0,
+     "Landry Shamet": 25.3,
+     "Jalen Brunson": 37.6,
+     "OG Anunoby": 33.5,
+     "Jose Alvarado": 13.4,
+     "James Wiseman": 9.2,
+     "Tyler Kolek": 4.4,
+     "Pacome Dadiet": 6.7,
+     "Svi Mykhailiuk": 27.5,
+     "Josh Okogie": 15.2,
+     "Lauri Markkanen": 35.0,
+     "Jaren Jackson Jr.": 23.7,
+     "Cam Thomas": 22.1,
+     "Keyonte George": 36.2,
+     "Isaiah Collier": 15.2,
+     "Kyle Filipowski": 9.5,
+     "Ace Bailey": 33.1,
+     "Brice Sensabaugh": 19.8
+    }
+   },
+   "handicap": "NY -5.5",
+   "fun2": [
+    {
+     "joueur": "Josh Hart",
+     "equipe": "New York Knicks",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 79.4
+    },
+    {
+     "joueur": "Josh Hart",
+     "equipe": "New York Knicks",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 95.3
+    },
+    {
+     "joueur": "Josh Hart",
+     "equipe": "New York Knicks",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 81.9
+    },
+    {
+     "joueur": "Josh Hart",
+     "equipe": "New York Knicks",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 85.7
+    },
+    {
+     "joueur": "Josh Hart",
+     "equipe": "New York Knicks",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 78.0
+    },
+    {
+     "joueur": "Karl-Anthony Towns",
+     "equipe": "New York Knicks",
+     "stat": "pts",
+     "ligne": 14.5,
+     "chance": 81.7
+    },
+    {
+     "joueur": "Karl-Anthony Towns",
+     "equipe": "New York Knicks",
+     "stat": "rebonds",
+     "ligne": 6.5,
+     "chance": 96.6
+    },
+    {
+     "joueur": "Karl-Anthony Towns",
+     "equipe": "New York Knicks",
+     "stat": "rebonds",
+     "ligne": 9.5,
+     "chance": 81.2
+    },
+    {
+     "joueur": "Karl-Anthony Towns",
+     "equipe": "New York Knicks",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.5
+    },
+    {
+     "joueur": "Mikal Bridges",
+     "equipe": "New York Knicks",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 75.6
+    },
+    {
+     "joueur": "Mikal Bridges",
+     "equipe": "New York Knicks",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 85.0
+    },
+    {
+     "joueur": "Landry Shamet",
+     "equipe": "New York Knicks",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.9
+    },
+    {
+     "joueur": "Jalen Brunson",
+     "equipe": "New York Knicks",
+     "stat": "pts",
+     "ligne": 14.5,
+     "chance": 94.0
+    },
+    {
+     "joueur": "Jalen Brunson",
+     "equipe": "New York Knicks",
+     "stat": "pts",
+     "ligne": 19.5,
+     "chance": 82.4
+    },
+    {
+     "joueur": "Jalen Brunson",
+     "equipe": "New York Knicks",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 93.4
+    },
+    {
+     "joueur": "Jalen Brunson",
+     "equipe": "New York Knicks",
+     "stat": "passes",
+     "ligne": 4.5,
+     "chance": 75.7
+    },
+    {
+     "joueur": "Jalen Brunson",
+     "equipe": "New York Knicks",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 87.4
+    },
+    {
+     "joueur": "OG Anunoby",
+     "equipe": "New York Knicks",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 85.5
+    },
+    {
+     "joueur": "OG Anunoby",
+     "equipe": "New York Knicks",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 84.6
+    },
+    {
+     "joueur": "OG Anunoby",
+     "equipe": "New York Knicks",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 87.8
+    },
+    {
+     "joueur": "Svi Mykhailiuk",
+     "equipe": "Utah Jazz",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 85.6
+    },
+    {
+     "joueur": "Lauri Markkanen",
+     "equipe": "Utah Jazz",
+     "stat": "pts",
+     "ligne": 14.5,
+     "chance": 75.0
+    },
+    {
+     "joueur": "Lauri Markkanen",
+     "equipe": "Utah Jazz",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 94.0
+    },
+    {
+     "joueur": "Lauri Markkanen",
+     "equipe": "Utah Jazz",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 77.8
+    },
+    {
+     "joueur": "Lauri Markkanen",
+     "equipe": "Utah Jazz",
+     "stat": "trois-points",
+     "ligne": 1.5,
+     "chance": 86.7
+    },
+    {
+     "joueur": "Jaren Jackson Jr.",
+     "equipe": "Utah Jazz",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 86.6
+    },
+    {
+     "joueur": "Keyonte George",
+     "equipe": "Utah Jazz",
+     "stat": "pts",
+     "ligne": 14.5,
+     "chance": 78.6
+    },
+    {
+     "joueur": "Keyonte George",
+     "equipe": "Utah Jazz",
+     "stat": "passes",
+     "ligne": 4.5,
+     "chance": 91.8
+    },
+    {
+     "joueur": "Keyonte George",
+     "equipe": "Utah Jazz",
+     "stat": "passes",
+     "ligne": 6.5,
+     "chance": 78.6
+    },
+    {
+     "joueur": "Keyonte George",
+     "equipe": "Utah Jazz",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 87.7
+    },
+    {
+     "joueur": "Ace Bailey",
+     "equipe": "Utah Jazz",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 81.3
+    },
+    {
+     "joueur": "Ace Bailey",
+     "equipe": "Utah Jazz",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 88.8
+    },
+    {
+     "joueur": "Ace Bailey",
+     "equipe": "Utah Jazz",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 85.0
+    },
+    {
+     "joueur": "Brice Sensabaugh",
+     "equipe": "Utah Jazz",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 81.3
+    },
+    {
+     "joueur": "Brice Sensabaugh",
+     "equipe": "Utah Jazz",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.6
+    }
+   ],
+   "fun": [
+    {
+     "joueur": "Keyonte George",
+     "equipe": "Utah Jazz",
+     "stat": "passes",
+     "ligne": 4.5,
+     "chance": 91.8
+    },
+    {
+     "joueur": "Ace Bailey",
+     "equipe": "Utah Jazz",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 88.8
+    },
+    {
+     "joueur": "OG Anunoby",
+     "equipe": "New York Knicks",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 87.8
+    },
+    {
+     "joueur": "Keyonte George",
+     "equipe": "Utah Jazz",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 87.7
+    },
+    {
+     "joueur": "Jalen Brunson",
+     "equipe": "New York Knicks",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 87.4
+    },
+    {
+     "joueur": "Lauri Markkanen",
+     "equipe": "Utah Jazz",
+     "stat": "trois-points",
+     "ligne": 1.5,
+     "chance": 86.7
+    },
+    {
+     "joueur": "Jaren Jackson Jr.",
+     "equipe": "Utah Jazz",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 86.6
+    },
+    {
+     "joueur": "Josh Hart",
+     "equipe": "New York Knicks",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 85.7
+    },
+    {
+     "joueur": "Svi Mykhailiuk",
+     "equipe": "Utah Jazz",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 85.6
+    },
+    {
+     "joueur": "OG Anunoby",
+     "equipe": "New York Knicks",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 85.5
+    }
+   ],
+   "pm": [
+    {
+     "sens": "moins de",
+     "ligne_moy": 2.5,
+     "chance_moy": 66.2,
+     "ligne70": 4.5,
+     "chance70": 93.3,
+     "joueur": "Ace Bailey",
+     "equipe": "Utah Jazz",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 1.89,
+     "minutes": 30.9,
+     "defense": [
+      9,
+      10,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 1.5,
+     "chance_moy": 60.3,
+     "ligne70": 0.5,
+     "chance70": 85.0,
+     "joueur": "Ace Bailey",
+     "equipe": "Utah Jazz",
+     "stat": "trois-points",
+     "poste": "G",
+     "moyenne": 1.91,
+     "minutes": 30.9,
+     "defense": [
+      14,
+      26,
+      26
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 1.5,
+     "chance_moy": 54.6,
+     "ligne70": 0.5,
+     "chance70": 79.6,
+     "joueur": "Brice Sensabaugh",
+     "equipe": "Utah Jazz",
+     "stat": "trois-points",
+     "poste": "F",
+     "moyenne": 1.65,
+     "minutes": 23.0,
+     "defense": [
+      14,
+      26,
+      26
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 2.5,
+     "chance_moy": 68.6,
+     "ligne70": 4.5,
+     "chance70": 93.2,
+     "joueur": "Jaren Jackson Jr.",
+     "equipe": "Utah Jazz",
+     "stat": "passes",
+     "poste": "F",
+     "moyenne": 2.03,
+     "minutes": 20.9,
+     "defense": [
+      9,
+      10,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 6.5,
+     "chance_moy": 21.4,
+     "ligne70": 12.5,
+     "chance70": 86.4,
+     "joueur": "Keyonte George",
+     "equipe": "Utah Jazz",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 7.96,
+     "minutes": 34.3,
+     "defense": [
+      9,
+      10,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 2.5,
+     "chance_moy": 42.1,
+     "ligne70": 0.5,
+     "chance70": 87.7,
+     "joueur": "Keyonte George",
+     "equipe": "Utah Jazz",
+     "stat": "trois-points",
+     "poste": "G",
+     "moyenne": 2.12,
+     "minutes": 34.3,
+     "defense": [
+      14,
+      26,
+      26
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 2.5,
+     "chance_moy": 64.6,
+     "ligne70": 4.5,
+     "chance70": 91.4,
+     "joueur": "Lauri Markkanen",
+     "equipe": "Utah Jazz",
+     "stat": "passes",
+     "poste": "F",
+     "moyenne": 1.94,
+     "minutes": 32.4,
+     "defense": [
+      9,
+      10,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 3.5,
+     "chance_moy": 44.6,
+     "ligne70": 2.5,
+     "chance70": 71.9,
+     "joueur": "Lauri Markkanen",
+     "equipe": "Utah Jazz",
+     "stat": "trois-points",
+     "poste": "F",
+     "moyenne": 3.45,
+     "minutes": 32.4,
+     "defense": [
+      14,
+      26,
+      26
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 2.5,
+     "chance_moy": 67.3,
+     "ligne70": 4.5,
+     "chance70": 93.0,
+     "joueur": "Svi Mykhailiuk",
+     "equipe": "Utah Jazz",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 2.0,
+     "minutes": 22.8,
+     "defense": [
+      9,
+      10,
+      14
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "orange"
+     ]
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 1.5,
+     "chance_moy": 62.4,
+     "ligne70": 0.5,
+     "chance70": 85.6,
+     "joueur": "Svi Mykhailiuk",
+     "equipe": "Utah Jazz",
+     "stat": "trois-points",
+     "poste": "G",
+     "moyenne": 1.74,
+     "minutes": 22.8,
+     "defense": [
+      14,
+      26,
+      26
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "vert"
+     ]
+    }
+   ],
+   "aide": {
+    "star": {
+     "New York Knicks": "Jalen Brunson",
+     "Utah Jazz": "Keyonte George"
+    },
+    "min5": {
+     "Josh Hart": 3.1,
+     "Mikal Bridges": 2.8,
+     "Andre Drummond": -3.4,
+     "Jose Alvarado": 7.1,
+     "Miles McBride": 2.4,
+     "Tyler Kolek": -1.7,
+     "Mohamed Diawara": 3.8,
+     "Dalton Knecht": 3.0,
+     "Lauri Markkanen": 4.6,
+     "Jaren Jackson Jr.": -5.1,
+     "Darryn Peterson": -1.8,
+     "Kyle Filipowski": -1.9,
+     "Brice Sensabaugh": -4.9,
+     "Isaiah Collier": -2.2,
+     "Ace Bailey": 1.6,
+     "Mo Bamba": -8.5,
+     "Jusuf Nurkic": -2.9,
+     "Cam Thomas": 3.3
+    },
+    "cran": {
+     "jalenbrunson": [
+      -4.1,
+      21.2,
+      1.21
+     ],
+     "andredrummond": [
+      -0.6,
+      3.0,
+      1.0
+     ],
+     "jameswiseman": [
+      -5.2,
+      2.4,
+      1.44
+     ],
+     "oganunoby": [
+      -2.0,
+      11.8,
+      1.31
+     ],
+     "jordanclarkson": [
+      2.3,
+      4.1,
+      1.16
+     ],
+     "mikalbridges": [
+      -5.8,
+      13.0,
+      1.14
+     ],
+     "joshhart": [
+      -5.0,
+      7.8,
+      1.06
+     ],
+     "pacomedadiet": [
+      -6.6,
+      3.4,
+      1.07
+     ],
+     "tylerkolek": [
+      -4.3,
+      3.9,
+      1.12
+     ],
+     "daltonknecht": [
+      -7.1,
+      2.6,
+      1.0
+     ],
+     "landryshamet": [
+      -2.7,
+      8.4,
+      1.45
+     ],
+     "karlanthonytowns": [
+      -3.8,
+      13.4,
+      1.59
+     ],
+     "josealvarado": [
+      -6.0,
+      4.0,
+      1.32
+     ],
+     "kylefilipowski": [
+      3.7,
+      3.7,
+      1.15
+     ],
+     "acebailey": [
+      -2.1,
+      12.2,
+      1.27
+     ],
+     "keyontegeorge": [
+      -2.1,
+      15.1,
+      1.31
+     ],
+     "jaxsonhayes": [
+      -1.6,
+      5.7,
+      1.83
+     ],
+     "mobamba": [
+      5.3,
+      4.3,
+      1.61
+     ],
+     "camthomas": [
+      -1.9,
+      8.2,
+      1.37
+     ],
+     "bricesensabaugh": [
+      -2.1,
+      10.4,
+      1.34
+     ],
+     "laurimarkkanen": [
+      7.3,
+      13.5,
+      1.37
+     ],
+     "joshokogie": [
+      -2.1,
+      3.5,
+      0.94
+     ],
+     "svimykhailiuk": [
+      -0.7,
+      6.2,
+      1.3
+     ],
+     "isaiahcollier": [
+      6.7,
+      4.3,
+      1.44
+     ],
+     "jarenjackson": [
+      4.0,
+      10.5,
+      1.28
+     ],
+     "tonybradley": [
+      4.1,
+      1.6,
+      1.29
+     ]
+    }
+   },
+   "physio": {
+    "total": 223,
+    "moyenne": 225,
+    "ecart": [
+     "New York Knicks",
+     6.2
+    ],
+    "marche": [
+     "New York Knicks",
+     5.5
+    ],
+    "q1": [
+     "New York Knicks",
+     53
+    ],
+    "plie": 18,
+    "profite": {
+     "Utah Jazz": [
+      "Lauri Markkanen",
+      "Jaren Jackson Jr."
+     ]
+    }
+   },
+   "risque": {
+    "Brice Sensabaugh": [
+     18,
+     "10 min au dernier match au lieu de 23"
+    ]
+   },
+   "jalons": [
+    {
+     "joueur": "Jaren Jackson Jr.",
+     "equipe": "Utah Jazz",
+     "stat": "3 pts",
+     "total": 799,
+     "but": 800,
+     "manque": 1,
+     "moyenne": 1.0
+    }
+   ],
+   "gains": [
+    [
+     "Landry Shamet",
+     "New York Knicks",
+     {
+      "pts": [
+       null,
+       8.6
+      ],
+      "tp": [
+       null,
+       1.8
+      ]
+     },
+     [],
+     0,
+     {
+      "tp": [
+       0.5,
+       80
+      ],
+      "pts": [
+       4.5,
+       73
+      ]
+     }
+    ],
+    [
+     "Brice Sensabaugh",
+     "Utah Jazz",
+     {
+      "pts": [
+       9.8,
+       10.5
+      ],
+      "reb": [
+       3.7,
+       4.1
+      ]
+     },
+     [],
+     0,
+     {
+      "reb": null,
+      "pts": [
+       4.5,
+       81
+      ]
+     }
+    ],
+    [
+     "Jaren Jackson Jr.",
+     "Utah Jazz",
+     {
+      "pts": [
+       12.8,
+       13.4
+      ],
+      "reb": [
+       5.2,
+       5.6
+      ]
+     },
+     [],
+     0,
+     {
+      "reb": [
+       2.5,
+       87
+      ],
+      "pts": [
+       9.5,
+       74
+      ]
+     }
+    ],
+    [
+     "Lauri Markkanen",
+     "Utah Jazz",
+     {
+      "reb": [
+       6.5,
+       7.0
+      ]
+     },
+     [],
+     0,
+     {
+      "reb": [
+       4.5,
+       78
+      ]
+     }
+    ],
+    [
+     "Ace Bailey",
+     "Utah Jazz",
+     {
+      "reb": [
+       5.5,
+       5.9
+      ]
+     },
+     [],
+     0,
+     {
+      "reb": [
+       2.5,
+       89
+      ]
+     }
+    ],
+    [
+     "Svi Mykhailiuk",
+     "Utah Jazz",
+     {
+      "pts": [
+       7.1,
+       7.7
+      ]
+     },
+     [],
+     0,
+     {
+      "pts": [
+       4.5,
+       73
+      ]
+     }
+    ],
+    [
+     "Kyle Filipowski",
+     "Utah Jazz",
+     {
+      "reb": [
+       3.3,
+       4.0
+      ]
+     },
+     [],
+     1,
+     {
+      "reb": null
+     }
+    ]
+   ],
+   "pertes": [
+    [
+     "James Wiseman",
+     "New York Knicks",
+     {
+      "pts": [
+       3.1,
+       2.2
+      ],
+      "reb": [
+       3.8,
+       3.4
+      ]
+     },
+     {
+      "pts": null,
+      "reb": null
+     }
+    ],
+    [
+     "Josh Hart",
+     "New York Knicks",
+     {
+      "pts": [
+       9.1,
+       8.5
+      ]
+     },
+     {
+      "pts": [
+       4.5,
+       79
+      ]
+     }
+    ],
+    [
+     "Mikal Bridges",
+     "New York Knicks",
+     {
+      "pts": [
+       14.5,
+       13.9
+      ]
+     },
+     {
+      "pts": [
+       9.5,
+       76
+      ]
+     }
+    ],
+    [
+     "OG Anunoby",
+     "New York Knicks",
+     {
+      "pts": [
+       15.5,
+       15.1
+      ]
+     },
+     {
+      "pts": [
+       9.5,
+       86
+      ]
+     }
+    ]
+   ],
+   "raisons": {
+    "New York Knicks": [
+     [
+      "Landry Shamet",
+      "revient",
+      8.6,
+      2.4,
+      1.7,
+      1.8
+     ]
+    ],
+    "Utah Jazz": [
+     [
+      "Jaxson Hayes",
+      "absent",
+      11.3,
+      5.3,
+      1.9,
+      0.0
+     ]
+    ]
+   },
+   "infos": [
+    {
+     "joueur": "Jaxson Hayes",
+     "equipe": "Utah Jazz",
+     "etat": "absent",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-31T01:01Z",
+     "effets": {
+      "sens": "plus",
+      "L": [
+       [
+        "Kyle Filipowski",
+        "reb",
+        3.3,
+        4.0
+       ],
+       [
+        "Josh Okogie",
+        "reb",
+        2.6,
+        3.1
+       ],
+       [
+        "Lauri Markkanen",
+        "reb",
+        6.5,
+        7.0
+       ],
+       [
+        "Cam Thomas",
+        "pts",
+        12.3,
+        13.2
+       ],
+       [
+        "Ace Bailey",
+        "reb",
+        5.5,
+        5.9
+       ]
+      ]
+     }
+    },
+    {
+     "joueur": "Jusuf Nurkic",
+     "equipe": "Utah Jazz",
+     "etat": "absent",
+     "motif": "",
+     "connu": true,
+     "quand": "2026-12-30T13:00Z"
+    },
+    {
+     "joueur": "Landry Shamet",
+     "equipe": "New York Knicks",
+     "etat": "revient",
+     "motif": "",
+     "source": "rapport NBA",
+     "quand": "2026-12-30T17:29Z"
     }
    ]
   },
@@ -93403,55 +94986,50 @@
      "Luke Kennard": -1.9
     },
     "cran": {
-     "dominickbarlow": [
-      9.4,
-      6.4,
-      1.41
+     "jaylenbrown": [
+      18.3,
+      15.8,
+      1.26
+     ],
+     "labaronphilon": [
+      6.7,
+      3.4,
+      1.07
      ],
      "tyresemaxey": [
       6.6,
       16.5,
       1.4
      ],
-     "kentaviouscaldwellpope": [
-      5.4,
-      5.0,
-      1.15
-     ],
-     "adembona": [
-      7.3,
-      3.0,
-      1.17
-     ],
-     "rayanrupert": [
-      0.7,
-      2.8,
-      1.0
-     ],
-     "deanwade": [
-      16.6,
-      3.8,
-      1.25
-     ],
-     "tackofall": [
-      2.8,
-      1.2,
-      2.0
+     "dominickbarlow": [
+      9.4,
+      6.4,
+      1.41
      ],
      "justinedwards": [
       7.3,
       2.6,
       1.23
      ],
+     "tackofall": [
+      2.8,
+      1.2,
+      2.0
+     ],
+     "adembona": [
+      7.3,
+      3.0,
+      1.17
+     ],
      "anferneesimons": [
       5.4,
       8.1,
       1.12
      ],
-     "labaronphilon": [
-      6.7,
-      3.4,
-      1.07
+     "kentaviouscaldwellpope": [
+      5.4,
+      5.0,
+      1.15
      ],
      "vjedgecombe": [
       5.4,
@@ -93463,80 +95041,85 @@
       2.0,
       0.67
      ],
-     "jaylenbrown": [
-      18.3,
-      15.8,
-      1.26
+     "rayanrupert": [
+      0.7,
+      2.8,
+      1.0
+     ],
+     "deanwade": [
+      16.6,
+      3.8,
+      1.25
      ],
      "jabariwalker": [
       5.8,
       4.4,
       1.25
      ],
-     "milesbridges": [
-      5.7,
-      11.4,
-      1.38
-     ],
      "patspencer": [
       5.0,
       1.3,
       1.0
-     ],
-     "devinbooker": [
-      5.7,
-      20.1,
-      1.39
-     ],
-     "dejountemurray": [
-      3.4,
-      11.1,
-      1.12
-     ],
-     "rasheerfleming": [
-      3.9,
-      2.1,
-      0.89
      ],
      "lukekennard": [
       7.3,
       5.7,
       1.1
      ],
-     "jordangoodwin": [
-      5.7,
-      6.5,
-      1.08
-     ],
      "collingillespie": [
       9.9,
       9.1,
       1.31
      ],
-     "ryandunn": [
+     "milesbridges": [
       5.7,
-      3.3,
-      1.27
+      11.4,
+      1.38
+     ],
+     "jamareebouyea": [
+      4.5,
+      2.7,
+      1.33
      ],
      "osoighodaro": [
       5.7,
       4.0,
       1.28
      ],
-     "duopreath": [
-      5.9,
-      2.0,
-      1.05
+     "ryandunn": [
+      5.7,
+      3.3,
+      1.27
+     ],
+     "jordangoodwin": [
+      5.7,
+      6.5,
+      1.08
+     ],
+     "dejountemurray": [
+      3.4,
+      11.1,
+      1.12
      ],
      "khamanmaluach": [
       5.7,
       4.8,
       1.57
      ],
-     "jamareebouyea": [
-      4.5,
-      2.7,
-      1.33
+     "duopreath": [
+      5.9,
+      2.0,
+      1.05
+     ],
+     "rasheerfleming": [
+      3.9,
+      2.1,
+      0.89
+     ],
+     "devinbooker": [
+      5.7,
+      20.1,
+      1.39
      ]
     }
    },
@@ -93724,14 +95307,14 @@
      [],
      0,
      {
+      "pas": [
+       2.5,
+       88
+      ],
       "reb": null,
       "pts": [
        19.5,
        71
-      ],
-      "pas": [
-       2.5,
-       88
       ]
      }
     ],
@@ -93755,6 +95338,10 @@
      [],
      0,
      {
+      "pas": [
+       2.5,
+       85
+      ],
       "reb": [
        2.5,
        89
@@ -93762,10 +95349,6 @@
       "pts": [
        9.5,
        77
-      ],
-      "pas": [
-       2.5,
-       85
       ]
      }
     ],
@@ -94007,1777 +95590,6 @@
      "motif": "",
      "source": "RotoWire",
      "quand": "2026-12-30T23:39Z"
-    }
-   ]
-  },
-  {
-   "match": "NYK@UTA",
-   "lignes": [],
-   "sures": [
-    {
-     "joueur": "Karl-Anthony Towns",
-     "equipe": "New York Knicks",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 6.5,
-     "cote": null,
-     "chance": 96.6,
-     "cote_mini": 1.04,
-     "ev": null,
-     "moyenne": 13.52,
-     "minutes": 34.3,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 18,
-     "postes_ok": false,
-     "defense": [
-      17,
-      16,
-      18
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "orange"
-     ],
-     "forme5": 14.6,
-     "moy20": 13.15,
-     "min20": 34.2,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 82.5,
-      "cote_mini": 1.21,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Josh Hart",
-     "equipe": "New York Knicks",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 95.3,
-     "cote_mini": 1.05,
-     "ev": null,
-     "moyenne": 6.91,
-     "minutes": 33.1,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 17,
-     "postes_ok": false,
-     "defense": [
-      17,
-      16,
-      18
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "orange"
-     ],
-     "forme5": 8.6,
-     "moy20": 6.65,
-     "min20": 32.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 82.0,
-      "cote_mini": 1.22,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Jalen Brunson",
-     "equipe": "New York Knicks",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 14.5,
-     "cote": null,
-     "chance": 94.0,
-     "cote_mini": 1.06,
-     "ev": null,
-     "moyenne": 26.06,
-     "minutes": 37.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 29,
-     "postes_ok": false,
-     "defense": [
-      29,
-      18,
-      13
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ],
-     "forme5": 28.2,
-     "moy20": 25.6,
-     "min20": 36.5,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 19.5,
-      "cote": null,
-      "chance": 82.3,
-      "cote_mini": 1.22,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Lauri Markkanen",
-     "equipe": "Utah Jazz",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 93.3,
-     "cote_mini": 1.07,
-     "ev": null,
-     "moyenne": 6.52,
-     "minutes": 32.4,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 23,
-     "postes_ok": false,
-     "defense": [
-      9,
-      23,
-      10
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "rouge"
-     ],
-     "forme5": 6.0,
-     "moy20": 6.1,
-     "min20": 30.8,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 75.2,
-      "cote_mini": 1.33,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Lauri Markkanen",
-     "equipe": "Utah Jazz",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 90.9,
-     "cote_mini": 1.1,
-     "ev": null,
-     "moyenne": 18.07,
-     "minutes": 32.4,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 21,
-     "postes_ok": false,
-     "defense": [
-      2,
-      21,
-      10
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "rouge"
-     ],
-     "forme5": 21.4,
-     "moy20": 18.95,
-     "min20": 30.8,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 73.8,
-      "cote_mini": 1.36,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "OG Anunoby",
-     "equipe": "New York Knicks",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 87.8,
-     "cote_mini": 1.14,
-     "ev": null,
-     "moyenne": 2.08,
-     "minutes": 32.3,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 22,
-     "postes_ok": false,
-     "defense": [
-      18,
-      22,
-      12
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "orange"
-     ],
-     "forme5": 1.6,
-     "moy20": 2.25,
-     "min20": 33.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 66.5,
-      "cote_mini": 1.5,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Jalen Brunson",
-     "equipe": "New York Knicks",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 86.9,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 2.11,
-     "minutes": 37.4,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 18,
-     "postes_ok": false,
-     "defense": [
-      18,
-      22,
-      12
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "orange"
-     ],
-     "forme5": 1.4,
-     "moy20": 2.15,
-     "min20": 36.5,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 61.8,
-      "cote_mini": 1.62,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Lauri Markkanen",
-     "equipe": "Utah Jazz",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 1.5,
-     "cote": null,
-     "chance": 86.9,
-     "cote_mini": 1.15,
-     "ev": null,
-     "moyenne": 3.41,
-     "minutes": 32.4,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 26,
-     "postes_ok": true,
-     "defense": [
-      14,
-      26,
-      26
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "forme5": 4.4,
-     "moy20": 3.3,
-     "min20": 30.8,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 2.5,
-      "cote": null,
-      "chance": 71.3,
-      "cote_mini": 1.4,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "OG Anunoby",
-     "equipe": "New York Knicks",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 85.5,
-     "cote_mini": 1.17,
-     "ev": null,
-     "moyenne": 15.14,
-     "minutes": 32.3,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 18,
-     "postes_ok": false,
-     "defense": [
-      29,
-      18,
-      13
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ],
-     "forme5": 11.8,
-     "moy20": 15.55,
-     "min20": 33.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 59.4,
-      "cote_mini": 1.68,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "OG Anunoby",
-     "equipe": "New York Knicks",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 85.3,
-     "cote_mini": 1.17,
-     "ev": null,
-     "moyenne": 5.44,
-     "minutes": 32.3,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 16,
-     "postes_ok": false,
-     "defense": [
-      17,
-      16,
-      18
-     ],
-     "couleurs": [
-      "orange",
-      "orange",
-      "orange"
-     ],
-     "forme5": 3.8,
-     "moy20": 5.3,
-     "min20": 33.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 57.5,
-      "cote_mini": 1.74,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Mikal Bridges",
-     "equipe": "New York Knicks",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 84.2,
-     "cote_mini": 1.19,
-     "ev": null,
-     "moyenne": 2.15,
-     "minutes": 36.0,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 18,
-     "postes_ok": false,
-     "defense": [
-      18,
-      22,
-      12
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "orange"
-     ],
-     "forme5": 3.2,
-     "moy20": 2.3,
-     "min20": 34.2,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 59.1,
-      "cote_mini": 1.69,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Jaren Jackson Jr.",
-     "equipe": "Utah Jazz",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 83.1,
-     "cote_mini": 1.2,
-     "ev": null,
-     "moyenne": 5.16,
-     "minutes": 20.9,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 23,
-     "postes_ok": false,
-     "defense": [
-      9,
-      23,
-      10
-     ],
-     "couleurs": [
-      "rouge",
-      "vert",
-      "rouge"
-     ],
-     "forme5": 5.0,
-     "moy20": 5.35,
-     "min20": 25.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 51.5,
-      "cote_mini": 1.94,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Landry Shamet",
-     "equipe": "New York Knicks",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 80.8,
-     "cote_mini": 1.24,
-     "ev": null,
-     "moyenne": 1.83,
-     "minutes": 30.3,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 18,
-     "postes_ok": false,
-     "defense": [
-      18,
-      22,
-      12
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "orange"
-     ],
-     "forme5": 3.2,
-     "moy20": 2.7,
-     "min20": 29.6,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 53.5,
-      "cote_mini": 1.87,
-      "tout_vert": false
-     }
-    },
-    {
-     "joueur": "Josh Hart",
-     "equipe": "New York Knicks",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 79.8,
-     "cote_mini": 1.25,
-     "ev": null,
-     "moyenne": 8.55,
-     "minutes": 33.1,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 29,
-     "postes_ok": false,
-     "defense": [
-      29,
-      18,
-      13
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ],
-     "forme5": 9.0,
-     "moy20": 8.25,
-     "min20": 32.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 48.7,
-      "cote_mini": 2.05,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Josh Hart",
-     "equipe": "New York Knicks",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 78.6,
-     "cote_mini": 1.27,
-     "ev": null,
-     "moyenne": 1.62,
-     "minutes": 33.1,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 18,
-     "postes_ok": false,
-     "defense": [
-      18,
-      22,
-      12
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "orange"
-     ],
-     "forme5": 1.6,
-     "moy20": 1.4,
-     "min20": 32.1,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 48.3,
-      "cote_mini": 2.07,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Mikal Bridges",
-     "equipe": "New York Knicks",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 9.5,
-     "cote": null,
-     "chance": 75.4,
-     "cote_mini": 1.33,
-     "ev": null,
-     "moyenne": 13.81,
-     "minutes": 36.0,
-     "correction": "",
-     "poste": "G",
-     "rang_poste": 29,
-     "postes_ok": false,
-     "defense": [
-      29,
-      18,
-      13
-     ],
-     "couleurs": [
-      "vert",
-      "orange",
-      "orange"
-     ],
-     "forme5": 17.2,
-     "moy20": 14.85,
-     "min20": 34.2,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 14.5,
-      "cote": null,
-      "chance": 44.4,
-      "cote_mini": 2.25,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Brice Sensabaugh",
-     "equipe": "Utah Jazz",
-     "stat": "trois-points",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 0.5,
-     "cote": null,
-     "chance": 75.4,
-     "cote_mini": 1.33,
-     "ev": null,
-     "moyenne": 1.53,
-     "minutes": 23.0,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 26,
-     "postes_ok": true,
-     "defense": [
-      14,
-      26,
-      26
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "forme5": 1.4,
-     "moy20": 2.3,
-     "min20": 23.9,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 1.5,
-      "cote": null,
-      "chance": 48.6,
-      "cote_mini": 2.06,
-      "tout_vert": false
-     }
-    }
-   ],
-   "toutes": [],
-   "ecartees": [
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)",
-    "Jaxson Hayes : Day-To-Day (ESPN)"
-   ],
-   "tipoff_utc": "2026-12-31T02:00:00Z",
-   "equipes": [
-    "New York Knicks",
-    "Utah Jazz"
-   ],
-   "absents": [
-    {
-     "joueur": "Miles McBride",
-     "equipe": "New York Knicks",
-     "statut": "out",
-     "source": "ESPN",
-     "detail": "McBride (groin) is out for Wednesday's game against the Jazz.",
-     "moy": [
-      6.8,
-      1.8,
-      1.0,
-      18.2
-     ],
-     "manques": 8,
-     "important": false
-    },
-    {
-     "joueur": "Mohamed Diawara",
-     "equipe": "New York Knicks",
-     "statut": "out",
-     "source": "ESPN",
-     "detail": "Diawara (calf) has been ruled out for Wednesday's game against the Jazz.",
-     "moy": [
-      2.8,
-      1.8,
-      1.1,
-      10.2
-     ],
-     "manques": 6,
-     "important": false
-    },
-    {
-     "joueur": "Tyler Nickel",
-     "equipe": "New York Knicks",
-     "statut": "incertain",
-     "source": "ESPN",
-     "detail": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to th",
-     "moy": [
-      1.2,
-      0.0,
-      0.0,
-      4.2
-     ],
-     "manques": 5,
-     "important": false
-    },
-    {
-     "joueur": "Darryn Peterson",
-     "equipe": "Utah Jazz",
-     "statut": "out",
-     "source": "ESPN",
-     "detail": "Peterson (adductor) will be re-evaluated in one week.",
-     "moy": [
-      16.4,
-      3.9,
-      4.2,
-      30.8
-     ],
-     "manques": 6,
-     "important": true
-    },
-    {
-     "joueur": "Josh Green",
-     "equipe": "Utah Jazz",
-     "statut": "out",
-     "source": "ESPN",
-     "detail": "Green (ankle) was cleared to return to practice Saturday.",
-     "moy": [
-      4.4,
-      1.8,
-      0.9,
-      19.9
-     ],
-     "manques": 11,
-     "important": false
-    },
-    {
-     "joueur": "Jusuf Nurkic",
-     "equipe": "Utah Jazz",
-     "statut": "out",
-     "source": "ESPN",
-     "detail": "Nurkic (foot) has been ruled out for Wednesday's game against the Knicks.",
-     "moy": [
-      8.9,
-      9.6,
-      6.8,
-      24.1
-     ],
-     "manques": 2,
-     "important": true
-    },
-    {
-     "joueur": "Jaxson Hayes",
-     "equipe": "Utah Jazz",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": "rapport de 30/12 08:00 PM ET",
-     "moy": [
-      10.4,
-      6.2,
-      1.6,
-      22.4
-     ],
-     "manques": 0,
-     "important": false,
-     "change": {
-      "avant": "incertain",
-      "quand": "2026-12-31T01:00Z"
-     },
-     "veille": "2026-12-31T01:00Z"
-    }
-   ],
-   "score_m20": [
-    114.7,
-    108.6
-   ],
-   "releve": {
-    "home_win": 0.456,
-    "prevues": {
-     "Jordan Clarkson": 10.6,
-     "Josh Hart": 33.9,
-     "Karl-Anthony Towns": 34.9,
-     "Mikal Bridges": 34.0,
-     "Landry Shamet": 25.3,
-     "Jalen Brunson": 37.5,
-     "OG Anunoby": 33.5,
-     "Jose Alvarado": 13.3,
-     "James Wiseman": 9.3,
-     "Tyler Kolek": 4.4,
-     "Pacome Dadiet": 6.7,
-     "Svi Mykhailiuk": 26.2,
-     "Josh Okogie": 13.0,
-     "Lauri Markkanen": 34.7,
-     "Jaren Jackson Jr.": 22.3,
-     "Jaxson Hayes": 25.4,
-     "Cam Thomas": 20.4,
-     "Keyonte George": 36.0,
-     "Isaiah Collier": 13.1,
-     "Kyle Filipowski": 7.2,
-     "Ace Bailey": 32.7,
-     "Brice Sensabaugh": 18.3
-    }
-   },
-   "handicap": "NY -5.5",
-   "fun2": [
-    {
-     "joueur": "Josh Hart",
-     "equipe": "New York Knicks",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 79.8
-    },
-    {
-     "joueur": "Josh Hart",
-     "equipe": "New York Knicks",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 95.3
-    },
-    {
-     "joueur": "Josh Hart",
-     "equipe": "New York Knicks",
-     "stat": "rebonds",
-     "ligne": 4.5,
-     "chance": 82.0
-    },
-    {
-     "joueur": "Josh Hart",
-     "equipe": "New York Knicks",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 85.7
-    },
-    {
-     "joueur": "Josh Hart",
-     "equipe": "New York Knicks",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 78.6
-    },
-    {
-     "joueur": "Karl-Anthony Towns",
-     "equipe": "New York Knicks",
-     "stat": "pts",
-     "ligne": 14.5,
-     "chance": 82.1
-    },
-    {
-     "joueur": "Karl-Anthony Towns",
-     "equipe": "New York Knicks",
-     "stat": "rebonds",
-     "ligne": 6.5,
-     "chance": 96.6
-    },
-    {
-     "joueur": "Karl-Anthony Towns",
-     "equipe": "New York Knicks",
-     "stat": "rebonds",
-     "ligne": 9.5,
-     "chance": 82.5
-    },
-    {
-     "joueur": "Karl-Anthony Towns",
-     "equipe": "New York Knicks",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 79.9
-    },
-    {
-     "joueur": "Mikal Bridges",
-     "equipe": "New York Knicks",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 75.4
-    },
-    {
-     "joueur": "Mikal Bridges",
-     "equipe": "New York Knicks",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 84.2
-    },
-    {
-     "joueur": "Landry Shamet",
-     "equipe": "New York Knicks",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 80.8
-    },
-    {
-     "joueur": "Jalen Brunson",
-     "equipe": "New York Knicks",
-     "stat": "pts",
-     "ligne": 14.5,
-     "chance": 94.0
-    },
-    {
-     "joueur": "Jalen Brunson",
-     "equipe": "New York Knicks",
-     "stat": "pts",
-     "ligne": 19.5,
-     "chance": 82.3
-    },
-    {
-     "joueur": "Jalen Brunson",
-     "equipe": "New York Knicks",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 93.6
-    },
-    {
-     "joueur": "Jalen Brunson",
-     "equipe": "New York Knicks",
-     "stat": "passes",
-     "ligne": 4.5,
-     "chance": 76.5
-    },
-    {
-     "joueur": "Jalen Brunson",
-     "equipe": "New York Knicks",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 86.9
-    },
-    {
-     "joueur": "OG Anunoby",
-     "equipe": "New York Knicks",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 85.5
-    },
-    {
-     "joueur": "OG Anunoby",
-     "equipe": "New York Knicks",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 85.3
-    },
-    {
-     "joueur": "OG Anunoby",
-     "equipe": "New York Knicks",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 87.8
-    },
-    {
-     "joueur": "Svi Mykhailiuk",
-     "equipe": "Utah Jazz",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 82.8
-    },
-    {
-     "joueur": "Lauri Markkanen",
-     "equipe": "Utah Jazz",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 90.9
-    },
-    {
-     "joueur": "Lauri Markkanen",
-     "equipe": "Utah Jazz",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 93.3
-    },
-    {
-     "joueur": "Lauri Markkanen",
-     "equipe": "Utah Jazz",
-     "stat": "rebonds",
-     "ligne": 4.5,
-     "chance": 75.2
-    },
-    {
-     "joueur": "Lauri Markkanen",
-     "equipe": "Utah Jazz",
-     "stat": "trois-points",
-     "ligne": 1.5,
-     "chance": 86.9
-    },
-    {
-     "joueur": "Jaren Jackson Jr.",
-     "equipe": "Utah Jazz",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 83.1
-    },
-    {
-     "joueur": "Keyonte George",
-     "equipe": "Utah Jazz",
-     "stat": "pts",
-     "ligne": 14.5,
-     "chance": 77.4
-    },
-    {
-     "joueur": "Keyonte George",
-     "equipe": "Utah Jazz",
-     "stat": "passes",
-     "ligne": 4.5,
-     "chance": 93.1
-    },
-    {
-     "joueur": "Keyonte George",
-     "equipe": "Utah Jazz",
-     "stat": "passes",
-     "ligne": 6.5,
-     "chance": 80.4
-    },
-    {
-     "joueur": "Keyonte George",
-     "equipe": "Utah Jazz",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 88.4
-    },
-    {
-     "joueur": "Ace Bailey",
-     "equipe": "Utah Jazz",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 81.1
-    },
-    {
-     "joueur": "Ace Bailey",
-     "equipe": "Utah Jazz",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 87.2
-    },
-    {
-     "joueur": "Ace Bailey",
-     "equipe": "Utah Jazz",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 84.3
-    },
-    {
-     "joueur": "Brice Sensabaugh",
-     "equipe": "Utah Jazz",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 75.4
-    }
-   ],
-   "fun": [
-    {
-     "joueur": "Lauri Markkanen",
-     "equipe": "Utah Jazz",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 90.9
-    },
-    {
-     "joueur": "Keyonte George",
-     "equipe": "Utah Jazz",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 88.4
-    },
-    {
-     "joueur": "OG Anunoby",
-     "equipe": "New York Knicks",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 87.8
-    },
-    {
-     "joueur": "Ace Bailey",
-     "equipe": "Utah Jazz",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 87.2
-    },
-    {
-     "joueur": "Jalen Brunson",
-     "equipe": "New York Knicks",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 86.9
-    },
-    {
-     "joueur": "Lauri Markkanen",
-     "equipe": "Utah Jazz",
-     "stat": "trois-points",
-     "ligne": 1.5,
-     "chance": 86.9
-    },
-    {
-     "joueur": "Josh Hart",
-     "equipe": "New York Knicks",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 85.7
-    },
-    {
-     "joueur": "OG Anunoby",
-     "equipe": "New York Knicks",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 85.5
-    },
-    {
-     "joueur": "Ace Bailey",
-     "equipe": "Utah Jazz",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 84.3
-    },
-    {
-     "joueur": "Mikal Bridges",
-     "equipe": "New York Knicks",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 84.2
-    }
-   ],
-   "pm": [
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 68.8,
-     "ligne70": 4.5,
-     "chance70": 94.2,
-     "joueur": "Ace Bailey",
-     "equipe": "Utah Jazz",
-     "stat": "passes",
-     "poste": "G",
-     "moyenne": 1.8,
-     "minutes": 30.9,
-     "defense": [
-      9,
-      10,
-      14
-     ],
-     "couleurs": [
-      "rouge",
-      "rouge",
-      "orange"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 1.5,
-     "chance_moy": 59.5,
-     "ligne70": 0.5,
-     "chance70": 84.3,
-     "joueur": "Ace Bailey",
-     "equipe": "Utah Jazz",
-     "stat": "trois-points",
-     "poste": "G",
-     "moyenne": 1.89,
-     "minutes": 30.9,
-     "defense": [
-      14,
-      26,
-      26
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 1.5,
-     "chance_moy": 48.6,
-     "ligne70": 0.5,
-     "chance70": 75.4,
-     "joueur": "Brice Sensabaugh",
-     "equipe": "Utah Jazz",
-     "stat": "trois-points",
-     "poste": "F",
-     "moyenne": 1.53,
-     "minutes": 23.0,
-     "defense": [
-      14,
-      26,
-      26
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ]
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 71.6,
-     "ligne70": 2.5,
-     "chance70": 71.6,
-     "joueur": "Jaren Jackson Jr.",
-     "equipe": "Utah Jazz",
-     "stat": "passes",
-     "poste": "F",
-     "moyenne": 1.92,
-     "minutes": 20.9,
-     "defense": [
-      9,
-      10,
-      14
-     ],
-     "couleurs": [
-      "rouge",
-      "rouge",
-      "orange"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 6.5,
-     "chance_moy": 19.6,
-     "ligne70": 12.5,
-     "chance70": 86.9,
-     "joueur": "Keyonte George",
-     "equipe": "Utah Jazz",
-     "stat": "passes",
-     "poste": "G",
-     "moyenne": 7.93,
-     "minutes": 34.3,
-     "defense": [
-      9,
-      10,
-      14
-     ],
-     "couleurs": [
-      "rouge",
-      "rouge",
-      "orange"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 2.5,
-     "chance_moy": 41.3,
-     "ligne70": 0.5,
-     "chance70": 88.4,
-     "joueur": "Keyonte George",
-     "equipe": "Utah Jazz",
-     "stat": "trois-points",
-     "poste": "G",
-     "moyenne": 2.1,
-     "minutes": 34.3,
-     "defense": [
-      14,
-      26,
-      26
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 68.3,
-     "ligne70": 4.5,
-     "chance70": 93.4,
-     "joueur": "Lauri Markkanen",
-     "equipe": "Utah Jazz",
-     "stat": "passes",
-     "poste": "F",
-     "moyenne": 1.87,
-     "minutes": 32.4,
-     "defense": [
-      9,
-      10,
-      14
-     ],
-     "couleurs": [
-      "rouge",
-      "rouge",
-      "orange"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 3.5,
-     "chance_moy": 42.9,
-     "ligne70": 2.5,
-     "chance70": 71.3,
-     "joueur": "Lauri Markkanen",
-     "equipe": "Utah Jazz",
-     "stat": "trois-points",
-     "poste": "F",
-     "moyenne": 3.41,
-     "minutes": 32.4,
-     "defense": [
-      14,
-      26,
-      26
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 71.5,
-     "ligne70": 2.5,
-     "chance70": 71.5,
-     "joueur": "Svi Mykhailiuk",
-     "equipe": "Utah Jazz",
-     "stat": "passes",
-     "poste": "G",
-     "moyenne": 1.86,
-     "minutes": 22.8,
-     "defense": [
-      9,
-      10,
-      14
-     ],
-     "couleurs": [
-      "rouge",
-      "rouge",
-      "orange"
-     ]
-    },
-    {
-     "sens": "plus de",
-     "ligne_moy": 1.5,
-     "chance_moy": 58.8,
-     "ligne70": 0.5,
-     "chance70": 82.8,
-     "joueur": "Svi Mykhailiuk",
-     "equipe": "Utah Jazz",
-     "stat": "trois-points",
-     "poste": "G",
-     "moyenne": 1.66,
-     "minutes": 22.8,
-     "defense": [
-      14,
-      26,
-      26
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "vert"
-     ]
-    }
-   ],
-   "aide": {
-    "star": {
-     "New York Knicks": "Jalen Brunson",
-     "Utah Jazz": "Keyonte George"
-    },
-    "min5": {
-     "Josh Hart": 3.1,
-     "Mikal Bridges": 2.8,
-     "Andre Drummond": -3.4,
-     "Jose Alvarado": 7.1,
-     "Miles McBride": 2.4,
-     "Tyler Kolek": -1.7,
-     "Mohamed Diawara": 3.8,
-     "Dalton Knecht": 3.0,
-     "Lauri Markkanen": 4.6,
-     "Jaren Jackson Jr.": -5.1,
-     "Darryn Peterson": -1.8,
-     "Kyle Filipowski": -1.9,
-     "Brice Sensabaugh": -4.9,
-     "Isaiah Collier": -2.2,
-     "Ace Bailey": 1.6,
-     "Mo Bamba": -8.5,
-     "Jusuf Nurkic": -2.9,
-     "Cam Thomas": 3.3
-    },
-    "cran": {
-     "pacomedadiet": [
-      -6.6,
-      3.4,
-      1.07
-     ],
-     "josealvarado": [
-      -6.0,
-      4.0,
-      1.32
-     ],
-     "oganunoby": [
-      -2.0,
-      11.8,
-      1.31
-     ],
-     "joshhart": [
-      -5.0,
-      7.8,
-      1.06
-     ],
-     "jalenbrunson": [
-      -4.1,
-      21.2,
-      1.21
-     ],
-     "landryshamet": [
-      -2.7,
-      8.4,
-      1.45
-     ],
-     "jameswiseman": [
-      -5.2,
-      2.4,
-      1.44
-     ],
-     "jordanclarkson": [
-      2.3,
-      4.1,
-      1.16
-     ],
-     "tylerkolek": [
-      -4.3,
-      3.9,
-      1.12
-     ],
-     "daltonknecht": [
-      -7.1,
-      2.6,
-      1.0
-     ],
-     "andredrummond": [
-      -0.6,
-      3.0,
-      1.0
-     ],
-     "mikalbridges": [
-      -5.8,
-      13.0,
-      1.14
-     ],
-     "karlanthonytowns": [
-      -3.8,
-      13.4,
-      1.59
-     ],
-     "tonybradley": [
-      4.1,
-      1.6,
-      1.29
-     ],
-     "jarenjackson": [
-      4.0,
-      10.5,
-      1.28
-     ],
-     "camthomas": [
-      -1.9,
-      8.2,
-      1.37
-     ],
-     "keyontegeorge": [
-      -2.1,
-      15.1,
-      1.31
-     ],
-     "acebailey": [
-      -2.1,
-      12.2,
-      1.27
-     ],
-     "isaiahcollier": [
-      6.7,
-      4.3,
-      1.44
-     ],
-     "jaxsonhayes": [
-      -1.6,
-      5.7,
-      1.83
-     ],
-     "svimykhailiuk": [
-      -0.7,
-      6.2,
-      1.3
-     ],
-     "kylefilipowski": [
-      3.7,
-      3.7,
-      1.15
-     ],
-     "mobamba": [
-      5.3,
-      4.3,
-      1.61
-     ],
-     "joshokogie": [
-      -2.1,
-      3.5,
-      0.94
-     ],
-     "laurimarkkanen": [
-      7.3,
-      13.5,
-      1.37
-     ],
-     "bricesensabaugh": [
-      -2.1,
-      10.4,
-      1.34
-     ]
-    }
-   },
-   "physio": {
-    "total": 223,
-    "moyenne": 225,
-    "ecart": [
-     "New York Knicks",
-     6.1
-    ],
-    "marche": [
-     "New York Knicks",
-     5.5
-    ],
-    "q1": [
-     "New York Knicks",
-     53
-    ],
-    "plie": 18,
-    "profite": {
-     "Utah Jazz": [
-      "Lauri Markkanen",
-      "Jaren Jackson Jr."
-     ]
-    }
-   },
-   "risque": {
-    "Brice Sensabaugh": [
-     18,
-     "10 min au dernier match au lieu de 23"
-    ]
-   },
-   "jalons": [
-    {
-     "joueur": "Jaren Jackson Jr.",
-     "equipe": "Utah Jazz",
-     "stat": "3 pts",
-     "total": 799,
-     "but": 800,
-     "manque": 1,
-     "moyenne": 1.0
-    }
-   ],
-   "a_recalculer": {
-    "Jaxson Hayes": [
-     "Utah Jazz",
-     "absent"
-    ]
-   },
-   "gains": [
-    [
-     "Landry Shamet",
-     "New York Knicks",
-     {
-      "pts": [
-       null,
-       8.6
-      ],
-      "tp": [
-       null,
-       1.8
-      ]
-     },
-     [],
-     0,
-     {
-      "pts": [
-       4.5,
-       73
-      ],
-      "tp": [
-       0.5,
-       81
-      ]
-     }
-    ],
-    [
-     "Karl-Anthony Towns",
-     "New York Knicks",
-     {
-      "reb": [
-       13.2,
-       13.5
-      ]
-     },
-     [],
-     0,
-     {
-      "reb": [
-       9.5,
-       82
-      ]
-     }
-    ]
-   ],
-   "pertes": [
-    [
-     "James Wiseman",
-     "New York Knicks",
-     {
-      "pts": [
-       3.1,
-       2.3
-      ],
-      "reb": [
-       3.8,
-       3.4
-      ]
-     },
-     {
-      "pts": null,
-      "reb": null
-     }
-    ],
-    [
-     "Mikal Bridges",
-     "New York Knicks",
-     {
-      "pts": [
-       14.5,
-       13.8
-      ]
-     },
-     {
-      "pts": [
-       9.5,
-       75
-      ]
-     }
-    ],
-    [
-     "Josh Hart",
-     "New York Knicks",
-     {
-      "pts": [
-       9.1,
-       8.6
-      ]
-     },
-     {
-      "pts": [
-       4.5,
-       80
-      ]
-     }
-    ],
-    [
-     "OG Anunoby",
-     "New York Knicks",
-     {
-      "pts": [
-       15.5,
-       15.1
-      ]
-     },
-     {
-      "pts": [
-       9.5,
-       86
-      ]
-     }
-    ]
-   ],
-   "raisons": {
-    "New York Knicks": [
-     [
-      "Landry Shamet",
-      "revient",
-      8.6,
-      2.4,
-      1.7,
-      1.8
-     ]
-    ]
-   },
-   "infos": [
-    {
-     "joueur": "Jaxson Hayes",
-     "equipe": "Utah Jazz",
-     "etat": "absent",
-     "motif": "",
-     "source": "rapport NBA",
-     "quand": "2026-12-31T01:00Z"
-    },
-    {
-     "joueur": "Jusuf Nurkic",
-     "equipe": "Utah Jazz",
-     "etat": "absent",
-     "motif": "",
-     "connu": true,
-     "quand": "2026-12-30T13:00Z"
-    },
-    {
-     "joueur": "Landry Shamet",
-     "equipe": "New York Knicks",
-     "etat": "revient",
-     "motif": "",
-     "source": "rapport NBA",
-     "quand": "2026-12-30T17:29Z"
     }
    ]
   },
@@ -96250,7 +96062,7 @@
      "important": false,
      "change": {
       "avant": "out",
-      "quand": "2026-12-31T00:36Z"
+      "quand": "2026-12-31T01:01Z"
      },
      "veille": "2026-12-30T23:00Z"
     },
@@ -96672,51 +96484,6 @@
      "Charles Bassey": -3.4
     },
     "cran": {
-     "jabarismith": [
-      20.0,
-      10.7,
-      1.29
-     ],
-     "amenthompson": [
-      20.3,
-      10.9,
-      1.58
-     ],
-     "reedsheppard": [
-      19.4,
-      7.3,
-      1.19
-     ],
-     "isaiahcrawford": [
-      19.7,
-      1.2,
-      1.24
-     ],
-     "tarieason": [
-      19.8,
-      8.2,
-      1.39
-     ],
-     "stevenadams": [
-      19.0,
-      2.4,
-      1.44
-     ],
-     "alperensengun": [
-      20.7,
-      15.4,
-      1.56
-     ],
-     "jaeseantate": [
-      20.8,
-      1.1,
-      0.8
-     ],
-     "bogdanbogdanovic": [
-      19.8,
-      2.8,
-      1.2
-     ],
      "marcussmart": [
       21.5,
       6.2,
@@ -96727,65 +96494,100 @@
       1.9,
       1.22
      ],
+     "jaeseantate": [
+      20.8,
+      1.1,
+      0.8
+     ],
+     "isaiahcrawford": [
+      19.7,
+      1.2,
+      1.24
+     ],
+     "reedsheppard": [
+      19.4,
+      7.3,
+      1.19
+     ],
      "oscartshiebwe": [
       20.2,
       1.5,
       1.55
+     ],
+     "alperensengun": [
+      20.7,
+      15.4,
+      1.56
      ],
      "brucethornton": [
       20.7,
       1.6,
       1.54
      ],
-     "guisantos": [
-      13.3,
-      7.4,
+     "tarieason": [
+      19.8,
+      8.2,
       1.39
+     ],
+     "amenthompson": [
+      20.3,
+      10.9,
+      1.58
+     ],
+     "stevenadams": [
+      19.0,
+      2.4,
+      1.44
+     ],
+     "bogdanbogdanovic": [
+      19.8,
+      2.8,
+      1.2
+     ],
+     "jabarismith": [
+      20.0,
+      10.7,
+      1.29
+     ],
+     "grahamike": [
+      15.6,
+      3.0,
+      1.24
      ],
      "brandinpodziemski": [
       13.3,
       12.2,
       1.42
      ],
-     "yaxellendeborg": [
-      13.3,
-      15.0,
-      1.15
-     ],
-     "charlesbassey": [
-      13.3,
-      6.8,
-      1.44
-     ],
-     "ljcryer": [
-      13.2,
-      5.4,
-      1.15
+     "willrichard": [
+      12.4,
+      4.6,
+      1.25
      ],
      "malevyleons": [
       14.0,
       1.4,
       0.9
      ],
+     "guisantos": [
+      13.3,
+      7.4,
+      1.39
+     ],
      "alhorford": [
       16.4,
       5.0,
       0.79
      ],
-     "willrichard": [
-      12.4,
-      4.6,
-      1.25
-     ],
-     "georgesniang": [
+     "charlesbassey": [
       13.3,
-      6.4,
-      0.9
+      6.8,
+      1.44
      ],
-     "grahamike": [
-      15.6,
-      3.0,
-      1.24
+     "yaxellendeborg": [
+      13.3,
+      15.0,
+      1.15
      ],
      "draymondgreen": [
       17.4,
@@ -96796,6 +96598,16 @@
       17.0,
       8.7,
       1.37
+     ],
+     "ljcryer": [
+      13.2,
+      5.4,
+      1.15
+     ],
+     "georgesniang": [
+      13.3,
+      6.4,
+      0.9
      ]
     }
    },
@@ -96945,12 +96757,12 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       76
-      ],
       "tp": [
        0.5,
+       76
+      ],
+      "pts": [
+       4.5,
        76
       ]
      }
@@ -96990,13 +96802,13 @@
      ],
      0,
      {
-      "pts": [
-       9.5,
-       87
-      ],
       "pas": [
        2.5,
        77
+      ],
+      "pts": [
+       9.5,
+       87
       ]
      }
     ],
@@ -97042,13 +96854,13 @@
      [],
      0,
      {
-      "pts": [
-       19.5,
-       75
-      ],
       "pas": [
        4.5,
        84
+      ],
+      "pts": [
+       19.5,
+       75
       ]
      }
     ],
@@ -97068,13 +96880,13 @@
      [],
      0,
      {
-      "pts": [
-       9.5,
-       84
-      ],
       "tp": [
        0.5,
        86
+      ],
+      "pts": [
+       9.5,
+       84
       ]
      }
     ],
@@ -97112,13 +96924,13 @@
      [],
      1,
      {
-      "pts": [
-       4.5,
-       86
-      ],
       "tp": [
        0.5,
        88
+      ],
+      "pts": [
+       4.5,
+       86
       ]
      }
     ],
@@ -103446,13 +103258,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       83
-      ],
       "pas": [
        2.5,
        82
+      ],
+      "pts": [
+       4.5,
+       83
       ]
      }
     ],
@@ -116983,13 +116795,13 @@
      [],
      0,
      {
-      "pts": [
-       4.5,
-       79
-      ],
       "pas": [
        2.5,
        75
+      ],
+      "pts": [
+       4.5,
+       79
       ]
      }
     ],
@@ -117009,13 +116821,13 @@
      [],
      0,
      {
-      "pts": [
-       9.5,
-       87
-      ],
       "pas": [
        2.5,
        82
+      ],
+      "pts": [
+       9.5,
+       87
       ]
      }
     ],
