@@ -3,7 +3,7 @@
  "lu_utc": "2027-01-01T23:35Z",
  "lu_paris": "02/01 00h35",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 01/01 04:30 PM ET + ESPN",
+ "espn": "rapport NBA 01/01 06:30 PM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -56193,11 +56193,11 @@
      ],
      1,
      {
-      "pts": null,
       "reb": [
        4.5,
        73
-      ]
+      ],
+      "pts": null
      }
     ]
    ],
@@ -107648,8 +107648,7 @@
      "change": {
       "avant": "présent",
       "quand": "2027-01-01T21:00Z"
-     },
-     "veille": "2027-01-01T21:00Z"
+     }
     },
     {
      "joueur": "Keldon Johnson",
@@ -107683,8 +107682,7 @@
      "change": {
       "avant": "présent",
       "quand": "2027-01-01T21:00Z"
-     },
-     "veille": "2027-01-01T21:00Z"
+     }
     },
     {
      "joueur": "Maliq Brown",
@@ -107791,8 +107789,7 @@
      "change": {
       "avant": "out",
       "quand": "2027-01-01T21:06Z"
-     },
-     "veille": "2027-01-01T21:05Z"
+     }
     }
    ],
    "score_m20": [
@@ -107823,7 +107820,6 @@
      "Tre Johnson": 26.2
     }
    },
-   "handicap": "SA -11.5",
    "fun2": [
     {
      "joueur": "Devin Vassell",
@@ -108440,95 +108436,65 @@
      "AJ Dybantsa": -1.5
     },
     "cran": {
-     "tarrisreed": [
-      21.3,
-      1.9,
-      1.18
-     ],
-     "lukekornet": [
-      20.5,
-      2.1,
-      1.86
-     ],
-     "harrisonbarnes": [
-      20.8,
-      3.5,
-      0.97
-     ],
-     "devinvassell": [
-      21.2,
-      10.6,
-      1.19
-     ],
      "victorwembanyama": [
       25.9,
       23.1,
       1.45
-     ],
-     "jordanmclaughlin": [
-      20.6,
-      2.2,
-      1.23
-     ],
-     "davidjonesgarcia": [
-      20.7,
-      1.7,
-      0.74
-     ],
-     "jakobigillespie": [
-      16.4,
-      2.6,
-      1.19
-     ],
-     "dylanharper": [
-      26.1,
-      15.2,
-      1.21
      ],
      "carterbryant": [
       19.5,
       5.2,
       1.31
      ],
+     "harrisonbarnes": [
+      20.8,
+      3.5,
+      0.97
+     ],
+     "jordanmclaughlin": [
+      20.6,
+      2.2,
+      1.23
+     ],
      "tobiasharris": [
       13.9,
       7.9,
       1.3
      ],
-     "felixokpara": [
-      11.7,
-      1.0,
-      1.4
+     "dylanharper": [
+      26.1,
+      15.2,
+      1.21
      ],
-     "bilalcoulibaly": [
-      10.8,
-      4.9,
-      1.22
+     "lukekornet": [
+      20.5,
+      2.1,
+      1.86
      ],
-     "alexsarr": [
-      10.8,
-      8.6,
-      1.22
+     "tarrisreed": [
+      21.3,
+      1.9,
+      1.18
      ],
-     "traeyoung": [
-      10.8,
-      12.2,
-      1.38
+     "jakobigillespie": [
+      16.4,
+      2.6,
+      1.19
+     ],
+     "davidjonesgarcia": [
+      20.7,
+      1.7,
+      0.74
+     ],
+     "devinvassell": [
+      21.2,
+      10.6,
+      1.19
      ],
      "bubcarrington": [
       9.3,
       3.2,
       1.32
-     ],
-     "anthonygill": [
-      8.0,
-      0.9,
-      1.57
-     ],
-     "anthonydavis": [
-      16.1,
-      17.4,
-      1.42
      ],
      "tremann": [
       11.5,
@@ -108545,15 +108511,45 @@
       3.0,
       1.14
      ],
-     "ajdybantsa": [
+     "traeyoung": [
       10.8,
-      14.4,
-      1.27
+      12.2,
+      1.38
+     ],
+     "anthonygill": [
+      8.0,
+      0.9,
+      1.57
+     ],
+     "anthonydavis": [
+      16.1,
+      17.4,
+      1.42
+     ],
+     "felixokpara": [
+      11.7,
+      1.0,
+      1.4
+     ],
+     "alexsarr": [
+      10.8,
+      8.6,
+      1.22
+     ],
+     "bilalcoulibaly": [
+      10.8,
+      4.9,
+      1.22
      ],
      "deandreayton": [
       9.5,
       2.2,
       1.4
+     ],
+     "ajdybantsa": [
+      10.8,
+      14.4,
+      1.27
      ]
     }
    },
@@ -108564,15 +108560,6 @@
      "San Antonio Spurs",
      10.5
     ],
-    "marche": [
-     "San Antonio Spurs",
-     11.5
-    ],
-    "q1": [
-     "San Antonio Spurs",
-     65
-    ],
-    "plie": 23,
     "profite": {
      "San Antonio Spurs": [
       "Dylan Harper",
@@ -108592,17 +108579,6 @@
     }
    },
    "risque": {},
-   "jalons": [
-    {
-     "joueur": "Tre Johnson",
-     "equipe": "Washington Wizards",
-     "stat": "pts",
-     "total": 994,
-     "but": 1000,
-     "manque": 6,
-     "moyenne": 8.4
-    }
-   ],
    "profite": {
     "Alex Sarr": [
      [
@@ -108616,317 +108592,7 @@
      ]
     ]
    },
-   "gains": [
-    [
-     "Carter Bryant",
-     "San Antonio Spurs",
-     {
-      "pts": [
-       6.1,
-       9.0
-      ],
-      "reb": [
-       3.0,
-       3.9
-      ],
-      "tp": [
-       1.3,
-       1.7
-      ]
-     },
-     [],
-     0,
-     {
-      "pts": [
-       4.5,
-       78
-      ],
-      "reb": [
-       2.5,
-       72
-      ],
-      "tp": [
-       0.5,
-       79
-      ]
-     }
-    ],
-    [
-     "Tobias Harris",
-     "San Antonio Spurs",
-     {
-      "pts": [
-       9.0,
-       11.2
-      ],
-      "reb": [
-       6.2,
-       6.8
-      ]
-     },
-     [],
-     0,
-     {
-      "pts": [
-       4.5,
-       83
-      ],
-      "reb": [
-       2.5,
-       89
-      ]
-     }
-    ],
-    [
-     "Dylan Harper",
-     "San Antonio Spurs",
-     {
-      "pts": [
-       17.4,
-       19.1
-      ],
-      "pas": [
-       5.4,
-       6.2
-      ]
-     },
-     [],
-     0,
-     {
-      "pts": [
-       14.5,
-       74
-      ],
-      "pas": [
-       4.5,
-       72
-      ]
-     }
-    ],
-    [
-     "Devin Vassell",
-     "San Antonio Spurs",
-     {
-      "pts": [
-       12.1,
-       13.8
-      ],
-      "pas": [
-       2.9,
-       3.5
-      ]
-     },
-     [],
-     0,
-     {
-      "pts": [
-       9.5,
-       78
-      ],
-      "pas": null
-     }
-    ],
-    [
-     "Bub Carrington",
-     "Washington Wizards",
-     {
-      "pts": [
-       6.2,
-       7.6
-      ],
-      "tp": [
-       1.4,
-       1.7
-      ]
-     },
-     [],
-     0,
-     {
-      "pts": [
-       4.5,
-       74
-      ],
-      "tp": [
-       0.5,
-       81
-      ]
-     }
-    ],
-    [
-     "Alex Sarr",
-     "Washington Wizards",
-     {
-      "pts": [
-       13.1,
-       13.6
-      ]
-     },
-     [
-      [
-       "pts",
-       10.4,
-       18.0,
-       3,
-       "Kyshawn George",
-       14.6,
-       13.6
-      ]
-     ],
-     0,
-     {
-      "pts": [
-       9.5,
-       74
-      ]
-     }
-    ],
-    [
-     "Victor Wembanyama",
-     "San Antonio Spurs",
-     {
-      "pts": [
-       30.2,
-       31.6
-      ]
-     },
-     [],
-     0,
-     {
-      "pts": [
-       24.5,
-       79
-      ]
-     }
-    ],
-    [
-     "Bilal Coulibaly",
-     "Washington Wizards",
-     {
-      "pts": [
-       7.4,
-       8.1
-      ]
-     },
-     [],
-     0,
-     {
-      "pts": [
-       4.5,
-       78
-      ]
-     }
-    ],
-    [
-     "Luke Kornet",
-     "San Antonio Spurs",
-     {
-      "reb": [
-       3.4,
-       4.2
-      ]
-     },
-     [],
-     1,
-     {
-      "reb": [
-       2.5,
-       77
-      ]
-     }
-    ],
-    [
-     "Tre Johnson",
-     "Washington Wizards",
-     {
-      "pts": [
-       10.8,
-       11.9
-      ]
-     },
-     [],
-     1,
-     {
-      "pts": [
-       4.5,
-       89
-      ]
-     }
-    ],
-    [
-     "Deandre Ayton",
-     "Washington Wizards",
-     {
-      "reb": [
-       4.7,
-       5.1
-      ]
-     },
-     [],
-     1,
-     {
-      "reb": [
-       2.5,
-       84
-      ]
-     }
-    ]
-   ],
-   "pertes": [
-    [
-     "Victor Wembanyama",
-     "San Antonio Spurs",
-     {
-      "reb": [
-       12.3,
-       11.9
-      ]
-     },
-     {
-      "reb": [
-       9.5,
-       70
-      ]
-     }
-    ]
-   ],
-   "raisons": {
-    "San Antonio Spurs": [
-     [
-      "Stephon Castle",
-      "absent",
-      18.9,
-      3.5,
-      8.7,
-      2.4
-     ],
-     [
-      "Julian Champagnie",
-      "absent",
-      10.8,
-      6.0,
-      1.8,
-      2.6
-     ]
-    ],
-    "Washington Wizards": [
-     [
-      "Kyshawn George",
-      "absent",
-      17.5,
-      5.0,
-      3.9,
-      2.4
-     ],
-     [
-      "Will Riley",
-      "absent",
-      9.4,
-      2.4,
-      1.4,
-      1.4
-     ]
-    ]
-   },
+   "rien": 1,
    "infos": [
     {
      "joueur": "Draymond Green",
@@ -109054,86 +108720,6 @@
    "lignes": [],
    "sures": [
     {
-     "joueur": "Collin Murray-Boyles",
-     "equipe": "Toronto Raptors",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 94.3,
-     "cote_mini": 1.06,
-     "ev": null,
-     "moyenne": 12.98,
-     "minutes": 27.1,
-     "correction": "",
-     "poste": "F",
-     "rang_poste": 24,
-     "postes_ok": true,
-     "defense": [
-      24,
-      24,
-      16
-     ],
-     "couleurs": [
-      "vert",
-      "vert",
-      "orange"
-     ],
-     "forme5": 15.6,
-     "moy20": 12.55,
-     "min20": 26.7,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 74.7,
-      "cote_mini": 1.34,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Collin Murray-Boyles",
-     "equipe": "Toronto Raptors",
-     "stat": "rebonds",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 2.5,
-     "cote": null,
-     "chance": 93.8,
-     "cote_mini": 1.07,
-     "ev": null,
-     "moyenne": 7.08,
-     "minutes": 27.1,
-     "correction": "rebonds corrigés des absents adverses (Baba Miller, Darius Garland) : x0.975",
-     "poste": "F",
-     "rang_poste": 28,
-     "postes_ok": false,
-     "defense": [
-      18,
-      28,
-      13
-     ],
-     "couleurs": [
-      "orange",
-      "vert",
-      "orange"
-     ],
-     "forme5": 9.2,
-     "moy20": 6.35,
-     "min20": 26.7,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 4.5,
-      "cote": null,
-      "chance": 79.6,
-      "cote_mini": 1.26,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
      "joueur": "Jamal Shead",
      "equipe": "Toronto Raptors",
      "stat": "passes",
@@ -109141,10 +108727,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 91.5,
-     "cote_mini": 1.09,
+     "chance": 93.5,
+     "cote_mini": 1.07,
      "ev": null,
-     "moyenne": 5.88,
+     "moyenne": 6.12,
      "minutes": 24.8,
      "correction": "",
      "poste": "G",
@@ -109167,8 +108753,8 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 70.0,
-      "cote_mini": 1.43,
+      "chance": 75.7,
+      "cote_mini": 1.32,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -109181,10 +108767,10 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 91.0,
-     "cote_mini": 1.1,
+     "chance": 92.2,
+     "cote_mini": 1.08,
      "ev": null,
-     "moyenne": 6.03,
+     "moyenne": 6.41,
      "minutes": 33.2,
      "correction": "rebonds corrigés des absents adverses (Baba Miller, Darius Garland) : x0.975",
      "poste": "F",
@@ -109207,8 +108793,88 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 69.7,
-      "cote_mini": 1.43,
+      "chance": 72.7,
+      "cote_mini": 1.38,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Immanuel Quickley",
+     "equipe": "Toronto Raptors",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 90.1,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 2.43,
+     "minutes": 31.6,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 22,
+     "postes_ok": false,
+     "defense": [
+      22,
+      10,
+      4
+     ],
+     "couleurs": [
+      "vert",
+      "rouge",
+      "rouge"
+     ],
+     "forme5": 2.6,
+     "moy20": 2.5,
+     "min20": 32.5,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 71.0,
+      "cote_mini": 1.41,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Immanuel Quickley",
+     "equipe": "Toronto Raptors",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 89.9,
+     "cote_mini": 1.11,
+     "ev": null,
+     "moyenne": 18.75,
+     "minutes": 31.6,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 24,
+     "postes_ok": true,
+     "defense": [
+      24,
+      24,
+      16
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 22.0,
+     "moy20": 18.55,
+     "min20": 32.5,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 71.5,
+      "cote_mini": 1.4,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -109221,10 +108887,10 @@
      "bookmaker": "Winamax",
      "ligne": 14.5,
      "cote": null,
-     "chance": 87.6,
-     "cote_mini": 1.14,
+     "chance": 88.4,
+     "cote_mini": 1.13,
      "ev": null,
-     "moyenne": 22.63,
+     "moyenne": 23.34,
      "minutes": 33.2,
      "correction": "",
      "poste": "F",
@@ -109247,48 +108913,8 @@
      "monter": {
       "ligne": 19.5,
       "cote": null,
-      "chance": 66.3,
-      "cote_mini": 1.51,
-      "tout_vert": false
-     },
-     "cinq": "probable"
-    },
-    {
-     "joueur": "Brook Lopez",
-     "equipe": "LA Clippers",
-     "stat": "pts",
-     "sens": "plus de",
-     "bookmaker": "Winamax",
-     "ligne": 4.5,
-     "cote": null,
-     "chance": 85.7,
-     "cote_mini": 1.17,
-     "ev": null,
-     "moyenne": 11.88,
-     "minutes": 23.5,
-     "correction": "",
-     "poste": "C",
-     "rang_poste": 23,
-     "postes_ok": false,
-     "defense": [
-      14,
-      8,
-      23
-     ],
-     "couleurs": [
-      "orange",
-      "rouge",
-      "vert"
-     ],
-     "forme5": 13.0,
-     "moy20": 11.9,
-     "min20": 23.8,
-     "plus_bas_propose": true,
-     "monter": {
-      "ligne": 9.5,
-      "cote": null,
-      "chance": 58.6,
-      "cote_mini": 1.71,
+      "chance": 68.6,
+      "cote_mini": 1.46,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -109301,10 +108927,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 85.2,
-     "cote_mini": 1.17,
+     "chance": 88.4,
+     "cote_mini": 1.13,
      "ev": null,
-     "moyenne": 10.19,
+     "moyenne": 11.15,
      "minutes": 31.1,
      "correction": "",
      "poste": "G",
@@ -109327,8 +108953,8 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 53.8,
-      "cote_mini": 1.86,
+      "chance": 61.3,
+      "cote_mini": 1.63,
       "tout_vert": false
      },
      "cinq": "probable"
@@ -109341,10 +108967,10 @@
      "bookmaker": "Winamax",
      "ligne": 0.5,
      "cote": null,
-     "chance": 85.2,
-     "cote_mini": 1.17,
+     "chance": 88.2,
+     "cote_mini": 1.13,
      "ev": null,
-     "moyenne": 1.92,
+     "moyenne": 2.09,
      "minutes": 31.1,
      "correction": "",
      "poste": "G",
@@ -109367,51 +108993,51 @@
      "monter": {
       "ligne": 1.5,
       "cote": null,
-      "chance": 60.7,
-      "cote_mini": 1.65,
+      "chance": 66.4,
+      "cote_mini": 1.51,
       "tout_vert": false
      },
      "cinq": "probable"
     },
     {
-     "joueur": "RJ Barrett",
-     "equipe": "Toronto Raptors",
-     "stat": "passes",
+     "joueur": "Brook Lopez",
+     "equipe": "LA Clippers",
+     "stat": "pts",
      "sens": "plus de",
      "bookmaker": "Winamax",
-     "ligne": 2.5,
+     "ligne": 4.5,
      "cote": null,
-     "chance": 81.7,
-     "cote_mini": 1.22,
+     "chance": 85.6,
+     "cote_mini": 1.17,
      "ev": null,
-     "moyenne": 4.17,
-     "minutes": 33.2,
+     "moyenne": 11.82,
+     "minutes": 23.5,
      "correction": "",
-     "poste": "F",
+     "poste": "C",
      "rang_poste": 23,
-     "postes_ok": true,
+     "postes_ok": false,
      "defense": [
-      23,
-      23,
-      19
+      14,
+      8,
+      23
      ],
      "couleurs": [
-      "vert",
-      "vert",
-      "orange"
+      "orange",
+      "rouge",
+      "vert"
      ],
-     "forme5": 4.4,
-     "moy20": 4.35,
-     "min20": 34.2,
+     "forme5": 13.0,
+     "moy20": 11.9,
+     "min20": 23.8,
      "plus_bas_propose": true,
      "monter": {
-      "ligne": 4.5,
+      "ligne": 9.5,
       "cote": null,
-      "chance": 48.0,
-      "cote_mini": 2.08,
+      "chance": 58.4,
+      "cote_mini": 1.71,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Jamal Shead",
@@ -109421,10 +109047,10 @@
      "bookmaker": "Winamax",
      "ligne": 4.5,
      "cote": null,
-     "chance": 79.7,
-     "cote_mini": 1.25,
+     "chance": 85.4,
+     "cote_mini": 1.17,
      "ev": null,
-     "moyenne": 8.55,
+     "moyenne": 9.62,
      "minutes": 24.8,
      "correction": "",
      "poste": "G",
@@ -109447,11 +109073,209 @@
      "monter": {
       "ligne": 9.5,
       "cote": null,
-      "chance": 41.7,
-      "cote_mini": 2.4,
+      "chance": 49.9,
+      "cote_mini": 2.0,
       "tout_vert": false
      },
      "cinq": "probable"
+    },
+    {
+     "joueur": "Collin Murray-Boyles",
+     "equipe": "Toronto Raptors",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 85.4,
+     "cote_mini": 1.17,
+     "ev": null,
+     "moyenne": 7.96,
+     "minutes": 27.1,
+     "correction": "rebonds corrigés des absents adverses (Baba Miller, Darius Garland) : x0.975",
+     "poste": "F",
+     "rang_poste": 28,
+     "postes_ok": false,
+     "defense": [
+      18,
+      28,
+      13
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "forme5": 9.2,
+     "moy20": 6.35,
+     "min20": 26.7,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 64.5,
+      "cote_mini": 1.55,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Allen Graves",
+     "equipe": "Toronto Raptors",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 82.9,
+     "cote_mini": 1.21,
+     "ev": null,
+     "moyenne": 5.33,
+     "minutes": 24.2,
+     "correction": "rebonds corrigés des absents adverses (Baba Miller, Darius Garland) : x0.975",
+     "poste": "F",
+     "rang_poste": 28,
+     "postes_ok": false,
+     "defense": [
+      18,
+      28,
+      13
+     ],
+     "couleurs": [
+      "orange",
+      "vert",
+      "orange"
+     ],
+     "forme5": 5.2,
+     "moy20": 5.25,
+     "min20": 25.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 53.6,
+      "cote_mini": 1.87,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Collin Murray-Boyles",
+     "equipe": "Toronto Raptors",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 81.9,
+     "cote_mini": 1.22,
+     "ev": null,
+     "moyenne": 14.24,
+     "minutes": 27.1,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 24,
+     "postes_ok": true,
+     "defense": [
+      24,
+      24,
+      16
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 15.6,
+     "moy20": 12.55,
+     "min20": 26.7,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 54.3,
+      "cote_mini": 1.84,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "RJ Barrett",
+     "equipe": "Toronto Raptors",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 80.1,
+     "cote_mini": 1.25,
+     "ev": null,
+     "moyenne": 4.24,
+     "minutes": 33.2,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 23,
+     "postes_ok": true,
+     "defense": [
+      23,
+      23,
+      19
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 4.4,
+     "moy20": 4.35,
+     "min20": 34.2,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 45.2,
+      "cote_mini": 2.21,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Jamison Battle",
+     "equipe": "Toronto Raptors",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 77.7,
+     "cote_mini": 1.29,
+     "ev": null,
+     "moyenne": 9.03,
+     "minutes": 23.1,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 24,
+     "postes_ok": true,
+     "defense": [
+      24,
+      24,
+      16
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "forme5": 9.8,
+     "moy20": 10.25,
+     "min20": 21.8,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 46.3,
+      "cote_mini": 2.16,
+      "tout_vert": false
+     }
     },
     {
      "joueur": "Brook Lopez",
@@ -109461,12 +109285,12 @@
      "bookmaker": "Winamax",
      "ligne": 2.5,
      "cote": null,
-     "chance": 77.3,
+     "chance": 77.6,
      "cote_mini": 1.29,
      "ev": null,
-     "moyenne": 4.85,
+     "moyenne": 4.81,
      "minutes": 23.5,
-     "correction": "",
+     "correction": "rebonds corrigés des absents adverses (Jakob Poeltl) : x0.994",
      "poste": "C",
      "rang_poste": 21,
      "postes_ok": false,
@@ -109487,11 +109311,11 @@
      "monter": {
       "ligne": 4.5,
       "cote": null,
-      "chance": 48.9,
-      "cote_mini": 2.04,
+      "chance": 48.4,
+      "cote_mini": 2.07,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     },
     {
      "joueur": "Brook Lopez",
@@ -109531,65 +109355,11 @@
       "cote_mini": 2.01,
       "tout_vert": false
      },
-     "cinq": "probable"
+     "cinq": "confirme"
     }
    ],
    "toutes": [],
-   "ecartees": [
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Jakob Poeltl : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)",
-    "Immanuel Quickley : Day-To-Day (ESPN)"
-   ],
+   "ecartees": [],
    "tipoff_utc": "2027-01-02T00:30:00Z",
    "equipes": [
     "LA Clippers",
@@ -109651,6 +109421,26 @@
      "detail": "Miller underwent surgery Wednesday to repair a torn left rotator cuff and will be re-evaluated in six months, per Law Murray of The Athletic"
     },
     {
+     "joueur": "Jakob Poeltl",
+     "equipe": "Toronto Raptors",
+     "statut": "out",
+     "source": "ESPN",
+     "detail": "Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
+     "moy": [
+      12.0,
+      7.8,
+      1.9,
+      27.4
+     ],
+     "manques": 0,
+     "important": false,
+     "change": {
+      "avant": "incertain",
+      "quand": "2027-01-01T23:29Z"
+     },
+     "veille": "2027-01-01T23:29Z"
+    },
+    {
      "joueur": "Kawhi Leonard",
      "equipe": "Toronto Raptors",
      "statut": "out",
@@ -109694,139 +109484,110 @@
      ],
      "manques": 12,
      "important": false
-    },
-    {
-     "joueur": "Immanuel Quickley",
-     "equipe": "Toronto Raptors",
-     "statut": "incertain",
-     "source": "ESPN",
-     "detail": "Quickley (finger) is questionable for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
-     "moy": [
-      18.6,
-      3.9,
-      7.8,
-      32.5
-     ],
-     "manques": 1,
-     "important": true
-    },
-    {
-     "joueur": "Jakob Poeltl",
-     "equipe": "Toronto Raptors",
-     "statut": "out",
-     "source": "ESPN, rapport NBA, RotoWire",
-     "detail": "Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.",
-     "moy": [
-      12.0,
-      7.8,
-      1.9,
-      27.4
-     ],
-     "manques": 0,
-     "important": false,
-     "veille": "2027-01-01T23:29Z",
-     "change": {
-      "avant": "incertain",
-      "quand": "2027-01-01T23:29Z"
-     }
     }
    ],
    "score_m20": [
-    105.2,
-    113.5
+    104.8,
+    113.0
    ],
    "releve": {
-    "home_win": 0.634,
+    "home_win": 0.637,
     "prevues": {
-     "Aaron Gordon": 26.4,
-     "Brook Lopez": 23.1,
-     "Brandon Ingram": 29.1,
+     "Aaron Gordon": 26.5,
+     "Brook Lopez": 23.0,
+     "Brandon Ingram": 29.3,
      "Max Strus": 27.8,
-     "Jalen Pickett": 17.0,
-     "Isaiah Jackson": 16.0,
-     "Kobe Sanders": 27.2,
+     "Jalen Pickett": 16.9,
+     "Isaiah Jackson": 19.8,
+     "Kobe Sanders": 23.9,
      "Cam Christie": 18.0,
      "Gradey Dick": 21.9,
      "Yanic Konan Niederhauser": 19.5,
      "Keaton Wagler": 24.9,
-     "Jakob Poeltl": 27.3,
-     "RJ Barrett": 34.4,
-     "Immanuel Quickley": 31.4,
-     "Malachi Smith": 4.5,
-     "Jamison Battle": 18.3,
-     "Jamal Shead": 25.3,
-     "Nate Bittle": 7.9,
-     "Jaden Bradley": 6.9,
-     "Ja'Kobe Walter": 29.6,
-     "Alijah Martin": 11.8,
-     "Collin Murray-Boyles": 27.3,
-     "Allen Graves": 21.3
+     "RJ Barrett": 35.1,
+     "Immanuel Quickley": 32.6,
+     "Malachi Smith": 7.2,
+     "Jamison Battle": 21.0,
+     "Jamal Shead": 27.2,
+     "Nate Bittle": 9.7,
+     "Jaden Bradley": 8.9,
+     "Ja'Kobe Walter": 31.3,
+     "Alijah Martin": 14.5,
+     "Collin Murray-Boyles": 29.8,
+     "Allen Graves": 23.6
     }
    },
    "handicap": "TOR -9.5",
    "fun": [
     {
-     "joueur": "Jamal Shead",
+     "joueur": "Immanuel Quickley",
      "equipe": "Toronto Raptors",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 91.5
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 90.1
     },
     {
-     "joueur": "RJ Barrett",
+     "joueur": "Immanuel Quickley",
      "equipe": "Toronto Raptors",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 91.0
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 89.9
     },
     {
-     "joueur": "Aaron Gordon",
-     "equipe": "LA Clippers",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 87.9
+     "joueur": "Ja'Kobe Walter",
+     "equipe": "Toronto Raptors",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 88.4
     },
     {
      "joueur": "RJ Barrett",
      "equipe": "Toronto Raptors",
      "stat": "pts",
      "ligne": 14.5,
-     "chance": 87.6
+     "chance": 88.4
+    },
+    {
+     "joueur": "Ja'Kobe Walter",
+     "equipe": "Toronto Raptors",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 88.2
+    },
+    {
+     "joueur": "Aaron Gordon",
+     "equipe": "LA Clippers",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 86.8
     },
     {
      "joueur": "Brook Lopez",
      "equipe": "LA Clippers",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 85.7
+     "chance": 85.6
     },
     {
-     "joueur": "Ja'Kobe Walter",
-     "equipe": "Toronto Raptors",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 85.2
-    },
-    {
-     "joueur": "Ja'Kobe Walter",
+     "joueur": "Jamal Shead",
      "equipe": "Toronto Raptors",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 85.2
+     "chance": 85.4
+    },
+    {
+     "joueur": "Collin Murray-Boyles",
+     "equipe": "Toronto Raptors",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 85.4
     },
     {
      "joueur": "Brandon Ingram",
      "equipe": "LA Clippers",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 84.2
-    },
-    {
-     "joueur": "Max Strus",
-     "equipe": "LA Clippers",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 83.9
+     "chance": 83.8
     }
    ],
    "fun2": [
@@ -109835,21 +109596,21 @@
      "equipe": "LA Clippers",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 87.9
+     "chance": 86.8
     },
     {
      "joueur": "Brook Lopez",
      "equipe": "LA Clippers",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 85.7
+     "chance": 85.6
     },
     {
      "joueur": "Brook Lopez",
      "equipe": "LA Clippers",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 77.3
+     "chance": 77.6
     },
     {
      "joueur": "Brook Lopez",
@@ -109863,126 +109624,161 @@
      "equipe": "LA Clippers",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 84.2
+     "chance": 83.8
     },
     {
      "joueur": "Brandon Ingram",
      "equipe": "LA Clippers",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 79.2
+     "chance": 79.0
     },
     {
      "joueur": "Max Strus",
      "equipe": "LA Clippers",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 79.9
+     "chance": 80.6
     },
     {
      "joueur": "Max Strus",
      "equipe": "LA Clippers",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 77.1
+     "chance": 76.7
     },
     {
      "joueur": "Max Strus",
      "equipe": "LA Clippers",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 83.9
+     "chance": 83.2
     },
     {
      "joueur": "RJ Barrett",
      "equipe": "Toronto Raptors",
      "stat": "pts",
      "ligne": 14.5,
-     "chance": 87.6
+     "chance": 88.4
     },
     {
      "joueur": "RJ Barrett",
      "equipe": "Toronto Raptors",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 91.0
+     "chance": 92.2
     },
     {
      "joueur": "RJ Barrett",
      "equipe": "Toronto Raptors",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 81.7
+     "chance": 80.1
     },
     {
      "joueur": "RJ Barrett",
      "equipe": "Toronto Raptors",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 78.9
+     "chance": 78.8
+    },
+    {
+     "joueur": "Immanuel Quickley",
+     "equipe": "Toronto Raptors",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 89.9
+    },
+    {
+     "joueur": "Immanuel Quickley",
+     "equipe": "Toronto Raptors",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 90.1
+    },
+    {
+     "joueur": "Jamison Battle",
+     "equipe": "Toronto Raptors",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 77.7
+    },
+    {
+     "joueur": "Jamison Battle",
+     "equipe": "Toronto Raptors",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 79.2
     },
     {
      "joueur": "Jamal Shead",
      "equipe": "Toronto Raptors",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 79.7
+     "chance": 85.4
     },
     {
      "joueur": "Jamal Shead",
      "equipe": "Toronto Raptors",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 91.5
+     "chance": 93.5
+    },
+    {
+     "joueur": "Jamal Shead",
+     "equipe": "Toronto Raptors",
+     "stat": "passes",
+     "ligne": 4.5,
+     "chance": 75.7
     },
     {
      "joueur": "Ja'Kobe Walter",
      "equipe": "Toronto Raptors",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 85.2
+     "chance": 88.4
     },
     {
      "joueur": "Ja'Kobe Walter",
      "equipe": "Toronto Raptors",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 85.2
+     "chance": 88.2
     },
     {
      "joueur": "Collin Murray-Boyles",
      "equipe": "Toronto Raptors",
      "stat": "pts",
-     "ligne": 4.5,
-     "chance": 94.3
+     "ligne": 9.5,
+     "chance": 81.9
     },
     {
      "joueur": "Collin Murray-Boyles",
+     "equipe": "Toronto Raptors",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 85.4
+    },
+    {
+     "joueur": "Allen Graves",
      "equipe": "Toronto Raptors",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 93.8
-    },
-    {
-     "joueur": "Collin Murray-Boyles",
-     "equipe": "Toronto Raptors",
-     "stat": "rebonds",
-     "ligne": 4.5,
-     "chance": 79.6
+     "chance": 82.9
     }
    ],
    "pm": [
     {
      "sens": "plus de",
      "ligne_moy": 14.5,
-     "chance_moy": 40.5,
+     "chance_moy": 54.3,
      "ligne70": 9.5,
-     "chance70": 74.7,
+     "chance70": 81.9,
      "joueur": "Collin Murray-Boyles",
      "equipe": "Toronto Raptors",
      "stat": "pts",
      "poste": "F",
-     "moyenne": 12.98,
+     "moyenne": 14.24,
      "minutes": 27.1,
      "defense": [
       24,
@@ -109998,15 +109794,63 @@
     },
     {
      "sens": "plus de",
-     "ligne_moy": 9.5,
-     "chance_moy": 53.8,
+     "ligne_moy": 19.5,
+     "chance_moy": 43.1,
+     "ligne70": 14.5,
+     "chance70": 71.5,
+     "joueur": "Immanuel Quickley",
+     "equipe": "Toronto Raptors",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 18.75,
+     "minutes": 31.6,
+     "defense": [
+      24,
+      24,
+      16
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 6.5,
+     "chance_moy": 43.7,
      "ligne70": 4.5,
-     "chance70": 85.2,
+     "chance70": 71.3,
+     "joueur": "Immanuel Quickley",
+     "equipe": "Toronto Raptors",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 7.28,
+     "minutes": 31.6,
+     "defense": [
+      23,
+      23,
+      19
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 9.5,
+     "chance_moy": 61.3,
+     "ligne70": 4.5,
+     "chance70": 88.4,
      "joueur": "Ja'Kobe Walter",
      "equipe": "Toronto Raptors",
      "stat": "pts",
      "poste": "G",
-     "moyenne": 10.19,
+     "moyenne": 11.15,
      "minutes": 31.1,
      "defense": [
       24,
@@ -110023,14 +109867,14 @@
     {
      "sens": "plus de",
      "ligne_moy": 9.5,
-     "chance_moy": 41.7,
+     "chance_moy": 49.9,
      "ligne70": 4.5,
-     "chance70": 79.7,
+     "chance70": 85.4,
      "joueur": "Jamal Shead",
      "equipe": "Toronto Raptors",
      "stat": "pts",
      "poste": "G",
-     "moyenne": 8.55,
+     "moyenne": 9.62,
      "minutes": 24.8,
      "defense": [
       24,
@@ -110047,14 +109891,14 @@
     {
      "sens": "plus de",
      "ligne_moy": 6.5,
-     "chance_moy": 41.1,
+     "chance_moy": 49.3,
      "ligne70": 4.5,
-     "chance70": 70.0,
+     "chance70": 75.7,
      "joueur": "Jamal Shead",
      "equipe": "Toronto Raptors",
      "stat": "passes",
      "poste": "G",
-     "moyenne": 5.88,
+     "moyenne": 6.12,
      "minutes": 24.8,
      "defense": [
       23,
@@ -110070,15 +109914,38 @@
     },
     {
      "sens": "plus de",
+     "ligne_moy": 9.5,
+     "chance_moy": 46.3,
+     "ligne70": 4.5,
+     "chance70": 77.7,
+     "joueur": "Jamison Battle",
+     "equipe": "Toronto Raptors",
+     "stat": "pts",
+     "poste": "F",
+     "moyenne": 9.03,
+     "minutes": 23.1,
+     "defense": [
+      24,
+      24,
+      16
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "orange"
+     ]
+    },
+    {
+     "sens": "plus de",
      "ligne_moy": 24.5,
-     "chance_moy": 38.6,
+     "chance_moy": 40.8,
      "ligne70": 14.5,
-     "chance70": 87.6,
+     "chance70": 88.4,
      "joueur": "RJ Barrett",
      "equipe": "Toronto Raptors",
      "stat": "pts",
      "poste": "F",
-     "moyenne": 22.63,
+     "moyenne": 23.34,
      "minutes": 33.2,
      "defense": [
       24,
@@ -110095,14 +109962,14 @@
     {
      "sens": "plus de",
      "ligne_moy": 4.5,
-     "chance_moy": 48.0,
+     "chance_moy": 45.2,
      "ligne70": 2.5,
-     "chance70": 81.7,
+     "chance70": 80.1,
      "joueur": "RJ Barrett",
      "equipe": "Toronto Raptors",
      "stat": "passes",
      "poste": "F",
-     "moyenne": 4.17,
+     "moyenne": 4.24,
      "minutes": 33.2,
      "defense": [
       23,
@@ -110143,6 +110010,21 @@
      "Malachi Smith": -8.0
     },
     "cran": {
+     "aarongordon": [
+      9.6,
+      8.9,
+      1.18
+     ],
+     "camchristie": [
+      7.9,
+      2.9,
+      1.0
+     ],
+     "keatonwagler": [
+      6.1,
+      9.5,
+      1.2
+     ],
      "brooklopez": [
       5.6,
       8.3,
@@ -110158,129 +110040,109 @@
       5.5,
       1.23
      ],
-     "brandoningram": [
-      6.9,
-      13.7,
-      1.16
-     ],
      "isaiahjackson": [
       9.6,
       4.3,
       1.4
-     ],
-     "keatonwagler": [
-      6.1,
-      9.5,
-      1.2
-     ],
-     "zekennaji": [
-      4.4,
-      1.2,
-      1.7
-     ],
-     "nickmartinelli": [
-      6.4,
-      2.5,
-      1.25
-     ],
-     "maxstrus": [
-      5.6,
-      7.8,
-      1.14
-     ],
-     "camchristie": [
-      7.9,
-      2.9,
-      1.0
-     ],
-     "jalenpickett": [
-      5.8,
-      4.0,
-      1.1
      ],
      "yanickonanniederhauser": [
       4.8,
       4.8,
       1.51
      ],
-     "aarongordon": [
-      9.6,
-      8.9,
-      1.18
+     "zekennaji": [
+      4.4,
+      1.2,
+      1.7
      ],
-     "immanuelquickley": [
-      2.3,
-      14.8,
+     "brandoningram": [
+      6.9,
+      13.7,
+      1.16
+     ],
+     "maxstrus": [
+      5.6,
+      7.8,
+      1.14
+     ],
+     "jalenpickett": [
+      5.8,
+      4.0,
+      1.1
+     ],
+     "nickmartinelli": [
+      6.4,
+      2.5,
       1.25
      ],
-     "collinmurrayboyles": [
-      1.4,
-      8.9,
-      1.4
-     ],
-     "jamalshead": [
-      -1.6,
-      7.3,
-      1.07
-     ],
-     "jakobpoeltl": [
-      1.5,
-      8.8,
-      1.37
-     ],
-     "rjbarrett": [
-      4.0,
-      16.7,
-      1.22
-     ],
-     "malachismith": [
-      -9.0,
-      2.4,
-      1.06
-     ],
-     "jamisonbattle": [
-      0.0,
-      7.7,
-      1.34
-     ],
-     "allengraves": [
-      -1.6,
-      6.2,
-      1.15
-     ],
-     "alijahmartin": [
-      -0.7,
-      3.5,
-      1.17
-     ],
-     "jadenbradley": [
-      3.5,
-      0.9,
-      1.83
-     ],
      "jakobewalter": [
-      -1.6,
+      7.2,
       9.2,
       1.17
      ],
+     "allengraves": [
+      7.2,
+      6.2,
+      1.15
+     ],
+     "jamisonbattle": [
+      8.8,
+      7.7,
+      1.34
+     ],
      "kyleanderson": [
-      2.4,
+      11.1,
       1.7,
       0.67
      ],
+     "alijahmartin": [
+      8.0,
+      3.5,
+      1.17
+     ],
+     "jamalshead": [
+      7.2,
+      7.3,
+      1.07
+     ],
      "natebittle": [
-      -7.6,
+      1.2,
       3.3,
       1.12
+     ],
+     "jadenbradley": [
+      12.2,
+      0.9,
+      1.83
+     ],
+     "rjbarrett": [
+      12.7,
+      16.7,
+      1.22
+     ],
+     "immanuelquickley": [
+      11.1,
+      14.8,
+      1.25
+     ],
+     "malachismith": [
+      -0.3,
+      2.4,
+      1.06
+     ],
+     "collinmurrayboyles": [
+      10.2,
+      8.9,
+      1.4
      ]
     }
    },
    "physio": {
-    "total": 219,
+    "total": 218,
     "moyenne": 225,
     "ecart": [
      "Toronto Raptors",
-     8.3
+     8.2
     ],
     "marche": [
      "Toronto Raptors",
@@ -110297,7 +110159,8 @@
       "Brandon Ingram"
      ],
      "Toronto Raptors": [
-      "RJ Barrett"
+      "RJ Barrett",
+      "Immanuel Quickley"
      ]
     }
    },
@@ -110306,14 +110169,26 @@
      "joueur": "Darius Garland",
      "passes": 6.9,
      "sur": true
-    },
-    "Toronto Raptors": {
-     "joueur": "Immanuel Quickley",
-     "passes": 7.9,
-     "sur": false
     }
    },
+   "retours": [
+    {
+     "joueur": "Immanuel Quickley",
+     "equipe": "Toronto Raptors",
+     "moy": [
+      18.6,
+      3.9,
+      7.8,
+      32.5
+     ],
+     "quand": "2027-01-01T23:35Z"
+    }
+   ],
    "risque": {
+    "Kobe Sanders": [
+     12,
+     "titulaire d'habitude, annoncé sur le banc"
+    ],
     "Jamison Battle": [
      16,
      "14 min au dernier match au lieu de 23"
@@ -110331,6 +110206,37 @@
     }
    ],
    "profite": {
+    "Jamison Battle": [
+     [
+      "pts",
+      9.0,
+      13.2,
+      4,
+      "Jakob Poeltl",
+      true,
+      "C"
+     ]
+    ],
+    "Collin Murray-Boyles": [
+     [
+      "pts",
+      10.8,
+      15.6,
+      5,
+      "Jakob Poeltl",
+      true,
+      "C"
+     ],
+     [
+      "reb",
+      5.8,
+      7.0,
+      5,
+      "Jakob Poeltl",
+      true,
+      "C"
+     ]
+    ],
     "Jalen Pickett": [
      [
       "pts",
@@ -110363,24 +110269,56 @@
      ]
     ]
    },
-   "a_recalculer": {
-    "Jakob Poeltl": [
-     "Toronto Raptors",
-     "absent"
-    ],
-    "Immanuel Quickley": [
-     "Toronto Raptors",
-     "revient"
-    ]
-   },
    "gains": [
+    [
+     "Immanuel Quickley",
+     "Toronto Raptors",
+     {
+      "pts": [
+       null,
+       18.8
+      ],
+      "reb": [
+       null,
+       4.4
+      ],
+      "pas": [
+       null,
+       7.3
+      ],
+      "tp": [
+       null,
+       2.4
+      ]
+     },
+     [],
+     0,
+     {
+      "tp": [
+       1.5,
+       71
+      ],
+      "reb": [
+       2.5,
+       76
+      ],
+      "pts": [
+       14.5,
+       72
+      ],
+      "pas": [
+       4.5,
+       71
+      ]
+     }
+    ],
     [
      "Keaton Wagler",
      "LA Clippers",
      {
       "pts": [
        11.4,
-       13.5
+       13.4
       ],
       "reb": [
        3.3,
@@ -110388,7 +110326,7 @@
       ],
       "tp": [
        1.4,
-       1.7
+       1.6
       ]
      },
      [
@@ -110399,20 +110337,43 @@
        4,
        "Darius Garland",
        12.8,
-       13.5
+       13.4
       ]
      ],
      0,
      {
-      "pts": [
-       4.5,
-       92
-      ],
-      "reb": null,
       "tp": [
        0.5,
        72
+      ],
+      "reb": null,
+      "pts": [
+       4.5,
+       93
       ]
+     }
+    ],
+    [
+     "Isaiah Jackson",
+     "LA Clippers",
+     {
+      "pts": [
+       4.8,
+       6.5
+      ],
+      "reb": [
+       4.0,
+       4.9
+      ]
+     },
+     [],
+     0,
+     {
+      "reb": [
+       2.5,
+       82
+      ],
+      "pts": null
      }
     ],
     [
@@ -110435,43 +110396,58 @@
      [],
      0,
      {
-      "pts": [
-       4.5,
-       80
+      "tp": [
+       0.5,
+       83
       ],
       "reb": [
        2.5,
        77
       ],
-      "tp": [
-       0.5,
-       84
+      "pts": [
+       4.5,
+       81
       ]
      }
     ],
     [
-     "Aaron Gordon",
-     "LA Clippers",
+     "Collin Murray-Boyles",
+     "Toronto Raptors",
      {
-      "pts": [
-       11.1,
-       12.6
-      ],
       "reb": [
-       5.7,
-       6.1
+       7.2,
+       8.0
       ]
      },
-     [],
+     [
+      [
+       "pts",
+       10.8,
+       15.6,
+       5,
+       "Jakob Poeltl",
+       13.9,
+       14.2
+      ],
+      [
+       "reb",
+       5.8,
+       7.0,
+       5,
+       "Jakob Poeltl",
+       6.6,
+       8.0
+      ]
+     ],
      0,
      {
-      "pts": [
-       4.5,
-       89
-      ],
       "reb": [
-       2.5,
-       88
+       4.5,
+       87
+      ],
+      "pts": [
+       9.5,
+       82
       ]
      }
     ],
@@ -110481,7 +110457,11 @@
      {
       "pts": [
        14.2,
-       15.4
+       15.5
+      ],
+      "reb": [
+       4.0,
+       4.4
       ],
       "pas": [
        3.3,
@@ -110491,6 +110471,10 @@
      [],
      0,
      {
+      "reb": [
+       2.5,
+       79
+      ],
       "pts": [
        9.5,
        84
@@ -110499,20 +110483,28 @@
      }
     ],
     [
-     "Kobe Sanders",
+     "Aaron Gordon",
      "LA Clippers",
      {
       "pts": [
-       6.2,
-       7.8
+       11.1,
+       12.7
+      ],
+      "reb": [
+       5.7,
+       6.1
       ]
      },
      [],
      0,
      {
+      "reb": [
+       2.5,
+       87
+      ],
       "pts": [
        4.5,
-       73
+       90
       ]
      }
     ],
@@ -110522,7 +110514,7 @@
      {
       "pts": [
        10.6,
-       11.9
+       11.8
       ]
      },
      [],
@@ -110531,6 +110523,123 @@
       "pts": [
        4.5,
        86
+      ]
+     }
+    ],
+    [
+     "Allen Graves",
+     "Toronto Raptors",
+     {
+      "reb": [
+       4.8,
+       5.3
+      ]
+     },
+     [],
+     0,
+     {
+      "reb": [
+       2.5,
+       84
+      ]
+     }
+    ],
+    [
+     "Jamison Battle",
+     "Toronto Raptors",
+     {},
+     [
+      [
+       "pts",
+       9.0,
+       13.2,
+       4,
+       "Jakob Poeltl",
+       11.7,
+       9.0
+      ]
+     ],
+     0,
+     {
+      "pts": [
+       4.5,
+       78
+      ]
+     }
+    ],
+    [
+     "RJ Barrett",
+     "Toronto Raptors",
+     {
+      "reb": [
+       6.1,
+       6.4
+      ]
+     },
+     [],
+     0,
+     {
+      "reb": [
+       4.5,
+       75
+      ]
+     }
+    ]
+   ],
+   "pertes": [
+    [
+     "Jamal Shead",
+     "Toronto Raptors",
+     {
+      "pts": [
+       10.2,
+       9.6
+      ],
+      "pas": [
+       7.0,
+       6.1
+      ]
+     },
+     {
+      "pts": [
+       4.5,
+       85
+      ],
+      "pas": [
+       4.5,
+       76
+      ]
+     }
+    ],
+    [
+     "RJ Barrett",
+     "Toronto Raptors",
+     {
+      "pts": [
+       23.8,
+       23.3
+      ],
+      "pas": [
+       4.6,
+       4.2
+      ],
+      "tp": [
+       1.9,
+       1.7
+      ]
+     },
+     {
+      "pts": [
+       14.5,
+       88
+      ],
+      "pas": [
+       2.5,
+       80
+      ],
+      "tp": [
+       0.5,
+       79
       ]
      }
     ]
@@ -110552,6 +110661,24 @@
       5.2,
       1.9,
       0.5
+     ]
+    ],
+    "Toronto Raptors": [
+     [
+      "Jakob Poeltl",
+      "absent",
+      14.4,
+      7.9,
+      1.5,
+      0.0
+     ],
+     [
+      "Immanuel Quickley",
+      "revient",
+      18.8,
+      4.4,
+      7.3,
+      2.4
      ]
     ]
    },
@@ -110636,7 +110763,65 @@
      "etat": "absent",
      "motif": "",
      "source": "ESPN, rapport NBA, RotoWire",
-     "quand": "2027-01-01T23:29Z"
+     "quand": "2027-01-01T23:35Z",
+     "effets": {
+      "sens": "plus",
+      "L": [
+       [
+        "Collin Murray-Boyles",
+        "reb",
+        7.1,
+        8.0
+       ],
+       [
+        "Allen Graves",
+        "reb",
+        4.6,
+        5.3
+       ],
+       [
+        "Jamison Battle",
+        "reb",
+        4.0,
+        4.6
+       ],
+       [
+        "Collin Murray-Boyles",
+        "pts",
+        13.0,
+        14.2
+       ],
+       [
+        "Immanuel Quickley",
+        "reb",
+        3.9,
+        4.4
+       ]
+      ]
+     },
+     "vus": [
+      [
+       "Collin Murray-Boyles",
+       "pts",
+       10.8,
+       15.6,
+       5
+      ],
+      [
+       "Jamison Battle",
+       "pts",
+       9.0,
+       13.2,
+       4
+      ],
+      [
+       "Collin Murray-Boyles",
+       "reb",
+       5.8,
+       7.0,
+       5
+      ]
+     ]
     },
     {
      "joueur": "Immanuel Quickley",
@@ -110644,7 +110829,7 @@
      "etat": "revient",
      "motif": "",
      "source": "rapport NBA, RotoWire",
-     "quand": "2027-01-01T23:29Z"
+     "quand": "2027-01-01T23:35Z"
     }
    ]
   },
@@ -111528,130 +111713,130 @@
      "Elijah Harkless": -8.1
     },
     "cran": {
-     "nikolavucevic": [
-      9.5,
-      6.0,
-      1.16
-     ],
      "jalensuggs": [
       10.7,
       11.3,
       1.24
-     ],
-     "jamalcain": [
-      12.8,
-      3.5,
-      1.21
      ],
      "wendellcarter": [
       11.7,
       8.0,
       1.38
      ],
-     "alexmorales": [
-      11.7,
-      1.2,
-      1.14
-     ],
      "colincastleton": [
       7.7,
       1.6,
       1.56
      ],
-     "jevoncarter": [
-      10.7,
-      3.4,
-      1.22
-     ],
-     "kevinporter": [
-      7.1,
-      8.9,
-      1.45
+     "nikolavucevic": [
+      9.5,
+      6.0,
+      1.16
      ],
      "anthonyblack": [
       10.9,
       9.8,
       1.18
      ],
+     "kevinporter": [
+      7.1,
+      8.9,
+      1.45
+     ],
+     "jevoncarter": [
+      10.7,
+      3.4,
+      1.22
+     ],
      "desmondbane": [
       10.7,
       13.8,
       1.41
-     ],
-     "jaserichardson": [
-      15.3,
-      4.8,
-      0.95
      ],
      "tristandasilva": [
       10.7,
       10.3,
       1.29
      ],
+     "alexmorales": [
+      11.7,
+      1.2,
+      1.14
+     ],
+     "jaserichardson": [
+      15.3,
+      4.8,
+      0.95
+     ],
+     "jamalcain": [
+      12.8,
+      3.5,
+      1.21
+     ],
      "danissjenkins": [
       -10.5,
       12.8,
       1.21
-     ],
-     "javontegreen": [
-      -3.8,
-      5.2,
-      1.2
-     ],
-     "kevinhuerter": [
-      -9.5,
-      9.3,
-      1.15
      ],
      "paulreed": [
       -2.1,
       8.1,
       1.2
      ],
-     "elijahharkless": [
-      -12.1,
-      3.1,
-      1.14
-     ],
-     "ronaldholland": [
-      -7.9,
-      6.5,
-      1.3
-     ],
-     "ebukaokorie": [
-      -1.3,
-      5.8,
-      1.18
-     ],
-     "isaiahjoe": [
-      -8.4,
-      11.0,
-      1.38
-     ],
-     "isaacjones": [
-      3.4,
-      0.7,
-      2.0
-     ],
-     "ausarthompson": [
-      -10.5,
-      8.7,
-      1.35
+     "tolusmith": [
+      -5.5,
+      2.1,
+      1.62
      ],
      "chazlanier": [
       -8.5,
       2.8,
       1.32
      ],
-     "tolusmith": [
-      -5.5,
-      2.1,
-      1.62
+     "isaacjones": [
+      3.4,
+      0.7,
+      2.0
+     ],
+     "kevinhuerter": [
+      -9.5,
+      9.3,
+      1.15
+     ],
+     "elijahharkless": [
+      -12.1,
+      3.1,
+      1.14
+     ],
+     "javontegreen": [
+      -3.8,
+      5.2,
+      1.2
+     ],
+     "isaiahjoe": [
+      -8.4,
+      11.0,
+      1.38
+     ],
+     "ronaldholland": [
+      -7.9,
+      6.5,
+      1.3
      ],
      "duncanrobinson": [
       -2.8,
       10.6,
       1.38
+     ],
+     "ausarthompson": [
+      -10.5,
+      8.7,
+      1.35
+     ],
+     "ebukaokorie": [
+      -1.3,
+      5.8,
+      1.18
      ]
     }
    },
@@ -111700,7 +111885,767 @@
   {
    "match": "PHI@MIL",
    "lignes": [],
-   "sures": [],
+   "sures": [
+    {
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 94.1,
+     "cote_mini": 1.06,
+     "ev": null,
+     "moyenne": 6.1,
+     "minutes": 32.2,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 15,
+     "postes_ok": true,
+     "defense": [
+      26,
+      15,
+      29
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 7.6,
+     "moy20": 6.6,
+     "min20": 32.2,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 76.9,
+      "cote_mini": 1.3,
+      "tout_vert": true
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Brayden Burries",
+     "equipe": "Milwaukee Bucks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 92.3,
+     "cote_mini": 1.08,
+     "ev": null,
+     "moyenne": 5.94,
+     "minutes": 31.5,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 30,
+     "postes_ok": true,
+     "defense": [
+      30,
+      11,
+      24
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 4.4,
+     "moy20": 5.45,
+     "min20": 28.4,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 73.3,
+      "cote_mini": 1.36,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 92.2,
+     "cote_mini": 1.08,
+     "ev": null,
+     "moyenne": 6.45,
+     "minutes": 32.2,
+     "correction": "rebonds corrigés des absents adverses (Ryan Rollins) : x0.974",
+     "poste": "F",
+     "rang_poste": 16,
+     "postes_ok": true,
+     "defense": [
+      27,
+      16,
+      26
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 7.0,
+     "moy20": 6.7,
+     "min20": 32.2,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 74.5,
+      "cote_mini": 1.34,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 90.8,
+     "cote_mini": 1.1,
+     "ev": null,
+     "moyenne": 17.09,
+     "minutes": 31.3,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 25,
+     "postes_ok": true,
+     "defense": [
+      28,
+      23,
+      25
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "forme5": 20.8,
+     "moy20": 19.55,
+     "min20": 31.2,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 70.3,
+      "cote_mini": 1.42,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 4.5,
+     "cote": null,
+     "chance": 89.0,
+     "cote_mini": 1.12,
+     "ev": null,
+     "moyenne": 8.8,
+     "minutes": 31.3,
+     "correction": "rebonds corrigés des absents adverses (Ryan Rollins) : x0.974",
+     "poste": "C",
+     "rang_poste": 26,
+     "postes_ok": true,
+     "defense": [
+      27,
+      16,
+      26
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 8.8,
+     "moy20": 8.85,
+     "min20": 31.2,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 6.5,
+      "cote": null,
+      "chance": 71.7,
+      "cote_mini": 1.39,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 14.5,
+     "cote": null,
+     "chance": 87.5,
+     "cote_mini": 1.14,
+     "ev": null,
+     "moyenne": 24.87,
+     "minutes": 33.5,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 28,
+     "postes_ok": true,
+     "defense": [
+      28,
+      23,
+      25
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "forme5": 27.4,
+     "moy20": 23.5,
+     "min20": 34.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 19.5,
+      "cote": null,
+      "chance": 68.7,
+      "cote_mini": 1.46,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Jaylen Brown",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 87.2,
+     "cote_mini": 1.15,
+     "ev": null,
+     "moyenne": 5.43,
+     "minutes": 29.3,
+     "correction": "rebonds corrigés des absents adverses (Ryan Rollins) : x0.974",
+     "poste": "G",
+     "rang_poste": 27,
+     "postes_ok": true,
+     "defense": [
+      27,
+      16,
+      26
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 5.2,
+     "moy20": 5.45,
+     "min20": 32.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 61.1,
+      "cote_mini": 1.64,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Kel'el Ware",
+     "equipe": "Milwaukee Bucks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 6.5,
+     "cote": null,
+     "chance": 86.8,
+     "cote_mini": 1.15,
+     "ev": null,
+     "moyenne": 9.89,
+     "minutes": 31.6,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 24,
+     "postes_ok": true,
+     "defense": [
+      30,
+      11,
+      24
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 12.6,
+     "moy20": 9.8,
+     "min20": 28.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 9.5,
+      "cote": null,
+      "chance": 50.7,
+      "cote_mini": 1.97,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 86.4,
+     "cote_mini": 1.16,
+     "ev": null,
+     "moyenne": 2.15,
+     "minutes": 33.5,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 29,
+     "postes_ok": false,
+     "defense": [
+      29,
+      26,
+      7
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "rouge"
+     ],
+     "forme5": 2.6,
+     "moy20": 1.95,
+     "min20": 34.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 63.5,
+      "cote_mini": 1.57,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 85.3,
+     "cote_mini": 1.17,
+     "ev": null,
+     "moyenne": 4.64,
+     "minutes": 33.5,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 26,
+     "postes_ok": true,
+     "defense": [
+      26,
+      15,
+      29
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 6.2,
+     "moy20": 5.2,
+     "min20": 34.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 59.4,
+      "cote_mini": 1.68,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 85.2,
+     "cote_mini": 1.17,
+     "ev": null,
+     "moyenne": 15.04,
+     "minutes": 32.2,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 23,
+     "postes_ok": true,
+     "defense": [
+      28,
+      23,
+      25
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "forme5": 19.2,
+     "moy20": 18.4,
+     "min20": 32.2,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 62.5,
+      "cote_mini": 1.6,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Tyler Herro",
+     "equipe": "Milwaukee Bucks",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 82.7,
+     "cote_mini": 1.21,
+     "ev": null,
+     "moyenne": 4.72,
+     "minutes": 32.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 16,
+     "postes_ok": false,
+     "defense": [
+      16,
+      6,
+      27
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "vert"
+     ],
+     "forme5": 4.0,
+     "moy20": 4.6,
+     "min20": 32.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 51.6,
+      "cote_mini": 1.94,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Kel'el Ware",
+     "equipe": "Milwaukee Bucks",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 9.5,
+     "cote": null,
+     "chance": 82.5,
+     "cote_mini": 1.21,
+     "ev": null,
+     "moyenne": 16.21,
+     "minutes": 31.6,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 21,
+     "postes_ok": false,
+     "defense": [
+      12,
+      13,
+      21
+     ],
+     "couleurs": [
+      "orange",
+      "orange",
+      "vert"
+     ],
+     "forme5": 18.6,
+     "moy20": 15.15,
+     "min20": 28.9,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 14.5,
+      "cote": null,
+      "chance": 56.6,
+      "cote_mini": 1.77,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Tyler Herro",
+     "equipe": "Milwaukee Bucks",
+     "stat": "rebonds",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 81.4,
+     "cote_mini": 1.23,
+     "ev": null,
+     "moyenne": 4.51,
+     "minutes": 32.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 30,
+     "postes_ok": true,
+     "defense": [
+      30,
+      11,
+      24
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 4.2,
+     "moy20": 3.8,
+     "min20": 32.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 49.2,
+      "cote_mini": 2.03,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Anfernee Simons",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 81.2,
+     "cote_mini": 1.23,
+     "ev": null,
+     "moyenne": 1.95,
+     "minutes": 21.2,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 29,
+     "postes_ok": false,
+     "defense": [
+      29,
+      26,
+      7
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "rouge"
+     ],
+     "forme5": 2.8,
+     "moy20": 2.05,
+     "min20": 22.1,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 55.2,
+      "cote_mini": 1.81,
+      "tout_vert": false
+     }
+    },
+    {
+     "joueur": "Jaylen Brown",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 14.5,
+     "cote": null,
+     "chance": 81.0,
+     "cote_mini": 1.23,
+     "ev": null,
+     "moyenne": 19.8,
+     "minutes": 29.3,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 28,
+     "postes_ok": true,
+     "defense": [
+      28,
+      23,
+      25
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "forme5": 21.0,
+     "moy20": 20.65,
+     "min20": 32.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 19.5,
+      "cote": null,
+      "chance": 60.0,
+      "cote_mini": 1.67,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 79.5,
+     "cote_mini": 1.26,
+     "ev": null,
+     "moyenne": 1.58,
+     "minutes": 32.2,
+     "correction": "",
+     "poste": "F",
+     "rang_poste": 26,
+     "postes_ok": false,
+     "defense": [
+      29,
+      26,
+      7
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "rouge"
+     ],
+     "forme5": 3.0,
+     "moy20": 2.1,
+     "min20": 32.2,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 52.2,
+      "cote_mini": 1.92,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Jaylen Brown",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 0.5,
+     "cote": null,
+     "chance": 78.9,
+     "cote_mini": 1.27,
+     "ev": null,
+     "moyenne": 1.44,
+     "minutes": 29.3,
+     "correction": "",
+     "poste": "G",
+     "rang_poste": 29,
+     "postes_ok": false,
+     "defense": [
+      29,
+      26,
+      7
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "rouge"
+     ],
+     "forme5": 1.2,
+     "moy20": 1.55,
+     "min20": 32.0,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 1.5,
+      "cote": null,
+      "chance": 50.7,
+      "cote_mini": 1.97,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    },
+    {
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "sens": "plus de",
+     "bookmaker": "Winamax",
+     "ligne": 2.5,
+     "cote": null,
+     "chance": 75.3,
+     "cote_mini": 1.33,
+     "ev": null,
+     "moyenne": 3.98,
+     "minutes": 31.3,
+     "correction": "",
+     "poste": "C",
+     "rang_poste": 29,
+     "postes_ok": true,
+     "defense": [
+      26,
+      15,
+      29
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "forme5": 3.0,
+     "moy20": 3.9,
+     "min20": 31.2,
+     "plus_bas_propose": true,
+     "monter": {
+      "ligne": 4.5,
+      "cote": null,
+      "chance": 38.1,
+      "cote_mini": 2.62,
+      "tout_vert": false
+     },
+     "cinq": "probable"
+    }
+   ],
    "toutes": [],
    "ecartees": [
     "Kentavious Caldwell-Pope : Day-To-Day (ESPN)",
@@ -111757,34 +112702,7 @@
     "VJ Edgecombe : Day-To-Day (ESPN)",
     "VJ Edgecombe : Day-To-Day (ESPN)",
     "VJ Edgecombe : Day-To-Day (ESPN)",
-    "VJ Edgecombe : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)",
-    "Ryan Rollins : Day-To-Day (ESPN)"
+    "VJ Edgecombe : Day-To-Day (ESPN)"
    ],
    "tipoff_utc": "2027-01-02T01:00:00Z",
    "equipes": [
@@ -111841,7 +112759,7 @@
      "joueur": "Ryan Rollins",
      "equipe": "Milwaukee Bucks",
      "statut": "out",
-     "source": "ESPN, rapport NBA, RotoWire",
+     "source": "ESPN",
      "detail": "Rollins (lumbar spine spasm) is out for Friday's game against Philadelphia.",
      "moy": [
       13.6,
@@ -111851,11 +112769,11 @@
      ],
      "manques": 2,
      "important": true,
-     "veille": "2027-01-01T23:29Z",
      "change": {
       "avant": "incertain",
       "quand": "2027-01-01T23:29Z"
-     }
+     },
+     "veille": "2027-01-01T23:29Z"
     },
     {
      "joueur": "Ariel Hukporti",
@@ -111867,9 +112785,9 @@
     {
      "joueur": "Kentavious Caldwell-Pope",
      "equipe": "Philadelphia 76ers",
-     "statut": "out",
-     "source": "rapport NBA",
-     "detail": "rapport de 01/01 06:30 PM ET",
+     "statut": "incertain",
+     "source": "ESPN",
+     "detail": "Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks.",
      "moy": [
       5.8,
       2.1,
@@ -111877,19 +112795,14 @@
       23.9
      ],
      "manques": 0,
-     "important": false,
-     "veille": "2027-01-01T23:35Z",
-     "change": {
-      "avant": "incertain",
-      "quand": "2027-01-01T23:35Z"
-     }
+     "important": false
     },
     {
      "joueur": "VJ Edgecombe",
      "equipe": "Philadelphia 76ers",
-     "statut": "out",
-     "source": "rapport NBA, RotoWire",
-     "detail": "rapport de 01/01 06:30 PM ET",
+     "statut": "incertain",
+     "source": "ESPN",
+     "detail": "Edgecombe (lumbar spine contusion) is questionable for Friday's game in Milwaukee, Austin Krell of Vertical 76 reports.",
      "moy": [
       13.7,
       5.0,
@@ -111897,120 +112810,113 @@
       34.2
      ],
      "manques": 0,
-     "important": true,
-     "veille": "2027-01-01T23:35Z",
-     "change": {
-      "avant": "incertain",
-      "quand": "2027-01-01T23:35Z"
-     }
+     "important": true
     }
    ],
    "score_m20": [
-    116.2,
-    105.3
+    116.0,
+    105.0
    ],
    "releve": {
-    "home_win": 0.295,
+    "home_win": 0.306,
     "prevues": {
      "LeBron James": 30.0,
      "Kentavious Caldwell-Pope": 16.4,
      "Joel Embiid": 28.5,
-     "Dean Wade": 19.2,
+     "Dean Wade": 19.3,
      "Jaylen Brown": 30.2,
-     "Anfernee Simons": 18.1,
-     "Tyrese Maxey": 31.8,
-     "Jabari Walker": 8.7,
+     "Anfernee Simons": 18.0,
+     "Tyrese Maxey": 31.9,
+     "Jabari Walker": 8.6,
      "Justin Edwards": 4.1,
      "Dominick Barlow": 18.1,
      "Labaron Philon Jr.": 5.0,
      "Adem Bona": 11.4,
-     "VJ Edgecombe": 30.6,
-     "Jericho Sims": 10.5,
-     "Tyler Herro": 32.6,
-     "Cormac Ryan": 4.4,
-     "Pete Nance": 20.3,
-     "AJ Green": 25.6,
-     "Ryan Rollins": 27.6,
-     "Ousmane Dieng": 20.8,
-     "Brayden Burries": 30.6,
-     "Kel'el Ware": 30.6,
-     "Nate Ament": 22.3,
-     "Kasparas Jakucionis": 16.6,
-     "Bogoljub Markovic": 10.0
+     "VJ Edgecombe": 30.7,
+     "Jericho Sims": 13.3,
+     "Tyler Herro": 33.6,
+     "Cormac Ryan": 7.5,
+     "Pete Nance": 21.8,
+     "AJ Green": 29.2,
+     "Ousmane Dieng": 22.9,
+     "Brayden Burries": 32.5,
+     "Kel'el Ware": 31.4,
+     "Nate Ament": 24.3,
+     "Kasparas Jakucionis": 19.9,
+     "Bogoljub Markovic": 12.6
     }
    },
-   "handicap": "PHI -12.5",
-   "note": "handicap PHI -12.5 : risque de match à sens unique (45 % des cas), « plus de » retirés",
+   "handicap": "PHI -11.5",
    "fun": [
+    {
+     "joueur": "AJ Green",
+     "equipe": "Milwaukee Bucks",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 91.3
+    },
     {
      "joueur": "Joel Embiid",
      "equipe": "Philadelphia 76ers",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 91.2
-    },
-    {
-     "joueur": "Brayden Burries",
-     "equipe": "Milwaukee Bucks",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 90.9
+     "chance": 90.8
     },
     {
      "joueur": "Tyler Herro",
      "equipe": "Milwaukee Bucks",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 90.3
-    },
-    {
-     "joueur": "Tyler Herro",
-     "equipe": "Milwaukee Bucks",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 90.1
+     "chance": 89.1
     },
     {
      "joueur": "Joel Embiid",
      "equipe": "Philadelphia 76ers",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 89.6
+     "chance": 89.0
     },
     {
-     "joueur": "AJ Green",
+     "joueur": "Brayden Burries",
      "equipe": "Milwaukee Bucks",
-     "stat": "trois-points",
-     "ligne": 0.5,
+     "stat": "pts",
+     "ligne": 9.5,
      "chance": 88.6
+    },
+    {
+     "joueur": "Tyler Herro",
+     "equipe": "Milwaukee Bucks",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 88.2
     },
     {
      "joueur": "Tyrese Maxey",
      "equipe": "Philadelphia 76ers",
      "stat": "pts",
      "ligne": 14.5,
-     "chance": 88.3
+     "chance": 87.5
     },
     {
      "joueur": "Jaylen Brown",
      "equipe": "Philadelphia 76ers",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 88.2
+     "chance": 87.2
     },
     {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 87.0
+     "joueur": "Kel'el Ware",
+     "equipe": "Milwaukee Bucks",
+     "stat": "rebonds",
+     "ligne": 6.5,
+     "chance": 86.8
     },
     {
      "joueur": "Tyrese Maxey",
      "equipe": "Philadelphia 76ers",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 86.9
+     "chance": 86.4
     }
    ],
    "fun2": [
@@ -112019,199 +112925,535 @@
      "equipe": "Philadelphia 76ers",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 87.0
+     "chance": 85.2
     },
     {
      "joueur": "LeBron James",
      "equipe": "Philadelphia 76ers",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 93.0
-    },
-    {
-     "joueur": "LeBron James",
-     "equipe": "Philadelphia 76ers",
-     "stat": "rebonds",
-     "ligne": 4.5,
-     "chance": 77.2
+     "chance": 92.2
     },
     {
      "joueur": "LeBron James",
      "equipe": "Philadelphia 76ers",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 95.0
+     "chance": 94.1
     },
     {
      "joueur": "LeBron James",
      "equipe": "Philadelphia 76ers",
      "stat": "passes",
      "ligne": 4.5,
-     "chance": 78.2
+     "chance": 76.9
     },
     {
      "joueur": "LeBron James",
      "equipe": "Philadelphia 76ers",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 80.8
+     "chance": 79.5
     },
     {
      "joueur": "Joel Embiid",
      "equipe": "Philadelphia 76ers",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 91.2
+     "chance": 90.8
     },
     {
      "joueur": "Joel Embiid",
      "equipe": "Philadelphia 76ers",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 89.6
+     "chance": 89.0
     },
     {
      "joueur": "Joel Embiid",
      "equipe": "Philadelphia 76ers",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 76.1
+     "chance": 75.3
     },
     {
      "joueur": "Jaylen Brown",
      "equipe": "Philadelphia 76ers",
      "stat": "pts",
      "ligne": 14.5,
-     "chance": 81.3
+     "chance": 81.0
     },
     {
      "joueur": "Jaylen Brown",
      "equipe": "Philadelphia 76ers",
      "stat": "rebonds",
      "ligne": 2.5,
+     "chance": 87.2
+    },
+    {
+     "joueur": "Jaylen Brown",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 78.9
+    },
+    {
+     "joueur": "Anfernee Simons",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 81.2
+    },
+    {
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "ligne": 14.5,
+     "chance": 87.5
+    },
+    {
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "ligne": 2.5,
+     "chance": 85.3
+    },
+    {
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 86.4
+    },
+    {
+     "joueur": "Tyler Herro",
+     "equipe": "Milwaukee Bucks",
+     "stat": "pts",
+     "ligne": 9.5,
      "chance": 88.2
     },
     {
-     "joueur": "Jaylen Brown",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 78.8
-    },
-    {
-     "joueur": "Anfernee Simons",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 75.5
-    },
-    {
-     "joueur": "Anfernee Simons",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 81.9
-    },
-    {
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "pts",
-     "ligne": 14.5,
-     "chance": 88.3
-    },
-    {
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "passes",
-     "ligne": 2.5,
-     "chance": 85.4
-    },
-    {
-     "joueur": "Tyrese Maxey",
-     "equipe": "Philadelphia 76ers",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 86.9
-    },
-    {
-     "joueur": "Tyler Herro",
-     "equipe": "Milwaukee Bucks",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 90.1
-    },
-    {
      "joueur": "Tyler Herro",
      "equipe": "Milwaukee Bucks",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 79.9
+     "chance": 81.4
     },
     {
      "joueur": "Tyler Herro",
      "equipe": "Milwaukee Bucks",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 83.9
+     "chance": 82.7
     },
     {
      "joueur": "Tyler Herro",
      "equipe": "Milwaukee Bucks",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 90.3
+     "chance": 89.1
     },
     {
      "joueur": "AJ Green",
      "equipe": "Milwaukee Bucks",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 79.7
+     "chance": 83.9
     },
     {
      "joueur": "AJ Green",
      "equipe": "Milwaukee Bucks",
      "stat": "trois-points",
      "ligne": 0.5,
+     "chance": 91.3
+    },
+    {
+     "joueur": "AJ Green",
+     "equipe": "Milwaukee Bucks",
+     "stat": "trois-points",
+     "ligne": 1.5,
+     "chance": 77.1
+    },
+    {
+     "joueur": "Brayden Burries",
+     "equipe": "Milwaukee Bucks",
+     "stat": "pts",
+     "ligne": 9.5,
      "chance": 88.6
     },
     {
      "joueur": "Brayden Burries",
      "equipe": "Milwaukee Bucks",
-     "stat": "pts",
-     "ligne": 9.5,
-     "chance": 81.1
-    },
-    {
-     "joueur": "Brayden Burries",
-     "equipe": "Milwaukee Bucks",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 90.9
+     "chance": 92.3
     },
     {
      "joueur": "Brayden Burries",
      "equipe": "Milwaukee Bucks",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 77.5
+     "chance": 79.6
     },
     {
      "joueur": "Kel'el Ware",
      "equipe": "Milwaukee Bucks",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 79.3
+     "chance": 82.5
     },
     {
      "joueur": "Kel'el Ware",
      "equipe": "Milwaukee Bucks",
      "stat": "rebonds",
      "ligne": 6.5,
-     "chance": 85.8
+     "chance": 86.8
+    },
+    {
+     "joueur": "Nate Ament",
+     "equipe": "Milwaukee Bucks",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 78.8
     }
    ],
-   "pm": [],
+   "pm": [
+    {
+     "sens": "plus de",
+     "ligne_moy": 6.5,
+     "chance_moy": 47.2,
+     "ligne70": 4.5,
+     "chance70": 73.3,
+     "joueur": "Brayden Burries",
+     "equipe": "Milwaukee Bucks",
+     "stat": "rebonds",
+     "poste": "G",
+     "moyenne": 5.94,
+     "minutes": 31.5,
+     "defense": [
+      30,
+      11,
+      24
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 9.5,
+     "chance_moy": 50.7,
+     "ligne70": 6.5,
+     "chance70": 86.8,
+     "joueur": "Kel'el Ware",
+     "equipe": "Milwaukee Bucks",
+     "stat": "rebonds",
+     "poste": "C",
+     "moyenne": 9.89,
+     "minutes": 31.6,
+     "defense": [
+      30,
+      11,
+      24
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 4.5,
+     "chance_moy": 49.2,
+     "ligne70": 2.5,
+     "chance70": 81.4,
+     "joueur": "Tyler Herro",
+     "equipe": "Milwaukee Bucks",
+     "stat": "rebonds",
+     "poste": "G",
+     "moyenne": 4.51,
+     "minutes": 32.2,
+     "defense": [
+      30,
+      11,
+      24
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 9.5,
+     "chance_moy": 35.6,
+     "ligne70": 4.5,
+     "chance70": 74.3,
+     "joueur": "Anfernee Simons",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 8.68,
+     "minutes": 21.2,
+     "defense": [
+      28,
+      23,
+      25
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ]
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 19.5,
+     "chance_moy": 60.0,
+     "ligne70": 14.5,
+     "chance70": 81.0,
+     "joueur": "Jaylen Brown",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 19.8,
+     "minutes": 29.3,
+     "defense": [
+      28,
+      23,
+      25
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 4.5,
+     "chance_moy": 63.1,
+     "ligne70": 2.5,
+     "chance70": 88.2,
+     "joueur": "Jaylen Brown",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "poste": "G",
+     "moyenne": 5.43,
+     "minutes": 29.3,
+     "defense": [
+      27,
+      16,
+      26
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 19.5,
+     "chance_moy": 44.8,
+     "ligne70": 14.5,
+     "chance70": 70.3,
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "poste": "C",
+     "moyenne": 17.09,
+     "minutes": 31.3,
+     "defense": [
+      28,
+      23,
+      25
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 9.5,
+     "chance_moy": 39.4,
+     "ligne70": 6.5,
+     "chance70": 74.0,
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "poste": "C",
+     "moyenne": 8.8,
+     "minutes": 31.3,
+     "defense": [
+      27,
+      16,
+      26
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 4.5,
+     "chance_moy": 38.1,
+     "ligne70": 2.5,
+     "chance70": 75.3,
+     "joueur": "Joel Embiid",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "poste": "C",
+     "moyenne": 3.98,
+     "minutes": 31.3,
+     "defense": [
+      26,
+      15,
+      29
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 14.5,
+     "chance_moy": 62.5,
+     "ligne70": 9.5,
+     "chance70": 85.2,
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "poste": "F",
+     "moyenne": 15.04,
+     "minutes": 32.2,
+     "defense": [
+      28,
+      23,
+      25
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 6.5,
+     "chance_moy": 48.3,
+     "ligne70": 4.5,
+     "chance70": 76.4,
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "stat": "rebonds",
+     "poste": "F",
+     "moyenne": 6.45,
+     "minutes": 32.2,
+     "defense": [
+      27,
+      16,
+      26
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 6.5,
+     "chance_moy": 48.3,
+     "ligne70": 4.5,
+     "chance70": 76.9,
+     "joueur": "LeBron James",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "poste": "F",
+     "moyenne": 6.1,
+     "minutes": 32.2,
+     "defense": [
+      26,
+      15,
+      29
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 24.5,
+     "chance_moy": 41.8,
+     "ligne70": 14.5,
+     "chance70": 87.5,
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "pts",
+     "poste": "G",
+     "moyenne": 24.87,
+     "minutes": 33.5,
+     "defense": [
+      28,
+      23,
+      25
+     ],
+     "couleurs": [
+      "vert",
+      "vert",
+      "vert"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "plus de",
+     "ligne_moy": 4.5,
+     "chance_moy": 59.4,
+     "ligne70": 2.5,
+     "chance70": 85.3,
+     "joueur": "Tyrese Maxey",
+     "equipe": "Philadelphia 76ers",
+     "stat": "passes",
+     "poste": "G",
+     "moyenne": 4.64,
+     "minutes": 33.5,
+     "defense": [
+      26,
+      15,
+      29
+     ],
+     "couleurs": [
+      "vert",
+      "orange",
+      "vert"
+     ],
+     "cinq": "probable"
+    }
+   ],
    "aide": {
     "star": {
      "Philadelphia 76ers": "Tyrese Maxey",
@@ -112238,60 +113480,20 @@
      "Kam Jones": -2.8
     },
     "cran": {
-     "justinedwards": [
-      -20.1,
-      2.6,
-      1.23
+     "caleblove": [
+      -29.5,
+      2.0,
+      0.67
      ],
      "joelembiid": [
       -13.1,
       14.5,
       1.35
      ],
-     "rayanrupert": [
-      -26.7,
-      2.8,
-      1.0
-     ],
-     "dominickbarlow": [
-      -18.5,
-      6.2,
-      1.4
-     ],
-     "jaylenbrown": [
-      -10.5,
-      15.9,
-      1.3
-     ],
-     "anferneesimons": [
-      -22.7,
-      8.2,
-      1.12
-     ],
-     "jabariwalker": [
-      -22.9,
-      4.3,
-      1.28
-     ],
-     "lebronjames": [
-      -13.8,
-      12.9,
-      1.43
-     ],
-     "labaronphilon": [
-      -21.2,
-      3.4,
-      1.04
-     ],
-     "kentaviouscaldwellpope": [
-      -22.7,
-      5.2,
-      1.12
-     ],
-     "tackofall": [
-      -24.6,
-      1.2,
-      2.0
+     "justinedwards": [
+      -20.1,
+      2.6,
+      1.23
      ],
      "adembona": [
       -20.6,
@@ -112303,107 +113505,143 @@
       3.6,
       1.23
      ],
+     "jaylenbrown": [
+      -10.5,
+      15.9,
+      1.3
+     ],
+     "labaronphilon": [
+      -21.2,
+      3.4,
+      1.04
+     ],
+     "anferneesimons": [
+      -22.7,
+      8.2,
+      1.12
+     ],
+     "rayanrupert": [
+      -26.7,
+      2.8,
+      1.0
+     ],
+     "lebronjames": [
+      -13.8,
+      12.9,
+      1.43
+     ],
+     "tackofall": [
+      -24.6,
+      1.2,
+      2.0
+     ],
+     "dominickbarlow": [
+      -18.5,
+      6.2,
+      1.4
+     ],
      "vjedgecombe": [
       -22.7,
       11.5,
       1.19
+     ],
+     "kentaviouscaldwellpope": [
+      -22.7,
+      5.2,
+      1.12
      ],
      "tyresemaxey": [
       -21.5,
       17.1,
       1.38
      ],
-     "caleblove": [
-      -29.5,
-      2.0,
-      0.67
-     ],
-     "petenance": [
-      -6.0,
+     "jabariwalker": [
+      -22.9,
       4.3,
-      1.24
-     ],
-     "ryanrollins": [
-      -0.1,
-      12.4,
-      1.1
-     ],
-     "braydenburries": [
-      -3.0,
-      12.2,
-      1.26
-     ],
-     "ajgreen": [
-      -2.7,
-      6.2,
-      1.22
-     ],
-     "kasparasjakucionis": [
-      9.6,
-      6.2,
-      1.3
-     ],
-     "bogoljubmarkovic": [
-      -3.8,
-      0.9,
-      0.67
-     ],
-     "jerichosims": [
-      4.1,
-      1.2,
       1.28
-     ],
-     "kelelware": [
-      -3.0,
-      11.8,
-      1.28
-     ],
-     "ousmanedieng": [
-      -1.4,
-      5.5,
-      1.18
-     ],
-     "tylerherro": [
-      6.4,
-      15.8,
-      1.23
      ],
      "carislevert": [
-      6.7,
+      19.1,
       2.5,
       1.07
      ],
+     "bogoljubmarkovic": [
+      8.6,
+      0.9,
+      0.67
+     ],
+     "ajgreen": [
+      9.7,
+      6.2,
+      1.22
+     ],
+     "tylerherro": [
+      18.8,
+      15.8,
+      1.23
+     ],
+     "ousmanedieng": [
+      11.0,
+      5.5,
+      1.18
+     ],
+     "petenance": [
+      6.4,
+      4.3,
+      1.24
+     ],
+     "kasparasjakucionis": [
+      22.0,
+      6.2,
+      1.3
+     ],
      "nateament": [
-      3.7,
+      16.1,
       5.5,
       1.31
      ],
      "cormacryan": [
-      -13.6,
+      -1.2,
       1.9,
       1.38
+     ],
+     "jerichosims": [
+      16.5,
+      1.2,
+      1.28
+     ],
+     "kelelware": [
+      9.4,
+      11.8,
+      1.28
+     ],
+     "braydenburries": [
+      9.4,
+      12.2,
+      1.26
      ]
     }
    },
    "physio": {
-    "total": 222,
+    "total": 221,
     "moyenne": 225,
     "ecart": [
      "Philadelphia 76ers",
-     10.9
+     11.0
     ],
     "marche": [
      "Philadelphia 76ers",
-     12.5
+     11.5
     ],
     "q1": [
      "Philadelphia 76ers",
-     67
+     65
     ],
     "plie": 23,
     "profite": {
      "Milwaukee Bucks": [
-      "Tyler Herro"
+      "Tyler Herro",
+      "Brayden Burries"
      ]
     }
    },
@@ -112413,7 +113651,7 @@
      "minutes en baisse, 21 sur ses 3 derniers au lieu de 24"
     ],
     "Pete Nance": [
-     17,
+     15,
      "minutes en baisse, 16 sur ses 3 derniers au lieu de 22"
     ]
    },
@@ -112460,6 +113698,28 @@
       "F"
      ]
     ],
+    "Brayden Burries": [
+     [
+      "pts",
+      12.2,
+      20.8,
+      4,
+      "Ryan Rollins",
+      true,
+      "G"
+     ]
+    ],
+    "Kasparas Jakucionis": [
+     [
+      "pts",
+      6.8,
+      16.8,
+      4,
+      "Ryan Rollins",
+      true,
+      "G"
+     ]
+    ],
     "Nate Ament": [
      [
       "pts",
@@ -112472,48 +113732,48 @@
      ]
     ]
    },
-   "a_recalculer": {
-    "Ryan Rollins": [
-     "Milwaukee Bucks",
-     "absent"
-    ],
-    "VJ Edgecombe": [
-     "Philadelphia 76ers",
-     "absent"
-    ],
-    "Kentavious Caldwell-Pope": [
-     "Philadelphia 76ers",
-     "absent"
-    ]
-   },
    "gains": [
     [
-     "Kel'el Ware",
+     "Brayden Burries",
      "Milwaukee Bucks",
-     {},
+     {
+      "pts": [
+       15.1,
+       16.4
+      ]
+     },
      [
       [
        "pts",
-       11.0,
-       16.3,
-       9,
-       "Kyle Kuzma",
-       15.2,
-       15.4
+       12.2,
+       20.8,
+       4,
+       "Ryan Rollins",
+       17.8,
+       16.4
       ]
      ],
      0,
      {
       "pts": [
-       9.5,
-       79
+       14.5,
+       70
       ]
      }
     ],
     [
      "Nate Ament",
      "Milwaukee Bucks",
-     {},
+     {
+      "pts": [
+       8.3,
+       9.3
+      ],
+      "reb": [
+       3.4,
+       3.8
+      ]
+     },
      [
       [
        "pts",
@@ -112522,21 +113782,31 @@
        8,
        "Kyle Kuzma",
        9.7,
-       8.3
+       9.3
       ]
      ],
      0,
      {
+      "reb": null,
       "pts": [
        4.5,
-       73
+       79
       ]
      }
     ],
     [
      "Ousmane Dieng",
      "Milwaukee Bucks",
-     {},
+     {
+      "pts": [
+       6.3,
+       7.3
+      ],
+      "pas": [
+       4.1,
+       4.5
+      ]
+     },
      [
       [
        "pts",
@@ -112545,12 +113815,88 @@
        7,
        "Kyle Kuzma",
        7.3,
-       6.3
+       7.3
       ]
      ],
      0,
      {
-      "pts": null
+      "pts": null,
+      "pas": [
+       2.5,
+       74
+      ]
+     }
+    ],
+    [
+     "Kel'el Ware",
+     "Milwaukee Bucks",
+     {
+      "pts": [
+       15.4,
+       16.2
+      ]
+     },
+     [
+      [
+       "pts",
+       11.0,
+       16.3,
+       9,
+       "Kyle Kuzma",
+       15.2,
+       16.2
+      ]
+     ],
+     0,
+     {
+      "pts": [
+       9.5,
+       82
+      ]
+     }
+    ],
+    [
+     "AJ Green",
+     "Milwaukee Bucks",
+     {
+      "pts": [
+       8.1,
+       9.1
+      ],
+      "tp": [
+       2.2,
+       2.5
+      ]
+     },
+     [],
+     0,
+     {
+      "tp": [
+       1.5,
+       77
+      ],
+      "pts": [
+       4.5,
+       84
+      ]
+     }
+    ],
+    [
+     "Tyler Herro",
+     "Milwaukee Bucks",
+     {
+      "pts": [
+       18.0,
+       18.5
+      ]
+     },
+     [],
+     0,
+     {
+      "pts": [
+       9.5,
+       88
+      ]
      }
     ]
    ],
@@ -112575,14 +113921,6 @@
     ]
    },
    "infos": [
-    {
-     "joueur": "Kentavious Caldwell-Pope",
-     "equipe": "Philadelphia 76ers",
-     "etat": "absent",
-     "motif": "",
-     "source": "rapport NBA",
-     "quand": "2027-01-01T23:35Z"
-    },
     {
      "joueur": "Kyle Kuzma",
      "equipe": "Milwaukee Bucks",
@@ -112620,15 +113958,76 @@
      "etat": "absent",
      "motif": "",
      "source": "ESPN, rapport NBA, RotoWire",
-     "quand": "2027-01-01T23:29Z"
+     "quand": "2027-01-01T23:35Z",
+     "effets": {
+      "sens": "plus",
+      "L": [
+       [
+        "Kasparas Jakucionis",
+        "pts",
+        8.5,
+        9.8
+       ],
+       [
+        "Brayden Burries",
+        "pts",
+        15.1,
+        16.4
+       ],
+       [
+        "AJ Green",
+        "pts",
+        8.1,
+        9.1
+       ],
+       [
+        "Ousmane Dieng",
+        "pts",
+        6.3,
+        7.3
+       ],
+       [
+        "Nate Ament",
+        "pts",
+        8.3,
+        9.3
+       ]
+      ]
+     },
+     "vus": [
+      [
+       "Kasparas Jakucionis",
+       "pts",
+       6.8,
+       16.8,
+       4
+      ],
+      [
+       "Brayden Burries",
+       "pts",
+       12.2,
+       20.8,
+       4
+      ]
+     ]
+    },
+    {
+     "joueur": "Kentavious Caldwell-Pope",
+     "equipe": "Philadelphia 76ers",
+     "etat": "incertain",
+     "motif": "",
+     "connu": true,
+     "quand": "2027-01-01T21:00Z",
+     "eviter": []
     },
     {
      "joueur": "VJ Edgecombe",
      "equipe": "Philadelphia 76ers",
-     "etat": "absent",
+     "etat": "incertain",
      "motif": "",
-     "source": "rapport NBA, RotoWire",
-     "quand": "2027-01-01T23:35Z"
+     "connu": true,
+     "quand": "2027-01-01T21:00Z",
+     "eviter": []
     }
    ]
   },
@@ -112784,7 +114183,7 @@
      "important": false,
      "change": {
       "avant": "out",
-      "quand": "2027-01-01T21:36Z"
+      "quand": "2027-01-01T23:35Z"
      },
      "veille": "2027-01-01T07:30Z"
     },
@@ -112804,7 +114203,7 @@
      "important": true,
      "change": {
       "avant": "out",
-      "quand": "2027-01-01T21:36Z"
+      "quand": "2027-01-01T23:35Z"
      },
      "veille": "2027-01-01T07:30Z"
     },
@@ -112824,7 +114223,7 @@
      "important": false,
      "change": {
       "avant": "out",
-      "quand": "2027-01-01T21:36Z"
+      "quand": "2027-01-01T23:35Z"
      },
      "veille": "2027-01-01T07:30Z"
     },
@@ -112844,7 +114243,7 @@
      "important": false,
      "change": {
       "avant": "out",
-      "quand": "2027-01-01T21:36Z"
+      "quand": "2027-01-01T23:35Z"
      },
      "veille": "2027-01-01T07:30Z"
     },
@@ -113364,50 +114763,50 @@
      "Julian Phillips": -1.8
     },
     "cran": {
-     "zaccharierisacher": [
-      13.9,
-      8.6,
-      1.29
-     ],
-     "najimarshall": [
-      15.7,
-      7.2,
-      1.33
-     ],
-     "maxchristie": [
-      14.2,
-      4.6,
-      1.46
+     "morezjohnson": [
+      14.4,
+      6.8,
+      1.07
      ],
      "marcussasser": [
       19.2,
       3.5,
       1.03
      ],
-     "morezjohnson": [
-      14.4,
-      6.8,
-      1.07
-     ],
-     "danielgafford": [
+     "zaccharierisacher": [
       13.9,
-      6.5,
-      1.62
+      8.6,
+      1.29
      ],
      "cooperflagg": [
       13.9,
       19.6,
       1.55
      ],
-     "moussacisse": [
-      17.3,
-      0.8,
+     "najimarshall": [
+      15.7,
+      7.2,
       1.33
      ],
      "walterclayton": [
       13.9,
       5.1,
       1.3
+     ],
+     "danielgafford": [
+      13.9,
+      6.5,
+      1.62
+     ],
+     "maxchristie": [
+      14.2,
+      4.6,
+      1.46
+     ],
+     "moussacisse": [
+      17.3,
+      0.8,
+      1.33
      ],
      "sergiodelarrea": [
       14.6,
@@ -113424,71 +114823,6 @@
       6.3,
       1.17
      ],
-     "isaiahcrawford": [
-      -6.2,
-      1.4,
-      1.07
-     ],
-     "alperensengun": [
-      -5.2,
-      15.8,
-      1.52
-     ],
-     "brucethornton": [
-      -3.6,
-      1.6,
-      1.54
-     ],
-     "kevindurant": [
-      -4.8,
-      14.3,
-      1.51
-     ],
-     "stevenadams": [
-      -5.2,
-      2.4,
-      1.44
-     ],
-     "clintcapela": [
-      -3.5,
-      2.3,
-      1.09
-     ],
-     "jaeseantate": [
-      -4.9,
-      1.1,
-      0.82
-     ],
-     "amenthompson": [
-      -5.6,
-      10.8,
-      1.58
-     ],
-     "fredvanvleet": [
-      -2.2,
-      9.9,
-      1.17
-     ],
-     "bogdanbogdanovic": [
-      -6.1,
-      3.2,
-      1.18
-     ],
-     "marcussmart": [
-      -4.4,
-      6.5,
-      1.03
-     ],
-     "oscartshiebwe": [
-      -4.0,
-      1.5,
-      1.55
-     ],
-     "reedsheppard": [
-      -6.1,
-      7.5,
-      1.27
-     ],
      "jabarismith": [
       -5.9,
       10.8,
@@ -113498,6 +114832,71 @@
       -4.4,
       8.2,
       1.39
+     ],
+     "reedsheppard": [
+      -6.1,
+      7.5,
+      1.27
+     ],
+     "isaiahcrawford": [
+      -6.2,
+      1.4,
+      1.07
+     ],
+     "jaeseantate": [
+      -4.9,
+      1.1,
+      0.82
+     ],
+     "oscartshiebwe": [
+      -4.0,
+      1.5,
+      1.55
+     ],
+     "fredvanvleet": [
+      -2.2,
+      9.9,
+      1.17
+     ],
+     "brucethornton": [
+      -3.6,
+      1.6,
+      1.54
+     ],
+     "alperensengun": [
+      -5.2,
+      15.8,
+      1.52
+     ],
+     "amenthompson": [
+      -5.6,
+      10.8,
+      1.58
+     ],
+     "clintcapela": [
+      -3.5,
+      2.3,
+      1.09
+     ],
+     "marcussmart": [
+      -4.4,
+      6.5,
+      1.03
+     ],
+     "bogdanbogdanovic": [
+      -6.1,
+      3.2,
+      1.18
+     ],
+     "stevenadams": [
+      -5.2,
+      2.4,
+      1.44
+     ],
+     "kevindurant": [
+      -4.8,
+      14.3,
+      1.51
      ]
     }
    },
@@ -113557,17 +114956,17 @@
      [],
      0,
      {
-      "pts": [
-       9.5,
-       72
+      "tp": [
+       0.5,
+       78
       ],
       "reb": [
        2.5,
        84
       ],
-      "tp": [
-       0.5,
-       78
+      "pts": [
+       9.5,
+       72
       ]
      }
     ],
@@ -113587,13 +114986,13 @@
      [],
      0,
      {
-      "pts": [
-       4.5,
-       89
-      ],
       "reb": [
        4.5,
        79
+      ],
+      "pts": [
+       4.5,
+       89
       ]
      }
     ],
@@ -113617,17 +115016,17 @@
      [],
      0,
      {
-      "pts": [
-       4.5,
-       91
+      "tp": [
+       0.5,
+       72
       ],
       "reb": [
        2.5,
        79
       ],
-      "tp": [
-       0.5,
-       72
+      "pts": [
+       4.5,
+       91
       ]
      }
     ],
@@ -113647,13 +115046,13 @@
      [],
      1,
      {
-      "pts": [
-       4.5,
-       74
-      ],
       "tp": [
        0.5,
        72
+      ],
+      "pts": [
+       4.5,
+       74
       ]
      }
     ],
@@ -113673,13 +115072,13 @@
      [],
      1,
      {
-      "pts": [
-       4.5,
-       82
-      ],
       "tp": [
        0.5,
        85
+      ],
+      "pts": [
+       4.5,
+       82
       ]
      }
     ],
@@ -115035,40 +116434,55 @@
      "Jusuf Nurkic": -2.9
     },
     "cran": {
-     "paytonpritchard": [
-      18.0,
-      13.3,
-      1.13
-     ],
-     "baylorscheierman": [
-      13.7,
-      6.2,
-      1.24
+     "chriscenac": [
+      16.9,
+      2.5,
+      0.93
      ],
      "neemiasqueta": [
       14.9,
       7.9,
       1.56
      ],
-     "ronharper": [
-      13.2,
-      2.5,
-      1.16
+     "paulgeorge": [
+      18.8,
+      15.3,
+      1.22
      ],
      "derrickwhite": [
       17.1,
       12.5,
       1.14
      ],
-     "paulgeorge": [
-      18.8,
-      15.3,
-      1.22
-     ],
      "samhauser": [
       13.7,
       6.4,
       1.12
+     ],
+     "paytonpritchard": [
+      18.0,
+      13.3,
+      1.13
+     ],
+     "jordanwalsh": [
+      13.7,
+      4.5,
+      1.4
+     ],
+     "ronharper": [
+      13.2,
+      2.5,
+      1.16
+     ],
+     "hugogonzalez": [
+      13.4,
+      3.6,
+      1.06
+     ],
+     "baylorscheierman": [
+      13.7,
+      6.2,
+      1.24
      ],
      "mikeconley": [
       8.6,
@@ -115080,75 +116494,60 @@
       4.0,
       1.29
      ],
-     "chriscenac": [
-      16.9,
-      2.5,
-      0.93
-     ],
-     "hugogonzalez": [
-      13.4,
-      3.6,
-      1.06
-     ],
-     "jordanwalsh": [
-      13.7,
-      4.5,
-      1.4
-     ],
-     "bricesensabaugh": [
+     "keyontegeorge": [
       15.9,
-      10.5,
-      1.33
-     ],
-     "svimykhailiuk": [
-      16.4,
-      6.5,
-      1.41
-     ],
-     "tonybradley": [
-      22.1,
-      1.6,
-      1.29
-     ],
-     "mobamba": [
-      22.8,
-      4.3,
-      1.59
-     ],
-     "laurimarkkanen": [
-      24.6,
-      13.6,
-      1.38
+      14.8,
+      1.36
      ],
      "jarenjackson": [
       21.2,
       10.5,
       1.23
      ],
-     "joshokogie": [
-      15.9,
-      3.3,
-      0.91
-     ],
-     "isaiahcollier": [
-      23.5,
-      4.0,
-      1.48
+     "tonybradley": [
+      22.1,
+      1.6,
+      1.29
      ],
      "kylefilipowski": [
       21.8,
       3.7,
       1.15
      ],
+     "bricesensabaugh": [
+      15.9,
+      10.5,
+      1.33
+     ],
      "camthomas": [
       15.9,
       7.9,
       1.35
      ],
-     "keyontegeorge": [
+     "mobamba": [
+      22.8,
+      4.3,
+      1.59
+     ],
+     "svimykhailiuk": [
+      16.4,
+      6.5,
+      1.41
+     ],
+     "isaiahcollier": [
+      23.5,
+      4.0,
+      1.48
+     ],
+     "joshokogie": [
       15.9,
-      14.8,
-      1.36
+      3.3,
+      0.91
+     ],
+     "laurimarkkanen": [
+      24.6,
+      13.6,
+      1.38
      ]
     }
    },
@@ -115340,13 +116739,13 @@
      ],
      0,
      {
-      "pts": [
-       9.5,
-       71
-      ],
       "reb": [
        4.5,
        87
+      ],
+      "pts": [
+       9.5,
+       71
       ]
      }
     ],
@@ -115384,6 +116783,14 @@
      ],
      0,
      {
+      "tp": [
+       1.5,
+       85
+      ],
+      "reb": [
+       2.5,
+       84
+      ],
       "pts": [
        14.5,
        78
@@ -115391,14 +116798,6 @@
       "pas": [
        2.5,
        78
-      ],
-      "reb": [
-       2.5,
-       84
-      ],
-      "tp": [
-       1.5,
-       85
       ]
      }
     ],
@@ -115426,6 +116825,14 @@
      [],
      0,
      {
+      "tp": [
+       0.5,
+       88
+      ],
+      "reb": [
+       2.5,
+       74
+      ],
       "pts": [
        9.5,
        82
@@ -115433,14 +116840,6 @@
       "pas": [
        2.5,
        86
-      ],
-      "reb": [
-       2.5,
-       74
-      ],
-      "tp": [
-       0.5,
-       88
       ]
      }
     ],
@@ -115464,17 +116863,17 @@
      [],
      0,
      {
-      "pts": [
-       4.5,
-       79
+      "tp": [
+       0.5,
+       78
       ],
       "reb": [
        2.5,
        86
       ],
-      "tp": [
-       0.5,
-       78
+      "pts": [
+       4.5,
+       79
       ]
      }
     ],
@@ -115504,13 +116903,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       79
-      ],
       "tp": [
        0.5,
        89
+      ],
+      "pts": [
+       4.5,
+       79
       ]
      }
     ],
@@ -115534,6 +116933,10 @@
      [],
      0,
      {
+      "tp": [
+       1.5,
+       78
+      ],
       "pts": [
        9.5,
        88
@@ -115541,10 +116944,6 @@
       "pas": [
        2.5,
        87
-      ],
-      "tp": [
-       1.5,
-       78
       ]
      }
     ],
@@ -115574,11 +116973,11 @@
      ],
      0,
      {
+      "reb": null,
       "pts": [
        4.5,
        90
-      ],
-      "reb": null
+      ]
      }
     ],
     [
@@ -115630,11 +117029,11 @@
      ],
      1,
      {
-      "pts": null,
       "reb": [
        4.5,
        79
-      ]
+      ],
+      "pts": null
      }
     ],
     [
