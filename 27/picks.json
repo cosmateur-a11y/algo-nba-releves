@@ -6391,6 +6391,62 @@
      "bilan": "Il a fait 3 rebonds en 22 minutes : juste ce qu'il fallait.",
      "relais": 1
     }
+   ],
+   "2027-01-02": [
+    {
+     "ligue": "ACB",
+     "match": "VAL@OBR",
+     "equipes": [
+      "Valencia Basket",
+      "Monbus Obradoiro"
+     ],
+     "tipoff_utc": "2027-01-02T17:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "TJ Shorts",
+     "equipe": "Valencia Basket",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 9.5,
+     "cote": 1.16,
+     "chance": 76.1,
+     "texte": "plus de 9,5 points",
+     "reel": [
+      12,
+      13
+     ],
+     "forme": [
+      [
+       5,
+       5
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "minutes": 21,
+     "pourquoi": "Il tourne à 14,4 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 20 minutes.",
+     "details": [
+      "Moyenne : 14,6 points sur ses 5 derniers matchs, 14,4 sur 10.",
+      "Défense de Monbus Obradoiro sur les points des arrières : 13e sur 20, moyenne."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "bas": null,
+     "repeche": false,
+     "etoiles": 3,
+     "gain": -11.7,
+     "cote_mini": 1.32
+    }
    ]
   },
   "EC": {
