@@ -5868,8 +5868,173 @@
      "chance de 68 % (il en faut 70)",
      "sous la ligne dans ses 3 derniers matchs"
     ]
+   },
+   {
+    "ligue": "BBL",
+    "match": "VEC@LUD",
+    "equipes": [
+     "SC Rasta Vechta",
+     "N.R. Ludwigsburg"
+    ],
+    "tipoff_utc": "2027-01-02T17:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Justin Kier",
+    "equipe": "N.R. Ludwigsburg",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.25,
+    "chance": 72.1,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     9,
+     13
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      9,
+      13
+     ]
+    ],
+    "minutes": 27,
+    "pourquoi": "Il tourne à 3,7 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 25 minutes.",
+    "details": [
+     "Moyenne : 3,4 passes sur ses 5 derniers matchs, 3,7 sur 10.",
+     "Défense de SC Rasta Vechta sur les passes des arrières : 19e sur 19, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 13 derniers matchs, il ne l'a fait que 9 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "ligue": "BBL",
+    "match": "VEC@LUD",
+    "equipes": [
+     "SC Rasta Vechta",
+     "N.R. Ludwigsburg"
+    ],
+    "tipoff_utc": "2027-01-02T17:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "David Joplin",
+    "equipe": "N.R. Ludwigsburg",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.24,
+    "chance": 67.9,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     9,
+     14
+    ],
+    "forme": [
+     [
+      3,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      9,
+      14
+     ]
+    ],
+    "minutes": 23,
+    "pourquoi": "Il tourne à 3,5 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 22 minutes.",
+    "details": [
+     "Moyenne : 3,6 rebonds sur ses 5 derniers matchs, 3,5 sur 10.",
+     "Défense de SC Rasta Vechta sur les rebonds des ailiers : 11e sur 19, moyenne.",
+     "À savoir : sur ses 14 derniers matchs, il ne l'a fait que 9 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 67 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ]
+   },
+   {
+    "ligue": "BBL",
+    "match": "VEC@LUD",
+    "equipes": [
+     "SC Rasta Vechta",
+     "N.R. Ludwigsburg"
+    ],
+    "tipoff_utc": "2027-01-02T17:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Thomas Rutherford",
+    "equipe": "N.R. Ludwigsburg",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.22,
+    "chance": 65.0,
+    "texte": "plus de 4,5 rebonds",
+    "reel": [
+     10,
+     14
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      10,
+      14
+     ]
+    ],
+    "minutes": 20,
+    "pourquoi": "Il tourne à 5,9 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 19 minutes.",
+    "details": [
+     "Moyenne : 5,4 rebonds sur ses 5 derniers matchs, 5,9 sur 10.",
+     "Défense de SC Rasta Vechta sur les rebonds des pivots : 2e sur 19, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 14 derniers matchs, il ne l'a fait que 10 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 1,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 65 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
    }
   ]
  },
- "maj": "2027-01-02T11:13Z"
+ "maj": "2027-01-02T11:15Z"
 }
