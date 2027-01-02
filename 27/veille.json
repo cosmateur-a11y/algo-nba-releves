@@ -1,13 +1,23 @@
 {
  "sources": {
-  "ESPN": "ok",
-  "rapport NBA": "ok",
-  "RotoWire": "ok",
+  "basketguru.fr": "ok",
   "liste NBL": "ok",
   "365Scores": "ok",
   "presse et clubs": "ok"
  },
  "changements": [
+  [
+   "2027-01-02T05:30Z",
+   "LNB",
+   "BOU@SLU",
+   "2027-01-03T16:00Z",
+   "SLUC Nancy Basket",
+   "Marcus Hammond",
+   "présent",
+   "absent",
+   "basketguru.fr",
+   16
+  ],
   [
    "2027-01-02T00:10Z",
    "NBA",
@@ -2395,19 +2405,7 @@
    "incertain",
    "basketguru.fr",
    26
-  ],
-  [
-   "2026-12-29T14:05Z",
-   "EL",
-   "PAO@FEN",
-   "2026-12-29T17:45Z",
-   "Fenerbahçe",
-   "Braxton Key",
-   "incertain",
-   "absent",
-   "365Scores",
-   22
   ]
  ],
- "maj": "2027-01-02T00:10Z"
+ "maj": "2027-01-02T05:30Z"
 }
