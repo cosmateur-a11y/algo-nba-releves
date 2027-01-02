@@ -5871,6 +5871,115 @@
    },
    {
     "ligue": "BBL",
+    "match": "TRI@WUR",
+    "equipes": [
+     "TBB Trier",
+     "Wurzburg Baskets"
+    ],
+    "tipoff_utc": "2027-01-02T17:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Kenny Dye",
+    "equipe": "Wurzburg Baskets",
+    "stat": "pas",
+    "cat": 2,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.25,
+    "chance": 76.1,
+    "texte": "plus de 2,5 passes",
+    "reel": [
+     9,
+     13
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      9,
+      13
+     ]
+    ],
+    "minutes": 23,
+    "pourquoi": "Il tourne à 4,2 passes par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 23 minutes.",
+    "details": [
+     "Moyenne : 4,6 passes sur ses 5 derniers matchs, 4,2 sur 10.",
+     "Défense de TBB Trier sur les passes des arrières : 9e sur 19, moyenne.",
+     "À savoir : sur ses 13 derniers matchs, il ne l'a fait que 9 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "sous la ligne dans ses 3 derniers matchs"
+    ]
+   },
+   {
+    "ligue": "BBL",
+    "match": "TRI@WUR",
+    "equipes": [
+     "TBB Trier",
+     "Wurzburg Baskets"
+    ],
+    "tipoff_utc": "2027-01-02T17:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Justin Simon",
+    "equipe": "TBB Trier",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.43,
+    "chance": 65.1,
+    "texte": "plus de 4,5 rebonds",
+    "reel": [
+     11,
+     20
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      11,
+      20
+     ]
+    ],
+    "minutes": 25,
+    "pourquoi": "Il tourne à 6,6 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 25 minutes.",
+    "details": [
+     "Moyenne : 7,6 rebonds sur ses 5 derniers matchs, 6,6 sur 10.",
+     "Défense de Wurzburg Baskets sur les rebonds des ailiers : 15e sur 19, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 11 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 65 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs"
+    ]
+   },
+   {
+    "ligue": "BBL",
     "match": "BAM@HAM",
     "equipes": [
      "Brose Bamberg",
@@ -6094,5 +6203,5 @@
    }
   ]
  },
- "maj": "2027-01-02T11:20Z"
+ "maj": "2027-01-02T11:23Z"
 }
