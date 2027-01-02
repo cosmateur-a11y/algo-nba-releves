@@ -1,9 +1,9 @@
 {
  "date": "2027-01-01",
- "lu_utc": "2027-01-02T00:10Z",
- "lu_paris": "02/01 01h10",
+ "lu_utc": "2027-01-02T00:12Z",
+ "lu_paris": "02/01 01h12",
  "source": "Betclic (lecture navigateur) + M20",
- "espn": "rapport NBA 01/01 06:30 PM ET + ESPN",
+ "espn": "rapport NBA 01/01 07:00 PM ET + ESPN",
  "matchs": [
   {
    "ligue": "NBL",
@@ -5549,7 +5549,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -7499,7 +7499,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Jerrick Harding",
@@ -7507,7 +7507,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Shaquielle McKissic",
@@ -7515,7 +7515,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Tarik Phillip",
@@ -7523,7 +7523,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -9567,7 +9567,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -11589,7 +11589,7 @@
      "etat": "absent",
      "motif": "injury report",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Nigel Hayes-Davies",
@@ -11597,7 +11597,7 @@
      "etat": "absent",
      "motif": "injury report",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Shane Larkin",
@@ -11613,7 +11613,7 @@
      "etat": "absent",
      "motif": "raisons personnelles, pas du voyage",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -13798,13 +13798,13 @@
      ],
      0,
      {
-      "pts": [
-       9.5,
-       81
-      ],
       "pas": [
        2.5,
        76
+      ],
+      "pts": [
+       9.5,
+       81
       ]
      }
     ],
@@ -13851,7 +13851,7 @@
      "etat": "absent",
      "motif": "lésion au mollet",
      "connu": true,
-     "quand": "2027-01-02T00:10Z",
+     "quand": "2027-01-02T00:12Z",
      "vus": [
       [
        "Charlie Brown Jr.",
@@ -15929,7 +15929,7 @@
      "etat": "absent",
      "motif": "ménisque, retour en février",
      "connu": true,
-     "quand": "2027-01-02T00:10Z",
+     "quand": "2027-01-02T00:12Z",
      "vus": [
       [
        "Nikos Chougkaz",
@@ -17919,7 +17919,7 @@
      "etat": "absent",
      "motif": "parti le 14/12",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Ryan Mikesell",
@@ -17927,7 +17927,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Stefan Smith",
@@ -17935,7 +17935,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Tyger Campbell",
@@ -17943,7 +17943,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -24251,7 +24251,7 @@
      "etat": "absent",
      "motif": "n'est plus au club",
      "connu": true,
-     "quand": "2027-01-02T00:10Z",
+     "quand": "2027-01-02T00:12Z",
      "vus": [
       [
        "Jaime Fernández",
@@ -28354,7 +28354,7 @@
      "etat": "absent",
      "motif": "blessé",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -30619,7 +30619,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Martynas Pacevičius",
@@ -30627,7 +30627,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -32778,7 +32778,7 @@
      "etat": "incertain",
      "motif": "décidé au dernier moment",
      "connu": true,
-     "quand": "2027-01-02T00:10Z",
+     "quand": "2027-01-02T00:12Z",
      "eviter": []
     },
     {
@@ -32787,7 +32787,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -34941,7 +34941,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Nikola Tanaskovic",
@@ -34949,7 +34949,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Mario Nakić",
@@ -37266,7 +37266,7 @@
      "etat": "absent",
      "motif": "pas joué depuis 4 journées",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Timothe Luwawu",
@@ -37274,7 +37274,7 @@
      "etat": "absent",
      "motif": "cheville",
      "connu": true,
-     "quand": "2027-01-02T00:10Z",
+     "quand": "2027-01-02T00:12Z",
      "vus": [
       [
        "Gabriele Procida",
@@ -44953,7 +44953,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Atoumane Diagne",
@@ -44968,7 +44968,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Zacharie Perrin",
@@ -44976,7 +44976,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -47370,7 +47370,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Tomas Dimsa",
@@ -49536,7 +49536,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Dani Díez",
@@ -49544,7 +49544,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Dušan Radosavljevic",
@@ -49552,7 +49552,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Ivan Tkachenko",
@@ -49560,7 +49560,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Rolands Sulcs",
@@ -49568,7 +49568,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Sekou Doumbouya",
@@ -49576,7 +49576,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -51711,7 +51711,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Otis Livingston",
@@ -51719,7 +51719,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Race Thompson",
@@ -51727,7 +51727,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Radii Caisin",
@@ -51735,7 +51735,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "William Christmas",
@@ -51743,7 +51743,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -53864,7 +53864,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "John Egbunu",
@@ -53872,7 +53872,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Malik Parsons",
@@ -53880,7 +53880,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -56193,11 +56193,11 @@
      ],
      1,
      {
-      "pts": null,
       "reb": [
        4.5,
        73
-      ]
+      ],
+      "pts": null
      }
     ]
    ],
@@ -56230,7 +56230,7 @@
      "etat": "absent",
      "motif": "a quitté le club",
      "connu": true,
-     "quand": "2027-01-02T00:10Z",
+     "quand": "2027-01-02T00:12Z",
      "vus": [
       [
        "Benny Schroder",
@@ -56254,7 +56254,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2027-01-02T00:10Z",
+     "quand": "2027-01-02T00:12Z",
      "vus": [
       [
        "Nicolas Pavrette",
@@ -58163,7 +58163,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Noah Kirkwood",
@@ -58171,7 +58171,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Rok Radovic",
@@ -58179,7 +58179,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Urban Kroflic",
@@ -58187,7 +58187,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -60245,7 +60245,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Ercan Osmani",
@@ -60253,7 +60253,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Justin Minaya",
@@ -60261,7 +60261,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Olivier Nkamhoua",
@@ -60269,7 +60269,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -62077,7 +62077,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -64345,7 +64345,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Pep Busquets",
@@ -64353,7 +64353,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "James Akinjo",
@@ -64361,7 +64361,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Maxi Fjellerup",
@@ -64376,7 +64376,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -66346,7 +66346,7 @@
      "etat": "absent",
      "motif": "parti à Besiktas",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Gary Browne",
@@ -66354,7 +66354,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Gerald Ayayi",
@@ -66362,7 +66362,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Trentyn Flowers",
@@ -66370,7 +66370,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -68598,7 +68598,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Tevin Brown",
@@ -72607,7 +72607,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Kenneth Lofton Jr.",
@@ -72615,7 +72615,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Swann Penda",
@@ -72623,7 +72623,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -74848,7 +74848,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Kristupas Zemaitis",
@@ -74856,7 +74856,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -76957,7 +76957,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Tyrique Jones",
@@ -76965,7 +76965,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Yves Pons",
@@ -76973,7 +76973,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -79391,7 +79391,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Lonnie Walker IV",
@@ -79399,7 +79399,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "MarJon Beauchamp",
@@ -79407,7 +79407,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Metecan Birsen",
@@ -81507,7 +81507,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Marko Guduric",
@@ -81515,7 +81515,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -83715,7 +83715,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Jared Rhoden",
@@ -83723,7 +83723,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Jordan Nwora",
@@ -83731,7 +83731,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "T.J Warren",
@@ -83739,7 +83739,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -85847,7 +85847,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Souley Boum",
@@ -85855,7 +85855,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2027-01-02T00:10Z",
+     "quand": "2027-01-02T00:12Z",
      "vus": [
       [
        "Wilhelm Falk",
@@ -85872,7 +85872,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Nikola Radičević",
@@ -87896,7 +87896,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Nihad Djedovic",
@@ -87904,7 +87904,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Brandon Childress",
@@ -87912,7 +87912,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Caleb Agada",
@@ -87920,7 +87920,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -99543,7 +99543,7 @@
      "etat": "absent",
      "motif": "",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     },
     {
      "joueur": "Sunday Dech",
@@ -101655,7 +101655,7 @@
      "etat": "incertain",
      "motif": "cheville",
      "connu": true,
-     "quand": "2027-01-02T00:10Z",
+     "quand": "2027-01-02T00:12Z",
      "eviter": [
       [
        "Malte Delow",
@@ -101681,7 +101681,7 @@
      "etat": "verifier",
      "motif": "absent au dernier match",
      "connu": true,
-     "quand": "2027-01-02T00:10Z"
+     "quand": "2027-01-02T00:12Z"
     }
    ]
   },
@@ -107241,13 +107241,13 @@
      [],
      0,
      {
-      "pts": [
-       4.5,
-       79
-      ],
       "pas": [
        2.5,
        75
+      ],
+      "pts": [
+       4.5,
+       79
       ]
      }
     ],
@@ -107267,13 +107267,13 @@
      [],
      0,
      {
-      "pts": [
-       9.5,
-       87
-      ],
       "pas": [
        2.5,
        82
+      ],
+      "pts": [
+       9.5,
+       87
       ]
      }
     ],
@@ -108441,6 +108441,16 @@
       3.5,
       0.97
      ],
+     "davidjonesgarcia": [
+      20.7,
+      1.7,
+      0.74
+     ],
+     "victorwembanyama": [
+      25.9,
+      23.1,
+      1.45
+     ],
      "devinvassell": [
       21.2,
       10.6,
@@ -108451,90 +108461,50 @@
       15.2,
       1.21
      ],
-     "tobiasharris": [
-      13.9,
-      7.9,
-      1.3
-     ],
-     "victorwembanyama": [
-      25.9,
-      23.1,
-      1.45
-     ],
-     "davidjonesgarcia": [
-      20.7,
-      1.7,
-      0.74
-     ],
-     "carterbryant": [
-      19.5,
-      5.2,
-      1.31
-     ],
-     "jakobigillespie": [
-      16.4,
-      2.6,
-      1.19
+     "tarrisreed": [
+      21.3,
+      1.9,
+      1.18
      ],
      "jordanmclaughlin": [
       20.6,
       2.2,
       1.23
      ],
+     "jakobigillespie": [
+      16.4,
+      2.6,
+      1.19
+     ],
      "lukekornet": [
       20.5,
       2.1,
       1.86
      ],
-     "tarrisreed": [
-      21.3,
-      1.9,
-      1.18
+     "tobiasharris": [
+      13.9,
+      7.9,
+      1.3
+     ],
+     "carterbryant": [
+      19.5,
+      5.2,
+      1.31
      ],
      "deandreayton": [
       9.5,
       2.2,
       1.4
      ],
-     "traeyoung": [
-      10.8,
-      12.2,
-      1.38
-     ],
-     "trejohnson": [
-      11.2,
-      7.2,
-      1.09
-     ],
-     "khrismiddleton": [
-      14.4,
-      3.0,
-      1.14
-     ],
-     "tremann": [
-      11.5,
-      1.6,
-      1.0
-     ],
      "bubcarrington": [
       9.3,
       3.2,
       1.32
      ],
-     "felixokpara": [
-      11.7,
-      1.0,
-      1.4
-     ],
-     "bilalcoulibaly": [
-      10.8,
-      4.9,
-      1.22
-     ],
-     "anthonygill": [
-      8.0,
-      0.9,
-      1.57
+     "anthonydavis": [
+      16.1,
+      17.4,
+      1.42
      ],
      "alexsarr": [
       10.8,
@@ -108546,10 +108516,40 @@
       14.4,
       1.27
      ],
-     "anthonydavis": [
-      16.1,
-      17.4,
-      1.42
+     "trejohnson": [
+      11.2,
+      7.2,
+      1.09
+     ],
+     "traeyoung": [
+      10.8,
+      12.2,
+      1.38
+     ],
+     "tremann": [
+      11.5,
+      1.6,
+      1.0
+     ],
+     "anthonygill": [
+      8.0,
+      0.9,
+      1.57
+     ],
+     "khrismiddleton": [
+      14.4,
+      3.0,
+      1.14
+     ],
+     "bilalcoulibaly": [
+      10.8,
+      4.9,
+      1.22
+     ],
+     "felixokpara": [
+      11.7,
+      1.0,
+      1.4
      ]
     }
    },
@@ -110010,30 +110010,40 @@
      "Malachi Smith": -8.0
     },
     "cran": {
-     "brandoningram": [
-      6.9,
-      13.7,
-      1.16
-     ],
-     "brooklopez": [
+     "maxstrus": [
       5.6,
-      8.3,
-      1.43
+      7.8,
+      1.14
      ],
-     "gradeydick": [
-      6.3,
-      5.5,
-      1.23
+     "kobesanders": [
+      6.2,
+      5.2,
+      1.08
      ],
-     "isaiahjackson": [
-      9.6,
-      4.3,
-      1.4
+     "jalenpickett": [
+      5.8,
+      4.0,
+      1.1
      ],
      "zekennaji": [
       4.4,
       1.2,
       1.7
+     ],
+     "nickmartinelli": [
+      6.4,
+      2.5,
+      1.25
+     ],
+     "aarongordon": [
+      9.6,
+      8.9,
+      1.18
+     ],
+     "brandoningram": [
+      6.9,
+      13.7,
+      1.16
      ],
      "yanickonanniederhauser": [
       4.8,
@@ -110045,50 +110055,30 @@
       9.5,
       1.2
      ],
-     "jalenpickett": [
-      5.8,
-      4.0,
-      1.1
-     ],
-     "maxstrus": [
-      5.6,
-      7.8,
-      1.14
-     ],
-     "aarongordon": [
+     "isaiahjackson": [
       9.6,
-      8.9,
-      1.18
+      4.3,
+      1.4
+     ],
+     "gradeydick": [
+      6.3,
+      5.5,
+      1.23
+     ],
+     "brooklopez": [
+      5.6,
+      8.3,
+      1.43
      ],
      "camchristie": [
       7.9,
       2.9,
       1.0
      ],
-     "nickmartinelli": [
-      6.4,
-      2.5,
-      1.25
-     ],
-     "kobesanders": [
-      6.2,
-      5.2,
-      1.08
-     ],
-     "kyleanderson": [
+     "immanuelquickley": [
       11.1,
-      1.7,
-      0.67
-     ],
-     "alijahmartin": [
-      8.0,
-      3.5,
-      1.17
-     ],
-     "jakobewalter": [
-      7.2,
-      9.2,
-      1.17
+      14.8,
+      1.25
      ],
      "jadenbradley": [
       12.2,
@@ -110100,40 +110090,50 @@
       3.3,
       1.12
      ],
-     "allengraves": [
-      7.2,
-      6.2,
-      1.15
-     ],
-     "malachismith": [
-      -0.3,
-      2.4,
-      1.06
-     ],
-     "collinmurrayboyles": [
-      10.2,
-      8.9,
-      1.4
+     "jamisonbattle": [
+      8.8,
+      7.7,
+      1.34
      ],
      "jamalshead": [
       7.2,
       7.3,
       1.07
      ],
-     "immanuelquickley": [
+     "alijahmartin": [
+      8.0,
+      3.5,
+      1.17
+     ],
+     "malachismith": [
+      -0.3,
+      2.4,
+      1.06
+     ],
+     "kyleanderson": [
       11.1,
-      14.8,
-      1.25
+      1.7,
+      0.67
+     ],
+     "allengraves": [
+      7.2,
+      6.2,
+      1.15
+     ],
+     "jakobewalter": [
+      7.2,
+      9.2,
+      1.17
+     ],
+     "collinmurrayboyles": [
+      10.2,
+      8.9,
+      1.4
      ],
      "rjbarrett": [
       12.7,
       16.7,
       1.22
-     ],
-     "jamisonbattle": [
-      8.8,
-      7.7,
-      1.34
      ]
     }
    },
@@ -110294,9 +110294,9 @@
      [],
      0,
      {
-      "pts": [
-       14.5,
-       72
+      "pas": [
+       4.5,
+       71
       ],
       "reb": [
        2.5,
@@ -110306,9 +110306,9 @@
        1.5,
        71
       ],
-      "pas": [
-       4.5,
-       71
+      "pts": [
+       14.5,
+       72
       ]
      }
     ],
@@ -110342,14 +110342,14 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       93
-      ],
-      "reb": null,
       "tp": [
        0.5,
        72
+      ],
+      "reb": null,
+      "pts": [
+       4.5,
+       93
       ]
      }
     ],
@@ -110369,11 +110369,11 @@
      [],
      0,
      {
-      "pts": null,
       "reb": [
        2.5,
        82
-      ]
+      ],
+      "pts": null
      }
     ],
     [
@@ -110396,17 +110396,17 @@
      [],
      0,
      {
-      "pts": [
-       4.5,
-       81
+      "tp": [
+       0.5,
+       83
       ],
       "reb": [
        2.5,
        77
       ],
-      "tp": [
-       0.5,
-       83
+      "pts": [
+       4.5,
+       81
       ]
      }
     ],
@@ -110441,13 +110441,13 @@
      ],
      0,
      {
-      "pts": [
-       9.5,
-       82
-      ],
       "reb": [
        4.5,
        87
+      ],
+      "pts": [
+       9.5,
+       82
       ]
      }
     ],
@@ -110471,15 +110471,15 @@
      [],
      0,
      {
-      "pts": [
-       9.5,
-       84
-      ],
+      "pas": null,
       "reb": [
        2.5,
        79
       ],
-      "pas": null
+      "pts": [
+       9.5,
+       84
+      ]
      }
     ],
     [
@@ -110498,13 +110498,13 @@
      [],
      0,
      {
-      "pts": [
-       4.5,
-       90
-      ],
       "reb": [
        2.5,
        87
+      ],
+      "pts": [
+       4.5,
+       90
       ]
      }
     ],
@@ -111713,50 +111713,25 @@
      "Elijah Harkless": -8.1
     },
     "cran": {
-     "jaserichardson": [
-      15.3,
-      4.8,
-      0.95
-     ],
-     "desmondbane": [
+     "jalensuggs": [
       10.7,
-      13.8,
-      1.41
-     ],
-     "nikolavucevic": [
-      9.5,
-      6.0,
-      1.16
-     ],
-     "tristandasilva": [
-      10.7,
-      10.3,
-      1.29
-     ],
-     "jamalcain": [
-      12.8,
-      3.5,
-      1.21
+      11.3,
+      1.24
      ],
      "anthonyblack": [
       10.9,
       9.8,
       1.18
      ],
-     "jalensuggs": [
-      10.7,
-      11.3,
-      1.24
+     "jamalcain": [
+      12.8,
+      3.5,
+      1.21
      ],
      "kevinporter": [
       7.1,
       8.9,
       1.45
-     ],
-     "colincastleton": [
-      7.7,
-      1.6,
-      1.56
      ],
      "alexmorales": [
       11.7,
@@ -111768,24 +111743,64 @@
       8.0,
       1.38
      ],
+     "nikolavucevic": [
+      9.5,
+      6.0,
+      1.16
+     ],
      "jevoncarter": [
       10.7,
       3.4,
       1.22
      ],
-     "tolusmith": [
-      -5.5,
-      2.1,
-      1.62
+     "colincastleton": [
+      7.7,
+      1.6,
+      1.56
      ],
-     "danissjenkins": [
+     "tristandasilva": [
+      10.7,
+      10.3,
+      1.29
+     ],
+     "jaserichardson": [
+      15.3,
+      4.8,
+      0.95
+     ],
+     "desmondbane": [
+      10.7,
+      13.8,
+      1.41
+     ],
+     "ausarthompson": [
       -10.5,
-      12.8,
-      1.21
+      8.7,
+      1.35
      ],
      "javontegreen": [
       -3.8,
       5.2,
+      1.2
+     ],
+     "kevinhuerter": [
+      -9.5,
+      9.3,
+      1.15
+     ],
+     "ebukaokorie": [
+      -1.3,
+      5.8,
+      1.18
+     ],
+     "isaacjones": [
+      3.4,
+      0.7,
+      2.0
+     ],
+     "paulreed": [
+      -2.1,
+      8.1,
       1.2
      ],
      "ronaldholland": [
@@ -111793,50 +111808,35 @@
       6.5,
       1.3
      ],
-     "isaacjones": [
-      3.4,
-      0.7,
-      2.0
-     ],
-     "elijahharkless": [
-      -12.1,
-      3.1,
-      1.14
-     ],
      "chazlanier": [
       -8.5,
       2.8,
       1.32
-     ],
-     "paulreed": [
-      -2.1,
-      8.1,
-      1.2
-     ],
-     "ausarthompson": [
-      -10.5,
-      8.7,
-      1.35
-     ],
-     "kevinhuerter": [
-      -9.5,
-      9.3,
-      1.15
      ],
      "duncanrobinson": [
       -2.8,
       10.6,
       1.38
      ],
-     "ebukaokorie": [
-      -1.3,
-      5.8,
-      1.18
-     ],
      "isaiahjoe": [
       -8.4,
       11.0,
       1.38
+     ],
+     "elijahharkless": [
+      -12.1,
+      3.1,
+      1.14
+     ],
+     "danissjenkins": [
+      -10.5,
+      12.8,
+      1.21
+     ],
+     "tolusmith": [
+      -5.5,
+      2.1,
+      1.62
      ]
     }
    },
@@ -112846,6 +112846,26 @@
      "detail": "Hukporti has sustained a season-ending ruptured right Achilles tendon, per Shams Charania of ESPN."
     },
     {
+     "joueur": "Kentavious Caldwell-Pope",
+     "equipe": "Philadelphia 76ers",
+     "statut": "out",
+     "source": "ESPN",
+     "detail": "Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.",
+     "moy": [
+      5.8,
+      2.1,
+      1.2,
+      23.9
+     ],
+     "manques": 0,
+     "important": false,
+     "change": {
+      "avant": "out",
+      "quand": "2027-01-01T23:41Z"
+     },
+     "veille": "2027-01-01T23:40Z"
+    },
+    {
      "joueur": "VJ Edgecombe",
      "equipe": "Philadelphia 76ers",
      "statut": "out",
@@ -112862,26 +112882,6 @@
      "change": {
       "avant": "incertain",
       "quand": "2027-01-01T23:40Z"
-     },
-     "veille": "2027-01-01T23:40Z"
-    },
-    {
-     "joueur": "Kentavious Caldwell-Pope",
-     "equipe": "Philadelphia 76ers",
-     "statut": "out",
-     "source": "rapport NBA, RotoWire",
-     "detail": "Caldwell-Pope (toe) is listed as questionable for Friday's game against the Bucks.",
-     "moy": [
-      5.8,
-      2.1,
-      1.2,
-      23.9
-     ],
-     "manques": 0,
-     "important": false,
-     "change": {
-      "avant": "out",
-      "quand": "2027-01-01T23:41Z"
      },
      "veille": "2027-01-01T23:40Z"
     }
@@ -113681,85 +113681,85 @@
      "Kam Jones": -2.8
     },
     "cran": {
-     "lebronjames": [
-      -2.3,
-      12.9,
-      1.43
-     ],
-     "deanwade": [
-      -0.7,
-      3.6,
-      1.23
-     ],
-     "kentaviouscaldwellpope": [
-      -11.2,
-      5.2,
-      1.12
-     ],
-     "justinedwards": [
-      -8.6,
-      2.6,
-      1.23
-     ],
-     "adembona": [
-      -9.1,
-      3.1,
-      1.13
-     ],
-     "joelembiid": [
-      -1.6,
-      14.5,
-      1.35
-     ],
-     "jaylenbrown": [
-      1.0,
-      15.9,
-      1.3
-     ],
-     "anferneesimons": [
-      -11.2,
-      8.2,
-      1.12
-     ],
-     "labaronphilon": [
-      -9.7,
-      3.4,
-      1.04
-     ],
      "dominickbarlow": [
-      -7.0,
+      -1.8,
       6.2,
       1.4
      ],
+     "deanwade": [
+      4.5,
+      3.6,
+      1.23
+     ],
+     "anferneesimons": [
+      -6.0,
+      8.2,
+      1.12
+     ],
+     "lebronjames": [
+      2.9,
+      12.9,
+      1.43
+     ],
+     "joelembiid": [
+      3.6,
+      14.5,
+      1.35
+     ],
      "jabariwalker": [
-      -11.4,
+      -6.2,
       4.3,
       1.28
      ],
-     "tackofall": [
-      -13.1,
-      1.2,
-      2.0
-     ],
-     "tyresemaxey": [
-      -10.0,
-      17.1,
-      1.38
-     ],
-     "rayanrupert": [
-      -15.2,
-      2.8,
-      1.0
+     "adembona": [
+      -3.9,
+      3.1,
+      1.13
      ],
      "caleblove": [
-      -18.0,
+      -12.8,
       2.0,
       0.67
      ],
-     "petenance": [
-      6.4,
-      4.3,
-      1.24
+     "tackofall": [
+      -7.9,
+      1.2,
+      2.0
+     ],
+     "labaronphilon": [
+      -4.5,
+      3.4,
+      1.04
+     ],
+     "tyresemaxey": [
+      -4.8,
+      17.1,
+      1.38
+     ],
+     "jaylenbrown": [
+      6.2,
+      15.9,
+      1.3
+     ],
+     "rayanrupert": [
+      -10.0,
+      2.8,
+      1.0
+     ],
+     "justinedwards": [
+      -3.4,
+      2.6,
+      1.23
+     ],
+     "kasparasjakucionis": [
+      22.0,
+      6.2,
+      1.3
+     ],
+     "nateament": [
+      16.1,
+      5.5,
+      1.31
      ],
      "ousmanedieng": [
       11.0,
@@ -113771,20 +113771,10 @@
       0.9,
       0.67
      ],
-     "carislevert": [
-      19.1,
-      2.5,
-      1.07
-     ],
      "jerichosims": [
       16.5,
       1.2,
       1.28
-     ],
-     "braydenburries": [
-      9.4,
-      12.2,
-      1.26
      ],
      "ajgreen": [
       9.7,
@@ -113796,25 +113786,30 @@
       1.9,
       1.38
      ],
-     "tylerherro": [
-      18.8,
-      15.8,
-      1.23
-     ],
-     "kasparasjakucionis": [
-      22.0,
-      6.2,
-      1.3
-     ],
      "kelelware": [
       9.4,
       11.8,
       1.28
      ],
-     "nateament": [
-      16.1,
-      5.5,
-      1.31
+     "petenance": [
+      6.4,
+      4.3,
+      1.24
+     ],
+     "carislevert": [
+      19.1,
+      2.5,
+      1.07
+     ],
+     "tylerherro": [
+      18.8,
+      15.8,
+      1.23
+     ],
+     "braydenburries": [
+      9.4,
+      12.2,
+      1.26
      ]
     }
    },
@@ -113835,6 +113830,9 @@
     ],
     "plie": 23,
     "profite": {
+     "Philadelphia 76ers": [
+      "Jaylen Brown"
+     ],
      "Milwaukee Bucks": [
       "Tyler Herro",
       "Brayden Burries"
@@ -113945,12 +113943,12 @@
      [],
      0,
      {
-      "pts": [
-       4.5,
-       83
-      ],
       "reb": [
        2.5,
+       83
+      ],
+      "pts": [
+       4.5,
        83
       ]
      }
@@ -113979,18 +113977,18 @@
      [],
      0,
      {
-      "pts": [
-       19.5,
-       76
+      "pas": [
+       2.5,
+       88
       ],
       "reb": null,
       "tp": [
        0.5,
        89
       ],
-      "pas": [
-       2.5,
-       88
+      "pts": [
+       19.5,
+       76
       ]
      }
     ],
@@ -114038,13 +114036,13 @@
      [],
      0,
      {
-      "pts": [
-       4.5,
-       87
-      ],
       "tp": [
        0.5,
        88
+      ],
+      "pts": [
+       4.5,
+       87
       ]
      }
     ],
@@ -114068,17 +114066,17 @@
      [],
      0,
      {
-      "pts": [
-       14.5,
-       78
+      "pas": [
+       2.5,
+       80
       ],
       "reb": [
        6.5,
        78
       ],
-      "pas": [
-       2.5,
-       80
+      "pts": [
+       14.5,
+       78
       ]
      }
     ],
@@ -114102,17 +114100,17 @@
      [],
      0,
      {
-      "pts": [
-       14.5,
-       85
+      "tp": [
+       0.5,
+       81
       ],
       "reb": [
        2.5,
        91
       ],
-      "tp": [
-       0.5,
-       81
+      "pts": [
+       14.5,
+       85
       ]
      }
     ],
@@ -114142,11 +114140,11 @@
      ],
      0,
      {
+      "reb": null,
       "pts": [
        4.5,
        79
-      ],
-      "reb": null
+      ]
      }
     ],
     [
@@ -114175,13 +114173,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       70
-      ],
       "pas": [
        2.5,
        76
+      ],
+      "pts": [
+       4.5,
+       70
       ]
      }
     ],
@@ -114201,13 +114199,13 @@
      [],
      0,
      {
-      "pts": [
-       9.5,
-       88
-      ],
       "pas": [
        4.5,
        84
+      ],
+      "pts": [
+       9.5,
+       88
       ]
      }
     ],
@@ -114255,13 +114253,13 @@
      [],
      0,
      {
-      "pts": [
-       4.5,
-       86
-      ],
       "tp": [
        1.5,
        78
+      ],
+      "pts": [
+       4.5,
+       86
       ]
      }
     ],
@@ -114472,62 +114470,34 @@
    "sures": [],
    "toutes": [],
    "ecartees": [
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Marcus Smart : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)",
-    "Tari Eason : Day-To-Day (ESPN)"
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)",
+    "Tari Eason : Questionable (ESPN)"
    ],
    "tipoff_utc": "2027-01-02T01:30:00Z",
    "equipes": [
@@ -114605,8 +114575,8 @@
     {
      "joueur": "Caleb Martin",
      "equipe": "Dallas Mavericks",
-     "statut": "out",
-     "source": "rapport NBA",
+     "statut": "douteux",
+     "source": "ESPN",
      "detail": "Martin (left ankle contusion) is doubtful for Friday's game against the Rockets.",
      "moy": [
       8.2,
@@ -114618,15 +114588,15 @@
      "important": false,
      "change": {
       "avant": "out",
-      "quand": "2027-01-01T23:41Z"
+      "quand": "2027-01-02T00:11Z"
      },
      "veille": "2027-01-01T07:30Z"
     },
     {
      "joueur": "Cooper Flagg",
      "equipe": "Dallas Mavericks",
-     "statut": "out",
-     "source": "rapport NBA",
+     "statut": "douteux",
+     "source": "ESPN",
      "detail": "Flagg (arm) is listed as doubtful for Friday's game against the Rockets.",
      "moy": [
       29.1,
@@ -114638,15 +114608,15 @@
      "important": true,
      "change": {
       "avant": "out",
-      "quand": "2027-01-01T23:41Z"
+      "quand": "2027-01-02T00:11Z"
      },
      "veille": "2027-01-01T07:30Z"
     },
     {
      "joueur": "Daniel Gafford",
      "equipe": "Dallas Mavericks",
-     "statut": "out",
-     "source": "rapport NBA",
+     "statut": "douteux",
+     "source": "ESPN",
      "detail": "Gafford (left knee sprain) is doubtful for Friday's game against the Rockets.",
      "moy": [
       10.7,
@@ -114658,7 +114628,7 @@
      "important": false,
      "change": {
       "avant": "out",
-      "quand": "2027-01-01T23:41Z"
+      "quand": "2027-01-02T00:11Z"
      },
      "veille": "2027-01-01T07:30Z"
     },
@@ -114678,7 +114648,7 @@
      "important": false,
      "change": {
       "avant": "out",
-      "quand": "2027-01-01T23:41Z"
+      "quand": "2027-01-02T00:11Z"
      },
      "veille": "2027-01-01T07:30Z"
     },
@@ -114687,7 +114657,7 @@
      "equipe": "Houston Rockets",
      "statut": "out",
      "source": "RotoWire",
-     "detail": "page des cinq de départ",
+     "detail": "Smart is questionable for Friday's game against the Mavericks due to an illness.",
      "moy": [
       6.7,
       2.5,
@@ -114697,128 +114667,112 @@
      "manques": 0,
      "important": false,
      "change": {
-      "avant": "incertain",
-      "quand": "2027-01-02T00:10Z"
+      "avant": "out",
+      "quand": "2027-01-02T00:11Z"
      },
      "veille": "2027-01-02T00:10Z"
-    },
-    {
-     "joueur": "Tari Eason",
-     "equipe": "Houston Rockets",
-     "statut": "incertain",
-     "source": "ESPN",
-     "detail": "Eason (thigh) is listed as questionable for Friday's game against the Rockets.",
-     "moy": [
-      11.4,
-      5.8,
-      1.8,
-      24.4
-     ],
-     "manques": 2,
-     "important": false
     }
    ],
    "score_m20": [
-    110.1,
-    118.2
+    111.0,
+    118.8
    ],
    "releve": {
-    "home_win": 0.561,
+    "home_win": 0.573,
     "prevues": {
-     "Naji Marshall": 24.5,
-     "Max Christie": 26.0,
-     "Santi Aldama": 29.7,
-     "Morez Johnson Jr.": 30.3,
+     "Naji Marshall": 24.2,
+     "Max Christie": 25.7,
+     "Santi Aldama": 29.4,
+     "Morez Johnson Jr.": 30.1,
      "Walter Clayton Jr.": 19.8,
-     "Zaccharie Risacher": 28.2,
-     "Sergio de Larrea": 16.9,
-     "Marcus Smart": 19.9,
-     "Fred VanVleet": 29.3,
-     "Steven Adams": 8.7,
-     "Bogdan Bogdanovic": 7.5,
-     "Clint Capela": 7.1,
-     "Jae'Sean Tate": 5.0,
-     "Kevin Durant": 33.9,
-     "Jabari Smith Jr.": 33.4,
-     "Tari Eason": 21.0,
-     "Isaiah Crawford": 6.4,
-     "Amen Thompson": 33.4,
-     "Reed Sheppard": 17.3,
-     "Alperen Sengun": 34.7
+     "Zaccharie Risacher": 28.0,
+     "Sergio de Larrea": 16.1,
+     "Fred VanVleet": 30.7,
+     "Steven Adams": 10.2,
+     "Bogdan Bogdanovic": 9.8,
+     "Clint Capela": 8.3,
+     "Jae'Sean Tate": 6.0,
+     "Kevin Durant": 34.6,
+     "Jabari Smith Jr.": 34.3,
+     "Tari Eason": 23.4,
+     "Isaiah Crawford": 8.4,
+     "Amen Thompson": 35.3,
+     "Reed Sheppard": 20.0,
+     "Alperen Sengun": 34.9
     }
    },
    "handicap": "HOU -13.5",
    "note": "handicap HOU -13.5 : risque de match à sens unique (45 % des cas), « plus de » retirés",
    "fun": [
     {
-     "joueur": "Amen Thompson",
-     "equipe": "Houston Rockets",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 91.3
-    },
-    {
-     "joueur": "Zaccharie Risacher",
-     "equipe": "Dallas Mavericks",
-     "stat": "pts",
-     "ligne": 4.5,
-     "chance": 90.9
-    },
-    {
      "joueur": "Fred VanVleet",
      "equipe": "Houston Rockets",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 90.7
+     "chance": 91.8
+    },
+    {
+     "joueur": "Amen Thompson",
+     "equipe": "Houston Rockets",
+     "stat": "rebonds",
+     "ligne": 2.5,
+     "chance": 91.0
     },
     {
      "joueur": "Alperen Sengun",
      "equipe": "Houston Rockets",
      "stat": "pts",
      "ligne": 14.5,
-     "chance": 89.8
+     "chance": 90.5
+    },
+    {
+     "joueur": "Zaccharie Risacher",
+     "equipe": "Dallas Mavericks",
+     "stat": "pts",
+     "ligne": 4.5,
+     "chance": 90.4
     },
     {
      "joueur": "Morez Johnson Jr.",
      "equipe": "Dallas Mavericks",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.0
-    },
-    {
-     "joueur": "Alperen Sengun",
-     "equipe": "Houston Rockets",
-     "stat": "rebonds",
-     "ligne": 4.5,
      "chance": 88.9
-    },
-    {
-     "joueur": "Jabari Smith Jr.",
-     "equipe": "Houston Rockets",
-     "stat": "trois-points",
-     "ligne": 0.5,
-     "chance": 87.2
-    },
-    {
-     "joueur": "Jabari Smith Jr.",
-     "equipe": "Houston Rockets",
-     "stat": "rebonds",
-     "ligne": 2.5,
-     "chance": 86.6
     },
     {
      "joueur": "Fred VanVleet",
      "equipe": "Houston Rockets",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 86.3
+     "chance": 88.4
     },
     {
-     "joueur": "Santi Aldama",
-     "equipe": "Dallas Mavericks",
+     "joueur": "Jabari Smith Jr.",
+     "equipe": "Houston Rockets",
+     "stat": "trois-points",
+     "ligne": 0.5,
+     "chance": 88.1
+    },
+    {
+     "joueur": "Amen Thompson",
+     "equipe": "Houston Rockets",
+     "stat": "pts",
+     "ligne": 9.5,
+     "chance": 87.4
+    },
+    {
+     "joueur": "Alperen Sengun",
+     "equipe": "Houston Rockets",
+     "stat": "rebonds",
+     "ligne": 4.5,
+     "chance": 87.3
+    },
+    {
+     "joueur": "Jabari Smith Jr.",
+     "equipe": "Houston Rockets",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 84.4
+     "chance": 85.4
     }
    ],
    "fun2": [
@@ -114827,133 +114781,133 @@
      "equipe": "Dallas Mavericks",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 84.4
+     "chance": 83.5
     },
     {
      "joueur": "Santi Aldama",
      "equipe": "Dallas Mavericks",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 78.4
+     "chance": 78.1
     },
     {
      "joueur": "Morez Johnson Jr.",
      "equipe": "Dallas Mavericks",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 89.0
+     "chance": 88.9
     },
     {
      "joueur": "Morez Johnson Jr.",
      "equipe": "Dallas Mavericks",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 92.7
+     "chance": 93.2
     },
     {
      "joueur": "Morez Johnson Jr.",
      "equipe": "Dallas Mavericks",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 78.7
+     "chance": 77.4
     },
     {
      "joueur": "Zaccharie Risacher",
      "equipe": "Dallas Mavericks",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 90.9
+     "chance": 90.4
     },
     {
      "joueur": "Zaccharie Risacher",
      "equipe": "Dallas Mavericks",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 79.2
+     "chance": 79.1
     },
     {
      "joueur": "Fred VanVleet",
      "equipe": "Houston Rockets",
      "stat": "pts",
      "ligne": 4.5,
-     "chance": 85.4
+     "chance": 86.9
     },
     {
      "joueur": "Fred VanVleet",
      "equipe": "Houston Rockets",
      "stat": "passes",
      "ligne": 2.5,
-     "chance": 86.3
+     "chance": 88.4
     },
     {
      "joueur": "Fred VanVleet",
      "equipe": "Houston Rockets",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 90.7
+     "chance": 91.8
     },
     {
      "joueur": "Kevin Durant",
      "equipe": "Houston Rockets",
      "stat": "pts",
      "ligne": 14.5,
-     "chance": 82.3
+     "chance": 82.6
     },
     {
      "joueur": "Kevin Durant",
      "equipe": "Houston Rockets",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 78.2
+     "chance": 78.9
     },
     {
      "joueur": "Jabari Smith Jr.",
      "equipe": "Houston Rockets",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 79.5
+     "chance": 80.5
     },
     {
      "joueur": "Jabari Smith Jr.",
      "equipe": "Houston Rockets",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 86.6
+     "chance": 85.4
     },
     {
      "joueur": "Jabari Smith Jr.",
      "equipe": "Houston Rockets",
      "stat": "trois-points",
      "ligne": 0.5,
-     "chance": 87.2
+     "chance": 88.1
     },
     {
      "joueur": "Amen Thompson",
      "equipe": "Houston Rockets",
      "stat": "pts",
      "ligne": 9.5,
-     "chance": 83.6
+     "chance": 87.4
     },
     {
      "joueur": "Amen Thompson",
      "equipe": "Houston Rockets",
      "stat": "rebonds",
      "ligne": 2.5,
-     "chance": 91.3
+     "chance": 91.0
     },
     {
      "joueur": "Alperen Sengun",
      "equipe": "Houston Rockets",
      "stat": "pts",
      "ligne": 14.5,
-     "chance": 89.8
+     "chance": 90.5
     },
     {
      "joueur": "Alperen Sengun",
      "equipe": "Houston Rockets",
      "stat": "rebonds",
      "ligne": 4.5,
-     "chance": 88.9
+     "chance": 87.3
     }
    ],
    "pm": [
@@ -114962,12 +114916,12 @@
      "ligne_moy": 6.5,
      "chance_moy": 44.5,
      "ligne70": 9.5,
-     "chance70": 81.2,
+     "chance70": 81.8,
      "joueur": "Morez Johnson Jr.",
      "equipe": "Dallas Mavericks",
      "stat": "rebonds",
      "poste": "F",
-     "moyenne": 6.96,
+     "moyenne": 6.94,
      "minutes": 24.8,
      "defense": [
       1,
@@ -114980,65 +114934,65 @@
       "rouge"
      ],
      "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 52.3,
-     "ligne70": 4.5,
-     "chance70": 85.8,
-     "joueur": "Morez Johnson Jr.",
-     "equipe": "Dallas Mavericks",
-     "stat": "passes",
-     "poste": "F",
-     "moyenne": 2.52,
-     "minutes": 24.8,
-     "defense": [
-      9,
-      9,
-      4
-     ],
-     "couleurs": [
-      "rouge",
-      "rouge",
-      "rouge"
-     ],
-     "cinq": "probable"
-    },
-    {
-     "sens": "moins de",
-     "ligne_moy": 4.5,
-     "chance_moy": 40.6,
-     "ligne70": 9.5,
-     "chance70": 96.0,
-     "joueur": "Santi Aldama",
-     "equipe": "Dallas Mavericks",
-     "stat": "rebonds",
-     "poste": "F",
-     "moyenne": 5.04,
-     "minutes": 24.8,
-     "defense": [
-      1,
-      13,
-      4
-     ],
-     "couleurs": [
-      "rouge",
-      "orange",
-      "rouge"
-     ]
     },
     {
      "sens": "moins de",
      "ligne_moy": 2.5,
      "chance_moy": 51.4,
      "ligne70": 4.5,
-     "chance70": 86.1,
+     "chance70": 85.5,
+     "joueur": "Morez Johnson Jr.",
+     "equipe": "Dallas Mavericks",
+     "stat": "passes",
+     "poste": "F",
+     "moyenne": 2.57,
+     "minutes": 24.8,
+     "defense": [
+      9,
+      9,
+      4
+     ],
+     "couleurs": [
+      "rouge",
+      "rouge",
+      "rouge"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 4.5,
+     "chance_moy": 41.0,
+     "ligne70": 9.5,
+     "chance70": 94.9,
+     "joueur": "Santi Aldama",
+     "equipe": "Dallas Mavericks",
+     "stat": "rebonds",
+     "poste": "F",
+     "moyenne": 4.96,
+     "minutes": 24.8,
+     "defense": [
+      1,
+      13,
+      4
+     ],
+     "couleurs": [
+      "rouge",
+      "orange",
+      "rouge"
+     ]
+    },
+    {
+     "sens": "moins de",
+     "ligne_moy": 2.5,
+     "chance_moy": 51.9,
+     "ligne70": 4.5,
+     "chance70": 86.3,
      "joueur": "Santi Aldama",
      "equipe": "Dallas Mavericks",
      "stat": "passes",
      "poste": "F",
-     "moyenne": 2.73,
+     "moyenne": 2.71,
      "minutes": 24.8,
      "defense": [
       9,
@@ -115054,14 +115008,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 4.5,
-     "chance_moy": 51.2,
+     "chance_moy": 51.3,
      "ligne70": 6.5,
-     "chance70": 79.9,
+     "chance70": 80.3,
      "joueur": "Zaccharie Risacher",
      "equipe": "Dallas Mavericks",
      "stat": "rebonds",
      "poste": "F",
-     "moyenne": 4.65,
+     "moyenne": 4.62,
      "minutes": 25.8,
      "defense": [
       1,
@@ -115078,14 +115032,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 9.5,
-     "chance_moy": 66.5,
+     "chance_moy": 67.5,
      "ligne70": 12.5,
-     "chance70": 86.3,
+     "chance70": 86.7,
      "joueur": "Alperen Sengun",
      "equipe": "Houston Rockets",
      "stat": "rebonds",
      "poste": "C",
-     "moyenne": 8.26,
+     "moyenne": 8.17,
      "minutes": 34.3,
      "defense": [
       20,
@@ -115102,14 +115056,14 @@
     {
      "sens": "moins de",
      "ligne_moy": 6.5,
-     "chance_moy": 50.9,
+     "chance_moy": 47.2,
      "ligne70": 9.5,
-     "chance70": 84.3,
+     "chance70": 81.9,
      "joueur": "Amen Thompson",
      "equipe": "Houston Rockets",
      "stat": "rebonds",
      "poste": "G",
-     "moyenne": 6.28,
+     "moyenne": 6.4,
      "minutes": 32.8,
      "defense": [
       20,
@@ -115125,15 +115079,39 @@
     },
     {
      "sens": "moins de",
+     "ligne_moy": 2.5,
+     "chance_moy": 54.8,
+     "ligne70": 4.5,
+     "chance70": 86.1,
+     "joueur": "Fred VanVleet",
+     "equipe": "Houston Rockets",
+     "stat": "rebonds",
+     "poste": "G",
+     "moyenne": 2.09,
+     "minutes": 28.9,
+     "defense": [
+      20,
+      10,
+      7
+     ],
+     "couleurs": [
+      "orange",
+      "rouge",
+      "rouge"
+     ],
+     "cinq": "probable"
+    },
+    {
+     "sens": "moins de",
      "ligne_moy": 4.5,
-     "chance_moy": 38.8,
+     "chance_moy": 36.9,
      "ligne70": 9.5,
-     "chance70": 90.3,
+     "chance70": 90.2,
      "joueur": "Jabari Smith Jr.",
      "equipe": "Houston Rockets",
      "stat": "rebonds",
      "poste": "F",
-     "moyenne": 5.33,
+     "moyenne": 5.36,
      "minutes": 30.3,
      "defense": [
       20,
@@ -115149,15 +115127,15 @@
     },
     {
      "sens": "moins de",
-     "ligne_moy": 2.5,
-     "chance_moy": 25.5,
+     "ligne_moy": 4.5,
+     "chance_moy": 53.5,
      "ligne70": 6.5,
-     "chance70": 82.5,
+     "chance70": 80.7,
      "joueur": "Kevin Durant",
      "equipe": "Houston Rockets",
      "stat": "rebonds",
      "poste": "F",
-     "moyenne": 3.5,
+     "moyenne": 3.64,
      "minutes": 33.2,
      "defense": [
       20,
@@ -115198,149 +115176,134 @@
      "Julian Phillips": -1.8
     },
     "cran": {
-     "najimarshall": [
-      15.7,
-      7.2,
-      1.33
-     ],
-     "zaccharierisacher": [
-      13.9,
-      8.6,
-      1.29
-     ],
-     "moussacisse": [
-      17.3,
-      0.8,
-      1.33
-     ],
-     "sergiodelarrea": [
-      14.6,
-      3.3,
-      1.22
-     ],
-     "walterclayton": [
-      13.9,
-      5.1,
-      1.3
-     ],
      "morezjohnson": [
-      14.4,
+      46.9,
       6.8,
       1.07
      ],
-     "santialdama": [
-      13.9,
-      6.1,
-      1.34
-     ],
-     "danielgafford": [
-      13.9,
-      6.5,
-      1.62
-     ],
-     "calebmartin": [
-      14.0,
-      6.3,
-      1.17
-     ],
-     "cooperflagg": [
-      13.9,
-      19.6,
-      1.55
-     ],
-     "maxchristie": [
-      14.2,
-      4.6,
-      1.46
-     ],
      "marcussasser": [
-      19.2,
+      51.6,
       3.5,
       1.03
      ],
-     "brucethornton": [
-      -3.6,
-      1.6,
-      1.54
+     "najimarshall": [
+      48.1,
+      7.2,
+      1.33
      ],
-     "amenthompson": [
-      -5.6,
-      10.8,
-      1.58
+     "maxchristie": [
+      46.7,
+      4.6,
+      1.46
      ],
-     "jaeseantate": [
-      -4.9,
-      1.1,
-      0.82
+     "moussacisse": [
+      49.8,
+      0.8,
+      1.33
      ],
-     "alperensengun": [
-      -5.2,
-      15.8,
-      1.52
+     "santialdama": [
+      46.4,
+      6.1,
+      1.34
      ],
-     "tarieason": [
-      -4.4,
-      8.2,
-      1.39
+     "zaccharierisacher": [
+      46.4,
+      8.6,
+      1.29
      ],
-     "oscartshiebwe": [
-      -4.0,
-      1.5,
-      1.55
+     "walterclayton": [
+      46.4,
+      5.1,
+      1.3
      ],
-     "fredvanvleet": [
-      -2.2,
-      9.9,
-      1.17
-     ],
-     "reedsheppard": [
-      -6.1,
-      7.5,
-      1.27
-     ],
-     "kevindurant": [
-      -4.8,
-      14.3,
-      1.51
-     ],
-     "isaiahcrawford": [
-      -6.2,
-      1.4,
-      1.07
+     "sergiodelarrea": [
+      47.0,
+      3.3,
+      1.22
      ],
      "clintcapela": [
       -3.5,
       2.3,
       1.09
      ],
-     "bogdanbogdanovic": [
-      -6.1,
-      3.2,
-      1.18
-     ],
      "marcussmart": [
       -4.4,
       6.5,
       1.03
+     ],
+     "alperensengun": [
+      -5.2,
+      15.8,
+      1.52
      ],
      "jabarismith": [
       -5.9,
       10.8,
       1.34
      ],
+     "jaeseantate": [
+      -4.9,
+      1.1,
+      0.82
+     ],
+     "bogdanbogdanovic": [
+      -6.1,
+      3.2,
+      1.18
+     ],
+     "reedsheppard": [
+      -6.1,
+      7.5,
+      1.27
+     ],
+     "oscartshiebwe": [
+      -4.0,
+      1.5,
+      1.55
+     ],
      "stevenadams": [
       -5.2,
       2.4,
       1.44
+     ],
+     "tarieason": [
+      -4.4,
+      8.2,
+      1.39
+     ],
+     "kevindurant": [
+      -4.8,
+      14.3,
+      1.51
+     ],
+     "brucethornton": [
+      -3.6,
+      1.6,
+      1.54
+     ],
+     "isaiahcrawford": [
+      -6.2,
+      1.4,
+      1.07
+     ],
+     "fredvanvleet": [
+      -2.2,
+      9.9,
+      1.17
+     ],
+     "amenthompson": [
+      -5.6,
+      10.8,
+      1.58
      ]
     }
    },
    "physio": {
-    "total": 228,
+    "total": 230,
     "moyenne": 225,
     "ecart": [
      "Houston Rockets",
-     8.1
+     7.8
     ],
     "marche": [
      "Houston Rockets",
@@ -115361,19 +115324,13 @@
     "Dallas Mavericks": {
      "joueur": "Cooper Flagg",
      "passes": 9.9,
-     "sur": false
+     "sur": true
     }
    },
    "risque": {
     "Tari Eason": [
      14,
      "revient après 2 matchs manqués"
-    ]
-   },
-   "a_recalculer": {
-    "Marcus Smart": [
-     "Houston Rockets",
-     "absent"
     ]
    },
    "gains": [
@@ -115383,7 +115340,7 @@
      {
       "pts": [
        9.8,
-       13.4
+       13.3
       ],
       "reb": [
        4.2,
@@ -115397,17 +115354,17 @@
      [],
      0,
      {
-      "pts": [
-       9.5,
-       72
+      "tp": [
+       0.5,
+       78
       ],
       "reb": [
        2.5,
        84
       ],
-      "tp": [
-       0.5,
-       78
+      "pts": [
+       9.5,
+       72
       ]
      }
     ],
@@ -115417,23 +115374,23 @@
      {
       "pts": [
        8.1,
-       11.2
+       11.3
       ],
       "reb": [
        6.1,
-       7.0
+       6.9
       ]
      },
      [],
      0,
      {
+      "reb": [
+       4.5,
+       77
+      ],
       "pts": [
        4.5,
        89
-      ],
-      "reb": [
-       4.5,
-       79
       ]
      }
     ],
@@ -115443,11 +115400,11 @@
      {
       "pts": [
        10.4,
-       13.2
+       13.3
       ],
       "reb": [
        4.0,
-       4.7
+       4.6
       ],
       "tp": [
        1.2,
@@ -115457,17 +115414,133 @@
      [],
      0,
      {
-      "pts": [
-       4.5,
-       91
+      "tp": [
+       0.5,
+       72
       ],
       "reb": [
        2.5,
        79
       ],
-      "tp": [
-       0.5,
-       72
+      "pts": [
+       4.5,
+       90
+      ]
+     }
+    ],
+    [
+     "Amen Thompson",
+     "Houston Rockets",
+     {
+      "pts": [
+       15.1,
+       15.9
+      ],
+      "pas": [
+       3.3,
+       3.6
+      ]
+     },
+     [],
+     0,
+     {
+      "pas": [
+       2.5,
+       71
+      ],
+      "pts": [
+       9.5,
+       87
+      ]
+     }
+    ],
+    [
+     "Fred VanVleet",
+     "Houston Rockets",
+     {
+      "pts": [
+       9.9,
+       10.6
+      ]
+     },
+     [],
+     0,
+     {
+      "pts": [
+       4.5,
+       87
+      ]
+     }
+    ],
+    [
+     "Kevin Durant",
+     "Houston Rockets",
+     {
+      "pts": [
+       19.8,
+       20.5
+      ]
+     },
+     [],
+     0,
+     {
+      "pts": [
+       14.5,
+       83
+      ]
+     }
+    ],
+    [
+     "Tari Eason",
+     "Houston Rockets",
+     {
+      "pts": [
+       8.4,
+       9.1
+      ]
+     },
+     [],
+     0,
+     {
+      "pts": [
+       4.5,
+       78
+      ]
+     }
+    ],
+    [
+     "Jabari Smith Jr.",
+     "Houston Rockets",
+     {
+      "pts": [
+       15.4,
+       15.9
+      ]
+     },
+     [],
+     0,
+     {
+      "pts": [
+       9.5,
+       80
+      ]
+     }
+    ],
+    [
+     "Alperen Sengun",
+     "Houston Rockets",
+     {
+      "pts": [
+       24.5,
+       25.0
+      ]
+     },
+     [],
+     0,
+     {
+      "pts": [
+       19.5,
+       74
       ]
      }
     ],
@@ -115477,7 +115550,7 @@
      {
       "pts": [
        5.5,
-       8.9
+       8.8
       ],
       "tp": [
        1.1,
@@ -115487,13 +115560,13 @@
      [],
      1,
      {
+      "tp": [
+       0.5,
+       71
+      ],
       "pts": [
        4.5,
        74
-      ],
-      "tp": [
-       0.5,
-       72
       ]
      }
     ],
@@ -115503,23 +115576,23 @@
      {
       "pts": [
        6.4,
-       9.6
+       9.5
       ],
       "tp": [
        1.7,
-       2.2
+       2.1
       ]
      },
      [],
      1,
      {
-      "pts": [
-       4.5,
-       82
-      ],
       "tp": [
        0.5,
        85
+      ],
+      "pts": [
+       4.5,
+       80
       ]
      }
     ],
@@ -115529,7 +115602,7 @@
      {
       "pts": [
        9.4,
-       12.5
+       12.4
       ]
      },
      [],
@@ -115537,7 +115610,7 @@
      {
       "pts": [
        4.5,
-       90
+       89
       ]
      }
     ]
@@ -115567,6 +115640,24 @@
       3.5,
       2.9,
       1.6
+     ]
+    ],
+    "Houston Rockets": [
+     [
+      "Marcus Smart",
+      "absent",
+      8.7,
+      2.7,
+      2.9,
+      1.6
+     ],
+     [
+      "Julian Phillips",
+      "absent",
+      3.3,
+      0.4,
+      0.3,
+      0.6
      ]
     ]
    },
@@ -115644,16 +115735,42 @@
      "etat": "absent",
      "motif": "",
      "source": "RotoWire",
-     "quand": "2027-01-02T00:10Z"
-    },
-    {
-     "joueur": "Tari Eason",
-     "equipe": "Houston Rockets",
-     "etat": "incertain",
-     "motif": "",
-     "connu": true,
-     "quand": "2027-01-01T21:00Z",
-     "eviter": []
+     "quand": "2027-01-02T00:12Z",
+     "effets": {
+      "sens": "plus",
+      "L": [
+       [
+        "Reed Sheppard",
+        "pts",
+        8.6,
+        9.6
+       ],
+       [
+        "Amen Thompson",
+        "pts",
+        15.1,
+        15.9
+       ],
+       [
+        "Fred VanVleet",
+        "pts",
+        9.9,
+        10.6
+       ],
+       [
+        "Kevin Durant",
+        "pts",
+        19.8,
+        20.5
+       ],
+       [
+        "Tari Eason",
+        "pts",
+        8.4,
+        9.1
+       ]
+      ]
+     }
     }
    ]
   },
@@ -116874,6 +116991,21 @@
      "Jusuf Nurkic": -2.9
     },
     "cran": {
+     "samhauser": [
+      13.7,
+      6.4,
+      1.12
+     ],
+     "ronharper": [
+      13.2,
+      2.5,
+      1.16
+     ],
+     "paytonpritchard": [
+      18.0,
+      13.3,
+      1.13
+     ],
      "jordanwalsh": [
       13.7,
       4.5,
@@ -116884,20 +117016,10 @@
       6.2,
       1.24
      ],
-     "lukagarza": [
-      14.5,
-      4.0,
-      1.29
-     ],
-     "derrickwhite": [
-      17.1,
-      12.5,
-      1.14
-     ],
-     "mikeconley": [
-      8.6,
-      3.1,
-      1.73
+     "neemiasqueta": [
+      14.9,
+      7.9,
+      1.56
      ],
      "paulgeorge": [
       18.8,
@@ -116909,85 +117031,80 @@
       3.6,
       1.06
      ],
-     "paytonpritchard": [
-      18.0,
-      13.3,
-      1.13
-     ],
-     "samhauser": [
-      13.7,
-      6.4,
-      1.12
-     ],
-     "ronharper": [
-      13.2,
-      2.5,
-      1.16
-     ],
      "chriscenac": [
       16.9,
       2.5,
       0.93
      ],
-     "neemiasqueta": [
-      14.9,
-      7.9,
-      1.56
+     "mikeconley": [
+      8.6,
+      3.1,
+      1.73
      ],
-     "tonybradley": [
-      22.1,
-      1.6,
+     "derrickwhite": [
+      17.1,
+      12.5,
+      1.14
+     ],
+     "lukagarza": [
+      14.5,
+      4.0,
       1.29
-     ],
-     "svimykhailiuk": [
-      16.4,
-      6.5,
-      1.41
-     ],
-     "laurimarkkanen": [
-      24.6,
-      13.6,
-      1.38
-     ],
-     "bricesensabaugh": [
-      15.9,
-      10.5,
-      1.33
-     ],
-     "keyontegeorge": [
-      15.9,
-      14.8,
-      1.36
-     ],
-     "camthomas": [
-      15.9,
-      7.9,
-      1.35
-     ],
-     "kylefilipowski": [
-      21.8,
-      3.7,
-      1.15
-     ],
-     "jarenjackson": [
-      21.2,
-      10.5,
-      1.23
-     ],
-     "mobamba": [
-      22.8,
-      4.3,
-      1.59
      ],
      "isaiahcollier": [
       23.5,
       4.0,
       1.48
      ],
+     "bricesensabaugh": [
+      15.9,
+      10.5,
+      1.33
+     ],
+     "camthomas": [
+      15.9,
+      7.9,
+      1.35
+     ],
+     "keyontegeorge": [
+      15.9,
+      14.8,
+      1.36
+     ],
+     "tonybradley": [
+      22.1,
+      1.6,
+      1.29
+     ],
+     "jarenjackson": [
+      21.2,
+      10.5,
+      1.23
+     ],
+     "laurimarkkanen": [
+      24.6,
+      13.6,
+      1.38
+     ],
+     "kylefilipowski": [
+      21.8,
+      3.7,
+      1.15
+     ],
      "joshokogie": [
       15.9,
       3.3,
       0.91
+     ],
+     "mobamba": [
+      22.8,
+      4.3,
+      1.59
+     ],
+     "svimykhailiuk": [
+      16.4,
+      6.5,
+      1.41
      ]
     }
    },
@@ -117179,13 +117296,13 @@
      ],
      0,
      {
-      "pts": [
-       9.5,
-       71
-      ],
       "reb": [
        4.5,
        87
+      ],
+      "pts": [
+       9.5,
+       71
       ]
      }
     ],
@@ -117223,8 +117340,8 @@
      ],
      0,
      {
-      "pts": [
-       14.5,
+      "pas": [
+       2.5,
        78
       ],
       "reb": [
@@ -117235,8 +117352,8 @@
        1.5,
        85
       ],
-      "pas": [
-       2.5,
+      "pts": [
+       14.5,
        78
       ]
      }
@@ -117265,9 +117382,9 @@
      [],
      0,
      {
-      "pts": [
-       9.5,
-       82
+      "pas": [
+       2.5,
+       86
       ],
       "reb": [
        2.5,
@@ -117277,9 +117394,9 @@
        0.5,
        88
       ],
-      "pas": [
-       2.5,
-       86
+      "pts": [
+       9.5,
+       82
       ]
      }
     ],
@@ -117303,17 +117420,17 @@
      [],
      0,
      {
-      "pts": [
-       4.5,
-       79
+      "tp": [
+       0.5,
+       78
       ],
       "reb": [
        2.5,
        86
       ],
-      "tp": [
-       0.5,
-       78
+      "pts": [
+       4.5,
+       79
       ]
      }
     ],
@@ -117343,13 +117460,13 @@
      ],
      0,
      {
-      "pts": [
-       4.5,
-       79
-      ],
       "tp": [
        0.5,
        89
+      ],
+      "pts": [
+       4.5,
+       79
       ]
      }
     ],
@@ -117373,10 +117490,6 @@
      [],
      0,
      {
-      "pts": [
-       9.5,
-       88
-      ],
       "tp": [
        1.5,
        78
@@ -117384,6 +117497,10 @@
       "pas": [
        2.5,
        87
+      ],
+      "pts": [
+       9.5,
+       88
       ]
      }
     ],
@@ -117413,11 +117530,11 @@
      ],
      0,
      {
+      "reb": null,
       "pts": [
        4.5,
        90
-      ],
-      "reb": null
+      ]
      }
     ],
     [
@@ -117469,11 +117586,11 @@
      ],
      1,
      {
-      "pts": null,
       "reb": [
        4.5,
        79
-      ]
+      ],
+      "pts": null
      }
     ],
     [
