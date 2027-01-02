@@ -4949,6 +4949,114 @@
     },
     {
      "ligue": "BBL",
+     "match": "BAM@HAM",
+     "equipes": [
+      "Brose Bamberg",
+      "Hamburg Towers"
+     ],
+     "tipoff_utc": "2027-01-02T17:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Jordan Wright",
+     "equipe": "Brose Bamberg",
+     "stat": "reb",
+     "cat": 1,
+     "sens": "plus",
+     "ligne": 2.5,
+     "cote": 1.23,
+     "chance": 74.7,
+     "texte": "plus de 2,5 rebonds",
+     "reel": [
+      10,
+      12
+     ],
+     "forme": [
+      [
+       5,
+       5
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "minutes": 21,
+     "pourquoi": "Si Ward (ailier) ne joue toujours pas, il y a plus de rebonds à prendre. Il est prévu à environ 18 minutes.",
+     "details": [
+      "Moyenne : 4,4 rebonds sur ses 5 derniers matchs, 4,7 sur 10. Il lui en faut 3.",
+      "Défense de Hamburg Towers sur les rebonds des ailiers : 9e sur 19, moyenne."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "bas": null,
+     "repeche": false,
+     "etoiles": 3,
+     "gain": -8.1,
+     "cote_mini": 1.34
+    },
+    {
+     "ligue": "BBL",
+     "match": "BAM@HAM",
+     "equipes": [
+      "Brose Bamberg",
+      "Hamburg Towers"
+     ],
+     "tipoff_utc": "2027-01-02T17:30Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Trevon Scott",
+     "equipe": "Brose Bamberg",
+     "stat": "reb",
+     "cat": 1,
+     "sens": "plus",
+     "ligne": 2.5,
+     "cote": 1.16,
+     "chance": 77.0,
+     "texte": "plus de 2,5 rebonds",
+     "reel": [
+      12,
+      13
+     ],
+     "forme": [
+      [
+       4,
+       5
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       12,
+       13
+      ]
+     ],
+     "minutes": 25,
+     "pourquoi": "Il tourne à 4,4 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 24 minutes.",
+     "details": [
+      "Moyenne : 4,6 rebonds sur ses 5 derniers matchs, 4,4 sur 10.",
+      "Défense de Hamburg Towers sur les rebonds des ailiers : 9e sur 19, moyenne."
+     ],
+     "forme3": [
+      2,
+      3
+     ],
+     "froid": 0,
+     "bas": "sous la ligne dans ses 3 derniers matchs",
+     "repeche": true,
+     "etoiles": 2,
+     "gain": -10.7,
+     "cote_mini": 1.3
+    },
+    {
+     "ligue": "BBL",
      "match": "VEC@LUD",
      "equipes": [
       "SC Rasta Vechta",

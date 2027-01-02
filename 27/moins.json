@@ -5871,6 +5871,64 @@
    },
    {
     "ligue": "BBL",
+    "match": "BAM@HAM",
+    "equipes": [
+     "Brose Bamberg",
+     "Hamburg Towers"
+    ],
+    "tipoff_utc": "2027-01-02T17:30Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Yuval Hochstadter",
+    "equipe": "Brose Bamberg",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.49,
+    "chance": 61.7,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     6,
+     13
+    ],
+    "forme": [
+     [
+      1,
+      5
+     ],
+     [
+      4,
+      10
+     ],
+     [
+      6,
+      13
+     ]
+    ],
+    "minutes": 19,
+    "pourquoi": "Si Ward (ailier) ne joue toujours pas, il passe de 3,1 à 4,3 rebonds (en 3 matchs). Il est prévu à environ 16 minutes.",
+    "peu": true,
+    "details": [
+     "Moyenne : 3,2 rebonds sur ses 5 derniers matchs, 3,1 sur 10. Il lui en faut 3.",
+     "Défense de Hamburg Towers sur les rebonds des pivots : 15e sur 19, ouverte, c'est bon pour lui.",
+     "À savoir : sur ses 13 derniers matchs, il ne l'a fait que 6 fois."
+    ],
+    "forme3": [
+     1,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 61 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs"
+    ],
+    "absence": "Si Ward (ailier) ne joue toujours pas, il passe de 3,1 à 4,3 rebonds (en 3 matchs).",
+    "demarre": true
+   },
+   {
+    "ligue": "BBL",
     "match": "VEC@LUD",
     "equipes": [
      "SC Rasta Vechta",
@@ -6036,5 +6094,5 @@
    }
   ]
  },
- "maj": "2027-01-02T11:15Z"
+ "maj": "2027-01-02T11:20Z"
 }
