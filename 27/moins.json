@@ -5484,7 +5484,231 @@
    }
   ],
   "2026-12-31": [],
-  "2027-01-01": []
+  "2027-01-01": [],
+  "2027-01-02": [
+   {
+    "ligue": "BBL",
+    "match": "ULM@BAY",
+    "equipes": [
+     "Ratiopharm Ulm",
+     "Bayern Munich"
+    ],
+    "tipoff_utc": "2027-01-02T14:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Armel Traore",
+    "equipe": "Ratiopharm Ulm",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 4.5,
+    "cote": 1.37,
+    "chance": 74.5,
+    "texte": "plus de 4,5 rebonds",
+    "reel": [
+     9,
+     13
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      9,
+      13
+     ]
+    ],
+    "minutes": 24,
+    "pourquoi": "Il tourne à 7,2 rebonds par match sur ses 10 derniers, et il lui en faut 5. Il est prévu à environ 23 minutes.",
+    "details": [
+     "Moyenne : 6,6 rebonds sur ses 5 derniers matchs, 7,2 sur 10.",
+     "Défense de Bayern Munich sur les rebonds des ailiers : 4e sur 19, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 13 derniers matchs, il ne l'a fait que 9 fois."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "ligue": "BBL",
+    "match": "ULM@BAY",
+    "equipes": [
+     "Ratiopharm Ulm",
+     "Bayern Munich"
+    ],
+    "tipoff_utc": "2027-01-02T14:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Michael Rataj",
+    "equipe": "Ratiopharm Ulm",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.31,
+    "chance": 69.0,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     14,
+     20
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      9,
+      10
+     ],
+     [
+      14,
+      20
+     ]
+    ],
+    "minutes": 29,
+    "pourquoi": "Il tourne à 14,9 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 27 minutes.",
+    "details": [
+     "Moyenne : 12,8 points sur ses 5 derniers matchs, 14,9 sur 10.",
+     "Défense de Bayern Munich sur les points des ailiers : 4e sur 19, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 20 derniers matchs, il ne l'a fait que 14 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 69 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "ligue": "BBL",
+    "match": "ULM@BAY",
+    "equipes": [
+     "Ratiopharm Ulm",
+     "Bayern Munich"
+    ],
+    "tipoff_utc": "2027-01-02T14:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Ibi Watson",
+    "equipe": "Ratiopharm Ulm",
+    "stat": "pts",
+    "cat": 0,
+    "sens": "plus",
+    "ligne": 9.5,
+    "cote": 1.22,
+    "chance": 68.5,
+    "texte": "plus de 9,5 points",
+    "reel": [
+     11,
+     13
+    ],
+    "forme": [
+     [
+      5,
+      5
+     ],
+     [
+      8,
+      10
+     ],
+     [
+      11,
+      13
+     ]
+    ],
+    "minutes": 30,
+    "pourquoi": "Il tourne à 12,5 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 30 minutes.",
+    "details": [
+     "Moyenne : 15 points sur ses 5 derniers matchs, 12,5 sur 10.",
+     "Défense de Bayern Munich sur les points des arrières : 2e sur 19, fermée, ça ne l'aide pas."
+    ],
+    "forme3": [
+     3,
+     3
+    ],
+    "froid": 0,
+    "bas": "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+    "contre": [
+     "chance de 68 % (il en faut 70)",
+     "plus d'une fois sous la ligne sur ses 10 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   },
+   {
+    "ligue": "BBL",
+    "match": "ULM@BAY",
+    "equipes": [
+     "Ratiopharm Ulm",
+     "Bayern Munich"
+    ],
+    "tipoff_utc": "2027-01-02T14:00Z",
+    "doutes": [],
+    "type": "joueur",
+    "cible": "Meissa Faye",
+    "equipe": "Ratiopharm Ulm",
+    "stat": "reb",
+    "cat": 1,
+    "sens": "plus",
+    "ligne": 2.5,
+    "cote": 1.32,
+    "chance": 66.3,
+    "texte": "plus de 2,5 rebonds",
+    "reel": [
+     8,
+     14
+    ],
+    "forme": [
+     [
+      4,
+      5
+     ],
+     [
+      6,
+      10
+     ],
+     [
+      8,
+      14
+     ]
+    ],
+    "minutes": 20,
+    "pourquoi": "Il tourne à 3,4 rebonds par match sur ses 10 derniers, et il lui en faut 3. Il est prévu à environ 18 minutes.",
+    "details": [
+     "Moyenne : 4,6 rebonds sur ses 5 derniers matchs, 3,4 sur 10.",
+     "Défense de Bayern Munich sur les rebonds des ailiers : 4e sur 19, fermée, ça ne l'aide pas.",
+     "À savoir : sur ses 14 derniers matchs, il ne l'a fait que 8 fois."
+    ],
+    "forme3": [
+     2,
+     3
+    ],
+    "froid": 0,
+    "bas": "sous la ligne dans ses 3 derniers matchs",
+    "contre": [
+     "chance de 66 % (il en faut 70)",
+     "sous la ligne dans ses 3 derniers matchs",
+     "défense adverse fermée à son poste"
+    ]
+   }
+  ]
  },
- "maj": "2027-01-02T07:31Z"
+ "maj": "2027-01-02T11:11Z"
 }

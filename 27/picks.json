@@ -4891,7 +4891,63 @@
     }
    ],
    "2026-12-27": [],
-   "2026-12-29": []
+   "2026-12-29": [],
+   "2027-01-02": [
+    {
+     "ligue": "BBL",
+     "match": "ULM@BAY",
+     "equipes": [
+      "Ratiopharm Ulm",
+      "Bayern Munich"
+     ],
+     "tipoff_utc": "2027-01-02T14:00Z",
+     "doutes": [],
+     "type": "joueur",
+     "cible": "Jaylen Sims",
+     "equipe": "Ratiopharm Ulm",
+     "stat": "pts",
+     "cat": 0,
+     "sens": "plus",
+     "ligne": 9.5,
+     "cote": 1.3,
+     "chance": 74.8,
+     "texte": "plus de 9,5 points",
+     "reel": [
+      10,
+      12
+     ],
+     "forme": [
+      [
+       5,
+       5
+      ],
+      [
+       9,
+       10
+      ],
+      [
+       10,
+       12
+      ]
+     ],
+     "minutes": 27,
+     "pourquoi": "Il tourne à 14,4 points par match sur ses 10 derniers, et il lui en faut 10. Il est prévu à environ 26 minutes.",
+     "details": [
+      "Moyenne : 17,2 points sur ses 5 derniers matchs, 14,4 sur 10.",
+      "Défense de Bayern Munich sur les points des arrières : 2e sur 19, fermée, ça ne l'aide pas."
+     ],
+     "forme3": [
+      3,
+      3
+     ],
+     "froid": 0,
+     "bas": null,
+     "repeche": false,
+     "etoiles": 3,
+     "gain": -2.8,
+     "cote_mini": 1.34
+    }
+   ]
   },
   "LNB": {
    "2026-12-26": [
